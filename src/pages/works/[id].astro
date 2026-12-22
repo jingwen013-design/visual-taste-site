@@ -1,0 +1,101 @@
+---
+// T-WORK 作品页
+import Base from '../../layouts/Base.astro';
+import Stage from '../../components/Stage.astro';
+import LinkOnly from '../../components/LinkOnly.astro';
+import AnnList from '../../components/AnnList.astro';
+import Fav from '../../components/Fav.astro';
+import { works, workById, chapterById, creatorLine, fieldZh } from '../../lib/data';
+import { renderMd } from '../../lib/chapter';
+import { url, workUrl, chapterUrl } from '../../lib/url';
+import { licenseLabel, sourceLabel } from '../../lib/credit';
+import { ELEMENT_ZH, SECTION_ZH, byChapter } from '../../lib/toc.mjs';
+export function getStaticPaths() {
+  return works.map((w) => ({ params: { id: w.id }, props: { w } }));
+}
+const { w } = Astro.props;
+const notes = [...(w.notes || [])].sort((a: any, b: any) => byChapter(a.chapter, b.chapter));
+const siblings = w.group ? works.filter((x) => x.group === w.group && x.id !== w.id) : [];
+const alts = (w.alternatives || []).map((id: string) => workById.get(id)).filter(Boolean);
+const aps = new Map<string, string[]>();
+for (const a of w.appearances || []) { if (!aps.has(a.chapter)) aps.set(a.chapter, []); aps.get(a.chapter)!.push(SECTION_ZH[a.section] || a.section); }
+const L = w.license || {};
+const isBy = L.code === 'CC-BY' || L.code === 'CC-BY-SA';
+---
+<Base title={w.title.zh} navKey="works" description={w.summary}>
+  <div class="wrap" data-work-page={w.id} data-pagefind-ignore>
+    <div class="work-top">
+      <a class="btn ghost small" href={url('works/')} data-back>‹ 返回</a>
+      <Fav w={w} />
+    </div>
+    {notes.length > 0 ? notes.map((n: any, i: number) => (
+      <div data-note-pane={n.chapter} hidden={i > 0 ? true : undefined} data-ann-scope>
+        <div class="bleed">{w.embed === 'image' ? <Stage w={w} anns={n.annotations || []} eager={i === 0} /> : <LinkOnly w={w} anns={n.annotations || []} />}</div>
+        <AnnList anns={n.annotations || []} chapter={n.chapter} toggle={w.embed === 'image'} />
+      </div>
+    )) : (
+      <div data-ann-scope><div class="bleed">{w.embed === 'image' ? <Stage w={w} eager /> : <LinkOnly w={w} />}</div>
+      {w.embed === 'image' && <div class="tools"><button class="btn small ghost" type="button" data-zoom-btn>看大图</button></div>}</div>
+    )}
+    {notes.length > 1 && (
+      <div class="note-switch"><label for="note-sel">本页标注来自：</label>
+        <select id="note-sel" data-note-select>{notes.map((n: any) => <option value={n.chapter}>{n.chapter} {chapterById.get(n.chapter)?.title}</option>)}</select>
+      </div>
+    )}
+    <div class="work-meta">
+      <h1>{w.title.zh}{w.part_label && <span class="pl"> · {w.part_label}</span>}</h1>
+      <p class="en">{w.title.en}{w.title.original && ` / ${w.title.original}`}</p>
+      <dl>
+        <dt>作者</dt><dd>{(w.creators || []).map((c: any) => <span style="display:block">{c.role && `${c.role}：`}{c.zh}{c.en && c.en !== c.zh && `（${c.en}）`}{c.life && ` · ${c.life}`}</span>)}</dd>
+        <dt>年代</dt><dd>{w.date?.display}</dd>
+        {w.medium && <><dt>媒材</dt><dd>{w.medium}</dd></>}
+        {w.dimensions && <><dt>尺寸</dt><dd>{w.dimensions}</dd></>}
+        {(w.institution || w.location) && <><dt>{w.institution ? '收藏' : '所在地'}</dt><dd>{w.institution?.zh}{w.institution && w.location && ' · '}{w.location}{w.accession && ` · ${w.accession}`}</dd></>}
+        <dt>领域</dt><dd>{fieldZh(w.field)}</dd>
+      </dl>
+      <p>{w.summary}</p>
+    </div>
+    {notes.map((n: any, i: number) => (
+      <div data-note-text={n.chapter} hidden={i > 0 ? true : undefined}>
+        <h2 class="block-title">精讲 · {n.chapter} {chapterById.get(n.chapter)?.title}</h2>
+        <div class="prose" set:html={renderMd(n.text, n.chapter)} />
+      </div>
+    ))}
+    {aps.size > 0 && (
+      <>
+        <h2 class="block-title">出现在</h2>
+        <ul class="kv-list">
+          {[...aps.entries()].sort((a, b) => byChapter(a[0], b[0])).map(([ch, secs]) => {
+            const c = chapterById.get(ch);
+            return <li>{c?.available ? <a href={chapterUrl(c)}>{ch} {c.title}</a> : <span>{ch} {c?.title}</span>}<span class="meta">（{[...new Set(secs)].join('、')}）</span></li>;
+          })}
+        </ul>
+      </>
+    )}
+    {(w.elements || []).length > 0 && (
+      <><h2 class="block-title">视觉要素</h2><p>{(w.elements || []).map((e: string, i: number) => <>{i > 0 && ' · '}<a href={url(`works/?el=${e}`)}>{ELEMENT_ZH[e] || e}</a></>)}</p></>
+    )}
+    {siblings.length > 0 && (
+      <><h2 class="block-title">同一作品的其他画面</h2>
+      <div class="thumbs">{siblings.map((s) => <a href={workUrl(s.id)} aria-label={`${s.title.zh}${s.part_label ? ' · ' + s.part_label : ''}`}>{s.image && <Stage w={s} tier="thumb" band={false} />}</a>)}</div></>
+    )}
+    {alts.length > 0 && (
+      <><h2 class="block-title">可以对照看的开放许可例子</h2>
+      <div class="thumbs">{alts.map((s: any) => <a href={workUrl(s.id)} aria-label={s.title.zh}>{s.image && <Stage w={s} tier="thumb" band={false} />}</a>)}</div></>
+    )}
+    <h2 class="block-title">来源与许可</h2>
+    <ul class="kv-list credit">
+      {isBy && <li>署名：{L.attribution}{w.image?.region && '（经裁切）'}</li>}
+      {w.image?.photo_credit && <li>{w.image.photo_credit}</li>}
+      <li>许可：{L.url ? <a href={L.url} target="_blank" rel="noopener license">{licenseLabel(L)} ↗</a> : licenseLabel(L)}{L.note && <span class="meta"> · {L.note}</span>}</li>
+      <li><a href={w.source_url} target="_blank" rel="noopener">{sourceLabel(w.source_url)} ↗</a></li>
+      {w.date?.source_url && <li><a href={w.date.source_url} target="_blank" rel="noopener">年代依据 ↗</a></li>}
+      <li>核验日期：{w.verified || '部分图片档位待复测'}</li>
+    </ul>
+    <div data-my-fav hidden>
+      <h2 class="block-title">我的收藏理由</h2>
+      <p class="my-reason" data-my-reason></p>
+      <p class="meta" data-my-tags></p>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <title>两种裁片对比：左边是由直边长方形拼成的 T 字形，摊开就是一个平面；右边是几块边缘弯曲的裁片，前片、后片、袖片和上窄下宽的裙片，只有缝在一起才鼓成立体</title>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <!-- 左：T 字平面 -->
+    <path d="M16 30 L164 30 L164 92 L122 92 L122 200 L58 200 L58 92 L16 92 Z"/>
+    <!-- 右：曲线裁片 -->
+    <path d="M196 30 C206 26 214 30 220 40 L234 44 L230 96 L198 98 C200 76 196 54 196 30 Z"/>
+    <path d="M246 30 L276 34 L282 96 L248 96 C252 70 250 50 246 30 Z"/>
+    <path d="M296 44 C306 26 330 26 340 44 L334 98 L302 98 Z"/>
+    <path d="M206 116 L236 116 L246 206 L196 206 Z"/>
+    <path d="M254 116 L284 116 L300 206 L244 206 Z" transform="translate(16 0)"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-dasharray="4 3" stroke-width="1.2">
+    <path d="M90 30 L90 200"/>
+    <path d="M58 30 L58 92 M122 30 L122 92"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="90" y="226"><tspan>平面裁剪：全是直边</tspan></text>
+    <text x="90" y="246" font-size="13"><tspan>摊开就是一个平面</tspan></text>
+    <text x="268" y="226"><tspan>立体裁剪：边缘是曲线</tspan></text>
+    <text x="268" y="246" font-size="13"><tspan>缝起来才鼓成身体的形</tspan></text>
+  </g>
+</svg>

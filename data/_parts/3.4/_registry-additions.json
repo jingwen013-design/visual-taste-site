@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "moholynagy-konstruktion-1922",
+      "group": null,
+      "owner": "3.4",
+      "used_by": [],
+      "title_zh": "构成",
+      "creator_zh": "拉斯洛·莫霍利-纳吉",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.4": [
+          "representative"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-P-2023-75（IIIF jkHRS），PDM 1.0",
+      "note": "包豪斯单元原只有拜耶明信片（link_only）；新增这件同期公版石版画承担包豪斯的真图代表作"
+    }
+  ]
+}

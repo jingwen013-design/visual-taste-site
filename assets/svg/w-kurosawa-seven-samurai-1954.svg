@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <title>多层调度示意：斜向的雨线贯穿整个画面；左前景一个很大的人形，中景一组中等的人形，远处斜坡上一排很小的人形，三层同时有动作</title>
+  <rect x="4" y="4" width="352" height="252" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g stroke="currentColor" stroke-width="1" opacity="0.35">
+    <line x1="40" y1="6" x2="10" y2="80"/><line x1="90" y1="6" x2="40" y2="130"/><line x1="140" y1="6" x2="70" y2="180"/>
+    <line x1="190" y1="6" x2="100" y2="230"/><line x1="240" y1="6" x2="150" y2="230"/><line x1="290" y1="6" x2="200" y2="230"/>
+    <line x1="340" y1="6" x2="250" y2="230"/><line x1="354" y1="60" x2="300" y2="194"/>
+  </g>
+  <path d="M4 130 L356 90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" opacity="0.5">
+    <rect x="230" y="84" width="4" height="12"/><rect x="246" y="82" width="4" height="12"/><rect x="262" y="80" width="4" height="12"/><rect x="278" y="78" width="4" height="12"/><rect x="294" y="76" width="4" height="12"/>
+  </g>
+  <g fill="currentColor" opacity="0.75">
+    <rect x="150" y="128" width="12" height="40" rx="4"/><rect x="172" y="132" width="12" height="38" rx="4"/><rect x="194" y="126" width="12" height="42" rx="4"/><rect x="216" y="134" width="12" height="36" rx="4"/>
+  </g>
+  <path d="M22 256 L22 150 Q22 120 52 118 Q82 120 82 150 L82 256 Z" fill="currentColor"/>
+  <circle cx="52" cy="100" r="20" fill="currentColor"/>
+  <line x1="66" y1="96" x2="20" y2="214" stroke="#d0553a" stroke-width="2"/>
+</svg>

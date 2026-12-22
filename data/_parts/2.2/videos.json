@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-smarthistory-caravaggio-calling",
+      "title": {
+        "zh": "灵光一现：卡拉瓦乔《圣马太蒙召》",
+        "original": "A moment of spiritual awakening: Caravaggio's Calling of Saint Matthew"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "-yxSjUvh0g8",
+      "url": "https://www.youtube.com/watch?v=-yxSjUvh0g8",
+      "start": 0,
+      "end": null,
+      "duration": 295,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 5 分钟，从头看（未逐段核对讲到光的具体时间点）。画面里那道斜射进来的光，和本章《圣彼得不认主》出自同一位画家，对照着看光怎样替画面排阅读顺序。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-smarthistory-night-watch",
+      "title": {
+        "zh": "伦勃朗《夜巡》",
+        "original": "Rembrandt, The Night Watch"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "0D_rc92g27w",
+      "url": "https://www.youtube.com/watch?v=0D_rc92g27w",
+      "start": 0,
+      "end": null,
+      "duration": 397,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 6 分半，从头看（未逐段核对讲到光的具体时间点）。边听边对照本章的《夜巡》精讲：光挑中了哪几个人。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-studiobinder-cinematic-lighting",
+      "title": {
+        "zh": "电影布光入门：光的类型与术语",
+        "original": "Ultimate Guide to Cinematic Lighting — Types of Light & Gear Explained [Shot List Ep. 12]"
+      },
+      "channel": "StudioBinder",
+      "channel_url": "https://www.youtube.com/@StudioBinder",
+      "kind": "video_essay",
+      "youtube_id": "r2nD_knsNrc",
+      "url": "https://www.youtube.com/watch?v=r2nD_knsNrc",
+      "start": 115,
+      "end": 532,
+      "duration": 833,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "只看 1:55 到 8:52：频道章节表标为“光的类型”和“布光术语”两节，之后是器材介绍。看完回到三点布光示意图对照。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

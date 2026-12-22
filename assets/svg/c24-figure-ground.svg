@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>两块深色台阶形色块左右相对，中间夹出一个对称的浅色高脚杯形空白；空白本身也是一个清楚的形</title>
+  <rect x="60" y="20" width="240" height="180" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M60,20 H150 V45 H128 V70 H140 V95 H162 V140 H150 V165 H128 V200 H60 Z" fill="currentColor"/>
+  <path d="M300,20 H210 V45 H232 V70 H220 V95 H198 V140 H210 V165 H232 V200 H300 Z" fill="currentColor"/>
+  <g fill="currentColor" font-size="13">
+    <text x="8" y="112">正形</text>
+    <text x="310" y="112">正形</text>
+    <text x="180" y="214" text-anchor="middle">中间的空白＝负形</text>
+  </g>
+</svg>

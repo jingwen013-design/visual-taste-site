@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "malin-scholar-clouds-1256",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "坐看云起图",
+      "creator_zh": "马麟",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 1961.421.1",
+      "note": "3.2 清单 id-3-2-02 拟用 ma-lin-scholar-clouds-1256（同一张图），登记第三部分时请映射到本 id，3.2 只写 patch。"
+    },
+    {
+      "id": "songlizong-wangwei-poem-1256",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "王维诗",
+      "creator_zh": "宋理宗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "lecture",
+          "figure",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 1961.421.2",
+      "note": "替代无法核验的 huangtingjian-songfengge-song 在本章的书法章法位置。"
+    },
+    {
+      "id": "mayuan-watching-deer-nansong",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "松溪观鹿图",
+      "creator_zh": "马远",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "look_first",
+          "lecture",
+          "compare",
+          "edit",
+          "task"
+        ]
+      },
+      "source_hint": "CMA 1997.88",
+      "note": "替代无法核验的 mayuan-autumn-fishing-song（台北故宫）。"
+    },
+    {
+      "id": "evans-gloucester-cloisters-1900",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "格洛斯特大教堂回廊：南廊与西廊",
+      "creator_zh": "弗雷德里克·H·埃文斯",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "lecture"
+        ]
+      },
+      "source_hint": "CMA 1975.37",
+      "note": "替代无法核验的 lange-migrant-mother-1936（Commons）的摄影精讲位置。"
+    },
+    {
+      "id": "bonnard-revue-blanche-1894",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "《白色评论》海报",
+      "creator_zh": "皮埃尔·博纳尔",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 2009.556",
+      "note": "替代无法核验的 bradley-chapbook-blue-lady-1894（Commons）的平面设计精讲位置。"
+    },
+    {
+      "id": "anon-taj-mahal-river-1632",
+      "group": "anon-taj-mahal",
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "泰姬陵",
+      "creator_zh": "佚名（建筑）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "从亚穆纳河岸看",
+      "uses": {
+        "2.1": [
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 2022.10（John Murray 摄）",
+      "note": "与 anon-taj-mahal-1632 同组。"
+    },
+    {
+      "id": "lianzhong-misty-grove-1117",
+      "group": null,
+      "owner": "2.1",
+      "used_by": [],
+      "title_zh": "烟村秋霭图",
+      "creator_zh": "李安忠",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.1": [
+          "analysis"
+        ]
+      },
+      "source_hint": "CMA 1963.588",
+      "note": "陌生作品分析专用，全站不得在别处出现；替代 nizan-mount-yu-1372（Met web-large 仅 344px 宽，display_w < 500）。"
+    }
+  ]
+}

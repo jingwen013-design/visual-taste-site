@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>三条横带：第一条是等距的竖线；第二条竖线的间距从左到右越来越小，线也越来越短；第三条是粗竖线与小圆点交替排列</title>
+  <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <line x1="90" y1="14" x2="90" y2="50"/><line x1="120" y1="14" x2="120" y2="50"/><line x1="150" y1="14" x2="150" y2="50"/><line x1="180" y1="14" x2="180" y2="50"/><line x1="210" y1="14" x2="210" y2="50"/><line x1="240" y1="14" x2="240" y2="50"/><line x1="270" y1="14" x2="270" y2="50"/><line x1="300" y1="14" x2="300" y2="50"/><line x1="330" y1="14" x2="330" y2="50"/>
+    <line x1="90" y1="72" x2="90" y2="122"/><line x1="146" y1="76" x2="146" y2="118"/><line x1="192" y1="80" x2="192" y2="114"/><line x1="230" y1="83" x2="230" y2="111"/><line x1="261" y1="86" x2="261" y2="108"/><line x1="286" y1="88" x2="286" y2="106"/><line x1="306" y1="90" x2="306" y2="104"/><line x1="321" y1="92" x2="321" y2="102"/><line x1="332" y1="93" x2="332" y2="101"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="86" y="146" width="8" height="40"/><circle cx="120" cy="166" r="5"/><rect x="142" y="146" width="8" height="40"/><circle cx="176" cy="166" r="5"/><rect x="198" y="146" width="8" height="40"/><circle cx="232" cy="166" r="5"/><rect x="254" y="146" width="8" height="40"/><circle cx="288" cy="166" r="5"/><rect x="310" y="146" width="8" height="40"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="6" y="37">等距</text><text x="6" y="102">渐变</text><text x="6" y="171">交替</text>
+  </g>
+</svg>

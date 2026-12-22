@@ -1,0 +1,2045 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "nizan-wind-trees-1363",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "江渚风林图",
+        "en": "Wind among the Trees on the Riverbank",
+        "original": "江渚風林圖"
+      },
+      "creators": [
+        {
+          "zh": "倪瓒",
+          "en": "Ni Zan",
+          "role": null,
+          "life": "1306–1374"
+        }
+      ],
+      "date": {
+        "display": "1363 年",
+        "start": 1363,
+        "end": 1363,
+        "precision": "year",
+        "source_url": "https://www.metmuseum.org/art/collection/search/41154"
+      },
+      "field": "chinese_art",
+      "medium": "立轴，纸本水墨",
+      "dimensions": "59.1 × 31.1 cm（画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.39",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg/500px-%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg/1280px-%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg/1920px-%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.623,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "立轴画面下方是一堆石头和几棵细高的树，中间大片空白，上方远处有两座低矮的山，右侧有几行竖排题字，四周有多方红色印章。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%83_%E5%80%AA%E7%93%9A_%E6%B1%9F%E6%B8%9A%E9%A2%A8%E6%9E%97%E5%9C%96_%E8%BB%B8-Wind_among_the_Trees_on_the_Riverbank_MET_DT6291.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "墨少、笔干、留白多：枯笔让整张画显得空和冷。",
+      "today_question": "前景石头的边缘是光滑的，还是毛的？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "先看前景那堆石头：轮廓不是一笔勾死的，而是用侧锋拖着干笔擦出来，边缘毛毛的，墨色只在淡灰和中灰之间。再看上方的远山，线条更淡更干，像笔里只剩一点墨时轻轻扫过纸面。树叶是一粒粒干的小点和短横，点与点之间留着空。整张画最大的面积是空白：中间那片水几乎一笔不落，纸本身的米色就是水面。写字的人都熟悉这种感觉——墨少、笔快，笔画就会毛、会破，这是枯笔。倪瓒（Ni Zan）把枯笔用到整幅画上，画面的质感于是变得干、薄、冷，气质也跟着空、静、清。它的冷不是画出来的，是墨在纸上留下的样子决定的。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.11,
+                0.77,
+                0.5,
+                0.13
+              ],
+              "label": "前景石头：侧锋干笔擦出，边缘发毛、墨色淡灰"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.1,
+                0.23,
+                0.69,
+                0.12
+              ],
+              "label": "远山的线又淡又干，像快没墨的笔轻扫过"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.13,
+                0.41,
+                0.4,
+                0.19
+              ],
+              "label": "树叶是干的小点和短横，点与点之间留空"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.37,
+                0.6,
+                0.42,
+                0.08
+              ],
+              "label": "中间的水面几乎不落墨，纸色就是水"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "quding-summer-mountains-1050",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "夏山图",
+        "en": "Summer Mountains",
+        "original": "夏山圖"
+      },
+      "creators": [
+        {
+          "zh": "屈鼎（传）",
+          "en": "Attributed to Qu Ding",
+          "role": "传为",
+          "life": "活动于约 1023–约 1056"
+        }
+      ],
+      "date": {
+        "display": "约 1050 年",
+        "start": 1050,
+        "end": 1050,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/39915"
+      },
+      "field": "chinese_art",
+      "medium": "手卷，绢本水墨设色",
+      "dimensions": "45.4 × 115.3 cm（画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1973.120.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg/500px-%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg/1280px-%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg/1920px-%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 2.5,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅画面上连绵的山峰从左向右排开，中间一座最高，山腰有雾气，下方是树丛和水面，底色是偏黄的褐色，右上角有一段竖排题字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E5%82%B3%E5%B1%88%E9%BC%8E_%E5%A4%8F%E5%B1%B1%E5%9C%96_%E5%8D%B7-Summer_Mountains_MET_DP226465.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "form_space"
+      ],
+      "summary": "绢上一层层晕开的墨：山石没有硬边，质感又湿又润。",
+      "today_question": "山和雾的分界线在哪里？你找得到吗？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "这卷画在绢上，和倪瓒的纸本正好站在两端。看中间最高的主峰：墨一层层叠上去，石面从浓到淡慢慢过渡，几乎找不到一条硬边。山腰的雾带更明显——墨淡到和绢底的黄褐色融成一片，你说不清山在哪里结束、雾从哪里开始。再看左上方的天空，放大后能看到绢丝织出的细小经纬，底色微微发黄。绢不像生宣那样把墨吸进去，墨停在表面，可以一遍遍渲染，所以容易做出润、厚、连成一片的效果。这里的质感是湿的、软的：同样是水墨，材料加上用墨的方法，让它和倪瓒的干冷完全不同。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.336,
+                0.04,
+                0.164,
+                0.55
+              ],
+              "label": "主峰的墨一层层晕开，石面看不到硬边"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.4,
+                0.28,
+                0.18
+              ],
+              "label": "山腰的雾：墨淡到和绢色融在一起"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.59,
+                0.06,
+                0.15,
+                0.2
+              ],
+              "label": "天空处可见绢丝的细经纬和偏黄的底色"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.82,
+                0.39,
+                0.16,
+                0.13
+              ],
+              "label": "远山只剩一抹淡墨"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wangmeng-simple-retreat-1370",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "素庵图",
+        "en": "Simple Retreat",
+        "original": "素庵圖"
+      },
+      "creators": [
+        {
+          "zh": "王蒙",
+          "en": "Wang Meng",
+          "role": null,
+          "life": "约 1308–1385"
+        }
+      ],
+      "date": {
+        "display": "约 1370 年",
+        "start": 1370,
+        "end": 1370,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/39550"
+      },
+      "field": "chinese_art",
+      "medium": "立轴，纸本水墨设色",
+      "dimensions": "136.5 × 44.8 cm（画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2012.526.2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg/500px-%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg/1280px-%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg/1920px-%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.508,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "窄长立轴连同浅色装裱，画心里高耸的山峰几乎占满上半部，下半部是松树、屋舍和一条小溪，零星有红色树叶。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%83_%E7%8E%8B%E8%92%99_%E7%B4%A0%E5%BA%B5%E5%9C%96_%E8%BB%B8-The_Simple_Retreat_MET_DP274196.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "短而密的皴笔一层压一层，把山织成了毛茸茸的厚面。",
+      "today_question": "山顶那片笔触，看起来像什么材料？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "王蒙（Wang Meng）这张几乎没有空地方。看山顶：短而弯的皴笔一根挨一根，密得像一团毛线或兽毛。往下看中段山体，同一种短笔一层压一层，越压越暗，山就有了厚度和分量——不是先勾轮廓再填色，而是靠笔触本身织出表面。对照下方的溪水：那里几乎不落笔，纸面显得平滑。松针用浓墨点，比山石的干笔更黑更湿，树和石一眼就分开了。和他同时代的倪瓒用笔少而干，王蒙多而密：两种笔触密度，两种质感，一个清冷，一个郁闷而繁茂。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.31,
+                0.06,
+                0.28,
+                0.19
+              ],
+              "label": "山顶：短而密的皴笔，像一团毛线"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.39,
+                0.28,
+                0.39,
+                0.24
+              ],
+              "label": "同一种短笔层层相压，压出山体的厚度"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.45,
+                0.54,
+                0.34,
+                0.16
+              ],
+              "label": "松针用浓墨点，比山石的干笔更湿更黑"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.22,
+                0.77,
+                0.29,
+                0.13
+              ],
+              "label": "溪水处几乎不落笔，纸面显得平滑"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "rembrandt-jewish-bride-1665",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "以撒与利百加（犹太新娘）",
+        "en": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+        "original": "Isaak en Rebekka, bekend als ‘Het Joodse bruidje’"
+      },
+      "creators": [
+        {
+          "zh": "伦勃朗",
+          "en": "Rembrandt van Rijn",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1665–1669 年",
+        "start": 1665,
+        "end": 1669,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "121.5 × 166.5 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-C-216",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/uRWXq/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/uRWXq/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/uRWXq/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.375,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/uRWXq",
+        "photo_credit": null
+      },
+      "alt": "一男一女并肩站在暗褐色背景前，男子穿金黄色宽袖外衣，右手放在女子胸前；女子穿红色长裙，左手搭在男子手上。",
+      "source_url": "https://id.rijksmuseum.nl/200107934",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "袖子上的颜料厚得像灰泥：金光一半是真实的起伏造出来的。",
+      "today_question": "男子的袖子和女子的脸，颜料哪里厚、哪里薄？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "远看，男人的袖子是一只闪着金光的宽袖；凑近看，那是一层层堆起来的颜料，有的地方厚得像抹上去的灰泥，表面还有刮过的沟和棱。光从左上方来，落在颜料凸起的棱上就亮，落进凹处就暗——袖子的金光有一半是颜料真实的起伏造出来的，这是真实质感。再看新娘的脸和两人的手：颜料薄而平滑，几乎看不到笔痕。厚的地方像织物和首饰，薄的地方像皮肤，伦勃朗（Rembrandt）用颜料本身的厚薄来区分材料。这一层厚度在屏幕上最容易丢，所以后面的改一处会带你把取景框推到袖子上。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.32,
+                0.23,
+                0.27
+              ],
+              "label": "袖子：颜料堆起、刮过，凸起处发亮"
+            },
+            {
+              "id": "a2",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.05
+                ],
+                [
+                  0.33,
+                  0.42
+                ]
+              ],
+              "label": "光从左上方来，掠过厚涂的颜料棱"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.49,
+                0.2,
+                0.1,
+                0.15
+              ],
+              "label": "新娘的脸：颜料薄而平，几乎不见笔痕"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.47,
+                0.47,
+                0.13,
+                0.11
+              ],
+              "label": "两只手叠在一起，也是薄涂"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kalf-silver-jug-1655",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "银壶与瓷碗静物",
+        "en": "Still Life with a Silver Jug and a Porcelain Bowl",
+        "original": "Stilleven met zilveren kan en porseleinen kom"
+      },
+      "creators": [
+        {
+          "zh": "威廉·卡尔夫",
+          "en": "Willem Kalf",
+          "role": null,
+          "life": "1619–1693"
+        }
+      ],
+      "date": {
+        "display": "约 1655–1660 年",
+        "start": 1655,
+        "end": 1660,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "73.8 × 65.2 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-199",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/KOxfP/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/KOxfP/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/KOxfP/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.898,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/KOxfP",
+        "photo_credit": null
+      },
+      "alt": "深色壁龛里的石台上，左边立着一只雕花银壶，后面是高脚玻璃杯，右边一只倾斜的青花瓷碗里放着橙子，前面有一只柠檬。",
+      "source_url": "https://id.rijksmuseum.nl/200109415",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "平滑的画面上画出银、瓷、玻璃、果皮四种手感，全靠高光。",
+      "today_question": "银壶和瓷碗都亮，它们的亮有什么不同？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "和伦勃朗相反，卡尔夫（Willem Kalf）的画面本身摸上去应该是平滑的，可你看到了一桌不同的材料。银壶靠又硬又亮的高光：左缘一条冷白，凸起的花纹上一点一点的亮斑，边缘清清楚楚。瓷碗的蓝白也亮，但亮得均匀，像釉面上铺了一层薄光。柠檬皮是满满的小亮点和小坑，黄里带着粗糙。最后看那只玻璃杯：几乎是透明的，只靠杯身几道细亮线和杯里的酒色告诉你它在那里。四种材料的区别都在高光的形状、大小，以及边缘是硬是软——这是视觉质感：画出来的像。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.23,
+                0.62
+              ],
+              "hex": "#C9C6BE",
+              "label": "银壶左缘高光：冷灰白，边缘很硬"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.82,
+                0.66
+              ],
+              "hex": "#8FB3C8",
+              "label": "瓷碗的蓝白：亮得均匀，像一层釉"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.48,
+                0.87
+              ],
+              "hex": "#E2B93A",
+              "label": "柠檬皮：亮黄里布满细小的坑点"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.44,
+                0.16,
+                0.16,
+                0.21
+              ],
+              "label": "玻璃杯几乎透明，只靠几道细亮线"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "seurat-aman-jean-1882",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "阿曼-让像",
+        "en": "Aman-Jean (Portrait of Edmond François Aman-Jean)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "乔治·修拉",
+          "en": "Georges Seurat",
+          "role": null,
+          "life": "1859–1891"
+        }
+      ],
+      "date": {
+        "display": "1882–1883 年",
+        "start": 1882,
+        "end": 1883,
+        "precision": "range",
+        "source_url": "https://www.metmuseum.org/art/collection/search/339751"
+      },
+      "field": "painting",
+      "medium": "孔特蜡笔，Michallet 纸",
+      "dimensions": "62.2 × 47.5 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "61.101.16",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg/500px-Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg/1280px-Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg/1920px-Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.766,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白素描，一个男子侧身向右坐着，低头看手里的东西，白色衣领在深色外套和灰色背景之间最亮。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aman-Jean_%28Portrait_of_Edmond_Fran%C3%A7ois_Aman-Jean%29_MET_DP158522.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "蜡笔只擦到纸纹的凸点：纸的颗粒本身成了明暗。",
+      "today_question": "脸和背景之间有没有一条线？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "修拉（Georges Seurat）用孔特蜡笔（Conté crayon）在一种表面带细密凸点的纸上画这张像。蜡笔压得轻，只碰到纸纹的凸起，凹处留白，背景就成了一片均匀的灰色颗粒；压得重，凹处也被填满，外套就成了几乎实心的黑。最亮的是领口，最暗的是外套，中间调最多的背景正好是纸纹最清楚的地方。再看脸和背景的交界：没有一条轮廓线，只是一边亮一边暗、颗粒的疏密变了，边就出来了。纸在这里不是底子，而是明暗本身的一部分——就像宣纸的纹理会透进淡墨里一样。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.67,
+                0.2,
+                0.3,
+                0.35
+              ],
+              "label": "背景中间调：纸纹颗粒最清楚"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.42,
+                0.4,
+                0.52
+              ],
+              "label": "外套：蜡笔压重，凹处也被填满"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.3,
+                0.2,
+                0.2
+              ],
+              "label": "衣领：几乎不落笔，纸白最亮"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.53,
+                0.33,
+                0.15,
+                0.14
+              ],
+              "label": "侧脸和背景之间没有线，只有明暗交界"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "vangogh-wheat-cypresses-1889",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "麦田与柏树",
+        "en": "Wheat Field with Cypresses",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "文森特·梵高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "1889 年",
+        "start": 1889,
+        "end": 1889,
+        "precision": "year",
+        "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "73.2 × 93.4 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1993.132",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wheat_Field_with_Cypresses_MET_DT1567.jpg/500px-Wheat_Field_with_Cypresses_MET_DT1567.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wheat_Field_with_Cypresses_MET_DT1567.jpg/1280px-Wheat_Field_with_Cypresses_MET_DT1567.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wheat_Field_with_Cypresses_MET_DT1567.jpg/1920px-Wheat_Field_with_Cypresses_MET_DT1567.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.264,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "金黄的麦田占据画面下部，右侧一棵深绿色的高大柏树直伸到画顶，左边有一丛浅绿灌木，天上是翻卷的白云和蓝色山丘。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wheat_Field_with_Cypresses_MET_DT1567.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "每一笔都有厚度和方向：麦子、柏树、云的笔触各走各的路。",
+      "today_question": "云、柏树、麦田，三处笔触各朝哪个方向？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "梵高（Vincent van Gogh）的颜料是一条条挤上去、拖出来的，每一笔都有厚度，也有方向。看左上的白云：颜料堆得最厚，笔痕凸起成一道道脊，绕着圈卷起来。看右边的柏树：笔触竖着往上走、往上卷，像火苗。再看下方麦田：笔触短而横，一片片倒向一边，像风吹过。三处的颜色不同，但真正让它们分开的是笔触的走向和厚薄——你几乎能用手指顺着笔痕摸出云在转、树在长、麦在倒。在这里质感和运动是同一件事。下面的改一处会让你把颜色拿掉，看看还剩下什么。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.1,
+                0.31,
+                0.23
+              ],
+              "label": "左上白云：颜料最厚，笔痕凸成一道道脊"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.35
+                ],
+                [
+                  0.25,
+                  0.22
+                ],
+                [
+                  0.45,
+                  0.3
+                ],
+                [
+                  0.65,
+                  0.18
+                ]
+              ],
+              "closed": false,
+              "label": "云的笔触绕着圈，一团团卷起"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.84,
+                  0.62
+                ],
+                [
+                  0.85,
+                  0.3
+                ],
+                [
+                  0.86,
+                  0.06
+                ]
+              ],
+              "closed": false,
+              "label": "柏树的笔触竖着往上卷，像火苗"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.8
+                ],
+                [
+                  0.3,
+                  0.74
+                ],
+                [
+                  0.6,
+                  0.77
+                ],
+                [
+                  0.95,
+                  0.72
+                ]
+              ],
+              "closed": false,
+              "label": "麦田的笔触短而横，一片片顺风倒下"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "talbot-fruit-sellers-1845",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "卖水果的人",
+        "en": "The Fruit Sellers",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·亨利·福克斯·塔尔博特（可能）",
+          "en": "Possibly by William Henry Fox Talbot",
+          "role": "可能的作者",
+          "life": "1800–1877"
+        },
+        {
+          "zh": "卡尔弗特·理查德·琼斯（可能）",
+          "en": "Possibly by Calvert Richard Jones",
+          "role": "可能的作者",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1845 年",
+        "start": 1845,
+        "end": 1845,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/283067"
+      },
+      "field": "photography",
+      "medium": "纸负片盐纸照片",
+      "dimensions": "17.1 × 21.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2005.100.607",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Fruit_Sellers_MET_DP148630.jpg/500px-The_Fruit_Sellers_MET_DP148630.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Fruit_Sellers_MET_DP148630.jpg/1280px-The_Fruit_Sellers_MET_DP148630.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Fruit_Sellers_MET_DP148630.jpg/1920px-The_Fruit_Sellers_MET_DP148630.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.227,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调的老照片，常春藤覆盖的建筑前，几个男人和两个女人围着地上的篮子和水果，左侧是石砌的哥特式墙角。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Fruit_Sellers_MET_DP148630.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "纸底片把细节糊成一片：先感到的是纸的暖和软，然后才是人。",
+      "today_question": "右上角的常春藤，你能数出几片叶子？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "这张早期照片用纸做底片，再印到涂了盐和银的纸上。纸的纤维夹进了影像，细节像隔着一层布：右上那片常春藤的暗部连成一团，叶子分不清；左边石墙的棱角也是软的；女人裙子上的格纹和褶边只剩模糊的明暗块。Met 把作者标为可能是塔尔博特（William Henry Fox Talbot），也可能是卡尔弗特·琼斯（Calvert Richard Jones）。不管是谁拍的，媒材的质感压过了被摄物的质感：你先感到的是纸的温和与暖褐，然后才是水果、衣服和石头。拿它和下一件玻璃底片的照片对照着看。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.1,
+                0.38,
+                0.58
+              ],
+              "label": "常春藤的暗部连成一片，叶子分不清"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.2,
+                0.69
+              ],
+              "label": "石墙的棱角也是软的，像晕开"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.57,
+                0.5,
+                0.25,
+                0.36
+              ],
+              "label": "裙子的格纹和褶边只剩模糊的明暗"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "weston-pepper-30-1930",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "青椒 30 号",
+        "en": "Pepper #30",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "爱德华·韦斯顿",
+          "en": "Edward Weston",
+          "role": null,
+          "life": "1886–1958"
+        }
+      ],
+      "date": {
+        "display": "1930 年",
+        "start": 1930,
+        "end": 1930,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片（Met 藏本约 1954 年印放）",
+      "dimensions": "29.0 × 18.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "57.519.11",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/269902",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met API isPublicDomain=false，版权期内，只链接，不嵌入"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-weston-pepper-30-1930.svg",
+      "alternatives": [
+        "delamotte-upper-gallery-1854"
+      ],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "大底片接触印相，把一只青椒拍得像金属或肌肉。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "韦斯顿（Edward Weston）的《青椒 30 号》（Pepper #30）还在版权期内，这里只放示意图，原作请点链接到 Met 页面看。示意图只画明暗分区：一个弯曲的形体放在很深的背景前，光从一侧斜着来，凸起的棱成了亮带，转折处很快暗下去，亮暗之间的过渡很窄。韦斯顿用大画幅底片直接接触印相，细节极清楚，蔬菜的表面于是看起来光滑、紧绷，像金属或肌肉。和塔尔博特那张放在一起：同样是照片，一个把质感糊进纸里，一个把表面推到比肉眼还清楚。去原作页面时，留意亮带的边缘有多锐利。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.12
+                ],
+                [
+                  0.42,
+                  0.4
+                ]
+              ],
+              "label": "示意：光从左上一侧斜着照来"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.22,
+                0.14,
+                0.52
+              ],
+              "label": "示意：凸起的棱成为一条窄亮带"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.55,
+                0.25,
+                0.22,
+                0.5
+              ],
+              "label": "示意：转到背光面，很快暗下去"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kahn-salk-court-1965",
+      "group": null,
+      "part_label": "中庭",
+      "title": {
+        "zh": "萨尔克生物研究所",
+        "en": "Salk Institute for Biological Studies",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "路易斯·康",
+          "en": "Louis I. Kahn",
+          "role": "建筑设计",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1965 年启用",
+        "start": 1965,
+        "end": 1965,
+        "precision": "year",
+        "source_url": "https://www.salk.edu/about/visiting-salk/virtual-architecture-tour/"
+      },
+      "field": "architecture",
+      "medium": "现浇混凝土、柚木、玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "美国 加利福尼亚州 拉霍亚",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Salk_Institute_Highsmith.jpg/500px-Salk_Institute_Highsmith.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Salk_Institute_Highsmith.jpg/1280px-Salk_Institute_Highsmith.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Salk_Institute_Highsmith.jpg/1920px-Salk_Institute_Highsmith.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.269,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Carol M. Highsmith，2011"
+      },
+      "alt": "蓝天白云下，一排浅灰色的混凝土塔楼由近及远排开，墙面上有整齐的小圆点和分格线，几处嵌着暖黄色木板窗，右下有几棵小树。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salk_Institute_Highsmith.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页模板 PD-Highsmith（美国国会图书馆 Carol M. Highsmith 档案，无已知版权限制）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "form_space"
+      ],
+      "summary": "浇出来的冷灰混凝土配做出来的暖色柚木：材料不加掩饰。",
+      "today_question": "灰墙上那些小圆点和格线，是怎么来的？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "萨尔克生物研究所（Salk Institute for Biological Studies）由路易斯·康（Louis I. Kahn）设计，1965 年启用。墙是现场浇筑的混凝土，浇完不抹灰、不刷漆。看右侧最近那座塔楼：浅灰的墙面上有一排排小圆点，是浇筑时固定模板留下的孔；一块块分格的接缝也清楚可见——这是浇出来的痕迹。再看嵌在灰墙里的柚木窗板：暖黄褐色，带竖向木纹，和冷灰的混凝土形成硬与软、冷与暖的对照。阳光从左侧照来，每座楼体左亮右暗，平滑墙面上细微的色差才显出来。材料按本来的样子出现，本身就是建筑的表情。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.3,
+                0.14,
+                0.62
+              ],
+              "label": "混凝土墙面：平滑浅灰，有分格接缝"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.56,
+                0.5,
+                0.12,
+                0.14
+              ],
+              "label": "一排排小圆点：固定模板留下的孔"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.69,
+                0.26,
+                0.06,
+                0.21
+              ],
+              "label": "柚木窗板：暖黄褐色，带竖向木纹"
+            },
+            {
+              "id": "a4",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.35
+                ],
+                [
+                  0.42,
+                  0.62
+                ]
+              ],
+              "label": "阳光从左侧来，楼体左亮右暗"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "zumthor-vals-wall-1990",
+      "group": null,
+      "part_label": "外立面：石墙",
+      "title": {
+        "zh": "瓦尔斯温泉浴场",
+        "en": "Therme Vals",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "彼得·卒姆托",
+          "en": "Peter Zumthor",
+          "role": "建筑设计",
+          "life": "1943–"
+        }
+      ],
+      "date": {
+        "display": "1990 年代",
+        "start": 1990,
+        "end": 1999,
+        "precision": "decade",
+        "source_url": "https://www.britannica.com/list/19-places-that-exemplify-cool-swiss-style"
+      },
+      "field": "architecture",
+      "medium": "当地片麻岩薄石板叠砌、混凝土",
+      "dimensions": null,
+      "institution": null,
+      "location": "瑞士 格劳宾登州 瓦尔斯",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg/500px-Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg/1280px-Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
+        "display_w": 1280,
+        "large_w": 1600,
+        "aspect": 1.501,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：p2cl（Flickr），2004"
+      },
+      "alt": "草坡上一座灰色石砌建筑的长立面斜向远处退去，墙面布满细长的水平石层，开着几个深凹的大窗洞和一排小方窗，左后方是雪山。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "p2cl (Flickr)",
+        "note": "Commons 文件页 LicenseShortName: CC BY-SA 2.0，FlickreviewR 已通过；核验日 2026-11-25 Commons 文件页未见删除模板。本图为外立面，非室内；2024 年 Commons 已按瑞士全景自由不含室内的理由删除同一建筑的 5 张室内照片"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "form_space"
+      ],
+      "summary": "薄石板一层层叠砌：材料本身就是装饰，接缝就是肌理。",
+      "today_question": "墙上的横条，每一条一样厚吗？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "瓦尔斯温泉浴场（Therme Vals）由卒姆托（Peter Zumthor）设计，用当地开采的片麻岩切成薄石板，一层层水平砌成。这张拍的是外立面。凑近看墙面，满是细长的横条，每条厚薄略有不同，颜色在灰与绿灰之间轻轻变化，接缝本身就是图案。长墙向左后方退去，石层顺着透视慢慢收拢，像一本合起来的书的书口。深窗洞的侧壁落在阴影里，石层更暗，但仍看得出一条条。和萨尔克的混凝土比：那边是一次浇出来的整块面，这边是一层层砌出来的厚度。两种都不加掩饰，摸上去的感觉却完全不同。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.5,
+                0.2,
+                0.15,
+                0.6
+              ],
+              "label": "墙面满是细长横条，厚薄略有不同"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.65,
+                  0.36
+                ],
+                [
+                  0.37,
+                  0.61
+                ]
+              ],
+              "closed": false,
+              "label": "石层顺着墙面延伸，在透视里向远处收拢"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.65,
+                0.07,
+                0.055,
+                0.75
+              ],
+              "label": "窗洞侧壁在阴影里，石层更暗仍可辨"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-19",
+      "verified_by": null
+    },
+    {
+      "id": "anon-foguang-dougong-857",
+      "group": "anon-foguang",
+      "part_label": "转角铺作",
+      "title": {
+        "zh": "佛光寺东大殿",
+        "en": "East Main Hall of Foguang Temple",
+        "original": "佛光寺東大殿"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "857 年（唐）",
+        "start": 857,
+        "end": 857,
+        "precision": "year",
+        "source_url": "https://whc.unesco.org/archive/advisory_body_evaluation/1279.pdf"
+      },
+      "field": "architecture",
+      "medium": "木构",
+      "dimensions": null,
+      "institution": null,
+      "location": "中国 山西 五台",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Foguang_Temple_2011-07.jpg/500px-Foguang_Temple_2011-07.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Foguang_Temple_2011-07.jpg/1280px-Foguang_Temple_2011-07.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Foguang_Temple_2011-07.jpg/1920px-Foguang_Temple_2011-07.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.75,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：猫猫的日记本，2011"
+      },
+      "alt": "仰视一座木构建筑的屋檐转角，层层木构件从柱头向外向上挑出，木头灰褐开裂，屋檐尽端有一只绿黄色的琉璃兽头，背景是白色天空。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_2011-07.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "猫猫的日记本",
+        "note": "Commons 文件页 LicenseShortName: CC BY-SA 3.0（作者自摄）；核验日未见删除模板"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "form_space"
+      ],
+      "summary": "风化开裂的木头、几乎褪尽的彩画：时间留在材料表面。",
+      "today_question": "木头表面哪里裂得最厉害？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "佛光寺东大殿建于 857 年，是唐代木构建筑。这是它檐下转角的斗栱（dougong）。抬头看：一层层木构件从柱头向外、向上挑出，像一只张开的手托住屋檐。木头表面是灰褐色，很多地方开裂、起毛，木纹被风雨冲刷得凸了出来；右侧构件之间还残留着一点点红色——表面的彩画几乎褪光了。左上角屋檐尽端的那只兽头是釉面陶件，绿黄发亮，和旁边干涩的木头放在一起，亮与哑、光滑与粗糙一下就分开了。木头会老，时间就留在表面上；这是混凝土和石头都给不了的另一种质感。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.41,
+                0.08,
+                0.18
+              ],
+              "label": "立着的木构件：纵向开裂，表面起毛"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.555,
+                0.12,
+                0.04
+              ],
+              "label": "构件缝里残留的一点红色彩画"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.8,
+                  0.86
+                ],
+                [
+                  0.62,
+                  0.74
+                ],
+                [
+                  0.47,
+                  0.63
+                ],
+                [
+                  0.3,
+                  0.55
+                ]
+              ],
+              "closed": false,
+              "label": "斗栱一层层从柱头向外上方挑出"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.03,
+                0.17,
+                0.11,
+                0.1
+              ],
+              "label": "釉面兽头发亮，和干涩的木头对照"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "worth-fancy-dress-1870",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "化装舞会服",
+        "en": "Fancy dress costume",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "沃斯时装屋",
+          "en": "House of Worth",
+          "role": "时装屋",
+          "life": "1858–1956"
+        }
+      ],
+      "date": {
+        "display": "约 1870 年",
+        "start": 1870,
+        "end": 1870,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/156069"
+      },
+      "field": "fashion",
+      "medium": "丝、金属",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2009.300.1363a, b",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg/500px-Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg/1280px-Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg/1920px-Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.595,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "白色人台穿着一套服装：上身是缀满金色刺绣的米白紧身胸衣，下身是宽大的湖蓝色灯笼裤，裤面有很多发亮的折痕。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fancy_dress_costume_MET_83.98.3a-b_front_CP4.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "color"
+      ],
+      "summary": "大片镜面般的丝光和尖挺的折痕：一眼看出薄而挺的丝绸。",
+      "today_question": "蓝色裤子哪里最亮？那块亮是什么形状？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "沃斯时装屋（House of Worth）约 1870 年做的这套化装舞会服，下身是宽大的湖蓝色丝绸灯笼裤。看左腿：一道道发白的高光几乎是镜面式的，说明丝面很光滑；再看右小腿处的折痕，窄而尖，像纸折出来的——布料薄而有挺度，折出来的是棱，不是圆。上身缀满金属线和亮片刺绣，反光碎成一粒粒小亮点，和下身大片连续的丝光是两种不同的亮。只看高光的形状和褶子的形状，就能猜出摸上去的手感：滑、凉、脆。下一件羊毛斗篷正好相反。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.45,
+                0.15,
+                0.33
+              ],
+              "label": "左腿上一道道发白的高光：丝面光滑"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.5,
+                0.6,
+                0.29,
+                0.25
+              ],
+              "label": "折痕窄而尖，像纸折出来的"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.24,
+                0.05,
+                0.27,
+                0.21
+              ],
+              "label": "上身金属线刺绣：反光碎成小亮点"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-wool-cloak-1825",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "斗篷",
+        "en": "Cloak",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "19 世纪中叶",
+        "start": 1825,
+        "end": 1875,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/91031"
+      },
+      "field": "fashion",
+      "medium": "羊毛",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1972.78.2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cloak_MET_1972.78.2_F.jpg/500px-Cloak_MET_1972.78.2_F.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cloak_MET_1972.78.2_F.jpg/1280px-Cloak_MET_1972.78.2_F.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Cloak_MET_1972.78.2_F.jpg",
+        "display_w": 1280,
+        "large_w": 1349,
+        "aspect": 0.542,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "人台上一件墨绿色长斗篷的背面，两侧有宽大的披袖垂下，正中和下摆各有一条颜色更深的宽饰边。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloak_MET_1972.78.2_F.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "color"
+      ],
+      "summary": "几乎没有高光、褶子宽而圆：羊毛的质感是哑和重。",
+      "today_question": "斗篷上能找到一个明显的亮点吗？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "这件美国斗篷用羊毛做成。和沃斯的丝绸放在一起看：主体灰绿色的表面几乎找不到一个亮点，光被羊毛的细绒吃掉了，颜色显得哑、沉。两侧的披袖沉沉垂下，边缘厚而圆；下摆的褶又宽又钝，厚料折不出尖角。正中和下摆那几条颜色更深的饰边，表面带着一层柔柔的微光，和主体的哑形成对比——同一件衣服里也有两种质感。哑、重、圆，是这件斗篷看上去暖和、稳重的原因。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.2,
+                0.2,
+                0.45
+              ],
+              "label": "主体羊毛：灰绿发哑，找不到亮点"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.32,
+                0.1,
+                0.29,
+                0.55
+              ],
+              "label": "正中饰边：颜色更深，带一层柔光"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.22,
+                0.17,
+                0.42
+              ],
+              "label": "披袖沉沉垂下，边缘厚而圆"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.86,
+                0.78,
+                0.1
+              ],
+              "label": "下摆宽饰边：厚料折不出尖角"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-linen-shirt-1780",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "衬衫",
+        "en": "Shirt",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1780 年",
+        "start": 1780,
+        "end": 1780,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/159171"
+      },
+      "field": "fashion",
+      "medium": "亚麻",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2009.300.62",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Shirt_MET_24.430_CP4.jpg/500px-Shirt_MET_24.430_CP4.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Shirt_MET_24.430_CP4.jpg/1280px-Shirt_MET_24.430_CP4.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Shirt_MET_24.430_CP4.jpg/1920px-Shirt_MET_24.430_CP4.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.729,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "木质人台上一件米白色宽松长衬衫，领口下收着细密的小褶，胸前垂着几层荷叶边，袖子宽大、袖口收紧，下摆有几处淡黄斑点。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shirt_MET_24.430_CP4.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture"
+      ],
+      "summary": "皱而不亮、轻而薄：亚麻是日常材料的朴素质感。",
+      "today_question": "衬衫上哪里的褶最密？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "一件约 1780 年的法国亚麻衬衫。领口下面的布料被收成一排细密的小褶，像收紧的纸扇；胸前垂着一层层薄薄的荷叶边，软软地皱在一起；袖口也一样被抽紧。整件衣服是米白色，几乎没有高光——亚麻皱而不亮。下摆还有几块淡黄的斑，是两百多年留下的。和沃斯的丝绸比，它没有光泽，也没有挺度；和羊毛斗篷比，它又轻又薄，褶子细碎。三件衣服放在一起，只看褶的大小和有没有亮光，就能把丝、毛、麻分开。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.09,
+                0.4,
+                0.11
+              ],
+              "label": "领口下细密的抽褶，像收紧的纸扇"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.11,
+                0.16,
+                0.36
+              ],
+              "label": "胸前荷叶边：薄而软，一层层皱"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.74,
+                0.6,
+                0.12,
+                0.12
+              ],
+              "label": "袖口抽褶：皱而不亮"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.4,
+                0.72,
+                0.2,
+                0.18
+              ],
+              "label": "下摆几处淡黄斑：时间留下的痕迹"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-kosode-cherry-fence-1650",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "樱花桧垣纹小袖",
+        "en": "Robe (Kosode) with Cherry Blossoms and Cypress Fence",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "17 世纪下半叶",
+        "start": 1650,
+        "end": 1699,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "缎地，丝线与金属线刺绣，防染",
+      "dimensions": "134.6 × 135.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1980.222",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/CT_6851.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/CT_6851.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/CT_6851.jpg",
+        "display_w": 599,
+        "large_w": 3835,
+        "aspect": 0.958,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "一件展开的 T 字形和服背面，白底上有大朵樱花、斜向交错的篱笆带和右上角的放射纹，花和篱笆里布满细小方点，散落着小花枝。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/53610",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "color"
+      ],
+      "summary": "缎的光滑、扎染的颗粒、刺绣的凸起：质感差异本身就是图案。",
+      "today_question": "衣服上哪些地方是光滑的，哪些地方是一粒粒的？",
+      "notes": [
+        {
+          "chapter": "2.6",
+          "text": "这件日本小袖（kosode）把几种工艺叠在一件平面裁剪的衣服上。白底是缎子，表面有一层柔和的光泽；斜穿下摆的桧垣（柏木篱笆）和右上的放射纹里布满一粒粒小方点，那是防染（扎染）留下的颗粒；大朵樱花有的也是这种点，有的是平平的色块；零散的小花枝用彩线绣出，线略微凸起。衣服的形状很简单，几乎就是一个 T 字，于是质感的差异成了图案本身：光滑对颗粒，平对凸。看它时别急着认花样，先用眼睛摸一遍：哪里滑，哪里糙，哪里鼓起来。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.14,
+                0.18,
+                0.22
+              ],
+              "label": "白色缎地：表面有一层柔和的光泽"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.69,
+                0.15,
+                0.2
+              ],
+              "label": "篱笆斜带里布满小方点：防染的颗粒"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.71,
+                0.14,
+                0.22,
+                0.18
+              ],
+              "label": "右上放射纹同样是一粒粒的点"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.35,
+                0.48,
+                0.13,
+                0.1
+              ],
+              "label": "小花枝是彩线刺绣，线略微凸起"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "gongxian-wintry-mountains-1679",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "寒山图",
+        "en": "Wintry mountains",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "龚贤",
+          "en": "Gong Xian",
+          "role": null,
+          "life": "1619–1689"
+        }
+      ],
+      "date": {
+        "display": "约 1679–1689 年",
+        "start": 1679,
+        "end": 1689,
+        "precision": "circa",
+        "source_url": "https://www.metmuseum.org/art/collection/search/49132"
+      },
+      "field": "chinese_art",
+      "medium": "立轴，纸本水墨",
+      "dimensions": "165.7 × 48.9 cm（画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.132",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%E6%B8%85_%E9%BE%94%E8%B3%A2_%E5%86%AC%E6%99%AF%E5%B1%B1%E6%B0%B4%E5%9C%96_%E8%BB%B8_%E7%B4%99%E6%9C%AC-Wintry_Mountains_MET_DT6306.jpg/500px-%E6%B8%85_%E9%BE%94%E8%B3%A2_%E5%86%AC%E6%99%AF%E5%B1%B1%E6%B0%B4%E5%9C%96_%E8%BB%B8_%E7%B4%99%E6%9C%AC-Wintry_Mountains_MET_DT6306.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E6%B8%85_%E9%BE%94%E8%B3%A2_%E5%86%AC%E6%99%AF%E5%B1%B1%E6%B0%B4%E5%9C%96_%E8%BB%B8_%E7%B4%99%E6%9C%AC-Wintry_Mountains_MET_DT6306.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E6%B8%85_%E9%BE%94%E8%B3%A2_%E5%86%AC%E6%99%AF%E5%B1%B1%E6%B0%B4%E5%9C%96_%E8%BB%B8_%E7%B4%99%E6%9C%AC-Wintry_Mountains_MET_DT6306.jpg",
+        "display_w": 595,
+        "large_w": 595,
+        "aspect": 0.32,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "窄长的水墨立轴，层层叠起的山石上布满黑色墨点，中下部是一片光秃的高树和几间草顶房屋，山石之间留出大片白色，右上有几行题字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E9%BE%94%E8%B3%A2_%E5%86%AC%E6%99%AF%E5%B1%B1%E6%B0%B4%E5%9C%96_%E8%BB%B8_%E7%B4%99%E6%9C%AC-Wintry_Mountains_MET_DT6306.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: CC0（Met Open Access 捐赠批次的同图镜像，Met 记录 isPublicDomain=true）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "积墨的山、留白的雪、干瘦的枯树：几种质感凑成一个寒字。",
+      "today_question": "画里的雪是画出来的吗？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    }
+  ]
+}

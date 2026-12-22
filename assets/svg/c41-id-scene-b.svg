@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>示意画面：前景左侧一个同样大小的半身人形，身后只有一座很大的房子，屋顶被画面上边切掉，窗户几乎和人头一样大，房子的线条有些发虚</title>
+  <defs><filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+  <rect x="4" y="4" width="352" height="232" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" filter="url(#soft)">
+    <path d="M60,236 L60,70 L132,4"/>
+    <path d="M268,4 L340,70 L340,236"/>
+    <rect x="96" y="96" width="44" height="50"/>
+    <rect x="178" y="96" width="44" height="50"/>
+    <rect x="260" y="96" width="44" height="50"/>
+    <rect x="178" y="170" width="44" height="66"/>
+  </g>
+  <g fill="#4A7FB5">
+    <circle cx="130" cy="128" r="22"/>
+    <path d="M82,236 C86,166 174,166 178,236 Z"/>
+  </g>
+</svg>

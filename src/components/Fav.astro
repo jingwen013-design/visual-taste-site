@@ -1,0 +1,5 @@
+---
+interface Props { w: any }
+const { w } = Astro.props;
+---
+<button data-pagefind-ignore class="btn small fav" type="button" data-fav={w.id} data-fav-title={w.title.zh} aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span data-fav-label>收藏</span></button>

@@ -1,0 +1,1865 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "caravaggio-denial-peter-1610",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣彼得不认主",
+        "en": "The Denial of Saint Peter",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "卡拉瓦乔",
+          "en": "Caravaggio (Michelangelo Merisi)",
+          "role": null,
+          "life": "1571–1610"
+        }
+      ],
+      "date": {
+        "display": "1610 年",
+        "start": 1610,
+        "end": 1610,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "94 × 125.4 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1997.167",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12413-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12413-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP-12413-001.jpg",
+        "display_w": 600,
+        "large_w": 3904,
+        "aspect": 1.345,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "昏暗的室内，左边一名戴头盔的士兵只露出侧影，中间一位包头巾的女子转过头，右边一位秃顶老人双手按在胸前，光从左边照在三人的脸和手上。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437986",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "光从画外左侧照来，只点亮三张脸和一双手。",
+      "today_question": "画里被照亮的地方一共有几处？哪一处最亮？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这张画几乎全是黑的。光从画外左边斜着进来，只停在几个地方：中间女子的额头和脸、右边老人的额头和眉骨、他按在胸口的两只手，还有左下士兵红袖上的几道亮折。光没照到的地方直接沉进黑暗，看不见墙，也看不见地面——这就是{{term tenebrism|暗色调主义}}：大片黑暗里只挑出要讲的部分。顺着亮处看，眼睛先到女子的脸，再被她转头的方向带到右边老人的脸，最后落在他的手上。画里没有一条箭头，是光替你排好了阅读顺序。再看老人的脸：额头和鼻梁亮，眼窝和右半边脸暗，亮暗交界来得很快，说明光源不大、离得不远。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.12
+                ],
+                [
+                  0.4,
+                  0.27
+                ]
+              ],
+              "label": "光从画外左侧斜着照进来。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.22,
+                  0.25
+                ],
+                [
+                  0.42,
+                  0.27
+                ],
+                [
+                  0.77,
+                  0.29
+                ],
+                [
+                  0.66,
+                  0.62
+                ]
+              ],
+              "label": "眼睛的路线：士兵→女子的脸→老人的脸→老人的手。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.71,
+                0.14,
+                0.13,
+                0.29
+              ],
+              "label": "老人的脸：额头亮、眼窝暗，交界来得很快。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                1.0,
+                0.13
+              ],
+              "label": "画面上沿一整条都是黑的，看不见墙。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "rembrandt-aristotle-homer-1653",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "亚里士多德与荷马胸像",
+        "en": "Aristotle with a Bust of Homer",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "伦勃朗",
+          "en": "Rembrandt van Rijn",
+          "role": null,
+          "life": "1606–1669"
+        }
+      ],
+      "date": {
+        "display": "1653 年",
+        "start": 1653,
+        "end": 1653,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "143.5 × 136.5 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "61.198",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-30758-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-30758-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP-30758-001.jpg",
+        "display_w": 592,
+        "large_w": 3792,
+        "aspect": 0.949,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一位戴宽檐黑帽、留胡子的男人站在暗处，右手搭在左边一尊胸像的头上，穿着宽大的浅色袖子，胸前斜挂一条长金链。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437394",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "光落在袖子、金链和胸像上，人的脸却一半在暗中。",
+      "today_question": "去掉颜色，你还能找到画里最亮的三个地方吗？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "先眯起眼睛：整幅画大半是深褐色的暗，真正亮的只有三处——左边那只宽大的浅色袖子、胸前斜挂的金链、右边垂下的另一只袖子。光从左上方来，所以最亮的是袖子朝左上的那一面。人物的脸反而没有被照满：额头和左颊有光，右半边脸和眼睛藏在帽檐的阴影里，像在想事情。左边的胸像只有头顶和搭在上面的手被照到，其余灰蒙蒙的。这种用亮暗过渡把形体“推”出来的画法叫{{term chiaroscuro|明暗对照法}}（chiaroscuro）。画里的“亮”非常稀少，正因为稀少，眼睛才知道该看哪里：手、袖子、金链，被光连成一条斜线。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.15
+                ],
+                [
+                  0.4,
+                  0.5
+                ]
+              ],
+              "label": "光从左上方照下来。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.4,
+                0.52
+              ],
+              "hex": "#856946",
+              "label": "最亮的袖子其实是暖褐色，只是四周更暗。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.47,
+                0.25,
+                0.14,
+                0.18
+              ],
+              "label": "脸只亮了一小半，眼睛在帽檐阴影里。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.2,
+                  0.44
+                ],
+                [
+                  0.42,
+                  0.5
+                ],
+                [
+                  0.66,
+                  0.75
+                ]
+              ],
+              "closed": false,
+              "label": "手、袖子、金链被光连成一条斜线。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vermeer-water-pitcher-1662",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "持水罐的少妇",
+        "en": "Young Woman with a Water Pitcher",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "维米尔",
+          "en": "Johannes Vermeer",
+          "role": null,
+          "life": "1632–1675"
+        }
+      ],
+      "date": {
+        "display": "约 1662 年",
+        "start": 1662,
+        "end": 1662,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "45.7 × 40.6 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "89.15.21",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP353257.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP353257.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP353257.jpg",
+        "display_w": 555,
+        "large_w": 3437,
+        "aspect": 0.889,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一名戴白色头巾的女子站在窗边，左手推着窗扇，右手握着桌上的金属水罐，桌上铺着花纹桌毯，墙上挂着地图。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437881",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "color"
+      ],
+      "summary": "一整扇窗的光让墙面和头巾慢慢过渡，没有硬边。",
+      "today_question": "墙上最亮的地方在哪里？往哪个方向慢慢变暗？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "光源就在画里：左边那扇半开的窗。窗很大、离人很近，所以这是{{term soft-light|软光}}。看墙面：靠窗的左上角最亮，往右一点点暗下去，中间找不到一条清楚的明暗线。白头巾也一样，朝窗的一面最白，转到背光面变成淡淡的蓝灰，过渡是渐变的。拿它和本章的烛光画比：烛光照出的明暗交界像刀切，这里像水慢慢渗开。维米尔几乎没用纯黑和纯白，整幅画的明度挤在一个不宽的范围里，却分得很细，所以显得安静、有空气。最后看桌上的铜盆和水罐：只有朝窗的边缘反出几小点亮光，金属的感觉就出来了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.05,
+                  0.3
+                ],
+                [
+                  0.42,
+                  0.33
+                ]
+              ],
+              "label": "光从左边那扇窗进来。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.14,
+                0.02,
+                0.5,
+                0.17
+              ],
+              "label": "墙面靠窗处最亮，往右慢慢变暗，没有分界线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.3,
+                0.21,
+                0.3,
+                0.31
+              ],
+              "label": "头巾从亮面到背光面是渐变的。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.47,
+                0.68,
+                0.34,
+                0.1
+              ],
+              "label": "铜盆只有朝窗的边缘有几点高光。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "dou-night-school-1665",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "夜校",
+        "en": "The Night School",
+        "original": "De avondschool"
+      },
+      "creators": [
+        {
+          "zh": "赫里特·道",
+          "en": "Gerrit Dou",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1665 年以前",
+        "start": 1665,
+        "end": 1665,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板油画",
+      "dimensions": "53.8 × 42 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-87",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/FQJbK/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/FQJbK/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/FQJbK/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.778,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/FQJbK",
+        "photo_credit": null
+      },
+      "alt": "一间几乎全黑的屋子，左下方几个孩子和大人围在桌边，桌上和一个女孩手里各有一支点着的蜡烛，地上有一盏亮着的灯笼，右侧深处还有一点小烛光。",
+      "source_url": "https://id.rijksmuseum.nl/200109262",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "几处小火光各照亮一小圈，其余全沉在黑暗里。",
+      "today_question": "画里一共有几处光源？每一处照亮了谁？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这张画的光源全在画里：桌上一支蜡烛、左边女孩手里一支、地上一盏灯笼，右边深处还有一点烛光。每一处光都很小，照亮的范围也只有一小圈：桌边几张低头的脸被照得发亮，离烛光一臂远就暗下去了。光源越小，亮暗交界越快，这是{{term hard-light|硬光}}的特征——看女孩的脸，朝蜡烛的一侧亮，另一侧立刻转暗。画面上半部几乎是一片黑，只隐约看得见垂下的布幔。在屏幕上它暗得几乎看不清，这正是画家要的：黑暗占了大半，那几小圈光才显得珍贵、温暖。眼睛会在几处光之间跳：女孩→桌上的蜡烛→地上的灯笼→右边深处。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.375,
+                  0.585
+                ],
+                [
+                  0.45,
+                  0.6
+                ]
+              ],
+              "label": "桌上的烛光照亮俯身写字的孩子。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.14,
+                  0.61
+                ],
+                [
+                  0.375,
+                  0.585
+                ],
+                [
+                  0.62,
+                  0.86
+                ],
+                [
+                  0.79,
+                  0.62
+                ]
+              ],
+              "label": "眼睛在四处光源之间跳。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.57,
+                0.79,
+                0.1,
+                0.12
+              ],
+              "label": "地上的灯笼，又一处小光源。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.02,
+                0.96,
+                0.42
+              ],
+              "label": "画面上半几乎全黑，只隐约看得见布幔。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "rembrandt-night-watch-1642",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "夜巡",
+        "en": "The Night Watch",
+        "original": "De Nachtwacht"
+      },
+      "creators": [
+        {
+          "zh": "伦勃朗",
+          "en": "Rembrandt van Rijn",
+          "role": null,
+          "life": "1606–1669"
+        }
+      ],
+      "date": {
+        "display": "1642 年",
+        "start": 1642,
+        "end": 1642,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "379.5 × 453.5 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-C-5",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/PJEZO/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/PJEZO/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/PJEZO/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.204,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/PJEZO",
+        "photo_credit": null
+      },
+      "alt": "一大群持枪拿旗的人站在昏暗的拱门前，中间一个穿黑衣、系红腰带的男人伸出手，身旁一个穿浅黄衣服、戴宽檐帽的人，左侧人群里有一个穿金色衣裙的小女孩，右边缘有一面鼓。",
+      "source_url": "https://id.rijksmuseum.nl/200107928",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；藏品页注明为阿姆斯特丹市借展"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "几束光挑出三四个人，其余几十人退进暗处。",
+      "today_question": "画里有几十个人，光挑中了谁？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "画里有三十多个人，但第一眼只会看到三四个：中间穿黑衣、白领、红腰带的队长，他右边一身浅黄的副官，左边人群里一个穿金色衣裙的小女孩，还有右边缘那面鼓。光从左边斜着进来，像舞台上的几盏追光，各自落在这几个人身上；其他人要么只亮半张脸，要么整个退进拱门的阴影里。和{{worklink dou-night-school-1665|夜校}}比，这里的亮处横着散开，铺满画面中间一带，眼睛在几个亮点之间来回跳，画面热闹、有动静。再看队长：他穿黑衣，本来会被暗背景吞掉，靠白领、红腰带和紧挨着的浅黄副官，才被“衬”出来。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.3
+                ],
+                [
+                  0.3,
+                  0.66
+                ]
+              ],
+              "label": "光从左边斜照进来，落在小女孩身上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.57,
+                0.12,
+                0.3
+              ],
+              "label": "穿金色衣裙的小女孩。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.55,
+                0.48,
+                0.15,
+                0.48
+              ],
+              "label": "一身浅黄的副官是画面最亮的人。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.48,
+                  0.52
+                ],
+                [
+                  0.62,
+                  0.62
+                ],
+                [
+                  0.31,
+                  0.7
+                ],
+                [
+                  0.94,
+                  0.74
+                ]
+              ],
+              "label": "眼睛在队长、副官、小女孩和鼓之间跳。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "legray-great-wave-sete-1857",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "大浪，塞特",
+        "en": "[The Great Wave, Sète]",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "古斯塔夫·勒格雷",
+          "en": "Gustave Le Gray",
+          "role": null,
+          "life": "1820–1884"
+        }
+      ],
+      "date": {
+        "display": "1857 年",
+        "start": 1857,
+        "end": 1857,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "玻璃底片蛋白银盐照片",
+      "dimensions": "33.7 × 41.4 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1976.646",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP223650.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP223650.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP223650.jpg",
+        "display_w": 599,
+        "large_w": 2000,
+        "aspect": 1.233,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白海景：天上大片乌云中间透出亮光，远处海面横着一道防波堤，近处浪花翻白，最下方是一排黑色礁石。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/261941",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "迎着云后的亮光拍海，浪尖发白，礁石成了剪影。",
+      "today_question": "你站在岸上，光在你前面还是背后？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这是一张迎着光拍的照片。最亮的是画面中上方乌云之间透出的天空；右上的乌云几乎是黑的，左边的云从后面被照亮，边缘发白。光从对面照过来，近处的浪尖被{{term backlight|逆光}}点亮，一道道白沫比中间的海面亮得多；最前面的礁石朝着我们的一面照不到光，几乎成了黑色剪影。眯起眼看，整张照片可以分成很清楚的几级：最亮的天空和浪沫、中灰的海面、最暗的礁石和右上的乌云。级与级之间差得很远，这就是{{term high-contrast|高反差}}，画面因此显得有力、有风声。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.38,
+                0.16,
+                0.3,
+                0.24
+              ],
+              "label": "云后透出的天空是全图最亮处之一。"
+            },
+            {
+              "id": "a2",
+              "type": "light",
+              "points": [
+                [
+                  0.52,
+                  0.25
+                ],
+                [
+                  0.66,
+                  0.63
+                ]
+              ],
+              "label": "光从正对面来，浪尖被逆光点亮。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.86,
+                1.0,
+                0.14
+              ],
+              "label": "最前面的礁石背光，几乎成了剪影。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.02,
+                  0.445
+                ],
+                [
+                  0.98,
+                  0.44
+                ]
+              ],
+              "closed": false,
+              "label": "地平线横在画面中间偏上。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cameron-herschel-1867",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "约翰·赫歇尔爵士像",
+        "en": "Portrait of Sir John Herschel",
+        "original": "Portret van Sir John Herschel"
+      },
+      "creators": [
+        {
+          "zh": "茱莉亚·玛格丽特·卡梅隆",
+          "en": "Julia Margaret Cameron",
+          "role": null,
+          "life": "1815–1879"
+        }
+      ],
+      "date": {
+        "display": "1867 年",
+        "start": 1867,
+        "end": 1867,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白银盐照片",
+      "dimensions": "35.5 × 27.9 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-F80052",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/hRaTS/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/hRaTS/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/hRaTS/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.8,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/hRaTS",
+        "photo_credit": null
+      },
+      "alt": "一位白发蓬乱的老人的正面特写，背景很暗，光从右上方照在他的额头和右半边脸上，深色衣服与背景连成一片，只露出白色领巾，底部纸边上有手写字。",
+      "source_url": "https://id.rijksmuseum.nl/200407723",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "侧上方的光点亮白发，暗面里的皱纹仍看得见。",
+      "today_question": "脸的哪一半更亮？你从哪里看出光的方向？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "光从画面右上方来：额头右侧、鼻梁、右颊最亮，左半边脸落进中灰的暗面，但皱纹、眼袋都还看得清——暗面没有“死”，说明光虽然有方向，却不算硬。最抢眼的是那一头白发：在深色背景前，被光照透的发丝像一圈光晕。再往下，黑外衣和背景几乎融成一片，只剩一圈白领巾，把头和身体隔开。整张照片的亮全集中在上半部的头上，摄影师用光替你做了“裁切”：不必看的都交给黑暗。卡梅隆（Julia Margaret Cameron）拍人像常让焦点稍虚，这里也是，脸的边缘软，更显得光是“漫”过来的。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  1.0,
+                  0.12
+                ],
+                [
+                  0.63,
+                  0.45
+                ]
+              ],
+              "label": "光从右上方来，照亮额头和右半边脸。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.36,
+                0.42,
+                0.14,
+                0.24
+              ],
+              "label": "左半边脸在暗面，但皱纹仍看得见。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.22,
+                0.1,
+                0.6,
+                0.34
+              ],
+              "label": "白发在暗背景前像一圈光晕。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.78,
+                0.84,
+                0.14
+              ],
+              "label": "黑外衣和背景融成一片。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "emerson-schoof-stuff-1886",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "划船运回芦苇",
+        "en": "Rowing Home the Schoof-Stuff",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "彼得·亨利·埃默森",
+          "en": "Peter Henry Emerson",
+          "role": null,
+          "life": "1856–1936"
+        }
+      ],
+      "date": {
+        "display": "1886 年",
+        "start": 1886,
+        "end": 1886,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "玻璃底片铂金照片",
+      "dimensions": "13.8 × 27.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2005.100.726",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP138138.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP138138.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP138138.jpg",
+        "display_w": 600,
+        "large_w": 3958,
+        "aspect": 1.974,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "平静的水面上，一个戴帽子的人背对镜头坐在小船上划桨，船上堆着芦苇，人和船在水里有深色倒影，远处是一线低矮的树和房子，天空灰白。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/286418",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "阴天的漫射光：天和水一样亮，找不到一块影子。",
+      "today_question": "这张照片里能找到一块投影吗？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这是阴天拍的。云把阳光打散成一整片，光从四面八方均匀地来，这叫{{term diffuse-light|漫射光}}，是最软的光。证据有三：第一，画面里找不到一块投影，船底下没有，人身上也分不出明确的亮面和暗面；第二，天空和水面几乎一样亮，都是浅浅的暖灰；第三，最暗的人和船也不是纯黑，只是深灰。整张照片大致只有三级明度：浅灰的天和水、中灰的远岸一线、深灰的人船和倒影。没有纯黑、没有纯白，于是显得安静、潮湿。和{{worklink legray-great-wave-sete-1857|大浪，塞特}}放在一起看，同样是水和天，一张在喊，一张在低声说话。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.27
+                ],
+                [
+                  1.0,
+                  0.27
+                ]
+              ],
+              "closed": false,
+              "label": "远岸一线是中灰，把天和水隔开。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.42,
+                0.19,
+                0.37,
+                0.45
+              ],
+              "label": "最暗的人和船也只是深灰，没有纯黑。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.2,
+                0.1
+              ],
+              "hex": "#CBBFB1",
+              "label": "天空：浅暖灰。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.2,
+                0.75
+              ],
+              "hex": "#D7CEBF",
+              "label": "水面：和天空几乎一样亮。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "coppola-godfather-1972",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "教父",
+        "en": "The Godfather",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗朗西斯·福特·科波拉",
+          "en": "Francis Ford Coppola",
+          "role": "导演",
+          "life": null
+        },
+        {
+          "zh": "戈登·威利斯",
+          "en": "Gordon Willis",
+          "role": "摄影指导",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1972 年",
+        "start": 1972,
+        "end": 1972,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.bfi.org.uk/film/ccc481e1-f1c2-5b60-bbe7-77ad5645fb1a/the-godfather",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接 BFI 片页"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-coppola-godfather-1972.svg",
+      "alternatives": [
+        "rembrandt-aristotle-homer-1653"
+      ],
+      "elements": [
+        "light"
+      ],
+      "summary": "顶光让眼窝落成两块暗影，人物的心思看不见。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "点开 BFI 的片页，再找片中室内戏的剧照对照看（本站不嵌入版权剧照）。摄影指导戈登·威利斯（Gordon Willis）常把主光放在人物头顶：额头、鼻梁、颧骨上沿亮，眉骨下面的眼窝却落成两块深色阴影，观众常常看不清人物的眼睛。好莱坞的惯例是在脸前加{{term fill-light|补光}}把暗部提亮，威利斯偏偏少补，让大片画面沉在暗褐色里，这就是{{term low-key|低调}}布光。看不见眼睛，人物就显得难以捉摸；权力和秘密感，有一半来自“看不见”。右边示意图只画出顶光和眼窝暗区的关系，不描剧照。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.5,
+                  0.04
+                ],
+                [
+                  0.5,
+                  0.3
+                ]
+              ],
+              "label": "灯在头顶，光几乎垂直落下。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.39,
+                0.49,
+                0.22,
+                0.09
+              ],
+              "label": "眉骨挡住光，眼窝成了两块暗影。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kubrick-barry-lyndon-1975",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "巴里·林登",
+        "en": "Barry Lyndon",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "斯坦利·库布里克",
+          "en": "Stanley Kubrick",
+          "role": "导演",
+          "life": null
+        },
+        {
+          "zh": "约翰·奥尔科特",
+          "en": "John Alcott",
+          "role": "摄影指导",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1975 年",
+        "start": 1975,
+        "end": 1975,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.bfi.org.uk/film/7232754d-299f-5b3c-9c4e-f1758809c8ed/barry-lyndon",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接 BFI 片页"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-kubrick-barry-lyndon-1975.svg",
+      "alternatives": [
+        "dou-night-school-1665"
+      ],
+      "elements": [
+        "light"
+      ],
+      "summary": "只靠烛光拍的室内戏：脸是暖亮的小岛，四周沉入黑暗。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "BFI 的片页写到，库布里克（Stanley Kubrick）和摄影指导约翰·奥尔科特（John Alcott）专门找来极快的镜头，去拍只靠蜡烛照明的场景。对照片中的夜间室内戏看：光源是桌上的一排蜡烛，小而多，每一支只照亮身边一小圈；离桌近的脸是暖亮的小岛，往外一两步就沉入黑暗，墙和屋角几乎看不见。这和本章的{{worklink dou-night-school-1665|夜校}}是同一个道理：光源小、衰减快，黑暗占了画面大半，烛光才显得温暖、私密。不同的是电影里人会动，一个人从烛边退开，脸就跟着暗下去。右边示意图只画出蜡烛、人和距离的关系，不描剧照。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.35,
+                  0.5
+                ],
+                [
+                  0.425,
+                  0.35
+                ]
+              ],
+              "label": "烛光照亮离桌最近的一张脸。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.82,
+                0.28,
+                0.09,
+                0.1
+              ],
+              "label": "离烛光远的人几乎看不见。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-pantheon-lightspot-118",
+      "group": "anon-pantheon",
+      "part_label": "室内：天眼投下的光斑",
+      "title": {
+        "zh": "万神殿",
+        "en": "Pantheon",
+        "original": "Pantheon"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "118–125 年",
+        "start": 118,
+        "end": 125,
+        "precision": "range",
+        "source_url": "https://www.turismoroma.it/it/luoghi/pantheon"
+      },
+      "field": "architecture",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.turismoroma.it/it/luoghi/pantheon",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "古罗马建筑本身无版权；本条不嵌入照片，只链接罗马市旅游局页面并配自绘示意图"
+      },
+      "derivable": true,
+      "diagram_svg": "assets/svg/w-anon-pantheon-lightspot-118.svg",
+      "alternatives": [],
+      "elements": [
+        "light",
+        "form_space"
+      ],
+      "summary": "穹顶上唯一的圆洞，把阳光投成一块会移动的亮斑。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "万神殿（Pantheon）穹顶正中开着一个圆洞，罗马市旅游局的页面写它直径 8.92 米，是殿内唯一的自然光入口。晴天时，阳光穿过圆洞，在穹顶内壁或墙面上投下一块亮斑；四周的墙和格子天花都比它暗得多。太阳在走，亮斑也在走，一天里沿着穹顶和墙慢慢挪动，像一根钟表的指针。这里光不只是用来照亮东西，它本身就是空间里最显眼的形：建筑用的材料除了砖石，还有光。点开链接看实景照片，再对照右边的示意图：一个洞、一束平行光、一块会移动的光斑。在现场怎样观察光随时间变化，留到 {{ch 4.5}}。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.5,
+                  0.037
+                ],
+                [
+                  0.865,
+                  0.573
+                ]
+              ],
+              "label": "阳光穿过顶上圆洞斜射进来。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.83,
+                0.48,
+                0.06,
+                0.18
+              ],
+              "label": "落在墙上的亮斑。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.75,
+                  0.307
+                ],
+                [
+                  0.86,
+                  0.5
+                ],
+                [
+                  0.865,
+                  0.8
+                ]
+              ],
+              "closed": false,
+              "label": "亮斑随太阳沿墙移动的路径。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ando-church-of-light-1989",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "光之教会（茨木春日丘教会）",
+        "en": "Church of the Light (Ibaraki Kasugaoka Church)",
+        "original": "光の教会（茨木春日丘教会）"
+      },
+      "creators": [
+        {
+          "zh": "安藤忠雄",
+          "en": "Tadao Ando",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1989 年",
+        "start": 1989,
+        "end": 1989,
+        "precision": "year",
+        "source_url": "https://artsandculture.google.com/story/2QVRGQpQrOQ8sQ"
+      },
+      "field": "architecture",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": "日本 大阪府茨木市",
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://ibaraki-kasugaoka-church.jp/j-welcome.html",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "建筑师在世，本条不嵌入照片；链接教会官方页面并配自绘示意图"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-ando-church-of-light-1989.svg",
+      "alternatives": [],
+      "elements": [
+        "light",
+        "form_space"
+      ],
+      "summary": "暗室墙上一道十字缝，光本身成了图像。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "安藤忠雄（Tadao Ando）设计的这座小礼拜堂几乎不开窗。正面的混凝土墙上切开一横一竖两道窄缝，白天的光从缝里透进来，在暗室里就是一个发光的十字。整个空间的亮全集中在这两道缝上，四周的墙、长椅都沉在暗灰里，反差极大——光本身成了图像，墙只是它的底。和万神殿比：万神殿的光斑随太阳移动，像时针；这里的十字形状被墙“刻死”了，一天里变的只是亮度和颜色。点开教会的官方页面，再看右边示意图：暗墙、十字缝、越往后越暗的长椅。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.34,
+                0.12,
+                0.32,
+                0.59
+              ],
+              "label": "十字缝是整个空间唯一亮的形。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.08,
+                0.24,
+                0.62
+              ],
+              "label": "两侧墙面几乎全暗。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "gongxian-landscapes-poems-1688",
+      "group": null,
+      "part_label": "第一开（1981.4.1a）",
+      "title": {
+        "zh": "山水诗画册",
+        "en": "Landscapes with poems",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "龚贤",
+          "en": "Gong Xian",
+          "role": null,
+          "life": "1619–1689"
+        }
+      ],
+      "date": {
+        "display": "1688 年",
+        "start": 1688,
+        "end": 1688,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页",
+      "dimensions": "27.3 × 41 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1981.4.1a–o",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/1981_4_1a.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/1981_4_1a.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/1981_4_1a.jpg",
+        "display_w": 600,
+        "large_w": 1000,
+        "aspect": 1.446,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一开水墨山水：左边一块巨大的圆石，中间一道白色的溪谷，右边是浓黑的树丛和半掩的屋顶，画幅右侧写着几行字，四周是浅黄色的纸边。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/36131",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture"
+      ],
+      "summary": "没有光源，靠墨的浓淡分出亮暗，看起来却像有光。",
+      "today_question": "眯起眼，画里最黑的一团在哪？紧挨着它的是什么？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这开册页里没有太阳，也没有影子，但眯起眼睛，你仍然会觉得它“有光”。龚贤（Gong Xian）用一遍遍叠上去的墨：最黑的地方在中间峡谷两侧的树丛，墨点层层压到几乎不透；紧挨着这团黑，是一道几乎没着墨的溪谷，纸的本色在这里显得发亮。左边大石头的顶部留得浅，往下墨越来越重，像受光面和背光面。整幅画大致可以分成三级：纸白的溪谷和石顶、中灰的石面、浓黑的树丛。这就是{{term value-structure|明度结构}}——不靠光源，靠画家安排的浓淡。写字的人都熟悉这件事：一笔蘸饱墨先浓后枯，一行字自然有轻有重。再看右侧题诗，字的墨色同样有浓有淡。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.47,
+                0.42,
+                0.28,
+                0.32
+              ],
+              "label": "中间峡谷两侧的树丛是全画最黑处。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.47,
+                0.1,
+                0.09
+              ],
+              "label": "紧挨最黑处的一道留白，显得发亮。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.18,
+                0.3,
+                0.3,
+                0.52
+              ],
+              "label": "左边大石：顶部浅，往下渐重。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.52,
+                0.6
+              ],
+              "hex": "#080507",
+              "label": "最浓的墨接近纯黑。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.87,
+                0.04,
+                0.11,
+                0.84
+              ],
+              "label": "题诗的墨色也有浓淡起伏。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "wangduo-yushinan-fan-1637",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "书虞世南帖扇面",
+        "en": "Letter by Yu Shinan (558-638)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "王铎",
+          "en": "Wang Duo",
+          "role": null,
+          "life": "1592–1652"
+        }
+      ],
+      "date": {
+        "display": "1637 年",
+        "start": 1637,
+        "end": 1637,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "扇面改装册页，洒金纸本水墨",
+      "dimensions": "16.8 × 52.7 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.115",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153875.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153875.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153875.jpg",
+        "display_w": 599,
+        "large_w": 3841,
+        "aspect": 2.102,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一把展开的扇形纸上写着十几行草书，纸是带金点的浅褐色，字是浓黑的，左下和右侧盖着几方红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/49025",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "line_rhythm"
+      ],
+      "summary": "熟纸上的墨边利落，像硬光下的影子边。",
+      "today_question": "找一个笔画边缘最利落的字，再找一个带干丝的字。",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "这把扇面写在洒金纸上。这种纸表面经过处理，墨落上去不洇，所以每一笔的边缘都很干脆：看右起第二列最上面那个墨饱的字，横画和竖画的边像刀切的一样。紧挨着它往下，有个字的笔画里拉出一丝丝白，那是笔里墨快用完时的干笔。把这两种边缘记住：墨饱、不洇的边是“硬”的，像小光源下的影子；生宣上洇开的湿墨边是“软”的，像窗光、阴天下的影子。另外，墨是深黑、纸是浅褐，两者的明度差就是这件作品的反差；如果纸再暗一些，字就没这么跳。光影的许多道理，你写字时其实已经用过。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.68,
+                0.24,
+                0.07,
+                0.17
+              ],
+              "label": "墨饱的字，边缘干净利落。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.73,
+                0.31,
+                0.07,
+                0.14
+              ],
+              "label": "这个字的笔画里拉出了干丝。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.62,
+                0.62
+              ],
+              "hex": "#C19C75",
+              "label": "洒金纸是浅褐色，不是白。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "wildermann-black-wedding-dress-1885",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "黑色婚礼服",
+        "en": "Black wedding dress",
+        "original": "Zwarte trouwjurk"
+      },
+      "creators": [
+        {
+          "zh": "威廉明妮·维尔德曼",
+          "en": "Wilhelmine Wildermann",
+          "role": "裁缝",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1885 年",
+        "start": 1885,
+        "end": 1885,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、棉、煤玉珠",
+      "dimensions": "前长 132 cm，后长 142 cm，腰围 62 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "BK-1961-105",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/JXixi/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/JXixi/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/JXixi/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.733,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/JXixi",
+        "photo_credit": "照片：荷兰国立博物馆"
+      },
+      "alt": "灰色背景前，一件立在人台上的黑色长裙：高领、长袖，袖口有黑色珠饰和白色花边，上身贴身，腰下有一层垂褶罩裙，下面是长及地面的裙身。",
+      "source_url": "https://id.rijksmuseum.nl/200139273",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture"
+      ],
+      "summary": "黑缎子靠一道道窄亮的折光，才看得出起伏。",
+      "today_question": "黑裙子上哪一块最亮？它在褶子的哪一边？",
+      "notes": [
+        {
+          "chapter": "2.2",
+          "text": "一件黑裙子，用光看什么？看它的亮。黑色丝缎几乎吸掉所有光，形体全靠那些窄窄的反光：下半截裙身上布满细碎的亮折痕，每一道都是一个凸起的褶子朝向灯的那一面；上面那层垂下的罩裙反光没那么亮，起伏显得软、钝。袖口的黑色珠饰是另一种材料，反光是一颗颗小亮点。同一盏灯，缎面给出窄而亮的线，罩裙给出宽而淡的面，珠子给出点——质感很大程度上就是明暗的样子（详见 {{ch 2.6}}）。把屏幕调亮一点再看，你会发现“黑”里其实有好几级灰。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.33,
+                0.66,
+                0.38,
+                0.24
+              ],
+              "label": "下半截裙身上一道道窄亮的折光。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.32,
+                0.38,
+                0.4,
+                0.28
+              ],
+              "label": "罩裙的起伏软而钝，反光宽而淡。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.39,
+                0.08,
+                0.1
+              ],
+              "label": "袖口珠饰：一颗颗小亮点。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "schalcken-fire-and-light-1690",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "火与光（少女往灯笼里放蜡烛，少年吹炭盆）",
+        "en": "Fire and Light (A Girl Places a Candle in a Lantern and a Boy Blows on the Coals in a Chafing-Dish)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "（传）戈德弗里德·沙尔肯",
+          "en": "attributed to Godfried Schalcken",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1690–1706 年",
+        "start": 1690,
+        "end": 1706,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "46 × 38 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-370",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/QpaMK/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/QpaMK/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/QpaMK/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.831,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/QpaMK",
+        "photo_credit": null
+      },
+      "alt": "黑暗中，左边一个少女手持点燃的蜡烛凑近一只格子灯笼，右边一个少年低头对着手里的小炭盆，两人的脸都被面前的火光照亮，右下桌上放着一只空烛台。",
+      "source_url": "https://id.rijksmuseum.nl/20027086",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "两个人、两处火光，各照亮自己的一张脸。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

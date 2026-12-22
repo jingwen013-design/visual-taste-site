@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <title>布景式取景：墙面和门洞都是歪斜的尖角多边形，地面上画着锯齿形的亮块和黑色条纹，一个细长人形斜靠在墙边</title>
+  <rect x="4" y="4" width="292" height="212" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5">
+    <path d="M4 4 L90 30 L70 170 L4 200 Z"/>
+    <path d="M296 4 L200 40 L230 160 L296 190 Z"/>
+    <path d="M120 60 L170 40 L160 150 L118 156 Z"/>
+  </g>
+  <path d="M60 216 L100 170 L130 190 L160 160 L190 186 L230 165 L250 216 Z" fill="#f2c14e" fill-opacity="0.7" stroke="currentColor" stroke-width="1"/>
+  <g stroke="currentColor" stroke-width="3"><line x1="90" y1="216" x2="120" y2="180"/><line x1="160" y1="216" x2="170" y2="176"/><line x1="220" y1="216" x2="205" y2="178"/></g>
+  <path d="M96 168 L104 80 L112 76 L118 166 Z" fill="currentColor"/>
+  <circle cx="108" cy="68" r="9" fill="currentColor"/>
+</svg>

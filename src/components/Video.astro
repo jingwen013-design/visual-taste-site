@@ -1,0 +1,29 @@
+---
+// C-Video：点击后才插入 youtube-nocookie iframe；下方两个外链兜底。
+interface Props { v: any }
+const { v } = Astro.props;
+const fmt = (s: number | null) => (s == null ? '' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
+const embed = `https://www.youtube-nocookie.com/embed/${v.youtube_id}?start=${v.start || 0}${v.end ? `&end=${v.end}` : ''}&rel=0&playsinline=1`;
+const watch = `${v.url}${v.start ? `&t=${v.start}s` : ''}`;
+const lang = { en: '英语', zh: '中文', ja: '日语', fr: '法语', de: '德语', it: '意大利语', es: '西班牙语', ru: '俄语', ko: '韩语' }[v.language] || v.language;
+// B 站：未逐条核实官方上传（D-78），不写具体 BV 链接，只给明确标注的站内搜索链接
+const biliSearch = `https://search.bilibili.com/all?keyword=${encodeURIComponent(v.title.original || v.title.zh)}`;
+const kind = { video_essay: '视频论文', museum: '机构讲解', trailer: '官方预告片', lecture: '讲座' }[v.kind] || '';
+---
+<div class="video-card" data-video={v.id}>
+  <button class="video-ph" data-pagefind-ignore type="button" data-embed={embed} aria-label={`播放视频：${v.title.original}（将连接 YouTube）`}>
+    <span class="play" aria-hidden="true">▶</span>
+    <span>点击加载视频</span>
+    <small>加载后才会连接 YouTube（youtube-nocookie.com）</small>
+  </button>
+  <div class="video-meta">
+    <p class="vt">{v.title.zh || v.title.original}</p>
+    {v.title.zh && <p class="vo">{v.title.original}</p>}
+    <div>{v.channel} · {kind}{v.duration ? ` · 时长 ${fmt(v.duration)}` : ''} · {lang} · 中文字幕：{v.zh_subtitles === 'official' ? '有' : '无'}{v.start ? ` · 从 ${fmt(v.start)} 开始` : ''}{v.end ? ` 到 ${fmt(v.end)}` : ''}</div>
+    <p class="vnote">{v.note}</p>
+  </div>
+  <div class="video-links" data-pagefind-ignore>
+    <a href={watch} target="_blank" rel="noopener">在 YouTube 打开 ↗</a>
+    {v.bilibili ? <a href={v.bilibili.url} target="_blank" rel="noopener">Bilibili {v.bilibili.uploader_kind === 'official' ? '官方' : '作者本人'} ↗</a> : <a href={biliSearch} target="_blank" rel="noopener nofollow" title="本站未逐条核实 B 站是否有官方或作者本人上传；搜索结果可能是搬运，请自行辨别">在 B 站搜索（未核实官方上传）↗</a>}
+  </div>
+</div>

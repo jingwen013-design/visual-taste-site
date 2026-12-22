@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>一条水平线把画面分成上下两半；线上一个向右前倾的楔形，线下是它上下翻转的倒影；右上角一个小圆形与楔形呼应</title>
+  <line x1="0" y1="150" x2="360" y2="150" stroke="currentColor" stroke-width="2"/>
+  <polygon points="150,140 196,62 214,70 176,142" fill="currentColor" opacity="0.85"/>
+  <polygon points="150,160 196,238 214,230 176,158" fill="currentColor" opacity="0.35"/>
+  <line x1="150" y1="40" x2="150" y2="240" stroke="#D9822B" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="300" cy="55" r="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <polygon points="292,72 304,42 310,45 300,74" fill="currentColor" opacity="0.6"/>
+  <circle cx="160" cy="150" r="5" fill="#D9822B"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300">
+  <title>一段横向手卷的示意：右侧是画心，画心左下角有一行小字款识和一方小印，画心右上空白处有一大段后加的题字，一方大印压在题字的字迹上；画心与左侧隔水的接缝处有一方印各占一半；隔水左边另一张纸上是独立的题跋；画心四角散布收藏印</title>
+  <rect x="210" y="40" width="410" height="220" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="190" y="40" width="20" height="220" fill="#2B7BB9" opacity="0.22"/>
+  <rect x="190" y="40" width="20" height="220" fill="none" stroke="currentColor" stroke-width="1"/>
+  <rect x="20" y="40" width="170" height="220" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M220 170 Q320 230 420 190 T612 220" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+  <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <line x1="226" y1="180" x2="226" y2="228"/>
+    <line x1="590" y1="56" x2="590" y2="120"/><line x1="572" y1="56" x2="572" y2="124"/><line x1="554" y1="56" x2="554" y2="116"/><line x1="536" y1="56" x2="536" y2="124"/><line x1="518" y1="56" x2="518" y2="110"/><line x1="500" y1="56" x2="500" y2="122"/>
+    <line x1="170" y1="60" x2="170" y2="220"/><line x1="146" y1="60" x2="146" y2="200"/><line x1="122" y1="60" x2="122" y2="226"/><line x1="98" y1="60" x2="98" y2="210"/><line x1="74" y1="60" x2="74" y2="190"/><line x1="50" y1="60" x2="50" y2="150"/>
+  </g>
+  <g fill="#C8372D">
+    <rect x="221" y="234" width="10" height="10"/>
+    <rect x="530" y="70" width="40" height="40" opacity="0.85"/>
+    <rect x="202" y="140" width="16" height="16"/>
+    <rect x="596" y="232" width="14" height="14"/><rect x="226" y="52" width="14" height="14"/><rect x="420" y="54" width="12" height="12"/>
+    <rect x="36" y="232" width="12" height="12"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="240" y="208">① 作者款识与名章</text>
+    <text x="490" y="140" text-anchor="end">② 后人题字</text>
+    <text x="604" y="160" text-anchor="end">③ 大印压在字上：印比字晚</text>
+    <text x="200" y="282" text-anchor="middle">④ 骑缝印</text>
+    <text x="105" y="34" text-anchor="middle">⑤ 另纸题跋（拖尾）</text>
+    <text x="415" y="34" text-anchor="middle">画心</text>
+    <text x="415" y="282" text-anchor="middle">四角散布的小印多为收藏印</text>
+  </g>
+  <line x1="600" y1="18" x2="460" y2="18" stroke="currentColor" stroke-width="1.5"/>
+  <polyline points="468,13 460,18 468,23" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>

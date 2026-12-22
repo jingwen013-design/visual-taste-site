@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" role="img">
+  <title>同一组数字 10、20、40 用两种方式画：上面是三根从同一条线起头的蓝色横条，长度一倍一倍增加；下面是三个红色圆，面积一倍一倍增加，但看上去差得没有那么多</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <text x="10" y="22" font-size="15" font-weight="700">同一组数：10、20、40</text>
+    <text x="10" y="52" font-size="14">长度</text>
+    <rect x="56" y="64" width="60" height="16" fill="#3b7dd8"/><text x="120" y="77" font-size="13">10</text>
+    <rect x="56" y="88" width="120" height="16" fill="#3b7dd8"/><text x="180" y="101" font-size="13">20</text>
+    <rect x="56" y="112" width="240" height="16" fill="#3b7dd8"/><text x="300" y="125" font-size="13">40</text>
+    <line x1="56" y1="58" x2="56" y2="138" stroke="currentColor"/>
+    <text x="10" y="172" font-size="14">面积</text>
+    <circle cx="80" cy="206.08597829525914" r="13.9" fill="#d9482b" fill-opacity="0.85"/><text x="80" y="238" font-size="13" text-anchor="middle">10</text>
+    <circle cx="150" cy="200.32260179800184" r="19.7" fill="#d9482b" fill-opacity="0.85"/><text x="150" y="238" font-size="13" text-anchor="middle">20</text>
+    <circle cx="250" cy="192.17195659051825" r="27.8" fill="#d9482b" fill-opacity="0.85"/><text x="250" y="238" font-size="13" text-anchor="middle">40</text>
+  </g>
+</svg>

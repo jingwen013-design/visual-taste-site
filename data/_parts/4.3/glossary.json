@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "infographic",
+      "zh": "信息图",
+      "en": "infographic",
+      "aliases": [
+        "信息图表",
+        "数据图"
+      ],
+      "short": "把数量、位置、时间翻成长度、面积、颜色、方向，让人一眼就能比较的图。",
+      "related": [
+        "visual-encoding"
+      ]
+    },
+    {
+      "id": "visual-encoding",
+      "zh": "视觉编码",
+      "en": "visual encoding",
+      "aliases": [
+        "编码"
+      ],
+      "short": "规定哪一种看得见的差别（长短、大小、颜色、位置）代表哪一种数据。",
+      "related": [
+        "infographic"
+      ]
+    },
+    {
+      "id": "type-area",
+      "zh": "版心",
+      "en": "type area",
+      "aliases": [
+        "文字区"
+      ],
+      "short": "书页上排字的那一块区域；它四周的空白就是页边。",
+      "related": []
+    }
+  ]
+}

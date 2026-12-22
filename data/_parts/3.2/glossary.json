@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "seal-script",
+      "zh": "篆书",
+      "en": "seal script",
+      "aliases": [
+        "大篆",
+        "小篆"
+      ],
+      "short": "线条粗细均匀、转折圆转、字形偏长而对称的古老书体。",
+      "related": [
+        "clerical-script"
+      ]
+    },
+    {
+      "id": "clerical-script",
+      "zh": "隶书",
+      "en": "clerical script",
+      "aliases": [
+        "八分"
+      ],
+      "short": "字形扁平取横势，横画收笔常向右上挑出波尾的书体。",
+      "related": [
+        "seal-script",
+        "regular-script",
+        "bo-zhe"
+      ]
+    },
+    {
+      "id": "regular-script",
+      "zh": "楷书",
+      "en": "regular script",
+      "aliases": [
+        "真书",
+        "正书"
+      ],
+      "short": "笔画独立、起笔收笔交代清楚、结构严谨的规范书体。",
+      "related": [
+        "clerical-script",
+        "running-script"
+      ]
+    },
+    {
+      "id": "running-script",
+      "zh": "行书",
+      "en": "running script",
+      "aliases": [
+        "行楷",
+        "行草"
+      ],
+      "short": "在楷书骨架上加入连带和省略、书写较快的书体。",
+      "related": [
+        "regular-script",
+        "cursive-script"
+      ]
+    },
+    {
+      "id": "cursive-script",
+      "zh": "草书",
+      "en": "cursive script",
+      "aliases": [
+        "今草",
+        "狂草",
+        "章草"
+      ],
+      "short": "笔画高度省略、字与字连绵不断、速度最快的书体。",
+      "related": [
+        "running-script"
+      ]
+    },
+    {
+      "id": "cun-fa",
+      "zh": "皴法",
+      "en": "texture strokes",
+      "aliases": [
+        "皴"
+      ],
+      "short": "山水画里用各种短笔、擦笔表现山石纹理和体积的笔法。",
+      "related": [
+        "literati-painting"
+      ]
+    },
+    {
+      "id": "bai-miao",
+      "zh": "白描",
+      "en": "plain line drawing",
+      "aliases": [
+        "白画"
+      ],
+      "short": "只用墨线勾勒、不加或很少加颜色的画法。",
+      "related": [
+        "gong-bi"
+      ]
+    },
+    {
+      "id": "gong-bi",
+      "zh": "工笔",
+      "en": "fine-line painting",
+      "aliases": [],
+      "short": "先用细线精确勾勒轮廓，再层层敷色的工整画法。",
+      "related": [
+        "xie-yi",
+        "bai-miao"
+      ]
+    },
+    {
+      "id": "xie-yi",
+      "zh": "写意",
+      "en": "sketching the idea",
+      "aliases": [
+        "大写意",
+        "小写意"
+      ],
+      "short": "用简省的笔墨概括形象、重在表达心境的画法。",
+      "related": [
+        "gong-bi",
+        "literati-painting"
+      ]
+    },
+    {
+      "id": "literati-painting",
+      "zh": "文人画",
+      "en": "literati painting",
+      "aliases": [
+        "士人画",
+        "士夫画"
+      ],
+      "short": "由非职业的读书人所作、重笔墨情趣而轻形似的绘画传统。",
+      "related": [
+        "xie-yi",
+        "shi-shu-hua-yin"
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "zh": "立轴",
+      "en": "hanging scroll",
+      "aliases": [
+        "挂轴",
+        "条幅"
+      ],
+      "short": "竖长、装裱后悬挂在墙上观看的书画形制。",
+      "related": [
+        "album-leaf"
+      ]
+    },
+    {
+      "id": "album-leaf",
+      "zh": "册页",
+      "en": "album leaf",
+      "aliases": [
+        "册"
+      ],
+      "short": "把若干小幅书画装订成册、逐页翻看的形制。",
+      "related": [
+        "hanging-scroll"
+      ]
+    },
+    {
+      "id": "bo-zhe",
+      "zh": "波磔",
+      "en": "wave-like flourish",
+      "aliases": [
+        "蚕头燕尾"
+      ],
+      "short": "隶书横画、捺画收笔时先压后向右上挑出的波形尾巴。",
+      "related": [
+        "clerical-script"
+      ]
+    },
+    {
+      "id": "shi-shu-hua-yin",
+      "zh": "诗书画印",
+      "en": "poetry, calligraphy, painting and seal",
+      "aliases": [
+        "诗书画印合一"
+      ],
+      "short": "在同一画面上把题诗、书法、绘画和印章组合在一起的做法。",
+      "related": [
+        "literati-painting"
+      ]
+    },
+    {
+      "id": "nan-bei-zong",
+      "zh": "南北宗",
+      "en": "Southern and Northern Schools",
+      "aliases": [
+        "南北宗论"
+      ],
+      "short": "明末董其昌等人把山水画史分为两派、推崇文人一派的说法。",
+      "related": [
+        "literati-painting"
+      ]
+    }
+  ]
+}

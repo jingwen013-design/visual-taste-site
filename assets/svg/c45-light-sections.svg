@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+  <title>三个并排的房间剖面：左边屋顶正中开一个小圆孔，一束斜射的直射光在对面墙上投下一块亮斑，虚线弧表示亮斑随时间移动；中间一侧墙上开高窗，光斜着掠过对面墙和地面；右边是拱形屋顶，顶缝下吊一块弯板，光先打在板上，再被反射到两侧拱面上，室内亮度均匀</title>
+  <g stroke="currentColor" stroke-width="1.8" fill="none">
+    <path d="M30 220 L30 110 Q110 30 190 110 L190 220 Z"/>
+    <path d="M270 220 L270 60 L450 60 L450 220 Z"/>
+    <path d="M510 220 L510 120 Q560 50 600 50 M620 50 Q660 50 710 120 L710 220 Z"/>
+  </g>
+  <rect x="104" y="40" width="12" height="6" fill="currentColor"/>
+  <polygon points="104,46 116,46 192,150 182,176" fill="#C9A24A" fill-opacity="0.35"/>
+  <ellipse cx="186" cy="163" rx="5" ry="15" fill="#C9A24A"/>
+  <path d="M150 92 Q192 120 186 205" stroke="currentColor" stroke-width="1.2" fill="none" stroke-dasharray="3 3"/>
+  <rect x="267" y="80" width="6" height="50" fill="#fff" stroke="currentColor" stroke-width="1"/>
+  <polygon points="273,80 273,130 450,215 450,160" fill="#C9A24A" fill-opacity="0.28"/>
+  <path d="M580 70 Q610 90 640 70" stroke="currentColor" stroke-width="2" fill="none"/>
+  <polygon points="600,50 620,50 616,78 604,78" fill="#C9A24A" fill-opacity="0.5"/>
+  <path d="M596 80 Q560 70 530 110 M624 80 Q660 70 690 110" stroke="#C9A24A" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M512 122 Q560 54 600 52 M620 52 Q660 54 708 122" stroke="#C9A24A" stroke-width="5" stroke-opacity="0.55" fill="none"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="110" y="248"><tspan x="110">顶光：直射成斑</tspan><tspan x="110" dy="18">亮斑随太阳移动</tspan></text>
+    <text x="360" y="248"><tspan x="360">侧光：掠过墙面</tspan><tspan x="360" dy="18">照出材料的起伏</tspan></text>
+    <text x="610" y="248"><tspan x="610">反射光：先打在板上</tspan><tspan x="610" dy="18">拱面被均匀照亮</tspan></text>
+  </g>
+</svg>

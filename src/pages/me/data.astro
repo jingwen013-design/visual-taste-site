@@ -1,0 +1,36 @@
+---
+import MeShell from '../../components/MeShell.astro';
+---
+<MeShell tab="data" title="品味库 · 数据导出导入">
+  <div class="note-list prose">
+    <p>你的记录只存在这台设备的浏览器里，换设备或清理浏览器前请导出。</p>
+    <p>iPhone 上一周不打开本站，Safari 可能清掉记录。把本站“添加到主屏幕”可以避免（Safari 底部分享按钮 › 添加到主屏幕）。</p>
+    <p>主屏幕应用与 Safari 的存储互相独立，换过去之前先导出再导入。</p>
+  </div>
+  <p class="meta" data-last-export>上次导出：还没导出过</p>
+  <p class="meta" data-record-count></p>
+  <h2 class="block-title">导出</h2>
+  <div class="data-actions"><div class="row">
+    <button class="btn primary" type="button" data-export-file>导出文件</button>
+    <button class="btn" type="button" data-export-copy>复制到剪贴板</button>
+  </div></div>
+  <h2 class="block-title">导入</h2>
+  <div class="data-actions">
+    <div class="row">
+      <label class="btn" for="import-file">选择文件…</label>
+      <input class="visually-hidden" id="import-file" type="file" accept="application/json,.json" data-import-file />
+    </div>
+    <label class="meta" for="import-text">或者把导出的内容粘贴在这里：</label>
+    <textarea id="import-text" data-import-text placeholder="{ &quot;app&quot;: &quot;visual-taste&quot;, … }"></textarea>
+    <fieldset>
+      <legend>导入方式</legend>
+      <label class="radio"><input type="radio" name="import-mode" value="merge" checked /> 合并（默认）：每条记录保留较新的一方</label>
+      <label class="radio"><input type="radio" name="import-mode" value="replace" /> 覆盖：用导入的内容整体替换（会先自动备份当前数据）</label>
+    </fieldset>
+    <div class="row"><button class="btn primary" type="button" data-import-go>导入</button></div>
+    <div class="result-box" data-import-result hidden role="status"></div>
+  </div>
+  <h2 class="block-title">清空</h2>
+  <div class="data-actions"><div class="row"><button class="btn danger" type="button" data-clear>清空本机记录…</button></div>
+  <p class="meta">清空前会先自动导出一份到下载。</p></div>
+</MeShell>

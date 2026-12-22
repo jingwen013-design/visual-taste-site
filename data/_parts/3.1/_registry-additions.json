@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "cima-virgin-saints-donors-1515",
+      "group": null,
+      "owner": "3.1",
+      "used_by": [],
+      "title_zh": "圣母子与圣徒和供养人",
+      "creator_zh": "奇马·达·科内利亚诺（及工作室）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.1": [
+          "representative"
+        ]
+      },
+      "source_hint": "CMA 1942.636",
+      "note": "顶替 raphael-school-athens-1509（Commons 图 large 档在缓存中未取得，按规则视为本次不可用）承担文艺复兴代表作；透视消失点改由 c31-vanishing-point.svg 示意。"
+    },
+    {
+      "id": "mondrian-red-yellow-blue-1927",
+      "group": null,
+      "owner": "3.1",
+      "used_by": [],
+      "title_zh": "红、黄、蓝构成",
+      "creator_zh": "皮特·蒙德里安",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.1": [
+          "representative"
+        ]
+      },
+      "source_hint": "CMA 1967.215",
+      "note": "顶替 kandinsky-composition-vii-1913 与 malevich-black-square-1915（均为 Commons 图，large 档缓存未取得）承担「放弃再现之后画面靠什么成立」。"
+    },
+    {
+      "id": "honthorst-samson-delilah-1616",
+      "group": null,
+      "owner": "3.1",
+      "used_by": [],
+      "title_zh": "参孙与大利拉",
+      "creator_zh": "赫里特·范洪特霍斯特",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.1": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1968.23",
+      "note": "顶替 latour-st-peter-repentant-1645（owner 1.2，status planned，未入库）作 id-3-1-01。"
+    },
+    {
+      "id": "cezanne-brook-1895",
+      "group": null,
+      "owner": "3.1",
+      "used_by": [],
+      "title_zh": "小溪",
+      "creator_zh": "保罗·塞尚",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.1": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1958.20",
+      "note": "顶替 cezanne-pigeon-tower-1890（owner 1.4，status planned，未入库）作 id-3-1-04。"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "task-2-8-01",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "连拍里只留一张",
+      "purpose": "体会决定性瞬间：同一个动作里，哪一刻的形最完整、意思最满。",
+      "requirements": {
+        "what": "一个会重复的短动作：朋友起跳、孩子荡秋千、有人跨过水洼、自己把一个苹果抛向空中。",
+        "count": "连拍至少 10 张，最后只留 1 张",
+        "constraints": [
+          "机位不动，从头到尾同一个角度",
+          "只能挑，不能裁，不能修",
+          "留下的那张要说得出为什么不是前一张、也不是后一张"
+        ],
+        "minutes": 20,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "muybridge-horse-galloping-1887",
+          "svg": null,
+          "text": "十二格里只有两格四蹄全部离地：最好的一刻往往很短。"
+        },
+        {
+          "kind": "work",
+          "work": "cartierbresson-saint-lazare-1932",
+          "svg": null,
+          "text": "脚跟将触水面的一刻：人、倒影、背景同时成立。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c28-decisive-moment.svg",
+          "text": "顶点或顶点前一点，通常比结果更有力。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我连拍了至少 10 张，机位没有动"
+        },
+        {
+          "id": "c2",
+          "text": "我留下的那张里，动作处在顶点或顶点前一点"
+        },
+        {
+          "id": "c3",
+          "text": "我把它和前后两张比过，说得出差别在画面哪里"
+        },
+        {
+          "id": "c4",
+          "text": "留下的那张里主体轮廓清楚，没被别的东西挡住"
+        },
+        {
+          "id": "c5",
+          "text": "看着这张照片，我能想象出它的下一秒"
+        }
+      ],
+      "reflection": [
+        "你留下的那一刻，和你按快门时以为会拍到的是同一刻吗？",
+        "如果只能拍一张、没有连拍，你会提前多久按快门？"
+      ],
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "task-2-8-02",
+      "chapter": "2.8",
+      "order": 2,
+      "title": "拍流动的东西",
+      "purpose": "体会长曝光怎样把一段时间叠进一张图：动的变成线或消失，静的留下来。",
+      "requirements": {
+        "what": "会流动的东西：车流、水龙头或瀑布的水、人潮、风里的草、转着的风扇。",
+        "count": "同一场景 2 张：1 张普通照片 + 1 张长曝光（iPhone 拍「实况」照片后在相册里把效果改成「长曝光」；安卓用系统自带的流光快门、慢门或夜景模式，以机型为准）",
+        "constraints": [
+          "手机靠在固定的东西上（栏杆、桌面、墙），不用三脚架",
+          "两张用同一个机位",
+          "画面里必须有一样不动的东西做参照"
+        ],
+        "minutes": 25,
+        "setting": "outdoor"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "talbot-boulevards-paris-1843",
+          "svg": null,
+          "text": "长时间曝光里，走动的人都没留下，只有停着的马车。"
+        },
+        {
+          "kind": "work",
+          "work": "marey-heron-1883",
+          "svg": null,
+          "text": "另一种把时间放进一张图的办法：连续的位置排成一条带。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c28-long-exposure.svg",
+          "text": "同一个点，一瞬是点，长曝光是线。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "两张机位一致，能逐处对比"
+        },
+        {
+          "id": "c2",
+          "text": "长曝光那张里，不动的参照物仍然清楚"
+        },
+        {
+          "id": "c3",
+          "text": "我找到了在长曝光里消失或变成线的东西"
+        },
+        {
+          "id": "c4",
+          "text": "我判断了哪一张更像我当时眼睛看到的样子"
+        }
+      ],
+      "reflection": [
+        "长曝光那张去掉了什么，又多出了什么？",
+        "哪一张更接近你对这个地方的记忆？"
+      ],
+      "elements": [
+        "time_motion",
+        "light"
+      ]
+    },
+    {
+      "id": "task-2-8-03",
+      "chapter": "2.8",
+      "order": 3,
+      "title": "一条路拍四段",
+      "purpose": "体会展开式观看：把一段行走拆成几张，排起来像手卷一样一段段读。",
+      "requirements": {
+        "what": "一条你常走的路：小巷、走廊、公园小径、楼梯。",
+        "count": "4 张",
+        "constraints": [
+          "每走大约 20 步停下拍一张",
+          "四张都朝前进方向、手机举在同样的高度",
+          "拍完在相册里按顺序连着翻看，不修图"
+        ],
+        "minutes": 20,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "wanghui-kangxi-tour-1698",
+          "svg": null,
+          "text": "队伍从山脚走到牌坊，山路再把眼睛引上山顶。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c28-handscroll-unroll.svg",
+          "text": "一次只看一段，看的顺序就是行程。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "四张按行走顺序拍，间隔大致相同"
+        },
+        {
+          "id": "c2",
+          "text": "四张的方向和高度保持一致"
+        },
+        {
+          "id": "c3",
+          "text": "连着翻看时，我能说出哪一段最「密」、哪一段最「空」"
+        },
+        {
+          "id": "c4",
+          "text": "我找到了一样在四张里反复出现的东西（门、灯、树、台阶）"
+        }
+      ],
+      "reflection": [
+        "四张里哪一张让你最想继续往前走？画面里是什么在引你？"
+      ],
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    }
+  ]
+}

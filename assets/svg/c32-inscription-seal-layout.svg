@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+  <title>题跋与印章常落位置的示意：上方是一幅立轴，画心上部空白处有画家自题与名款印，四角与边缘散着后来收藏者的印，画心上方另裱一段诗塘供人题写；下方是一条手卷，从右到左依次为引首、画心、拖尾，接缝处压着骑缝印，拖尾上排着一段段后人题跋</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" font-size="12">
+    <!-- 立轴 -->
+    <rect x="110" y="10" width="80" height="190" fill="currentColor" fill-opacity="0.05"/>
+    <rect x="122" y="26" width="56" height="30" fill="currentColor" fill-opacity="0.1"/>
+    <rect x="122" y="62" width="56" height="118" fill="currentColor" fill-opacity="0.14"/>
+    <line x1="104" y1="200" x2="196" y2="200" stroke-width="3"/>
+    <g stroke="currentColor" stroke-width="1">
+      <path d="M170 70 V100 M165 70 V104 M160 70 V98"/>
+      <path d="M128 36 V50 M134 36 V52 M140 36 V48 M146 36 V52"/>
+    </g>
+    <g fill="#C8423A" stroke="none">
+      <rect x="160" y="108" width="7" height="7"/>
+      <rect x="124" y="170" width="6" height="6"/>
+      <rect x="170" y="170" width="6" height="6"/>
+      <rect x="124" y="64" width="6" height="6"/>
+      <rect x="114" y="120" width="6" height="8"/>
+    </g>
+    <g fill="currentColor" stroke="none">
+      <text x="200" y="44">诗塘：后人题诗处</text>
+      <text x="200" y="88">画心上部空白：</text>
+      <text x="200" y="104">画家自题与名款印</text>
+      <text x="200" y="176">四角与边缘：</text>
+      <text x="200" y="192">收藏者的印</text>
+      <path d="M196 40 H180 M196 96 H172 M196 182 H178" stroke="currentColor" stroke-width="1"/>
+    </g>
+    <!-- 手卷 -->
+    <rect x="10" y="238" width="340" height="40" fill="currentColor" fill-opacity="0.05"/>
+    <line x1="280" y1="238" x2="280" y2="278"/>
+    <line x1="140" y1="238" x2="140" y2="278"/>
+    <rect x="140" y="238" width="140" height="40" fill="currentColor" fill-opacity="0.14"/>
+    <g stroke-width="1">
+      <path d="M300 246 V270 M314 246 V270 M328 246 V270"/>
+      <path d="M126 246 V270 M118 246 V266 M110 246 V270 M84 246 V268 M76 246 V270 M50 246 V266 M42 246 V270"/>
+    </g>
+    <g fill="#C8423A" stroke="none">
+      <rect x="277" y="244" width="7" height="7"/>
+      <rect x="277" y="264" width="7" height="7"/>
+      <rect x="137" y="254" width="7" height="7"/>
+      <rect x="96" y="262" width="6" height="6"/>
+      <rect x="60" y="262" width="6" height="6"/>
+    </g>
+    <g fill="currentColor" stroke="none" text-anchor="middle">
+      <text x="315" y="296">引首</text>
+      <text x="210" y="296">画心</text>
+      <text x="75" y="296">拖尾：后人题跋</text>
+      <text x="280" y="316">接缝处的骑缝印</text>
+    </g>
+  </g>
+</svg>

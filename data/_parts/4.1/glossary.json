@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "focal-length",
+      "zh": "焦段",
+      "en": "focal length",
+      "aliases": [
+        "焦距"
+      ],
+      "short": "镜头视角宽窄的度量，决定远近物体在画面里的大小关系。",
+      "related": [
+        "depth-of-field"
+      ]
+    },
+    {
+      "id": "depth-of-field",
+      "zh": "景深",
+      "en": "depth of field",
+      "aliases": [],
+      "short": "照片里从近到远保持清楚的那段距离。",
+      "related": [
+        "focal-length",
+        "deep-focus",
+        "bokeh"
+      ]
+    },
+    {
+      "id": "telephoto-compression",
+      "zh": "长焦压缩",
+      "en": "telephoto compression",
+      "aliases": [
+        "空间压缩"
+      ],
+      "short": "站远用长焦拍时，远处的东西显得和近处差不多大，像被贴在主体身后。",
+      "related": [
+        "focal-length"
+      ]
+    },
+    {
+      "id": "camera-angle",
+      "zh": "机位角度",
+      "en": "camera angle",
+      "aliases": [
+        "机位",
+        "拍摄角度",
+        "俯拍",
+        "仰拍",
+        "平视"
+      ],
+      "short": "相机或摄影机相对被拍对象的高低与朝向，分俯拍、平视、仰拍。",
+      "related": []
+    },
+    {
+      "id": "autochrome",
+      "zh": "奥托克罗姆彩色干板",
+      "en": "autochrome",
+      "aliases": [
+        "天然彩色干板"
+      ],
+      "short": "1907 年上市的彩色照相玻璃板，用染色淀粉颗粒滤色，画面柔和带颗粒。",
+      "related": []
+    },
+    {
+      "id": "photobook",
+      "zh": "摄影书",
+      "en": "photobook",
+      "aliases": [
+        "摄影集"
+      ],
+      "short": "把一组照片按顺序编排成书，照片之间的前后关系也是作品的一部分。",
+      "related": []
+    }
+  ]
+}

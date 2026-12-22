@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>街道远景示意：两侧楼房向远处收拢，街上散布许多小人形，中景有一高一矮两个并排的小人形，在人群中只占很小一块</title>
+  <rect x="4" y="4" width="352" height="232" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.2">
+    <path d="M4 20 L120 70 L120 150 L4 200 Z"/>
+    <path d="M356 10 L240 66 L240 150 L356 205 Z"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" opacity="0.7">
+    <line x1="4" y1="236" x2="150" y2="150"/>
+    <line x1="356" y1="236" x2="210" y2="150"/>
+    <line x1="120" y1="150" x2="240" y2="150"/>
+  </g>
+  <g fill="currentColor" opacity="0.55">
+    <rect x="40" y="200" width="5" height="16" rx="2"/><rect x="62" y="190" width="5" height="15" rx="2"/>
+    <rect x="96" y="182" width="4" height="13" rx="2"/><rect x="118" y="170" width="4" height="12" rx="2"/>
+    <rect x="140" y="160" width="3" height="10" rx="1.5"/><rect x="214" y="162" width="3" height="10" rx="1.5"/>
+    <rect x="236" y="172" width="4" height="12" rx="2"/><rect x="262" y="184" width="4" height="13" rx="2"/>
+    <rect x="290" y="196" width="5" height="15" rx="2"/><rect x="318" y="206" width="5" height="16" rx="2"/>
+    <rect x="160" y="158" width="3" height="9" rx="1.5"/><rect x="196" y="158" width="3" height="9" rx="1.5"/>
+    <rect x="80" y="210" width="5" height="17" rx="2"/><rect x="270" y="212" width="5" height="17" rx="2"/>
+  </g>
+  <g fill="#d0553a">
+    <rect x="172" y="176" width="6" height="22" rx="2.5"/>
+    <rect x="182" y="185" width="5" height="13" rx="2"/>
+  </g>
+</svg>

@@ -1,0 +1,1574 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "hobbema-middelharnis-1689",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "米德尔哈尼斯的林荫道",
+        "en": "The Avenue at Middelharnis",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "霍贝玛",
+          "en": "Meindert Hobbema",
+          "role": null,
+          "life": "1638–1709"
+        }
+      ],
+      "date": {
+        "display": "1689 年",
+        "start": 1689,
+        "end": 1689,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "104 × 141 cm",
+      "institution": {
+        "zh": "伦敦国家美术馆",
+        "en": "National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Meindert_Hobbema_001.jpg/500px-Meindert_Hobbema_001.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Meindert_Hobbema_001.jpg/1280px-Meindert_Hobbema_001.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Meindert_Hobbema_001.jpg/1920px-Meindert_Hobbema_001.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.35,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一条土路从画面底部正中笔直伸向远方，两旁各有一排又细又高的树，树越远越矮；地平线很低，上方大半是云和蓝天，左远处有一座教堂塔楼，右侧有农舍和果园。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_001.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art (PD-old-auto-expired)"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "两排树和一条路收向同一点，低地平线让远方更远。",
+      "today_question": "遮住画面下四分之一，这张画还深吗？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这张画的纵深几乎全靠地面。路面两侧的车辙和树脚连成两条斜线，从画面底边一路收到中央的同一点，那就是消失点；树越往里越矮、越密，像尺子上的刻度。地平线压在画面下四分之一处，上面大半是天，所以那一点显得又低又远。眼睛会顺着路面往里走，经过路中间那个带狗的行人，最后停在路的尽头。试着用手遮住下面四分之一：只剩树和云，画立刻变平——高高的树干本身并不制造深度，制造深度的是收拢的线。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.3,
+                  1.0
+                ],
+                [
+                  0.475,
+                  0.745
+                ]
+              ],
+              "closed": false,
+              "label": "左侧路沿与树脚连成斜线，收向中央。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.7,
+                  1.0
+                ],
+                [
+                  0.475,
+                  0.745
+                ]
+              ],
+              "closed": false,
+              "label": "右侧车辙与树列收向同一点。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.745
+                ],
+                [
+                  1.0,
+                  0.745
+                ]
+              ],
+              "closed": false,
+              "label": "地平线压得很低，天空占了大半个画面。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.5,
+                  0.97
+                ],
+                [
+                  0.49,
+                  0.85
+                ],
+                [
+                  0.465,
+                  0.79
+                ],
+                [
+                  0.475,
+                  0.75
+                ]
+              ],
+              "label": "眼睛顺着路面走到带狗的行人，再到路的尽头。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "bruegel-harvesters-1565",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "收割者",
+        "en": "The Harvesters",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "老彼得·勃鲁盖尔",
+          "en": "Pieter Bruegel the Elder",
+          "role": null,
+          "life": "约 1525–1569"
+        }
+      ],
+      "date": {
+        "display": "1565 年",
+        "start": 1565,
+        "end": 1565,
+        "precision": "year",
+        "source_url": "https://www.metmuseum.org/art/collection/search/435809"
+      },
+      "field": "painting",
+      "medium": "橡木板油画",
+      "dimensions": "119 × 162 cm（含后加边条）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "19.164",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Harvesters.jpg/500px-The_Harvesters.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Harvesters.jpg/1280px-The_Harvesters.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Harvesters.jpg/1920px-The_Harvesters.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.357,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "近景是一大片金黄麦田，几个农民在割麦，右下一群人坐在树下吃饭，一人仰躺午睡；麦田向左上方下坡，远处是灰绿的田野、村庄和一片发蓝的海湾。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Harvesters.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art (PD-old-100-1923)；作品信息据 Met 435809"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "color"
+      ],
+      "summary": "近处金黄饱和，远处海湾淡成蓝灰，一层层退远。",
+      "today_question": "远处的海湾是什么颜色？和近处麦田比差在哪？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "前景的麦子是全画最饱和、最暖的金黄，麦秆一根根看得清，人物的衣褶、陶罐都有清楚的明暗。越往左上走，颜色一层层变：中景的田和树变成灰绿，远处海湾和村庄只剩一片发蓝的浅灰，房子没有细节，海面和天空几乎分不开。这就是空气透视：距离越远，颜色越淡、越冷，对比越弱。勃鲁盖尔还用一条割开的麦田小路把眼睛从中间提罐子的人引向左上，眼睛顺着路往下坡走，自然就落进那片淡蓝的远方。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.29,
+                0.55,
+                0.12
+              ],
+              "label": "远处海湾和村庄发灰发蓝，几乎没有细节。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.3,
+                0.62
+              ],
+              "hex": "#D9A93A",
+              "label": "近处麦田：饱和的金黄。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.25,
+                0.32
+              ],
+              "hex": "#B9C3BE",
+              "label": "远方海面：带蓝的浅灰。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.55,
+                  0.85
+                ],
+                [
+                  0.34,
+                  0.7
+                ],
+                [
+                  0.19,
+                  0.61
+                ],
+                [
+                  0.1,
+                  0.5
+                ],
+                [
+                  0.3,
+                  0.34
+                ]
+              ],
+              "label": "眼睛顺着麦田小路往左上走，落进远方海湾。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "cezanne-sainte-victoire-1902",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣维克多山",
+        "en": "Mont Sainte-Victoire",
+        "original": "La Montagne Sainte-Victoire"
+      },
+      "creators": [
+        {
+          "zh": "塞尚",
+          "en": "Paul Cézanne",
+          "role": null,
+          "life": "1839–1906"
+        }
+      ],
+      "date": {
+        "display": "约 1902–1906 年",
+        "start": 1902,
+        "end": 1906,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "57.2 × 97.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1994.420",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/77J_045R2M.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/77J_045R2M.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/77J_045R2M.jpg",
+        "display_w": 599,
+        "large_w": 3001,
+        "aspect": 1.687,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一座山峰立在画面上部偏左，下面是大片由绿、土黄、橙色短笔触拼成的田野和树丛，中间有一座橙色屋顶的房子，天空也是蓝绿色块。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/435878",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "color"
+      ],
+      "summary": "远山和近田用同样浓的色块，空间被压到画面上。",
+      "today_question": "天空和山的笔触，哪里不一样？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "山就在画家住处附近，但它没有'退'到远处去。山的轮廓被一道深蓝线描了出来，天空也用和山同样大小、同样方向的蓝绿色块画成，天和山贴在同一层表面上。中景的房子只是几块橙色方块，没有透视；远处田里的土黄和近处田野的土黄几乎一样浓。空气透视需要远处变淡、变冷，这里偏偏不变淡。结果是：你知道山在远处，眼睛却觉得它就在画布表面上。纵深和平面在这张画里同时存在、互相拉扯。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.03,
+                  0.33
+                ],
+                [
+                  0.25,
+                  0.2
+                ],
+                [
+                  0.41,
+                  0.13
+                ],
+                [
+                  0.5,
+                  0.3
+                ],
+                [
+                  0.62,
+                  0.37
+                ],
+                [
+                  0.98,
+                  0.36
+                ]
+              ],
+              "closed": false,
+              "label": "一道深色轮廓线把山描在天上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.03,
+                0.43,
+                0.28
+              ],
+              "label": "天空也用蓝绿色块画，和山贴在同一层。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.27,
+                0.57,
+                0.11,
+                0.1
+              ],
+              "label": "房子只是几块橙色方块，没有透视。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.12,
+                0.39
+              ],
+              "hex": "#C49A5A",
+              "label": "远处田里的土黄，和近处一样浓。"
+            },
+            {
+              "id": "a5",
+              "type": "swatch",
+              "point": [
+                0.5,
+                0.88
+              ],
+              "hex": "#C9A060",
+              "label": "近处田野的土黄，几乎同一个颜色。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hiroshige-kinryuzan-1856",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "浅草金龙山（名所江户百景）",
+        "en": "Kinryūsan Temple at Asakusa, from the series \"One Hundred Famous Views of Edo\"",
+        "original": "名所江戸百景 浅草金龍山"
+      },
+      "creators": [
+        {
+          "zh": "歌川广重",
+          "en": "Utagawa Hiroshige",
+          "role": null,
+          "life": "1797–1858"
+        }
+      ],
+      "date": {
+        "display": "1856 年",
+        "start": 1856,
+        "end": 1856,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木版画，纸本墨与色",
+      "dimensions": "35.7 × 24.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "JP2519",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg/500px-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg/1280px-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg/1920px-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa%2C_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.683,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "画面上方挂着一只巨大的红黑灯笼，上缘被画框切掉，左侧一根红柱贯穿上下；透过它们看到远处大雪中的红色寺门、五重塔和撑伞的行人。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E6%B5%85%E8%8D%89%E9%87%91%E9%BE%8D%E5%B1%B1-Kinry%C5%ABsan_Temple_at_Asakusa,_from_the_series_%22One_Hundred_Famous_Views_of_Edo%22_MET_DP121552.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 Cc-zero，为 Met Open Access 批量上传的 DP121552 原图（Met 56689）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "被切掉的大灯笼当前景，把雪中寺院推远。",
+      "today_question": "画面里最大的东西离你多近？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "画面最大的东西是顶上的大灯笼，大到被画框切掉上缘；左边一根红柱也被切掉上下。它们近得像贴在你眼前，你仿佛站在寺门里往外看。穿过这个'门框'，雪中的红色寺门和五重塔只有灯笼的几分之一大，大小落差一下子把它们推远。可是整张画几乎没有阴影：灯笼是平涂的红和黑，雪地是平平的米白，下方是一条均匀的灰带。纵深来自前景这把'尺子'，画面本身却老老实实是一张平的纸。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.355,
+                0.065,
+                0.59,
+                0.3
+              ],
+              "label": "巨大的灯笼被画框切掉上缘，近得贴在眼前。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.085,
+                0.065,
+                0.145,
+                0.89
+              ],
+              "label": "左侧红柱同样被切断，像站在门里往外看。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.56,
+                0.16,
+                0.17
+              ],
+              "label": "远处寺门很小，与灯笼形成近大远小的落差。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.23,
+                0.8,
+                0.71,
+                0.15
+              ],
+              "label": "下方是平涂的灰与白，没有阴影。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "lissitzky-red-wedge-1919",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "以红楔子打白军",
+        "en": "Beat the Whites with the Red Wedge",
+        "original": "Клином красным бей белых"
+      },
+      "creators": [
+        {
+          "zh": "埃尔·利西茨基",
+          "en": "El Lissitzky",
+          "role": null,
+          "life": "1890–1941"
+        }
+      ],
+      "date": {
+        "display": "1919–1920 年",
+        "start": 1919,
+        "end": 1920,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "石版印刷",
+      "dimensions": "48.8 × 69.2 cm",
+      "institution": {
+        "zh": "俄罗斯国家图书馆",
+        "en": "Russian State Library",
+        "url": "https://www.rsl.ru/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/500px-Klinom_Krasnym_Bej_Belych.JPG",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/1280px-Klinom_Krasnym_Bej_Belych.JPG",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/1920px-Klinom_Krasnym_Bej_Belych.JPG",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.25,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "左上方一个红色三角形尖端向右下刺入右侧的白色大圆；一条斜线把底色分成左边的白和右边的黑，四周散落黑、红小块和几组西里尔字母。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art (PD-old-auto-expired)，作者卒于 1941 年"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "红三角刺入白圆，黑白底在斜线两侧互换。",
+      "today_question": "只看黑色部分，它自己是什么形状？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这里没有地平线，也没有远近，只有形状。左边一个红色三角形尖端朝右下，刺进右边的白色圆形。一条斜线把底色分成两半：左上是白底，上面摆着黑字和红三角；右边是黑底，白圆在上面变成了'图'。同一种白，在左边是底，在右边是形——图与底沿着这条斜线翻转了。三角形的尖、圆的饱满、斜线的倾斜，让一张完全平的纸有了冲撞的力量。看它时试着只看黑色部分：黑块本身也是一个有边有角的形。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.273,
+                  0.165
+                ],
+                [
+                  0.15,
+                  0.466
+                ],
+                [
+                  0.662,
+                  0.589
+                ]
+              ],
+              "closed": true,
+              "label": "红色三角形，尖端刺进白圆。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.4,
+                0.318,
+                0.486,
+                0.557
+              ],
+              "label": "白圆：在黑底上它成了「图」。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.69,
+                  0.035
+                ],
+                [
+                  0.305,
+                  0.96
+                ]
+              ],
+              "closed": false,
+              "label": "斜线把底色分成左白右黑，图底在此翻转。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-pantheon-oculus-118",
+      "group": "anon-pantheon",
+      "part_label": "室内：穹顶与天眼",
+      "title": {
+        "zh": "万神殿",
+        "en": "Pantheon",
+        "original": "Pantheon"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "118–125 年",
+        "start": 118,
+        "end": 125,
+        "precision": "range",
+        "source_url": "https://www.turismoroma.it/it/luoghi/pantheon"
+      },
+      "field": "architecture",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Interior_oculus_of_the_Rome_Pantheon.jpg/500px-Interior_oculus_of_the_Rome_Pantheon.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Interior_oculus_of_the_Rome_Pantheon.jpg/1280px-Interior_oculus_of_the_Rome_Pantheon.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Interior_oculus_of_the_Rome_Pantheon.jpg/1920px-Interior_oculus_of_the_Rome_Pantheon.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.778,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：T. Le Berre，2019"
+      },
+      "alt": "仰视一座穹顶：正中是一个发白的圆形开口，四周是一圈光滑的灰色弧面，再往外是一圈圈向中心逐渐变小的方形凹格。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "T. Le Berre",
+        "note": "Commons 文件页 LicenseShortName: CC BY-SA 4.0；核验日 Commons 文件页未见删除模板"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "圆孔、圆环、逐圈缩小的方格：一个由几何形组成的穹顶。",
+      "today_question": "方格往圆孔方向是变大还是变小？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这是站在殿中央仰头拍的穹顶。正中的圆孔是唯一的光源，也是画面最亮的圆；它外面是一圈光滑的弧面，再往外才是一圈圈方形藻井。藻井一格比一格小，越靠近圆孔越密，像透视里越远越小的刻度，让人觉得穹顶比实际更高、更深。整个画面由几何形组成：圆套圆，方格沿半径排列，你几乎可以用圆规和直尺把它画出来。这种说得清、记得住的形，带来稳定和秩序。建筑的'形'是头顶上的一个体积，而它的负形，就是你站着的那个空间。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.405,
+                0.28,
+                0.2,
+                0.36
+              ],
+              "label": "正中圆孔：唯一的光源，也是最亮的圆。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.02,
+                0.52,
+                0.92
+              ],
+              "label": "圆孔外一圈光面，再外面才是方格。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.02,
+                  0.97
+                ],
+                [
+                  0.42,
+                  0.56
+                ]
+              ],
+              "closed": false,
+              "label": "沿这条线，方格一格比一格小，向圆孔收。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "gaudi-casa-batllo-1904",
+      "group": null,
+      "part_label": "立面",
+      "title": {
+        "zh": "巴特罗之家",
+        "en": "Casa Batlló",
+        "original": "Casa Batlló"
+      },
+      "creators": [
+        {
+          "zh": "安东尼·高迪",
+          "en": "Antoni Gaudí",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1904–1906 年（改建）",
+        "start": 1904,
+        "end": 1906,
+        "precision": "range",
+        "source_url": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/"
+      },
+      "field": "architecture",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": "西班牙 巴塞罗那",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Facade_of_Casa_Batll%C3%B3.jpg/500px-Facade_of_Casa_Batll%C3%B3.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Facade_of_Casa_Batll%C3%B3.jpg/1280px-Facade_of_Casa_Batll%C3%B3.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Facade_of_Casa_Batll%C3%B3.jpg/1920px-Facade_of_Casa_Batll%C3%B3.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.75,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Mattsjc，2022"
+      },
+      "alt": "街边一排楼房：中间一栋立面贴满蓝绿碎瓷，屋顶像拱起的鳞片，阳台栏杆和窗框都是弯曲的骨头状；右边相邻的楼是整齐的矩形窗格，左边是阶梯形山墙的楼；街上有许多行人。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Facade_of_Casa_Batll%C3%B3.jpg",
+      "license": {
+        "code": "CC-BY",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Mattsjc",
+        "note": "Commons 文件页 LicenseShortName: CC BY 4.0；室外街景"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "鳞片屋顶和骨状阳台，旁边就是方格立面的邻楼。",
+      "today_question": "这栋楼上能找到一条直线吗？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "把这张照片竖着分成两半看。右边的邻楼：窗洞横平竖直，一层一层排成方格，阳台都是矩形。中间这栋：屋顶像拱起的鳞片脊背，中段的阳台栏杆像骨头或面具，底层的窗框像拉长的骨节，几乎找不到一条直线，每个洞口形状都不一样。同一条街、同样的高度，一边是几何形，一边是有机形。有机形让立面像活的、在呼吸，代价是很难用一句话说出它的形状。走在街上时，留意新旧楼之间这种对比。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.465,
+                0.17,
+                0.155,
+                0.13
+              ],
+              "label": "屋顶像拱起的鳞片脊背，没有直线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.36,
+                0.36,
+                0.25,
+                0.2
+              ],
+              "label": "阳台栏杆像骨头或面具，每个洞口都不同。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.6,
+                0.2,
+                0.12
+              ],
+              "label": "底层窗框像拉长的骨节，边缘都是弧线。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.62,
+                  0.2
+                ],
+                [
+                  0.99,
+                  0.2
+                ],
+                [
+                  0.99,
+                  0.78
+                ],
+                [
+                  0.62,
+                  0.78
+                ]
+              ],
+              "closed": true,
+              "label": "右邻楼：窗洞横平竖直排成方格。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-dragon-robe-1700",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "龙袍",
+        "en": "Dragon Robe",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "18 世纪初（清康熙年间）",
+        "start": 1700,
+        "end": 1722,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝，金属线",
+      "dimensions": "高 157.5 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1975.411.3",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-1975_411_3_sr1-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/LC-1975_411_3_sr1-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/LC-1975_411_3_sr1-001.jpg",
+        "display_w": 599,
+        "large_w": 3000,
+        "aspect": 1.145,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一件长袍平铺在白底上，两袖向左右伸直成一条横线，袍身向下展开成梯形；金褐色底上绣满龙和云纹，下摆是一整条彩色波浪与山石纹。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/70589",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "平铺时就是一个完整对称的平面形，纹样按平面排布。",
+      "today_question": "平铺的这件衣服，外轮廓像什么形？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这件袍子是平铺着拍的。摊开时，它是一个几乎完全对称的平面形：两只袖子向两边伸直成一条横线，袍身从肩膀往下渐渐放宽成梯形，像一个'十'字压在梯形上。纹样也是按这个平面安排的：中轴两边的龙左右对称，下摆一整条海水江崖纹平铺成带状，不随身体起伏。这是平面裁剪的形：衣服的形状在布上就已经定了，穿在身上才因为垂坠和身体有了体积。可以对照书法：一个字写在纸上，就是一个完整的平面结构。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.02
+                ],
+                [
+                  1.0,
+                  0.02
+                ],
+                [
+                  1.0,
+                  0.12
+                ],
+                [
+                  0.7,
+                  0.18
+                ],
+                [
+                  0.87,
+                  0.95
+                ],
+                [
+                  0.13,
+                  0.95
+                ],
+                [
+                  0.3,
+                  0.18
+                ],
+                [
+                  0.0,
+                  0.12
+                ]
+              ],
+              "closed": true,
+              "label": "平铺时整件袍子是十字加梯形的平面形。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.03
+                ],
+                [
+                  0.5,
+                  0.95
+                ]
+              ],
+              "closed": false,
+              "label": "中轴线：左右纹样几乎完全对称。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.15,
+                0.63,
+                0.71,
+                0.32
+              ],
+              "label": "下摆的波浪山石纹平铺成带状。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "zhaomengfu-autumn-colors-1295",
+      "group": "zhaomengfu-autumn-colors",
+      "part_label": "局部：画心",
+      "title": {
+        "zh": "鹊华秋色图",
+        "en": "Autumn Colors on the Qiao and Hua Mountains",
+        "original": "鵲華秋色"
+      },
+      "creators": [
+        {
+          "zh": "赵孟頫",
+          "en": "Zhao Mengfu",
+          "role": null,
+          "life": "1254–1322"
+        }
+      ],
+      "date": {
+        "display": "1295 年（元贞元年）",
+        "start": 1295,
+        "end": 1295,
+        "precision": "year",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%83%E8%B6%99%E5%AD%9F%E9%A0%AB%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2_%E5%8D%B7.jpg"
+      },
+      "field": "chinese_art",
+      "medium": "纸本设色",
+      "dimensions": null,
+      "institution": {
+        "zh": "國立故宮博物院（台北）",
+        "en": "National Palace Museum, Taipei",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg/500px-%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg/1280px-%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg/1920px-%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 3.459,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长画面：左侧一座顶部圆平的青色山，右侧一座尖锐的三角形青山，中间是大片平坦的水岸、沙洲和稀疏树丛，房舍零星；上方与两端布满题字和红色印章。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art-YorckProject"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "尖三角与圆馒头两座山，隔着平阔沙洲对望：平远。",
+      "today_question": "两座山，一座像什么形，另一座像什么形？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这是一张横长的画，按手卷的习惯从右往左读。右边是尖尖的华不注山，几乎是一个正三角形；左边是顶部圆平的鹊山，像一个馒头。两座山都缩在中景一条水平线上，前面铺开的是一层层水平的沙洲、水岸和树丛。没有一条线收向某个点，远近靠的是上下：越远的东西越往画面上方摆，越近的越靠下。这就是平远——站在高处平平地望出去，视线越过开阔的水面。三角与圆这两个基本形隔着平地对望，让整张画又安静又有趣。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.752,
+                  0.11
+                ],
+                [
+                  0.67,
+                  0.4
+                ],
+                [
+                  0.84,
+                  0.4
+                ]
+              ],
+              "closed": true,
+              "label": "华不注山：一个尖尖的三角形。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.11,
+                0.21,
+                0.13,
+                0.12
+              ],
+              "label": "鹊山：顶部圆平，像一个馒头。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.43
+                ],
+                [
+                  0.95,
+                  0.43
+                ]
+              ],
+              "closed": false,
+              "label": "沙洲与水岸一层层水平铺开，不收向一点。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "qingcourt-qingming-hongqiao-1736",
+      "group": null,
+      "part_label": "局部：虹桥段",
+      "title": {
+        "zh": "清院本清明上河图",
+        "en": "Along the River During the Qingming Festival (Qing Court Version)",
+        "original": "清院本清明上河圖"
+      },
+      "creators": [
+        {
+          "zh": "陈枚",
+          "en": "Chen Mei",
+          "role": "合绘",
+          "life": null
+        },
+        {
+          "zh": "孙祜",
+          "en": "Sun Hu",
+          "role": "合绘",
+          "life": null
+        },
+        {
+          "zh": "金昆",
+          "en": "Jin Kun",
+          "role": "合绘",
+          "life": null
+        },
+        {
+          "zh": "戴洪",
+          "en": "Dai Hong",
+          "role": "合绘",
+          "life": null
+        },
+        {
+          "zh": "程志道",
+          "en": "Cheng Zhidao",
+          "role": "合绘",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1736 年（乾隆元年）",
+        "start": 1736,
+        "end": 1736,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本设色",
+      "dimensions": "35.6 × 1152.8 cm（全卷）",
+      "institution": {
+        "zh": "國立故宮博物院（台北）",
+        "en": "National Palace Museum, Taipei",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故-畫-001110-00000",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg/500px-Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg/1280px-Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg/1920px-Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29_08.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.513,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一座木拱桥从左下拱起跨过河面，桥上和桥头挤满行人与货摊，河中停着一艘大船，岸边有柳树，上方是成片屋顶、街道和更多人群，全都从斜上方俯看。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version)_08.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 LicenseShortName: Public domain；图出自台北故宫清明上河图特展网页"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "time_motion"
+      ],
+      "summary": "屋檐与桥栏互相平行、不汇聚，画面可以一直向两边接下去。",
+      "today_question": "近处的人和右上角的人，大小差多少？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这是一卷十一米多长的画中的一段：虹桥。木拱从左下拱起，跨过河面，桥上挤满了人和货摊。注意你看这些人的角度：桥头的人、对岸的人、右上角路上的人，都是从斜上方看下去的，远处的只比近处略小，也画得一样清楚。屋檐、桥栏、街道的边线彼此大致平行，不收向任何一点。这样的空间没有'终点'：画面可以向左、向右一直接下去，你跟着人流过桥、上街，就像自己沿着河在走。手卷从右往左展开，看的人也是一段一段地移动视点。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.24,
+                  0.7
+                ],
+                [
+                  0.27,
+                  0.45
+                ],
+                [
+                  0.35,
+                  0.34
+                ],
+                [
+                  0.45,
+                  0.31
+                ],
+                [
+                  0.55,
+                  0.35
+                ]
+              ],
+              "closed": false,
+              "label": "虹桥的木拱从左下拱起，跨过河面。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.42,
+                0.3,
+                0.45
+              ],
+              "label": "桥头人群：从斜上方俯看，画得清清楚楚。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.08,
+                0.28,
+                0.22
+              ],
+              "label": "右上方的人只略小一些，同样清楚。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.95,
+                  0.25
+                ],
+                [
+                  0.75,
+                  0.45
+                ],
+                [
+                  0.5,
+                  0.4
+                ],
+                [
+                  0.3,
+                  0.32
+                ],
+                [
+                  0.08,
+                  0.6
+                ]
+              ],
+              "label": "从右往左跟着人流过桥，视点一路移动。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wiene-caligari-asylum-1920",
+      "group": "wiene-caligari",
+      "part_label": "影片 56:00 处一帧",
+      "title": {
+        "zh": "卡里加里博士的小屋",
+        "en": "The Cabinet of Dr. Caligari",
+        "original": "Das Cabinet des Dr. Caligari"
+      },
+      "creators": [
+        {
+          "zh": "罗伯特·维内",
+          "en": "Robert Wiene",
+          "role": "导演",
+          "life": "1873–1938"
+        }
+      ],
+      "date": {
+        "display": "1920 年",
+        "start": 1920,
+        "end": 1920,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片（染色）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/500px-seek%3D3360-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/960px-seek%3D3360-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/1280px-seek%3D3360-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 3360,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "琥珀色调的画面：后面是三个尖拱门洞，门内有台阶，一个人站在中间门洞里；地面上一条条明暗相间的斜纹从门洞下向前铺开，右侧放着一把皮扶手椅。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-70-expired（含 PD-US-expired）；片源为 Murnau 基金会 2014 年 4K 修复版，所取为正片画面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "地上的光束是画上去的：一个被画出来的纵深。",
+      "today_question": "地上的亮条纹，是光还是颜料？",
+      "notes": [
+        {
+          "chapter": "2.4",
+          "text": "这一帧里，地面上一条条明暗相间的斜纹，看起来像从门洞里射出来的光束，其实是直接画在布景地面上的。条纹从三个拱门底下往前铺开，越往右越倾斜，像一把展开的扇子，把地面的纵深夸大了。拱门、台阶和装饰也都是画出来的平面，只有右边那把真实的皮扶手椅是立体的，放进这个画出来的空间里，比例显得别扭、不安。电影通常靠镜头拍真实的空间得到纵深，这部片子却像舞台布景画，把空间'画'给你看——平面和纵深在这里故意不一致。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.62,
+                1.0,
+                0.37
+              ],
+              "label": "地面明暗条纹是画在布景上的，不是真光。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.6,
+                  0.64
+                ],
+                [
+                  0.45,
+                  0.99
+                ]
+              ],
+              "closed": false,
+              "label": "中间亮条的边缘：斜线把地面拉向门洞。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.85,
+                  0.65
+                ],
+                [
+                  0.62,
+                  0.99
+                ]
+              ],
+              "closed": false,
+              "label": "越往右条纹越斜，像扇形张开。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.6,
+                0.5,
+                0.15,
+                0.19
+              ],
+              "label": "真实的扶手椅放进画出的空间，显得别扭。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "saenredam-assendelft-1649",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "阿森德尔夫特圣奥杜尔夫斯教堂内景",
+        "en": "Interior of the Sint-Odulphuskerk in Assendelft",
+        "original": "Interieur van de Sint-Odulphuskerk in Assendelft"
+      },
+      "creators": [
+        {
+          "zh": "萨恩勒丹",
+          "en": "Pieter Jansz. Saenredam",
+          "role": null,
+          "life": "1597–1665"
+        }
+      ],
+      "date": {
+        "display": "1649 年",
+        "start": 1649,
+        "end": 1649,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板油画",
+      "dimensions": "49.6 × 75 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-C-217",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/fjTNG/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/fjTNG/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/fjTNG/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.537,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/fjTNG",
+        "photo_credit": null
+      },
+      "alt": "一座教堂内部，视线沿中央通道望向尽头的门；两侧是白色圆柱和拱券，上方是木结构屋顶；左前方是一排木制长椅，右前方是一块灰色石台，地面是灰色石板。",
+      "source_url": "https://id.rijksmuseum.nl/200107965",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "白墙、圆柱和拱的教堂内景，一点透视引向尽头的门。",
+      "today_question": "你站在这座教堂的什么位置？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

@@ -1,0 +1,1356 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "muybridge-horse-in-motion-1878",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "运动中的马",
+        "en": "The Horse in Motion",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "埃德沃德·迈布里奇",
+          "en": "Eadweard Muybridge",
+          "role": null,
+          "life": "1830–1904"
+        }
+      ],
+      "date": {
+        "display": "1878 年",
+        "start": 1878,
+        "end": 1878,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Horse_in_Motion_high_res.jpg/500px-The_Horse_in_Motion_high_res.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Horse_in_Motion_high_res.jpg/1280px-The_Horse_in_Motion_high_res.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Horse_in_Motion_high_res.jpg/1920px-The_Horse_in_Motion_high_res.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.622,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张卡片上印着三排、每排四格的小照片，每格是一匹马和骑手在带竖线的跑道背景前奔跑的剪影，最后一格马站着不动，卡片下方印有几行英文说明。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（美国国会图书馆提供）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "一步奔跑切成十二格：每一格都是一个可以被选中的瞬间。",
+      "today_question": "哪几格里马的四只蹄子同时离开了地面？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "1878 年，迈布里奇（Eadweard Muybridge）在跑道边排了一列相机，马跑过时依次触发；卡片下方的说明写着，每格曝光不到两千分之一秒。先沿第一排从左往右读（a1），再找第 2、3 格（a2）：四只蹄子同时离地，而且收在肚子下面，不是画家常画的前后伸开。最后一格（a3）马站住了，像一张对照。在这一章里，这张卡片要反过来用：它把一步切成十几格，让你看清每一格都是一个可能的“瞬间”。拍单张照片的人面对的是同样一串可能，最后只留下一格。问一张照片“为什么是这一刻”，就是在问拍摄者放弃了另外那十一格里的什么。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.15,
+                  0.15
+                ],
+                [
+                  0.38,
+                  0.15
+                ],
+                [
+                  0.62,
+                  0.15
+                ],
+                [
+                  0.86,
+                  0.15
+                ]
+              ],
+              "label": "沿第一排从左往右读，马腿一格一格变化"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.266,
+                0.044,
+                0.464,
+                0.235
+              ],
+              "label": "第 2、3 格：四蹄离地，收在腹下"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.742,
+                0.545,
+                0.231,
+                0.247
+              ],
+              "label": "最后一格马站着，是一张对照"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.82,
+                0.8,
+                0.17
+              ],
+              "label": "说明文字：每格曝光不到两千分之一秒"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "breitner-dam-1890",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "达姆广场一景",
+        "en": "View of the Dam in Amsterdam",
+        "original": "Gezicht op de Dam in Amsterdam"
+      },
+      "creators": [
+        {
+          "zh": "乔治·亨德里克·布赖特纳",
+          "en": "George Hendrik Breitner",
+          "role": "摄影",
+          "life": "1857–1923"
+        },
+        {
+          "zh": "哈姆·博特曼",
+          "en": "Harm Botman",
+          "role": "印制",
+          "life": "1952–2012"
+        }
+      ],
+      "date": {
+        "display": "约 1890–1910 年",
+        "start": 1890,
+        "end": 1910,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片（据原底片的现代印相）",
+      "dimensions": null,
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-K89497",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/aykNh/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/aykNh/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/aykNh/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.306,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/aykNh",
+        "photo_credit": null
+      },
+      "alt": "石子铺地的广场上，左前方一个戴礼帽的男人迈步走来，下半身被画面底边切掉，右前方两个穿围裙的女孩并排走着，背后是一座大楼和一座有尖塔的教堂，远处有零散站着的人。",
+      "source_url": "https://id.rijksmuseum.nl/200407635",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；机构记录注明为布赖特纳底片的现代印相"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "广场上的人正迈步走出画面：一张还没“走完”的街景。",
+      "today_question": "前景那个男人下一秒会走到哪里？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "布赖特纳（George Hendrik Breitner）本职是画家，也常带着相机在阿姆斯特丹街上拍。这张达姆广场上，前景的男人（a1）正迈出一步，脸和身子都有些发虚，腿被画面底边切断（a3）；右边两个女孩（a2）一前一后，正往前走。远处的人（a4）大多站着，和教堂、大楼一样清楚。同一张照片里有两种时间：近处的动作还没完成，远处的城市一动不动。问自己“下一秒会怎样”：男人会走出画框，女孩会走到他刚才的位置。正是这种“还没完”的感觉，让它像是从一段连续的时间里剪下来的，而不是摆好的。边框也在参与：它没有等男人整个走进来，而是在他身上直接切了下去。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.43,
+                0.28,
+                0.55
+              ],
+              "label": "前景男人正迈步，脸和身子有些发虚"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.57,
+                0.23,
+                0.41
+              ],
+              "label": "两个女孩一前一后，正在走"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.15,
+                0.86,
+                0.25,
+                0.13
+              ],
+              "label": "画面底边切断了男人的腿"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.63,
+                0.34,
+                0.19
+              ],
+              "label": "远处的人站着不动，和建筑一样清楚"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "laserlicht-focal-length-comparison-2025",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "焦段对比：61 mm 与 135 mm",
+        "en": "Focal length comparison, Weingeist sculpture, Stetten",
+        "original": "Brennweitenvergleich Weingeist Stetten"
+      },
+      "creators": [
+        {
+          "zh": "Laserlicht（维基共享资源用户）",
+          "en": "Laserlicht",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "2025 年",
+        "start": 2025,
+        "end": 2025,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "数码照片（上下两张拼合）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Brennweitenvergleich_Weingeist_Stetten.jpg/500px-Brennweitenvergleich_Weingeist_Stetten.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Brennweitenvergleich_Weingeist_Stetten.jpg/1280px-Brennweitenvergleich_Weingeist_Stetten.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Brennweitenvergleich_Weingeist_Stetten.jpg/1920px-Brennweitenvergleich_Weingeist_Stetten.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.75,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "上下两张照片：同一座坐在石台上、举着一串葡萄的小铜像，大小几乎一样；上图背后是一大片小小的屋顶和房子，下图背后只有一座红白木架房子，被放得很大、有些模糊。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brennweitenvergleich_Weingeist_Stetten.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Laserlicht",
+        "note": "Commons 文件页 LicenseShortName: CC BY-SA 4.0；文件说明：上 61 mm、下 135 mm，均为 f/5.6"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "同一座铜像、一样大，背后的房子却差了好几倍：焦段和距离的效果。",
+      "today_question": "上下两张里，铜像背后的那座木架房子各有多大？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "这是维基共享资源上一位用户为讲焦段特意拍的一对照片：同一座小铜像，同一个光圈 f/5.6，上图用 61 mm，下图用 135 mm。拍下图时他往后退，让铜像在画面里保持差不多大（a1）。变化全在背后：上图那座红白木架房子（a2）只比铜像的头大一点，周围还挤着一大片屋顶；下图同一座房子（a3）被放大，几乎占了半幅，左右的邻居都出了画。这就是长焦压缩（telephoto compression）。真正起作用的是距离：人站远了，铜像和房子到你的距离差变小，两者的大小差也跟着变小。再看下图左侧（a4），背景化得更开、线条发软，长焦在同一光圈下更容易把背景虚掉。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.02,
+                0.42,
+                0.45
+              ],
+              "label": "铜像在上下两图里大小几乎一样"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.41,
+                0.08,
+                0.2,
+                0.22
+              ],
+              "label": "上图：木架房子只比铜像的头大一点"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.58,
+                0.41,
+                0.33
+              ],
+              "label": "下图：同一座房子被拉大，挤到铜像身后"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.52,
+                0.4,
+                0.2
+              ],
+              "label": "下图背景化得更开，屋顶线条发软"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "adams-tetons-snake-river-1942",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "提顿山与蛇河",
+        "en": "The Tetons and the Snake River",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "安塞尔·亚当斯",
+          "en": "Ansel Adams",
+          "role": null,
+          "life": "1902–1984"
+        }
+      ],
+      "date": {
+        "display": "1942 年",
+        "start": 1942,
+        "end": 1942,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国家档案馆",
+        "en": "National Archives and Records Administration",
+        "url": "https://www.archives.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/500px-Adams_The_Tetons_and_the_Snake_River.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1280px-Adams_The_Tetons_and_the_Snake_River.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1920px-Adams_The_Tetons_and_the_Snake_River.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.249,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白风景：一条发亮的河从画面下方弯成大 S 形流向远处，两岸是深色的树林，远处一排积雪的尖峰，上方是翻滚的乌云和透出的亮光。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（美国国家档案馆藏，为美国内政部拍摄的委托作品）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "站在河谷高处，从脚下的树到天边的雪峰全都清楚。",
+      "today_question": "河道从哪里进入画面，又在哪里消失？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "这张是亚当斯（Ansel Adams）为美国内政部拍的一批照片之一，所以属于公有领域；他的多数作品仍在版权期内。先看机位：我们看到的是河面和林梢的顶部（a4），远处的雪峰却差不多在平视的高度。他站在河谷边的高处，先往下看，再往远望。蛇河（a1）从脚下的暗林边绕一个大 S，把眼睛一路领到山脚。再看清晰：最近的松树（a2）、中景的林子、最远的雪峰（a3）一样锐利，这就是{{term depth-of-field|景深}}很深，没有哪一层被放弃。浅景深是“只让你看一处”，这里则让你在画面里走，从近处的树一直走到云下。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.9,
+                  0.97
+                ],
+                [
+                  0.39,
+                  0.88
+                ],
+                [
+                  0.36,
+                  0.76
+                ],
+                [
+                  0.44,
+                  0.68
+                ],
+                [
+                  0.66,
+                  0.59
+                ],
+                [
+                  0.73,
+                  0.56
+                ]
+              ],
+              "closed": false,
+              "label": "河道一个大 S，从脚下弯向远方"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.68,
+                0.37,
+                0.32
+              ],
+              "label": "最近的松树也是清楚的"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.21,
+                0.55,
+                0.24
+              ],
+              "label": "最远的雪峰同样锐利"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.33,
+                0.55,
+                0.45,
+                0.33
+              ],
+              "label": "看到的是河面和林梢顶部：相机在高处"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "watkins-sentinel-dome-1865",
+      "group": null,
+      "part_label": "三联全景中的一张",
+      "title": {
+        "zh": "从哨兵穹顶看优胜美地",
+        "en": "View from the Sentinel Dome, Yosemite",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "卡尔顿·沃特金斯",
+          "en": "Carleton E. Watkins",
+          "role": null,
+          "life": "1829–1916"
+        }
+      ],
+      "date": {
+        "display": "1865–1866 年",
+        "start": 1865,
+        "end": 1866,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白银盐照片（玻璃底片）",
+      "dimensions": "三张各约 40 × 52 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.1084.1–.3",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DT6342.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DT6342.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DT6342.jpg",
+        "display_w": 600,
+        "large_w": 3811,
+        "aspect": 1.288,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白山景：下半幅是一大片倾斜的光秃岩面，中景是一丛深色松树和散落的石块，远处一排山峰，右侧一座一面陡削的巨岩，天空灰白。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/689997",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "相机架在岩顶上：脚下的石头、中景的松树、远山一样清楚。",
+      "today_question": "画面下半部那片岩石，告诉你相机放在哪里？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "沃特金斯（Carleton E. Watkins）把相机带上哨兵穹顶，用三张照片拼成一幅全景，这是其中一张；每张照片本身就有四十多厘米高、五十多厘米宽。脚下的花岗岩（a1）斜斜地占了下半幅，告诉你相机就架在岩顶上，站的位置本身就是画面的一部分。右侧那座一面陡削的巨岩（a2）轮廓清楚，中景的松树（a3）一棵棵分得开，近处岩面的裂纹也看得见：从脚下到天边都在景深之内。远山的线（a4）压在画面上方约五分之一处，大半个画面留给近处和中景，人好像就站在那块石头上。和亚当斯那张对照：同样是全清晰，沃特金斯给了脚下一块“立足点”，亚当斯则把我们悬在河谷上方。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.6,
+                0.6,
+                0.38
+              ],
+              "label": "脚下的岩面占了下半幅：相机就在岩顶"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.75,
+                0.18,
+                0.23,
+                0.29
+              ],
+              "label": "远处巨岩的轮廓和近处一样清楚"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.37,
+                0.34,
+                0.25,
+                0.3
+              ],
+              "label": "中景的松树一棵棵分得开"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.2
+                ],
+                [
+                  1.0,
+                  0.19
+                ]
+              ],
+              "closed": false,
+              "label": "远山线压在上方约五分之一处"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "evans-allie-mae-burroughs-1936",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "艾莉·梅·伯勒斯",
+        "en": "Allie Mae Burroughs",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "沃克·埃文斯",
+          "en": "Walker Evans",
+          "role": null,
+          "life": "1903–1975"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Allie_Mae_Burroughs_print.jpg/500px-Allie_Mae_Burroughs_print.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Allie_Mae_Burroughs_print.jpg/1280px-Allie_Mae_Burroughs_print.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Allie_Mae_Burroughs_print.jpg/1920px-Allie_Mae_Burroughs_print.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.769,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白肖像：一位黑发中分、梳向脑后的女子正面直视镜头，嘴唇抿着，穿碎花衬衫，身后是一排横向的旧木板墙，画面在胸口处截断。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Allie_Mae_Burroughs_print.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（FSA/OWI 联邦政府作品）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "相机与她的眼睛一样高：平视、正面、离得很近。",
+      "today_question": "她身后木板墙的横缝，是平的还是斜的？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "埃文斯（Walker Evans）1936 年在美国南方的阿拉巴马拍下这位佃农家的女主人。先问相机放在哪：她的两只眼睛（a1）几乎落在同一条水平线上，直直看着镜头；身后木板墙的横缝（a2）是平的，彼此平行，没有向上或向下汇聚。两条线索都说明相机和她的眼睛差不多高。平视在这里是一种态度：不俯视她的处境，也不把她抬成纪念碑。再看边框（a3）：画面在胸口切断，只留头、肩和一面墙，没有屋子，也没有家人，墙上的木纹和衣服上的碎花就是全部的环境。离得这么近又这么正，看照片的人只能和她对视。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.32,
+                0.35,
+                0.29,
+                0.06
+              ],
+              "label": "两眼几乎在同一水平线上，直视镜头"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.35
+                ],
+                [
+                  1.0,
+                  0.37
+                ]
+              ],
+              "closed": false,
+              "label": "身后木板的横缝基本水平，不汇聚"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.66,
+                1.0,
+                0.34
+              ],
+              "label": "边框在胸口切断，只留头、肩和墙"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "lange-migrant-mother-1936",
+      "group": "lange-migrant-mother",
+      "part_label": null,
+      "title": {
+        "zh": "移民母亲",
+        "en": "Migrant Mother",
+        "original": "Migrant mother, 1936"
+      },
+      "creators": [
+        {
+          "zh": "多萝西娅·兰格",
+          "en": "Dorothea Lange",
+          "role": null,
+          "life": "1895–1965"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片（美国国会图书馆复制印相）",
+      "dimensions": "33.9 × 26.9 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-F17668",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/VzFXe/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/VzFXe/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/VzFXe/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.793,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/VzFXe",
+        "photo_credit": null
+      },
+      "alt": "带白边的黑白照片：一位面容憔悴的女子抬手托着下巴望向画外，两个孩子一左一右背过脸靠在她肩上，右边缘露出一截木杆。",
+      "source_url": "https://id.rijksmuseum.nl/200321143",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；照片背面盖有美国国会图书馆复制章"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "light"
+      ],
+      "summary": "同一次拍摄里走得最近的一张：边框切掉了帐篷外的一切。",
+      "today_question": "画面里还剩下哪一样东西，提醒你他们在帐篷里？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "1936 年，兰格（Dorothea Lange）在加州尼波莫的一处采摘工营地给这一家拍了几张，这是后来流传最广的一张。同一次拍摄的其他几张里，帐篷、油灯、地面、远处的田都还在；到这一张，她走得最近，边框把这些全切掉了，只剩右边缘一截帐篷支杆（a4）。两个孩子背过脸（a3），像两扇门把母亲的脸（a1）框在中间；母亲抬手托着下巴（a2），眼睛望向画外。没有了环境，这张照片就不只是“某个营地里的一家人”，而成了一张关于处境的脸。看成组照片时要问的正是这个：为什么最后挑了这一张？它丢掉了什么，又因此得到了什么？下面的辨认练习里有同一次拍摄的另外三张。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.34,
+                0.21,
+                0.21,
+                0.19
+              ],
+              "label": "母亲的脸在中上方，是最清楚的一处"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.31,
+                0.39,
+                0.22,
+                0.18
+              ],
+              "label": "抬手托着下巴，眼睛望向画外"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.27,
+                0.3,
+                0.49
+              ],
+              "label": "孩子背过脸，像一扇门把母亲框住"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.885,
+                0.37,
+                0.08,
+                0.55
+              ],
+              "label": "右缘只剩一截帐篷支杆，环境全在框外"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "lange-migrant-mother-8b29525-1936",
+      "group": "lange-migrant-mother",
+      "part_label": "同组另一张（国会图书馆 fsa.8b29525）",
+      "title": {
+        "zh": "移民母亲",
+        "en": "Migrant Mother",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "多萝西娅·兰格",
+          "en": "Dorothea Lange",
+          "role": null,
+          "life": "1895–1965"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": "LC-DIG-fsa-8b29525",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg/500px-Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg/1280px-Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg/1920px-Migrant_Mother_sequence_by_Dorothea_Lange%2C_8b29525u.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.772,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅黑白照片：一位女子坐在帐篷口，怀里抱着婴儿，一个小孩靠在她肩上，前景是一只木箱和一个平底盘，左下有一盏油灯，右边一根木杆，远处是空地和树。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Migrant_Mother_sequence_by_Dorothea_Lange,_8b29525u.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（FSA/OWI 联邦政府作品）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "同一次拍摄里的另一张：比较它和流传最广那张的距离与取景。",
+      "today_question": "这一张里，帐篷外的环境还留下了多少？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "lange-migrant-mother-8b29523-1936",
+      "group": "lange-migrant-mother",
+      "part_label": "同组另一张（国会图书馆 fsa.8b29523）",
+      "title": {
+        "zh": "移民母亲",
+        "en": "Migrant Mother",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "多萝西娅·兰格",
+          "en": "Dorothea Lange",
+          "role": null,
+          "life": "1895–1965"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": "LC-DIG-fsa-8b29523",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg/500px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg/1280px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg/1920px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29523%29.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.286,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅黑白照片：一位女子坐在帐篷前，怀里抱着熟睡的婴儿，一个小孩从她肩后探出头，左下有一盏油灯，右边一根木杆，背后远处是空地和树。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Migrant_Mother,_alternative_version_(LOC_fsa.8b29523).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（FSA/OWI 联邦政府作品）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "同一次拍摄里的另一张：比较它和流传最广那张的距离与取景。",
+      "today_question": "这一张里，帐篷外的环境还留下了多少？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "lange-migrant-mother-8b29527-1936",
+      "group": "lange-migrant-mother",
+      "part_label": "同组另一张（国会图书馆 fsa.8b29527）",
+      "title": {
+        "zh": "移民母亲",
+        "en": "Migrant Mother",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "多萝西娅·兰格",
+          "en": "Dorothea Lange",
+          "role": null,
+          "life": "1895–1965"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": "LC-DIG-fsa-8b29527",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg/500px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg/1280px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg/1920px-Migrant_Mother%2C_alternative_version_%28LOC_fsa.8b29527%29.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.0,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "方幅黑白照片：一位女子坐在帐篷下给怀里的婴儿喂奶，低头望向一侧，左边是一盏油灯，右边一根木杆，右下角露出一只印字的纸箱。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Migrant_Mother,_alternative_version_(LOC_fsa.8b29527).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：Public domain（FSA/OWI 联邦政府作品）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "同一次拍摄里的另一张：比较它和流传最广那张的距离与取景。",
+      "today_question": "这一张里，帐篷外的环境还留下了多少？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "frank-trolley-new-orleans-1955",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "新奥尔良电车",
+        "en": "Trolley—New Orleans",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "罗伯特·弗兰克",
+          "en": "Robert Frank",
+          "role": null,
+          "life": "1924–2019"
+        }
+      ],
+      "date": {
+        "display": "1955 年",
+        "start": 1955,
+        "end": 1955,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "21.9 × 33.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2005.100.454",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/285923",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met API isPublicDomain=false；版权期内，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-frank-trolley-new-orleans-1955.svg",
+      "alternatives": [
+        "breitner-dam-1890"
+      ],
+      "elements": [
+        "composition"
+      ],
+      "summary": "车窗把乘客分成一格一格：一张像一页书的照片。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "弗兰克（Robert Frank）1955–1956 年开车穿过美国，拍了七百多卷胶卷，最后只挑出 83 张，编成摄影书《美国人》（The Americans）。这一张是从电车外拍车窗：上方一条横带（a3）压下来，下面的窗框把乘客分成一格一格（a1、a2）。从左往右读，前几格坐着白人乘客，后几格是黑人乘客；种族隔离不用说出来，就排在窗格的顺序里（a4）。这张照片本身就像一页书，一格接一格。放进书里，它又成了更大序列中的一格：全书分四部分，每部分都以一张有美国国旗的照片开头，旗、汽车、点唱机、公路在书中反复出现。看摄影书要像读组诗：留意哪张挨着哪张，哪些东西一再出现。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.044,
+                0.37,
+                0.45,
+                0.4
+              ],
+              "label": "前几格：一组乘客"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.511,
+                0.37,
+                0.45,
+                0.4
+              ],
+              "label": "后几格：另一组乘客，座位顺序本身在说话"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.028,
+                0.2,
+                0.944,
+                0.14
+              ],
+              "label": "车身上方一条横带，把人压在窄格里"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.11,
+                  0.55
+                ],
+                [
+                  0.27,
+                  0.55
+                ],
+                [
+                  0.42,
+                  0.55
+                ],
+                [
+                  0.58,
+                  0.55
+                ],
+                [
+                  0.74,
+                  0.55
+                ],
+                [
+                  0.9,
+                  0.55
+                ]
+              ],
+              "label": "眼睛一格一格往后读，像翻书"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "florinsky-olga-dmitrieff-1907",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "奥尔加·维克托罗夫娜·德米特里耶娃",
+        "en": "Olga Victorovna Dmitrieff",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "康斯坦丁·弗洛林斯基",
+          "en": "Constantin Mitrofanovitsh Flórinsky",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1907 年",
+        "start": 1907,
+        "end": 1907,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "奥托克罗姆彩色干板",
+      "dimensions": "9 × 12 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "61.564.3",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP170693.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP170693.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP170693.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.345,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑边框住的彩色照片：秋天的池塘边，一位戴白帽、穿浅色上衣和黑白格子长裙的女子侧身坐在木长椅上，望向水面，对岸是深绿的松林和几棵黄叶树，地上有落叶。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/270350",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color"
+      ],
+      "summary": "1907 年的彩色照片：颜色淡得像隔着雾，最抢眼的却是黑白格子裙。",
+      "today_question": "画面里最暖的颜色在哪里？",
+      "notes": [
+        {
+          "chapter": "4.1",
+          "text": "这是一张 1907 年的奥托克罗姆（autochrome）彩色干板：玻璃上铺着一层染成橙红、绿、蓝紫的细小淀粉颗粒，像一面滤色的筛子，冲洗后对着光看就是彩色。它感光很慢，要曝光好几秒，所以画里的女子坐着不动。颜色在这里是主角吗？先找最暖的一点：远处那棵黄叶树（a1）。草地边的落叶（a3）带出一圈暗橙，水面（a4）是偏冷的灰。整幅颜色都不艳，像隔着一层薄雾，这是颗粒和染料造成的。最抢眼的反而是没有颜色的东西：黑白格子长裙（a2）。在心里把它变成黑白：黄叶树退成一块中灰，秋天就不见了，格子裙却丝毫不受影响。判断“该不该用彩色”，就是问颜色有没有说出黑白说不出的事。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.13,
+                0.1,
+                0.23
+              ],
+              "label": "远处的黄叶树，是全画最暖的颜色"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.52,
+                0.57,
+                0.19,
+                0.27
+              ],
+              "label": "黑白格子长裙：没有颜色也最抢眼"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.65,
+                0.35,
+                0.1
+              ],
+              "label": "草地边缘的落叶带出一圈暗橙"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.25,
+                0.48
+              ],
+              "hex": "#5E6670",
+              "label": "水面是偏冷的灰，不是鲜蓝"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

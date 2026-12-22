@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "task-2-4-01",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "用前景造纵深",
+      "purpose": "学会找一个近处的东西当「尺子」，让平平的场景出现纵深。",
+      "requirements": {
+        "what": "一个开阔但平淡的场景：街道、公园、走廊、车站。",
+        "count": "同一场景 2 张：一张不带前景，一张带前景",
+        "constraints": [
+          "两张站位相差不超过三步",
+          "前景只出现在画面边缘，不挡住主体",
+          "只用 1× 镜头，不用人像模式虚化，不修图"
+        ],
+        "minutes": 20,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "hiroshige-kinryuzan-1856",
+          "svg": null,
+          "text": "灯笼和红柱被画框切掉，后面的雪景就退远了。"
+        },
+        {
+          "kind": "work",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "text": "路面从画面底边开始，前景本身就是一条往里伸的线。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c24-depth-layers.svg",
+          "text": "前景、中景、远景三层。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "两张站位基本相同，只差前景"
+        },
+        {
+          "id": "c2",
+          "text": "带前景的那张里我能指出前、中、远三层"
+        },
+        {
+          "id": "c3",
+          "text": "前景在画面边缘，没有抢走主体"
+        },
+        {
+          "id": "c4",
+          "text": "两张放在一起，我能说出哪张更深、为什么"
+        }
+      ],
+      "reflection": [
+        "前景离镜头多近时效果最强？太近又会怎样？",
+        "你选的前景除了制造深度，有没有带来别的意味，比如被框住、在偷看？"
+      ],
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "task-2-4-02",
+      "chapter": "2.4",
+      "order": 2,
+      "title": "拍空白的形状",
+      "purpose": "把空白当成形状来看，把写字时的布白搬到日常视野里。",
+      "requirements": {
+        "what": "物体之间、物体与天空之间的空白本身构成有趣形状的地方：树枝间的天空、两栋楼之间的缝、椅背的镂空、栏杆的间隙。",
+        "count": "4 张",
+        "constraints": [
+          "每张里空白的面积不少于物体",
+          "至少 1 张用逆光或天空，让物体变成剪影",
+          "拍完把手机倒过来看一遍，选出倒过来也成立的一张",
+          "不修图"
+        ],
+        "minutes": 30,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "lissitzky-red-wedge-1919",
+          "svg": null,
+          "text": "白在左边是底，在右边是形。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c24-figure-ground.svg",
+          "text": "两块深色中间夹出的空白，也是一个形。"
+        },
+        {
+          "kind": "text",
+          "work": null,
+          "svg": null,
+          "text": "写「口」字时你调整框内空白的大小，就是在设计负形。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "四张里的空白都有明确的轮廓"
+        },
+        {
+          "id": "c2",
+          "text": "至少一张是剪影"
+        },
+        {
+          "id": "c3",
+          "text": "倒过来看时，有一张我更容易看见空白的形状"
+        },
+        {
+          "id": "c4",
+          "text": "我能给其中一块空白起个名字（它像什么）"
+        }
+      ],
+      "reflection": [
+        "哪一张里你先看到的是空白而不是物体？为什么？",
+        "这个练习让你对自己写字时的布白有没有新的想法？"
+      ],
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "task-2-4-03",
+      "chapter": "2.4",
+      "order": 3,
+      "title": "把世界拍平",
+      "purpose": "主动拒绝纵深：用正对、去掉地平线和透视线，把立体的东西拍成一张「平面设计」。",
+      "requirements": {
+        "what": "墙面、门、地面、桌面、货架、橱窗、晾着的衣服。",
+        "count": "3 张",
+        "constraints": [
+          "镜头正对被拍的平面，不许斜拍",
+          "画面里不能有地平线或天际线",
+          "不能出现收拢的透视线",
+          "不修图，只靠走位和取景"
+        ],
+        "minutes": 30,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "cezanne-sainte-victoire-1902",
+          "svg": null,
+          "text": "远山和近田用同样浓的颜色，空间被压成一层。"
+        },
+        {
+          "kind": "work",
+          "work": "anon-dragon-robe-1700",
+          "svg": null,
+          "text": "平铺的衣服就是一个完整的平面形。"
+        },
+        {
+          "kind": "work",
+          "work": "lissitzky-red-wedge-1919",
+          "svg": null,
+          "text": "没有远近，只有形状和颜色。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "三张都是正对拍摄，边线与画框平行"
+        },
+        {
+          "id": "c2",
+          "text": "画面里没有地平线和收拢的线"
+        },
+        {
+          "id": "c3",
+          "text": "形状和颜色比「那是什么东西」更先被看到"
+        },
+        {
+          "id": "c4",
+          "text": "至少一张让人一时认不出拍的是什么"
+        }
+      ],
+      "reflection": [
+        "把立体的东西拍平以后，你注意到了哪些平时没注意的形状或颜色？",
+        "平面化的照片和有纵深的照片，哪种更像设计，哪种更像现场？"
+      ],
+      "elements": [
+        "form_space"
+      ]
+    }
+  ]
+}

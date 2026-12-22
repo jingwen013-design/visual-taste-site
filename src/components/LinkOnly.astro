@@ -1,0 +1,31 @@
+---
+// C-LinkOnly：不嵌图的作品（版权期内，或公有领域 / 开放许可但本站暂无合用图片），只给自绘示意图（可叠标注）与权威跳转链接。说明文字按 license.code 分别措辞（D-68）。
+import { readSvg } from '../lib/data';
+import { renderAnnotations } from '../lib/ann';
+
+interface Props { w: any; anns?: any[]; hideId?: boolean }
+const { w, anns = [], hideId = false } = Astro.props;
+const svg = w.diagram_svg ? readSvg(w.diagram_svg) : null;
+const a = svg?.aspect || 1.5;
+const code = w.license?.code;
+const why = code === 'copyrighted'
+  ? '此作品仍在版权期，本站不展示图片'
+  : code === 'PD' || code === 'CC0'
+    ? '此作品属公有领域，只是本站暂时没有合用的图片（图源暂不可用或画面过长），请到官方页面看原作'
+    : '此作品的图片有开放许可，只是本站暂时没有合用的图片，请到官方页面看原作';
+const layer = svg && anns.length ? renderAnnotations(anns, a) : null;
+---
+<figure class="linkonly" data-band>
+  {svg ? (
+    <div class="stage" style={`--a:${a}`} data-stage-static>
+      <span class="corner" data-pagefind-ignore>示意图，非原作</span>
+      <Fragment set:html={svg.html} />
+      {layer && <svg class="ann" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true" set:html={layer.svg}></svg>}
+      {layer && <Fragment set:html={layer.marks} />}
+    </div>
+  ) : (
+    <div class="lo-title">{hideId ? '仅链接作品' : w.title.zh}</div>
+  )}
+  <a class="btn primary" href={w.source_url} target="_blank" rel="noopener">到官方页面看原作 ↗</a>
+  <p class="lo-note" data-pagefind-ignore>{why}{svg ? '；上图是本站自绘的结构示意' : ''}。</p>
+</figure>

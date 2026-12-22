@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "anschuetz-horse-1884",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "马",
+      "creator_zh": "安许茨",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "look_first",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 266656",
+      "note": null
+    },
+    {
+      "id": "talbot-boulevards-paris-1843",
+      "group": "替代 Commons 达盖尔《圣殿大道》（Commons 本次限流未能核验）",
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "巴黎林荫大道",
+      "creator_zh": "塔尔博特",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "Met 283070",
+      "note": null
+    },
+    {
+      "id": "muybridge-horse-galloping-1887",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "骑手与奔马",
+      "creator_zh": "迈布里奇",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "Met 266441（1991.1135.9.69）",
+      "note": "替代 muybridge-horse-in-motion-1878（Commons）"
+    },
+    {
+      "id": "marey-heron-1883",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "飞鹭连续摄影",
+      "creator_zh": "马雷",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare",
+          "edit",
+          "task"
+        ]
+      },
+      "source_hint": "CMA 2009.349",
+      "note": "替代 marey-bird-in-flight-1886（Met 598px，取景框不合规）"
+    },
+    {
+      "id": "demeny-fencer-1906",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "击剑者",
+      "creator_zh": "德梅尼",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 291656",
+      "note": null
+    },
+    {
+      "id": "toulouselautrec-jockey-1899",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "骑师",
+      "creator_zh": "图卢兹-罗特列克",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 1967.234",
+      "note": "替代 gericault-epsom-derby-1821（Commons）"
+    },
+    {
+      "id": "huangtingjian-lianpo-1095",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "廉颇蔺相如列传",
+      "creator_zh": "黄庭坚",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部",
+      "uses": {
+        "2.8": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 39918 主图 DP153769",
+      "note": "替代本章对 huaisu-zixu-777 的使用（NPM 本次连接被重置，未能看图标注）"
+    },
+    {
+      "id": "songguangzong-hanyu-couplet-nansong",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "书韩愈诗句团扇",
+      "creator_zh": "宋光宗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "compare"
+        ]
+      },
+      "source_hint": "Met 40061",
+      "note": "替代 cmp-2-8-07 原用的 ouyangxun-jiuchenggong-tang（NPM）"
+    },
+    {
+      "id": "wubin-greeting-spring-1600",
+      "group": null,
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "迎春图",
+      "creator_zh": "吴彬",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：卷首一段",
+      "uses": {
+        "2.8": [
+          "lecture",
+          "edit"
+        ]
+      },
+      "source_hint": "CMA 1959.45",
+      "note": "替代 edit-2-8-02 原用的康熙南巡图（Met 600px 不能做取景框）"
+    },
+    {
+      "id": "eisenstein-potemkin-1925",
+      "group": "eisenstein-potemkin",
+      "owner": "2.8",
+      "used_by": [],
+      "title_zh": "战舰波将金号",
+      "creator_zh": "爱森斯坦",
+      "embed": "link_only",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.8": [
+          "lecture"
+        ]
+      },
+      "source_hint": "ACMI 藏品页 works/115686",
+      "note": "替代 eisenstein-potemkin-steps-high-1925 / -mother-1925（Commons 帧本次未能请求）"
+    }
+  ],
+  "used_by_additions": [
+    {
+      "id": "hiroshige-sudden-shower-1857",
+      "owner": "2.1",
+      "add_used_by": "2.8",
+      "uses": [
+        "lecture",
+        "edit"
+      ],
+      "note": "2.8 写 patch note（坐标按 Met 55433 web-large 定）并用于 edit-2-8-03（contrast，不需取景框）"
+    }
+  ]
+}

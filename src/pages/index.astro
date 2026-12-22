@@ -1,0 +1,78 @@
+---
+// T-HOME 首页：一句话定位 · 备份提醒 · 继续上次 · 今日一图 · 学习路径 · 入口
+import Base from '../layouts/Base.astro';
+import { PARTS, partChapters, todayPool, creatorLine, tasks } from '../lib/data';
+import { url, chapterUrl } from '../lib/url';
+import { licenseLabel } from '../lib/credit';
+
+const pool = todayPool.map((w) => ({
+  id: w.id, src: w.image.display, large: w.image.large, a: w.image.aspect, w: w.image.display_w, alt: w.alt || '',
+  t: w.title.zh, pl: w.part_label, by: creatorLine(w), d: w.date?.display, q: w.today_question,
+  inst: w.institution?.zh || w.location || '', lic: licenseLabel(w.license), licUrl: w.license?.url, src_url: w.source_url,
+  attr: (w.license?.code === 'CC-BY' || w.license?.code === 'CC-BY-SA') ? w.license.attribution : null,
+  photo: w.image.photo_credit,
+}));
+const first = partChapters(1)[0];
+const parts = PARTS.map((p) => ({ ...p, list: partChapters(p.part) }));
+---
+<Base title="" navKey="home">
+  <div class="wrap">
+    <section class="home-hero">
+      <h1>训练眼睛</h1>
+      <p>看、比较、说出理由、动手拍。七个领域，同一套视觉语言。</p>
+    </section>
+
+    <div class="nudge-bar" data-backup-nudge hidden><span data-nudge-text></span><a class="btn small" href={url('me/data/')}>去导出</a><button class="icon-btn" type="button" data-nudge-close aria-label="关闭提醒">✕</button></div>
+
+    <section class="home-block" aria-label="继续上次">
+      <a class="resume" href={first.available ? chapterUrl(first) : url('language/')} data-resume>
+        <span class="k" data-resume-k>从这里开始</span>
+        <span class="t" data-resume-t>{first.available ? `${first.id} ${first.title}` : '第二部分 · 视觉语言'}</span>
+        <span class="d" data-resume-d>{first.available ? '先学会怎么看' : '第一部分正在撰写，可以先从视觉语言开始'}</span>
+      </a>
+    </section>
+
+    <section class="home-block today" data-today aria-labelledby="today-h">
+      <h2 id="today-h">今日一图</h2>
+      <script type="application/json" data-today-pool set:html={JSON.stringify(pool).replace(/</g, '\\u003c')}></script>
+      <div class="bleed" data-today-stage></div>
+      <p class="q" data-today-q></p>
+      <details data-today-write>
+        <summary class="btn small" style="list-style:none;display:inline-flex">写下你看到的</summary>
+        <div style="margin-top:10px">
+          <label class="visually-hidden" for="today-text">你的观察</label>
+          <textarea id="today-text" data-today-text maxlength="2000" placeholder="只写看见了什么，不急着下判断"></textarea>
+          <p class="hint" data-today-saved></p>
+        </div>
+      </details>
+      <p class="who" data-today-who></p>
+      <p class="credit" data-today-credit></p>
+      <noscript><p class="hint">今日一图需要 JavaScript。可以去 <a href={url('works/')}>作品墙</a> 看全部作品。</p></noscript>
+    </section>
+
+    <section class="home-block" aria-labelledby="path-h">
+      <h2 id="path-h">学习路径</h2>
+      <ol class="path">
+        {parts.map((p) => (
+          <li>
+            <a href={url(`${p.dir}/`)} data-part-progress={p.list.filter((c) => c.available).map((c) => c.id).join(',')}>
+              <span class="no">{p.part}</span>
+              <span class="nm">{p.name}</span>
+              <span class="ct">{p.list.length} {p.part === 5 ? '页' : '章'}{p.list.every((c) => !c.available) ? ' · 撰写中' : p.list.some((c) => !c.available) ? ` · 已上线 ${p.list.filter((c) => c.available).length}` : ''}</span>
+              <span class="bar" aria-hidden="true"><i></i></span>
+            </a>
+          </li>
+        ))}
+        <li><a href={url('me/')} data-me-summary data-task-total={tasks.length}><span class="no">6</span><span class="nm">我的品味库</span><span class="ct" data-me-ct>收藏 0 · 任务 0 / {tasks.length}</span></a></li>
+      </ol>
+    </section>
+
+    <section class="home-block" aria-label="入口">
+      <div class="entries">
+        <a class="btn" href={url('works/')}>作品墙</a>
+        <a class="btn" href={url('glossary/')}>术语表</a>
+        <a class="btn" href={url('search/')}>搜索</a>
+      </div>
+    </section>
+  </div>
+</Base>

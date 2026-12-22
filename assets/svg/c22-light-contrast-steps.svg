@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240">
+  <title>两条五级灰阶：上面一条从近黑到近白，级差大；下面一条五级都挤在中灰附近，级差小</title>
+  <g stroke="currentColor" stroke-width="1">
+    <rect x="120" y="30" width="100" height="60" fill="#111111"/>
+    <rect x="220" y="30" width="100" height="60" fill="#474747"/>
+    <rect x="320" y="30" width="100" height="60" fill="#888888"/>
+    <rect x="420" y="30" width="100" height="60" fill="#c6c6c6"/>
+    <rect x="520" y="30" width="100" height="60" fill="#f7f7f7"/>
+    <rect x="120" y="140" width="100" height="60" fill="#6a6a6a"/>
+    <rect x="220" y="140" width="100" height="60" fill="#757575"/>
+    <rect x="320" y="140" width="100" height="60" fill="#808080"/>
+    <rect x="420" y="140" width="100" height="60" fill="#8b8b8b"/>
+    <rect x="520" y="140" width="100" height="60" fill="#969696"/>
+  </g>
+  <g fill="currentColor" font-size="14">
+    <text x="10" y="58">高反差</text>
+    <text x="10" y="78" font-size="12">最暗到最亮</text>
+    <text x="10" y="168">低反差</text>
+    <text x="10" y="188" font-size="12">全在中间调</text>
+    <text x="120" y="118" font-size="12">暗</text>
+    <text x="604" y="118" font-size="12">亮</text>
+    <text x="120" y="228" font-size="12">暗</text>
+    <text x="604" y="228" font-size="12">亮</text>
+  </g>
+</svg>

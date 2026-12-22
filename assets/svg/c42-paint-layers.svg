@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 92 720 208">
+  <title>五种画法的颜料层剖面示意，从左到右：木板上白底加一层由许多细短笔排成的薄颜料；画布上不透明底色之上叠了三层透明色，最外是一层上光层；画布上一层高低起伏的厚颜料；白纸上一层薄薄的透明色，中间留出一段没上色的纸；墙体灰泥表面一层颜料渗进灰泥里</title>
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+    <text x="76" y="110">蛋彩</text>
+    <text x="216" y="110">油彩罩染</text>
+    <text x="356" y="110">油彩厚涂</text>
+    <text x="496" y="110">透明水彩</text>
+    <text x="636" y="110">湿壁画</text>
+  </g>
+  <!-- 1 tempera: panel, gesso, hatched thin paint -->
+  <rect x="16" y="190" width="120" height="50" fill="#9A7A52" stroke="currentColor"/>
+  <rect x="16" y="168" width="120" height="22" fill="#EFE8D8" stroke="currentColor"/>
+  <g stroke="#B5563E" stroke-width="3" stroke-linecap="round">
+    <path d="M22 164 h10 M36 164 h10 M50 164 h10 M64 164 h10 M78 164 h10 M92 164 h10 M106 164 h10 M120 164 h10"/>
+    <path d="M28 159 h10 M42 159 h10 M56 159 h10 M70 159 h10 M84 159 h10 M98 159 h10 M112 159 h10"/>
+  </g>
+  <!-- 2 oil glazing -->
+  <rect x="156" y="200" width="120" height="40" fill="#D8CBB0" stroke="currentColor"/>
+  <rect x="156" y="180" width="120" height="20" fill="#E3DCCB" stroke="currentColor"/>
+  <rect x="156" y="164" width="120" height="16" fill="#7A2E2E" stroke="currentColor"/>
+  <rect x="156" y="154" width="120" height="10" fill="#B5563E" fill-opacity="0.55" stroke="currentColor"/>
+  <rect x="156" y="146" width="120" height="8" fill="#B5563E" fill-opacity="0.4" stroke="currentColor"/>
+  <rect x="156" y="140" width="120" height="6" fill="#C9A24A" fill-opacity="0.5" stroke="currentColor" stroke-dasharray="3 2"/>
+  <!-- 3 impasto -->
+  <rect x="296" y="200" width="120" height="40" fill="#D8CBB0" stroke="currentColor"/>
+  <path d="M296 200 L296 186 C 304 160, 312 190, 322 170 C 330 150, 338 188, 350 176 C 362 150, 370 192, 382 166 C 392 150, 402 186, 416 178 L416 200 Z" fill="#C9A24A" stroke="currentColor"/>
+  <!-- 4 watercolor -->
+  <rect x="436" y="186" width="120" height="54" fill="#F4EFE4" stroke="currentColor"/>
+  <rect x="436" y="180" width="40" height="6" fill="#4C7A9E" fill-opacity="0.6" stroke="currentColor"/>
+  <rect x="516" y="180" width="40" height="6" fill="#4C7A9E" fill-opacity="0.6" stroke="currentColor"/>
+  <!-- 5 fresco -->
+  <rect x="576" y="196" width="120" height="44" fill="#8E8A82" stroke="currentColor"/>
+  <rect x="576" y="174" width="120" height="22" fill="#E3DCCB" stroke="currentColor"/>
+  <rect x="576" y="174" width="120" height="8" fill="#B5563E" fill-opacity="0.55"/>
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+    <text x="76" y="262"><tspan x="76">木板＋白底</tspan><tspan x="76" dy="17">细笔一道道排</tspan></text>
+    <text x="216" y="262"><tspan x="216">不透明底色上</tspan><tspan x="216" dy="17">叠透明层＋上光</tspan></text>
+    <text x="356" y="262"><tspan x="356">颜料本身堆出</tspan><tspan x="356" dy="17">高低起伏</tspan></text>
+    <text x="496" y="262"><tspan x="496">一层透明色</tspan><tspan x="496" dy="17">白＝留下的纸</tspan></text>
+    <text x="636" y="262"><tspan x="636">颜料吃进</tspan><tspan x="636" dy="17">未干的灰泥</tspan></text>
+  </g>
+  <g font-size="13" fill="currentColor">
+    <text x="496" y="168" text-anchor="middle">留白</text>
+    <text x="216" y="134" text-anchor="middle">上光层</text>
+  </g>
+  <path d="M496 172 v6" stroke="currentColor"/>
+</svg>

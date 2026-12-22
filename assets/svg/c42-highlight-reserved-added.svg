@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+  <title>两块并排的方形：左边是蓝色透明色块，中间留出一块不规则的白纸，白块边缘有一圈稍深的水渍线；右边是深色色块，上面压着一笔厚的白颜料，白笔的一侧画出小小的阴影表示它凸起</title>
+  <!-- left: reserved white -->
+  <rect x="40" y="30" width="280" height="170" fill="#F4EFE4" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M40 30 H320 V200 H40 Z M130 85 C 160 70, 210 78, 230 100 C 250 125, 215 150, 180 145 C 140 140, 110 110, 130 85 Z" fill="#4C7A9E" fill-opacity="0.65" fill-rule="evenodd"/>
+  <path d="M130 85 C 160 70, 210 78, 230 100 C 250 125, 215 150, 180 145 C 140 140, 110 110, 130 85 Z" fill="none" stroke="#2F5573" stroke-width="2"/>
+  <!-- right: added white -->
+  <rect x="400" y="30" width="280" height="170" fill="#3A3330" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M470 120 C 500 96, 560 92, 610 106 C 600 118, 540 122, 476 132 Z" fill="#000000" fill-opacity="0.45" transform="translate(5 7)"/>
+  <path d="M470 120 C 500 96, 560 92, 610 106 C 600 118, 540 122, 476 132 Z" fill="#F7F3EA" stroke="#F7F3EA" stroke-width="2"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="180" y="226"><tspan x="180">留出来的白：纸本身</tspan><tspan x="180" dy="17">周围的颜色绕着它画，边缘有水痕</tspan></text>
+    <text x="540" y="226"><tspan x="540">加上去的白：一笔不透明白颜料</tspan><tspan x="540" dy="17">压在深色上，有厚度、有影子</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170">
+  <title>六格火柴人表示一次起跳：下蹲、蹬地、腾空到最高点、下落、落地、站直；第三格最高点被方框圈出</title>
+  <line x1="4" y1="120" x2="356" y2="120" stroke="currentColor" stroke-width="1"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="30" cy="84" r="6"/>
+    <path d="M30,90 L30,104 M30,96 L20,104 M30,96 L40,102 M30,104 L22,112 L28,120 M30,104 L38,112 L34,120"/>
+    <circle cx="88" cy="68" r="6"/>
+    <path d="M88,74 L88,96 M88,80 L78,70 M88,80 L98,70 M88,96 L82,108 L84,120 M88,96 L94,108 L96,118"/>
+    <circle cx="208" cy="58" r="6"/>
+    <path d="M208,64 L208,84 M208,70 L198,80 M208,70 L218,80 M208,84 L200,98 L196,106 M208,84 L216,98 L220,106"/>
+    <circle cx="266" cy="62" r="6"/>
+    <path d="M266,68 L266,90 M266,74 L256,66 M266,74 L276,66 M266,90 L262,104 L262,114 M266,90 L270,104 L272,114"/>
+    <circle cx="326" cy="70" r="6"/>
+    <path d="M326,76 L326,98 M326,82 L318,94 M326,82 L334,94 M326,98 L322,110 L322,120 M326,98 L330,110 L330,120"/>
+  </g>
+  <g fill="none" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="148" cy="30" r="6"/>
+    <path d="M148,36 L148,58 M148,42 L136,30 M148,42 L160,30 M148,58 L138,70 L140,82 M148,58 L158,70 L160,82"/>
+    <rect x="120" y="14" width="56" height="112" stroke-width="1.5"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="58" y="146">前一秒</text>
+    <text x="148" y="146">最高点</text>
+    <text x="268" y="146">后一秒</text>
+    <text x="180" y="166">快门只能留下其中一格</text>
+  </g>
+</svg>

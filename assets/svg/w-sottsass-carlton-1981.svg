@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img">
+  <title>示意图：版面背景有三栏虚线网格，但图形都不守它：一块粉色长方形斜着压在中间，上面斜写两行字；左下三块黄、青、黑长条错位叠成台阶；右下是黑点阵，左上一条黑色锯齿线，右上一个青色圆，右侧一个黄色三角也歪着；右下四个字大小不一、阶梯状往上走</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="0.5" y="0.5" width="359" height="479" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+    <line x1="128" y1="16" x2="128" y2="464" stroke="#3a86c8" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <line x1="232" y1="16" x2="232" y2="464" stroke="#3a86c8" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <line x1="24" y1="16" x2="24" y2="464" stroke="#3a86c8" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <line x1="336" y1="16" x2="336" y2="464" stroke="#3a86c8" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <rect x="96" y="120" width="190" height="150" fill="#e05a9b" transform="rotate(-12 191 195)"/>
+    <rect x="40" y="300" width="120" height="44" fill="#e0a526"/>
+    <rect x="70" y="344" width="120" height="44" fill="#1fa39a"/>
+    <rect x="100" y="388" width="120" height="44" fill="currentColor"/>
+    <circle cx="246" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="298" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="312" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="326" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="340" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="354" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="368" r="3.2" fill="currentColor"/>
+    <circle cx="246" cy="382" r="3.2" fill="currentColor"/>
+    <circle cx="260" cy="382" r="3.2" fill="currentColor"/>
+    <circle cx="274" cy="382" r="3.2" fill="currentColor"/>
+    <circle cx="288" cy="382" r="3.2" fill="currentColor"/>
+    <circle cx="302" cy="382" r="3.2" fill="currentColor"/>
+    <circle cx="316" cy="382" r="3.2" fill="currentColor"/>
+    <path d="M 30 70 l 18 -22 l 18 22 l 18 -22 l 18 22 l 18 -22 l 18 22" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="miter"/>
+    <circle cx="300" cy="66" r="40" fill="#1fa39a"/>
+    <polygon points="262,236 330,236 296,180" fill="#e0a526" transform="rotate(14 296 216)"/>
+    <text x="0" y="0" font-size="40" font-weight="800" fill="#1a1a1a" transform="translate(120 214) rotate(-12)">规则</text>
+    <text x="0" y="0" font-size="18" font-weight="700" fill="#1a1a1a" transform="translate(150 248) rotate(-12)">之外</text>
+    <text x="232" y="452" font-size="15" font-weight="700">今</text>
+    <text x="250" y="440" font-size="22" font-weight="700">晚</text>
+    <text x="276" y="424" font-size="30" font-weight="800">开</text>
+    <text x="310" y="404" font-size="15" font-weight="400">场</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ji-bai-dang-hei",
+      "zh": "计白当黑",
+      "en": "treating the blank as ink",
+      "aliases": [],
+      "short": "书法布白的说法：把纸上的空白当作和墨一样要安排的部分。",
+      "related": [
+        "bu-bai",
+        "negative-space"
+      ]
+    },
+    {
+      "id": "zhang-mo",
+      "zh": "涨墨",
+      "en": "swelling ink",
+      "aliases": [],
+      "short": "笔里墨水过饱，落纸后向笔画外洇开，形成浓重模糊的墨团。",
+      "related": [
+        "mo-fen-wu-se"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <title>细密竖褶长裙的两种状态示意：左边静止时整条裙是一根直柱，竖线密排、下摆贴地收拢；右边迈步时一侧下摆被腿带起，竖线在下半段像扇子一样散开</title>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M70 24 L110 24 L114 268 L66 268 Z"/>
+    <path d="M250 24 L290 24 L298 150 L336 258 L234 268 L242 150 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round">
+    <path d="M74 26 L70 266 M78 26 L75 266 M82 26 L80 266 M86 26 L85 266 M90 26 L90 266 M94 26 L95 266 M98 26 L100 266 M102 26 L105 266 M106 26 L110 266"/>
+    <path d="M254 26 L246 150 L240 266 M258 26 L252 150 L250 266 M262 26 L258 150 L260 266 M266 26 L264 150 L272 266 M270 26 L270 150 L284 265 M274 26 L276 150 L296 264 M278 26 L282 150 L308 262 M282 26 L288 150 L320 260 M286 26 L294 150 L332 258"/>
+  </g>
+  <g fill="none" stroke="#D9822B" stroke-width="2" stroke-linecap="round">
+    <path d="M66 268 Q78 262 90 268 Q102 262 114 268"/>
+    <path d="M234 268 Q262 260 290 264 Q314 258 336 258"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="90" y="290"><tspan>静止：一根柱子</tspan></text>
+    <text x="285" y="290"><tspan>走动：褶子打开</tspan></text>
+  </g>
+</svg>

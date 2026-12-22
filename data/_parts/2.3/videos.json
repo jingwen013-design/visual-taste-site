@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-zwirner-albers-magic-of-color",
+      "title": {
+        "zh": "约瑟夫·阿尔伯斯：色彩的魔法",
+        "original": "Josef Albers: The Magic of Color | ART+COLOR"
+      },
+      "channel": "David Zwirner",
+      "channel_url": "https://www.youtube.com/@DavidZwirnerGalleries",
+      "kind": "museum",
+      "youtube_id": "l3xpTtn7zo8",
+      "url": "https://www.youtube.com/watch?v=l3xpTtn7zo8",
+      "start": 0,
+      "end": null,
+      "duration": 890,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "画廊官方频道；阿尔伯斯基金会首席策展人讲他怎样让颜色互相改变。未逐段核对时间点，从头看。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-yale-press-faruqee-albers",
+      "title": {
+        "zh": "教阿尔伯斯的《色彩的相互作用》",
+        "original": "Teaching Josef Albers Interaction of Color: Anoka Faruqee"
+      },
+      "channel": "Yale Press",
+      "channel_url": "https://www.youtube.com/@yalepress",
+      "kind": "lecture",
+      "youtube_id": "hYn3Ou8L3o0",
+      "url": "https://www.youtube.com/watch?v=hYn3Ou8L3o0",
+      "start": 0,
+      "end": null,
+      "duration": 179,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "出版方官方频道，三分钟；画家与教师谈怎样在课堂上用阿尔伯斯的色彩练习。从头看。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

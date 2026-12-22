@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <title>一个正方形里有几条横贯与竖贯的直线组成网格，每条线被大小不一、间隔不等的小方块切成长短不同的段，网格中另有几个较大的方块</title>
+  <rect x="10" y="10" width="280" height="280" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+  <g stroke="currentColor" stroke-width="6">
+    <line x1="10" y1="40" x2="290" y2="40"/><line x1="10" y1="150" x2="290" y2="150"/><line x1="10" y1="250" x2="290" y2="250"/>
+    <line x1="50" y1="10" x2="50" y2="290"/><line x1="170" y1="10" x2="170" y2="290"/><line x1="240" y1="10" x2="240" y2="290"/>
+  </g>
+  <g fill="#D9822B">
+    <rect x="72" y="36" width="8" height="8"/><rect x="96" y="36" width="8" height="8"/><rect x="132" y="36" width="8" height="8"/><rect x="200" y="36" width="8" height="8"/><rect x="270" y="36" width="8" height="8"/>
+    <rect x="20" y="146" width="8" height="8"/><rect x="110" y="146" width="8" height="8"/><rect x="124" y="146" width="8" height="8"/><rect x="214" y="146" width="8" height="8"/>
+    <rect x="46" y="70" width="8" height="8"/><rect x="46" y="194" width="8" height="8"/><rect x="166" y="90" width="8" height="8"/><rect x="166" y="104" width="8" height="8"/><rect x="166" y="210" width="8" height="8"/><rect x="236" y="60" width="8" height="8"/><rect x="236" y="180" width="8" height="8"/>
+    <rect x="84" y="246" width="8" height="8"/><rect x="146" y="246" width="8" height="8"/><rect x="256" y="246" width="8" height="8"/>
+  </g>
+  <g fill="#4A7BD0">
+    <rect x="84" y="78" width="40" height="34"/><rect x="190" y="180" width="30" height="44"/>
+  </g>
+</svg>

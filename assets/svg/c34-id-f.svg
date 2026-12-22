@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img">
+  <title>竖长版面：浅色虚线画出三栏四行的模块；左上一块深色长方形占两栏一行，右侧一条红色长方形占一栏两行；中部一行粗大字、一行细字；下方文字分在两栏里，左端对齐、右端参差</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="0.5" y="0.5" width="359" height="479" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+    <rect x="24.0" y="24.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="24.0" y="138.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="24.0" y="252.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="24.0" y="366.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="132.0" y="24.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="132.0" y="138.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="132.0" y="252.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="132.0" y="366.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="240.0" y="24.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="240.0" y="138.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="240.0" y="252.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="240.0" y="366.0" width="96" height="102" fill="none" stroke="#3a86c8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+    <rect x="24" y="24" width="204" height="102" fill="currentColor" fill-opacity="0.85"/>
+    <rect x="240" y="24" width="96" height="216" fill="#d9482b" fill-opacity="0.9"/>
+    <text x="24" y="170" font-size="36" font-weight="800">造型课</text>
+    <text x="24" y="206" font-size="20" font-weight="300" fill-opacity="0.6">学生作品展</text>
+    <rect x="24" y="252.0" width="90" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="262.0" width="80" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="272.0" width="92" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="282.0" width="60" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="292.0" width="86" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="302.0" width="72" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="312.0" width="92" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="24" y="322.0" width="50" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="132" y="252.0" width="92" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="132" y="262.0" width="74" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="132" y="272.0" width="88" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="132" y="282.0" width="92" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <rect x="132" y="292.0" width="56" height="4" fill="currentColor" fill-opacity="0.55"/>
+    <text x="240" y="264" font-size="13" font-weight="700">开放三天</text>
+    <text x="240" y="282" font-size="13">一楼大厅</text>
+  </g>
+</svg>

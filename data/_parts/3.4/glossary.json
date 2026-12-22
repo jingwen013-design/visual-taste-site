@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "arts-and-crafts",
+      "zh": "工艺美术运动",
+      "en": "Arts and Crafts movement",
+      "aliases": [
+        "工艺美术"
+      ],
+      "short": "19 世纪后期英国兴起的运动，反对粗劣的机器制品，提倡手工、诚实用料与自然纹样。",
+      "related": [
+        "art-nouveau",
+        "repetition",
+        "truth-to-materials"
+      ]
+    },
+    {
+      "id": "art-nouveau",
+      "zh": "新艺术运动",
+      "en": "Art Nouveau",
+      "aliases": [
+        "新艺术"
+      ],
+      "short": "1900 年前后流行的装饰风格，用流动的曲线和植物形态统一海报、家具与建筑。",
+      "related": [
+        "arts-and-crafts",
+        "organic-shape"
+      ]
+    },
+    {
+      "id": "international-typographic-style",
+      "zh": "国际主义平面设计风格",
+      "en": "International Typographic Style",
+      "aliases": [
+        "瑞士风格",
+        "瑞士国际主义"
+      ],
+      "short": "20 世纪中期源自瑞士的设计风格，以网格、无衬线字和左对齐追求客观清晰。",
+      "related": [
+        "grid-system",
+        "sans-serif"
+      ]
+    },
+    {
+      "id": "vienna-secession",
+      "zh": "维也纳分离派",
+      "en": "Vienna Secession",
+      "aliases": [
+        "分离派"
+      ],
+      "short": "1897 年维也纳艺术家脱离学院组成的团体，设计上从新艺术曲线转向分区与几何。",
+      "related": [
+        "art-nouveau"
+      ]
+    },
+    {
+      "id": "bauhaus",
+      "zh": "包豪斯",
+      "en": "Bauhaus",
+      "aliases": [],
+      "short": "1919–1933 年的德国设计学校，主张艺术与工业结合，常用几何形、无衬线字和不对称构图。",
+      "related": [
+        "geometric-shape",
+        "sans-serif"
+      ]
+    },
+    {
+      "id": "postmodernism",
+      "zh": "后现代设计",
+      "en": "Postmodernism",
+      "aliases": [
+        "后现代"
+      ],
+      "short": "1970–80 年代反对国际主义冷静统一的设计潮流，爱用拼贴、撞色、反讽和打破网格。",
+      "related": [
+        "international-typographic-style"
+      ]
+    }
+  ]
+}

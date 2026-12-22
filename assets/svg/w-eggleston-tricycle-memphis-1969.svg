@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 246">
+  <title>地平线压在画面底部附近；一辆三轮车用一个大圆和两个小圆表示，占满画面中央，比远处地平线上的房屋方块高大得多；左下角的小三角标出贴近地面的相机高度</title>
+  <rect x="0.5" y="0.5" width="359" height="245" fill="none" stroke="currentColor" stroke-width="1"/>
+  <line x1="0" y1="200" x2="360" y2="200" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" opacity="0.35">
+    <rect x="8" y="178" width="34" height="22"/>
+    <polygon points="8,178 25,166 42,178"/>
+    <rect x="54" y="184" width="28" height="16"/>
+    <rect x="300" y="182" width="44" height="18"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3">
+    <circle cx="196" cy="138" r="58"/>
+    <circle cx="116" cy="196" r="20"/>
+    <circle cx="278" cy="196" r="20"/>
+    <line x1="116" y1="196" x2="278" y2="196"/>
+    <line x1="196" y1="138" x2="176" y2="52"/>
+    <line x1="150" y1="50" x2="206" y2="48"/>
+    <line x1="196" y1="138" x2="244" y2="92"/>
+  </g>
+  <rect x="226" y="82" width="38" height="12" rx="4" fill="currentColor"/>
+  <polygon points="26,236 6,226 6,246" fill="#D9822B"/>
+  <line x1="26" y1="236" x2="150" y2="150" stroke="#D9822B" stroke-width="1.2" stroke-dasharray="4 4"/>
+</svg>

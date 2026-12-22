@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 300">
+  <title>示意图：一个近方形画面里竖立着五个由折线与三角形拼成的高个人形，左侧有一块折叠的帘幕形，右侧两个人形的头部被切成几块不同方向的面，底部中央有一个尖角的小平台</title>
+  <rect x="6" y="6" width="300" height="288" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter">
+    <polygon points="20,40 60,30 72,90 62,170 70,280 24,282 30,170 18,100"/>
+    <polygon points="80,30 118,26 126,80 116,150 130,280 86,280 92,150 76,90"/>
+    <polygon points="140,24 178,22 184,80 170,150 184,282 140,282 152,150 134,86"/>
+    <polygon points="206,30 250,26 258,96 244,160 258,284 212,284 224,160 200,100"/>
+    <polygon points="224,170 290,150 298,200 286,284 236,284 250,220"/>
+    <polygon points="26,50 40,36 54,50 40,68"/>
+    <polygon points="86,42 100,28 114,42 100,60"/>
+    <polygon points="146,40 160,26 174,40 160,58"/>
+    <polygon points="214,40 236,34 246,52 236,74 216,70"/><line x1="236" y1="34" x2="230" y2="72"/><line x1="214" y1="56" x2="246" y2="52"/>
+    <polygon points="246,158 270,150 284,168 276,192 250,188"/><line x1="270" y1="150" x2="262" y2="190"/><line x1="246" y1="176" x2="284" y2="168"/>
+    <polyline points="8,30 16,120 10,200 18,290" stroke-dasharray="5 4"/>
+    <polygon points="120,262 160,244 196,262 158,272"/>
+  </g>
+  <g fill="#C97B5A" opacity="0.35"><polygon points="214,40 236,34 230,72 216,70"/><polygon points="246,158 270,150 262,190 250,188"/></g>
+</svg>

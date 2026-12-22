@@ -1,0 +1,43 @@
+---
+// T-PART 部分目录页
+import Base from '../../layouts/Base.astro';
+import Stage from '../../components/Stage.astro';
+import { PARTS, partChapters, workById } from '../../lib/data';
+import { chapterUrl } from '../../lib/url';
+export function getStaticPaths() {
+  return PARTS.map((p) => ({ params: { part: p.dir }, props: { p } }));
+}
+const { p } = Astro.props;
+const list = partChapters(p.part);
+---
+<Base title={p.name} part={p.part} navKey={p.dir}>
+  <div class="wrap">
+    <header class="page-head">
+      <div class="crumb">第 {p.part} 部分</div>
+      <h1>{p.name}</h1>
+      <p class="en">{p.en}</p>
+      <p class="lead">{p.intro}</p>
+    </header>
+    <ul class="chcards">
+      {list.map((c) => {
+        const cover = c.available ? workById.get(c.fm?.cover) : null;
+        return (
+          <li>
+            {c.available ? (
+              <a class="chcard" href={chapterUrl(c)} data-chcard={c.id}>
+                <span class="cv">{cover?.image && <Stage w={cover} tier="thumb" band={false} />}</span>
+                <span>
+                  <span class="no">{c.id}</span> <span class="seen" data-seen hidden>✓ 已看过</span>
+                  <span class="nm" style="display:block">{c.title}</span>
+                  <span class="sm" style="display:block">{c.summary}</span>
+                </span>
+              </a>
+            ) : (
+              <div class="chcard pending"><span class="cv"></span><span><span class="no">{c.id}</span><span class="nm" style="display:block">{c.title}</span><span class="sm" style="display:block">撰写中，稍后上线</span></span></div>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</Base>

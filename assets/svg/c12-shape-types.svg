@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 162">
+  <title>三格示意：左格是圆、方、三角三个几何形；中格是一个边缘起伏不规则的有机形；右格是一个深色瓶形放在方框里，瓶两侧的浅色空白是负形</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="6" y="6" width="110" height="124" rx="4"/>
+    <rect x="125" y="6" width="110" height="124" rx="4"/>
+    <rect x="244" y="6" width="110" height="124" rx="4"/>
+  </g>
+  <g fill="#4A7FB5" stroke="currentColor" stroke-width="1.2">
+    <circle cx="36" cy="42" r="20"/>
+    <rect x="66" y="24" width="36" height="36"/>
+    <path d="M32,118 L60,74 L88,118 z"/>
+  </g>
+  <path d="M152,40 C160,14 196,18 204,36 C214,56 230,52 222,78 C214,104 226,118 196,120 C170,122 176,100 156,96 C134,92 144,62 152,40 z" fill="#5E9E6B" stroke="currentColor" stroke-width="1.2"/>
+  <rect x="254" y="16" width="90" height="104" fill="#E9DCC0" stroke="currentColor" stroke-width="1"/>
+  <path d="M286,16 L312,16 C312,30 306,36 306,44 C306,52 330,62 330,86 C330,108 316,120 299,120 C282,120 268,108 268,86 C268,62 292,52 292,44 C292,36 286,30 286,16 z" fill="#3B3B3B" stroke="currentColor" stroke-width="1"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="61" y="152">几何形</text>
+    <text x="180" y="152">有机形</text>
+    <text x="299" y="152">正形与负形</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+  <title>三根抽象的古典柱子并排：左边最粗、没有柱础、柱头是一块平板加一圈弧面；中间较细、有柱础、柱头两侧各一个涡卷；右边最细、有柱础、柱头是一个高高的钟形，外面一层层叶状弧线</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <line x1="10" y1="232" x2="350" y2="232" stroke-width="1.2"/>
+    <!-- 多立克 -->
+    <rect x="22" y="40" width="76" height="22"/>
+    <line x1="22" y1="50" x2="98" y2="50" stroke-width="1"/>
+    <rect x="34" y="62" width="52" height="8"/>
+    <path d="M38 70 Q60 84 82 70"/>
+    <path d="M41 78 L39 232 M79 78 L81 232"/>
+    <g stroke-width="0.8" stroke-opacity="0.6"><line x1="50" y1="82" x2="49.5" y2="232"/><line x1="60" y1="82" x2="60" y2="232"/><line x1="70" y1="82" x2="70.5" y2="232"/></g>
+    <!-- 爱奥尼 -->
+    <rect x="142" y="40" width="76" height="22"/>
+    <line x1="142" y1="48" x2="218" y2="48" stroke-width="1"/>
+    <line x1="142" y1="55" x2="218" y2="55" stroke-width="1"/>
+    <rect x="150" y="62" width="60" height="5"/>
+    <path d="M152 67 L208 67"/>
+    <circle cx="155" cy="76" r="8"/><path d="M155 76 m-3 0 a3 3 0 1 1 3 3" stroke-width="1"/>
+    <circle cx="205" cy="76" r="8"/><path d="M205 76 m3 0 a3 3 0 1 0 -3 3" stroke-width="1"/>
+    <path d="M163 76 Q180 86 197 76"/>
+    <path d="M167 84 L166 218 M193 84 L194 218"/>
+    <g stroke-width="0.8" stroke-opacity="0.6"><line x1="175" y1="88" x2="175" y2="218"/><line x1="185" y1="88" x2="185" y2="218"/></g>
+    <rect x="160" y="218" width="40" height="6"/><rect x="156" y="224" width="48" height="8"/>
+    <!-- 科林斯 -->
+    <rect x="262" y="40" width="76" height="22"/>
+    <line x1="262" y1="48" x2="338" y2="48" stroke-width="1"/>
+    <line x1="262" y1="55" x2="338" y2="55" stroke-width="1"/>
+    <path d="M272 62 L328 62 L322 68 L278 68 Z"/>
+    <path d="M280 68 Q284 88 288 98 L312 98 Q316 88 320 68"/>
+    <g stroke-width="1"><path d="M282 98 Q286 86 292 98"/><path d="M292 98 Q298 84 304 98"/><path d="M304 98 Q310 86 316 98"/><path d="M280 84 Q285 74 290 84"/><path d="M296 84 Q300 72 304 84"/><path d="M310 84 Q315 74 320 84"/></g>
+    <path d="M289 98 L288 218 M311 98 L312 218"/>
+    <g stroke-width="0.8" stroke-opacity="0.6"><line x1="296" y1="102" x2="296" y2="218"/><line x1="304" y1="102" x2="304" y2="218"/></g>
+    <rect x="282" y="218" width="36" height="6"/><rect x="278" y="224" width="44" height="8"/>
+  </g>
+  <g fill="#E07B39" stroke="none">
+    <circle cx="60" cy="74" r="3"/><circle cx="155" cy="76" r="3"/><circle cx="205" cy="76" r="3"/><circle cx="300" cy="80" r="3"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="60" y="252">多立克 Doric</text>
+    <text x="180" y="252">爱奥尼 Ionic</text>
+    <text x="300" y="252">科林斯 Corinthian</text>
+    <text x="60" y="270" font-size="11">粗、无柱础、柱头素</text>
+    <text x="180" y="270" font-size="11">较细、有柱础、涡卷</text>
+    <text x="300" y="270" font-size="11">最细、钟形叶饰</text>
+    <text x="180" y="24" font-size="12">柱头（橙点）是最快的辨认处；粗细决定气质</text>
+  </g>
+</svg>

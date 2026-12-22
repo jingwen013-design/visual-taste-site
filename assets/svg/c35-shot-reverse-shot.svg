@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>俯视示意：两个人面对面，中间一条虚线连接两人；两台摄影机都放在虚线同一侧，各自从对方肩后拍向另一人</title>
+  <line x1="40" y1="110" x2="320" y2="110" stroke="#d0553a" stroke-width="2" stroke-dasharray="6 4"/>
+  <g fill="currentColor">
+    <circle cx="120" cy="110" r="16"/><circle cx="240" cy="110" r="16"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M86 172 L106 160 L114 174 L94 186 Z"/><path d="M274 172 L254 160 L246 174 L266 186 Z"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="108" y1="166" x2="232" y2="120"/><line x1="252" y1="166" x2="128" y2="120"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="120" y="82">A</text><text x="240" y="82">B</text>
+    <text x="180" y="36">两人之间的轴线</text>
+    <text x="180" y="210">两台机位都在轴线同一侧</text>
+  </g>
+</svg>

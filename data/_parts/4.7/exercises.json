@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-7-01",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 1,
+      "title": "认皴法：主峰的石面",
+      "question": "这幅立轴主峰上的山石，笔触最接近哪一种皴法？说出你在画面上看到的依据。",
+      "work": "litang-whispering-pines-1124",
+      "options": [
+        {
+          "key": "A",
+          "label": "雨点皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "卷云皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "斧劈皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "披麻皴",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "放大看主峰中段（画面正中，约在高度四成到六成之间）。第一，石面被切成一块块有棱角的面，每一块的上缘是一道斜下的硬边，像斧子劈开的断面；第二，笔是侧锋斜着刷下去的，一笔就带出一个小块面，块与块之间留出窄窄的亮缝。它不是密密点出来的（雨点皴），不回旋打卷（卷云皴），也不是又长又松的平行线（披麻皴）。山石因此显得方、硬、坚实。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-7-02",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 2,
+      "title": "纸本还是绢本",
+      "question": "这两幅画，哪一幅画在纸上？至少说出两处看得见的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "nizan-rongxi-1372",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "litang-whispering-pines-1124",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看底子和墨。第一，底色：A 的底子浅、偏暖白；B 整幅是深褐色，放大能看到细密的横竖织纹，还有一道道细小的折裂——绢年久变深、容易起折裂。第二，墨：A 远山上的干笔擦过之处墨色发灰，带着细碎的飞白，墨边微微毛开，这是笔在吸墨的纸面上摩擦的痕迹；B 的墨一层层罩上去，块面边缘平整，像浮在一层织物上。台北故宫著录：A 本幅为纸，B 为绢。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-7-03",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 3,
+      "title": "三处字印的先后",
+      "question": "画面上方有三处：最右一行短款、中间一大段长题、压在长题上的一方大红印。它们出现的先后是？说出依据。",
+      "work": "nizan-rongxi-1372",
+      "options": [
+        {
+          "key": "A",
+          "label": "短款 → 长题 → 大印",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "长题 → 短款 → 大印",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "大印 → 短款 → 长题",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据都在画上。第一，最右一行短款写着「壬子岁七月五日云林生写」，壬子是 1372 年。第二，中间长题里一行末尾有小字「甲寅三」月，甲寅比壬子晚两年，长题末尾署「云林子识」——是同一个人两年后补写的。第三，大红印盖在长题左上角，印色压在几个字的墨迹上面，字被印盖住，所以印比字晚；印文可辨出「乾隆」二字，是清宫入藏后盖的。台北故宫著录也记：1372 年作画，1374 年补题。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-7-04",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 4,
+      "title": "这几行大字是谁写的",
+      "question": "马的右边，另一段纸上写着两行大字。它最可能是什么？说出依据。",
+      "work": "hangan-night-shining-white-colophons-750",
+      "options": [
+        {
+          "key": "A",
+          "label": "画家作画时的自题",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "后来的观者看画时留下的题记",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "装裱时匠人写的标签",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "凭位置和内容。位置：这几行大字不在画马的那张纸上，而在右边另接的一段纸上，纸色更浅，与画心之间有一道接缝。内容：能读出「绍兴戊午」「同观于凝香阁」，并有「向子諲」的署名——「同观」是看画的人记下「我们一起看过」，绍兴是南宋的年号，戊午为 1138 年，而这张画是唐代的，相隔近四百年。笔迹也和画心右上那行小字题名完全不同。装裱匠人的标签不会写看画的经过。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-7-05",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 5,
+      "title": "画心尽头那一条",
+      "question": "这是一卷画的画心末端。图左边那条没有画的浅黄窄条是什么？说出依据。",
+      "work": "guoxi-old-trees-1080",
+      "options": [
+        {
+          "key": "A",
+          "label": "拖尾的题跋纸",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "隔水",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "画心里的留白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "引首",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两个依据。第一，材质和颜色：窄条更黄、更亮，四边是笔直的裁边，上面没有一笔墨，也没有右边画绢那种暗褐的旧色——画心里的留白会和画同一块绢、同一种旧色。第二，接缝与印：窄条和画之间是一道笔直的接缝，接缝附近盖着几方印；它在画心之后，所以不是卷前的引首。再往左才是写满字的拖尾，窄条本身没有字，所以也不是题跋纸。这条隔在画与题跋之间的裱料，就是隔水。",
+      "elements": [
+        "time_motion"
+      ]
+    }
+  ]
+}

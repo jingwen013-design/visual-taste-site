@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "tempera",
+      "zh": "蛋彩",
+      "en": "tempera",
+      "aliases": [
+        "蛋彩画",
+        "蛋黄颜料"
+      ],
+      "short": "用蛋黄调和色粉的颜料，干得快，只能一笔笔细细排叠，颜色明亮而平。",
+      "related": [
+        "fresco",
+        "glazing"
+      ]
+    },
+    {
+      "id": "fresco",
+      "zh": "湿壁画",
+      "en": "fresco",
+      "aliases": [
+        "壁画"
+      ],
+      "short": "趁墙面灰泥未干时上色，颜料随灰泥变硬成为墙的一部分，颜色哑光。",
+      "related": [
+        "tempera"
+      ]
+    },
+    {
+      "id": "glazing",
+      "zh": "罩染",
+      "en": "glazing",
+      "aliases": [
+        "透明罩色"
+      ],
+      "short": "把一层薄而透明的颜色盖在已干的颜色上，让下层透出来，得到深而亮的色。",
+      "related": [
+        "impasto",
+        "tempera"
+      ]
+    },
+    {
+      "id": "underdrawing",
+      "zh": "底稿",
+      "en": "underdrawing",
+      "aliases": [
+        "画稿"
+      ],
+      "short": "上色之前直接画在画面上的线描，完成后通常被颜料盖住。",
+      "related": [
+        "pentimento",
+        "hatching"
+      ]
+    },
+    {
+      "id": "pentimento",
+      "zh": "改笔痕迹",
+      "en": "pentimento",
+      "aliases": [
+        "悔笔"
+      ],
+      "short": "画家改动过的地方，旧的形状或线条从上层颜料里隐约透出来。",
+      "related": [
+        "underdrawing"
+      ]
+    },
+    {
+      "id": "varnish",
+      "zh": "上光层",
+      "en": "varnish",
+      "aliases": [
+        "光油层"
+      ],
+      "short": "罩在油画最外面的透明保护层，会随时间发黄变暗。",
+      "related": [
+        "craquelure"
+      ]
+    },
+    {
+      "id": "craquelure",
+      "zh": "龟裂",
+      "en": "craquelure",
+      "aliases": [
+        "裂纹"
+      ],
+      "short": "老画表面因颜料层与底子收缩而形成的细裂纹网。",
+      "related": [
+        "varnish"
+      ]
+    },
+    {
+      "id": "portrait-miniature",
+      "zh": "肖像微型画",
+      "en": "portrait miniature",
+      "aliases": [
+        "微型肖像"
+      ],
+      "short": "只有几厘米大、可以戴在身上或握在手里的肖像画。",
+      "related": []
+    }
+  ]
+}

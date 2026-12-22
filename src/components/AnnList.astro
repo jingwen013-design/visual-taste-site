@@ -1,0 +1,16 @@
+---
+import { annNum, annSwatchColor } from '../lib/ann';
+import { renderMd } from '../lib/chapter';
+interface Props { anns: any[]; chapter?: string | null; toggle?: boolean; pending?: boolean }
+const { anns, chapter = null, toggle = true, pending = false } = Astro.props;
+---
+{anns.length > 0 && (
+  <div class="ann-ctl" data-ann-ctl hidden={pending ? true : undefined}>
+    {toggle && <div class="tools" data-pagefind-ignore><button class="btn small" type="button" data-ann-toggle aria-pressed="true">标注：开</button><button class="btn small ghost" type="button" data-zoom-btn>看大图</button></div>}
+    <ol class="ann-list">
+      {anns.map((a, i) => (
+        <li><button type="button" data-ann-btn={a.id} aria-pressed="false"><span class="num">{annNum(a, i)}</span><span class="swt" style={`background:${annSwatchColor(a)}`}></span><span set:html={renderMd(a.label, chapter, true)}></span></button></li>
+      ))}
+    </ol>
+  </div>
+)}

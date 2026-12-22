@@ -1,0 +1,1596 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "morris-tulip-1875",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "郁金香",
+        "en": "Tulip",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·莫里斯",
+          "en": "William Morris",
+          "role": "设计",
+          "life": "1834–1896"
+        }
+      ],
+      "date": {
+        "display": "1875 年",
+        "start": 1875,
+        "end": 1875,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "滚筒印花棉布",
+      "dimensions": "76.1 × 95.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1937.579",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1937.579/1937.579_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1937.579/1937.579_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1937.579/1937.579_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.257,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一块浅绿与米白的印花布，成排的白色大花和锯齿状长叶横竖整齐地重复铺满，左边留着一条白色布边。",
+      "source_url": "https://clevelandart.org/art/1937.579",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "一朵花、几片叶，上下左右重复，铺成一整块布。",
+      "today_question": "这块布上最小的重复单元有多大？用手指框出来。",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "先别看花，找重复。从左往右，同一朵大花每隔约四分之一幅宽出现一次（a2）；往下看，大花、小花交替，再回到大花。整块布就是左上角这一个单元（a1）上下左右拼出来的，这是{{term repetition|重复}}最直接的用法。莫里斯（William Morris）是{{term arts-and-crafts|工艺美术运动}}（Arts and Crafts movement）的核心人物，他回应的是当时机器印花的花哨与仿冒：花和叶被整理成平面，只有轮廓和平涂，没有投影和透视（a3），用色只有两三种绿和米白，所以铺满一面墙也不乱。有意思的是，馆方记录这块是滚筒印花棉布——他反对的不是机器本身，而是没有被认真设计过的东西。左边那条白布边（a4）提醒你：这是一块要被裁成窗帘、椅套的布。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.075,
+                0.13,
+                0.235,
+                0.66
+              ],
+              "label": "一个图案单元，整块布由它上下左右拼成。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.14,
+                  0.22
+                ],
+                [
+                  0.37,
+                  0.22
+                ],
+                [
+                  0.6,
+                  0.22
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ],
+              "closed": false,
+              "label": "同一朵大花每隔约四分之一幅宽出现一次。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.04,
+                0.2,
+                0.2
+              ],
+              "label": "叶子只有轮廓和平涂，没有投影和透视。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.02,
+                0.05,
+                0.96
+              ],
+              "label": "左边的白布边：这是一块真正印出来的布。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mucha-lorenzaccio-1896",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "洛伦扎奇奥",
+        "en": "Lorenzaccio",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "阿尔丰斯·穆夏",
+          "en": "Alphonse Mucha",
+          "role": null,
+          "life": "1860–1939"
+        }
+      ],
+      "date": {
+        "display": "1896–1900 年",
+        "start": 1896,
+        "end": 1900,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": "纸张 39.9 × 29 cm；图像 32.6 × 11.2 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1973.1018",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_print.jpg",
+        "display_w": 660,
+        "large_w": 2493,
+        "aspect": 0.733,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "米色纸张中央一条竖长的画面：一个穿黑衣的人物站在拱形花纹边框里，手持一本书，上下各有一个写着大写字母的长方框，左下角印着几行小字。",
+      "source_url": "https://clevelandart.org/art/1973.1018",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "竖长画幅、拱形边框，人物和文字一起被框成一幅圣像。",
+      "today_question": "演员的名字写在哪里？顺着它走一圈。",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "穆夏（Alphonse Mucha）的剧院海报竖长得像一扇窄门。上方方框写剧名（a1），下方方框写剧院名（a4），中间人物站在一道拱形边框里；海报上写着主演莎拉·伯恩哈特（Sarah Bernhardt）的名字和年份，却不排成一行，而是沿着拱边绕了一圈（a2），文字本身成了边框。人物（a3）的黑衣是大片暗色，周围的藤叶、龙形和花纹却极密，主角因此跳出来。新艺术把海报做成了「圣像」：左右对称、框中套框、字与图缠在一起，整张纸没有一处是空的。左下的小字（a5）说明这是《海报大师》（Les Maîtres de l'Affiche）缩印的一页，原海报要大得多，所以年代给的是一个区间。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.32,
+                0.09,
+                0.37,
+                0.08
+              ],
+              "label": "上方方框：剧名和作者。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.34,
+                  0.62
+                ],
+                [
+                  0.34,
+                  0.3
+                ],
+                [
+                  0.42,
+                  0.21
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.6,
+                  0.22
+                ],
+                [
+                  0.66,
+                  0.32
+                ],
+                [
+                  0.66,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "演员名和年份沿拱形边框绕了一圈。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.37,
+                0.25,
+                0.31,
+                0.55
+              ],
+              "label": "黑衣人物是大片暗色，四周花纹极密。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.33,
+                0.82,
+                0.35,
+                0.07
+              ],
+              "label": "下方方框：剧院名。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.92,
+                0.2,
+                0.05
+              ],
+              "label": "左下小字：缩印版图录的图版号。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "guimard-abbesses-entrance-1900",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "阿贝斯站地铁入口",
+        "en": "Abbesses Métro entrance",
+        "original": "Édicule Guimard, station Abbesses"
+      },
+      "creators": [
+        {
+          "zh": "赫克托·吉马尔",
+          "en": "Hector Guimard",
+          "role": null,
+          "life": "1867–1942"
+        }
+      ],
+      "date": {
+        "display": "1900 年",
+        "start": 1900,
+        "end": 1900,
+        "precision": "year",
+        "source_url": "https://www.lecercleguimard.fr/?p=2281"
+      },
+      "field": "architecture",
+      "medium": "铸铁、玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "法国 巴黎 18 区 阿贝斯广场",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg/500px-Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg/1280px-Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg/1920px-Paris_%2875018%29_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.5,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Alexander Baranov，2012"
+      },
+      "alt": "街边一座绿色铸铁地铁入口，扇形玻璃顶棚由两根弯曲的立柱托起，顶棚下挂着写有大写字母的黄色招牌，四周是铁栏杆和树木，行人正走下台阶。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paris_(75018)_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg",
+      "license": {
+        "code": "CC-BY",
+        "version": "2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "attribution": "Alexander Baranov from Montpellier, France",
+        "note": "Commons 文件页 CC BY 2.0（原载 Flickr）；建筑年代与迁址依据吉马尔研究会页面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "铁件长成植物茎秆，新艺术从纸面走上街道。",
+      "today_question": "立柱从哪里开始分叉？顺着它往上看。",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "吉马尔（Hector Guimard）设计的巴黎地铁入口，把新艺术从纸上搬到了街上。绿色铸铁立柱（a3）像植物茎秆，越往上越细，分叉后托起扇形的玻璃顶棚（a1）；顶棚下的招牌「METROPOLITAIN」（a2）字母也带着弯曲的笔画，和铁件是同一种线。栏杆（a4）同样是卷曲的铁条。这就是新艺术的野心：{{term organic-shape|有机形}}不只装饰一张海报，而是让建筑、标牌、字体长成同一种风格。工业材料铸铁在这里不再假装成石头，而是被弯成藤蔓。据吉马尔研究会（Le Cercle Guimard）的资料，这座入口 1900 年为市政厅站而建，1974 年迁到蒙马特的阿贝斯广场。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.28,
+                0.05,
+                0.46,
+                0.27
+              ],
+              "label": "扇形玻璃顶棚，像一片张开的叶子。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.35,
+                0.29,
+                0.32,
+                0.11
+              ],
+              "label": "招牌字母也带着弯曲的笔画。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.305,
+                  0.9
+                ],
+                [
+                  0.31,
+                  0.55
+                ],
+                [
+                  0.3,
+                  0.32
+                ],
+                [
+                  0.28,
+                  0.2
+                ]
+              ],
+              "closed": false,
+              "label": "铸铁立柱像茎秆，往上分叉托起顶棚。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.32,
+                0.7,
+                0.4,
+                0.12
+              ],
+              "label": "栏杆也由卷曲的铁条组成。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "klimt-secession-poster-1898",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "第一届维也纳分离派展览海报（审查后版本）",
+        "en": "Poster for the First Vienna Secession Exhibition (censored version)",
+        "original": "1. Kunstausstellung Secession"
+      },
+      "creators": [
+        {
+          "zh": "古斯塔夫·克里姆特",
+          "en": "Gustav Klimt",
+          "role": null,
+          "life": "1862–1918"
+        }
+      ],
+      "date": {
+        "display": "1898 年",
+        "start": 1898,
+        "end": 1898,
+        "precision": "year",
+        "source_url": "https://sammlung.wienmuseum.at/en/object/39893-plakat-fuer-die-1-ausstellung-der-secession/"
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "维也纳博物馆",
+        "en": "Wien Museum",
+        "url": "https://www.wienmuseum.at/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg/500px-Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg/1280px-Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg/1920px-Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_%28zensierte_Version%29.jpeg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.718,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长海报：上方一条窄窄的图带里，一个男子与牛头人身的怪物搏斗，前面挡着几根竖直的树干；中间大片空白；右侧站着一位戴头盔、持矛举盾的女神；下方几行带棱角的大写字母。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Erstes_Ausstellungsplakat_der_Wiener_Secession_(zensierte_Version).jpeg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "作者卒于 1918 年；Commons 文件页标 PD-old，维也纳博物馆同件藏品图片标 CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "typography"
+      ],
+      "summary": "图在上、字在下，中间一大片空白：曲线开始收拢。",
+      "today_question": "中间那片空白占了画面多少？遮住它会怎样？",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "克里姆特（Gustav Klimt）为维也纳分离派（Vienna Secession）第一次展览画的海报，已经在收拢新艺术的曲线。几道平行细线（a5）把画面切成上下两区：上方一条窄窄的图带（a1）讲忒修斯与弥诺陶洛斯，下方几行是展览信息（a3），中间留出一大片空白（a2）。在一张 1898 年的海报上，空这么多是很大胆的。右侧雅典娜（a4）站成一根竖条，把上下两区钉在一起。字母仍是手绘的、带棱角的装饰体，但已排成整齐的几行。这一版是审查后的，图带里几根竖直的树干挡在人物前面。比起托罗普铺满发丝的海报，这里开始讲分区、留白和直线，再往后走就是二十世纪的几何。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.01,
+                0.82,
+                0.26
+              ],
+              "label": "上方窄图带：神话场景。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.3,
+                0.7,
+                0.48
+              ],
+              "label": "中间大片留白，图与字被明确分开。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.8,
+                0.96,
+                0.18
+              ],
+              "label": "下方几行手绘装饰字，排得很整齐。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.74,
+                0.2,
+                0.25,
+                0.6
+              ],
+              "label": "持盾的雅典娜站成竖条，连起上下两区。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.27,
+                0.76,
+                0.04
+              ],
+              "label": "几道平行细线像尺子，把画面切开。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "moholynagy-konstruktion-1922",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "构成",
+        "en": "Construction",
+        "original": "Konstruktion"
+      },
+      "creators": [
+        {
+          "zh": "拉斯洛·莫霍利-纳吉",
+          "en": "László Moholy-Nagy",
+          "role": null,
+          "life": "1895–1946"
+        }
+      ],
+      "date": {
+        "display": "1922–1923 年",
+        "start": 1922,
+        "end": 1923,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "石版画",
+      "dimensions": "60 × 44 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-2023-75",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/jkHRS/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/jkHRS/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/jkHRS/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.751,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/jkHRS",
+        "photo_credit": null
+      },
+      "alt": "浅褐色纸上，几根灰黑竖条并排立在偏右处，一根黑色粗条从左上斜穿到右下，一个转了 45 度的方块压在竖条下部，交叠处颜色变深；右下角有铅笔签名。",
+      "source_url": "https://id.rijksmuseum.nl/200849463",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "几根竖条、一根斜条、一个方块：只剩形、方向和交叠。",
+      "today_question": "哪几处颜色最深？那里有几层形叠在一起？",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "莫霍利-纳吉（László Moholy-Nagy）这幅石版画作于魏玛，当时他在那里的包豪斯（Bauhaus）任教。画面里没有任何具象的东西：几根竖条（a2）、一根斜穿的黑条（a1）、一个转了 45 度的方块。形与形交叠的地方颜色变深（a3），像几张半透明胶片叠在一起，这是机器、玻璃和摄影带来的新的观看方式。形都挤在偏右的一根竖轴上，左上大片空纸（a4），构图不对称却很稳。包豪斯想把艺术、手工和工业生产统一起来，它的课堂先练的就是这样的{{term geometric-shape|几何形}}、方向和比例，后来的海报、家具、字体都从这些练习里长出来。右下是作者的铅笔签名（a5）。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.234,
+                  0.387
+                ],
+                [
+                  0.703,
+                  0.704
+                ]
+              ],
+              "closed": false,
+              "label": "一根黑条斜穿画面，打破横平竖直。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.41,
+                0.17,
+                0.15,
+                0.67
+              ],
+              "label": "几根竖条并排，构成画面的主轴。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.49,
+                0.5,
+                0.08,
+                0.16
+              ],
+              "label": "交叠处颜色变深，形像透明胶片叠在一起。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.04,
+                0.38,
+                0.32
+              ],
+              "label": "左上大片空纸，构图不对称。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.73,
+                0.94,
+                0.24,
+                0.04
+              ],
+              "label": "右下角的铅笔签名。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "bayer-bauhaus-ausstellung-1923",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "1923 年魏玛包豪斯展览明信片",
+        "en": "Bauhaus Ausstellung Weimar Juli - August - September 1923",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "赫伯特·拜耶",
+          "en": "Herbert Bayer",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1923 年",
+        "start": 1923,
+        "end": 1923,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "107.2015.3",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/189319",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片；藏品页对脚本返回 403，2026-11-25 经检索确认条目存在"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-bayer-bauhaus-ausstellung-1923.svg",
+      "alternatives": [
+        "moholynagy-konstruktion-1922"
+      ],
+      "elements": [
+        "composition",
+        "typography"
+      ],
+      "summary": "包豪斯学生为本校展览做的明信片：几何块面加不对称排版。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "拜耶（Herbert Bayer）还是包豪斯学生时，为 1923 年魏玛包豪斯展览设计了这张明信片。原作仍在版权期，请到 MoMA 页面看。上面的示意图不是这张明信片，而是用中性文字画的「包豪斯版面骨架」：圆、方、三角三种基本形（a2），红、黑为主；一根粗横条（a4）把版面切开；一条斜线（a1）打破横平竖直；主标题竖排在左边（a3）。没有花边，没有衬线，字都贴着几何块或靠左排。对照前面的新艺术：装饰被整个拿掉，剩下的是结构本身。看原作时找三样东西：几何块在哪，有没有斜线，字和块怎样对齐。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.256,
+                  0.929
+                ],
+                [
+                  0.933,
+                  0.625
+                ]
+              ],
+              "closed": false,
+              "label": "一条斜线从左下升到右上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.17,
+                0.125,
+                0.73,
+                0.35
+              ],
+              "label": "圆、方、三角三种基本形。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.62,
+                0.13,
+                0.34
+              ],
+              "label": "主标题竖着排在左边。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.5,
+                0.88,
+                0.06
+              ],
+              "label": "粗横条把版面切成上下两部分。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hirt-national-parks-wildlife-1936",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "国家公园保护野生动物",
+        "en": "The National Parks Preserve Wild Life",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "J. 赫特",
+          "en": "J. Hirt",
+          "role": "设计",
+          "life": null
+        },
+        {
+          "zh": "公共事业振兴署联邦艺术计划（纽约）",
+          "en": "Works Progress Administration, Federal Art Project (NYC)",
+          "role": "出品机构",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1936–1939 年",
+        "start": 1936,
+        "end": 1939,
+        "precision": "range",
+        "source_url": "https://hdl.loc.gov/loc.pnp/ppmsca.23061"
+      },
+      "field": "graphic_design",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg/500px-The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg/1280px-The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg/1920px-The_national_parks_preserve_wild_life%2C_WPA_poster%2C_ca._1938.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.775,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "橙黄色天空下，两只棕色大角羊站在灰绿色的岩石上；左边远处有浅蓝的山和湖，最上方一行小字，最下方两行粗大的大写字母。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_national_parks_preserve_wild_life,_WPA_poster,_ca._1938.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "美国联邦政府 WPA 作品，Commons 文件页标 PD-USGov-WPA"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "typography"
+      ],
+      "summary": "几块平涂色和两行粗字，隔着一条街也读得出。",
+      "today_question": "这张海报一共用了几种颜色？数一数。",
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "1930 年代大萧条中，美国公共事业振兴署（WPA）雇用艺术家做公共海报，这张给国家公园做宣传。天空只有橙到黄一种过渡（a1）；大角羊（a5）和岩石都由三四种平涂色块拼成，岩石是一块灰绿（a2），没有细节也没有笔触。这类海报多用丝网印刷，每种颜色一张网版，色块越少越好印，形也就被简化得越干净。最上一行小字（a3）交代主办机构，最下面两行粗壮的无衬线大写标语（a4）几乎撑满宽度，远看一眼就读得出。它和包豪斯在同一个年代，不讲理论，做的却是同样的事：简化、平涂、远看清楚。设计者 J. 赫特（J. Hirt）据美国国会大厦游客中心的说明，年代据国会图书馆目录。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.05,
+                1.0,
+                0.5
+              ],
+              "label": "天空只有橙到黄一种过渡。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.45,
+                0.72
+              ],
+              "hex": "#8C8A6E",
+              "label": "岩石是一块灰绿平涂。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.01,
+                0.94,
+                0.04
+              ],
+              "label": "顶部一行小字交代主办机构。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.24,
+                0.85,
+                0.66,
+                0.11
+              ],
+              "label": "两行粗壮无衬线大写标语。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.17,
+                0.63,
+                0.42
+              ],
+              "label": "大角羊由三四种平涂色块拼成。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "muellerbrockmann-der-film-1960",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "电影",
+        "en": "Der Film",
+        "original": "Der Film"
+      },
+      "creators": [
+        {
+          "zh": "约瑟夫·米勒-布罗克曼",
+          "en": "Josef Müller-Brockmann",
+          "role": null,
+          "life": "1914–1996"
+        }
+      ],
+      "date": {
+        "display": "1960 年",
+        "start": 1960,
+        "end": 1960,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "胶印石版",
+      "dimensions": "90.1 × 127.6 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "57.1960",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/4882",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片；藏品页对脚本返回 403，2026-11-25 经检索确认条目、年代、尺寸与编号"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-muellerbrockmann-der-film-1960.svg",
+      "alternatives": [
+        "hirt-national-parks-wildlife-1936"
+      ],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "只用文字的展览海报：网格、无衬线、左对齐。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "米勒-布罗克曼（Josef Müller-Brockmann）为苏黎世工艺美术馆的展览做的这张横幅海报只用文字，原作在 MoMA，仍在版权期。示意图是用中性文字画的「瑞士风格版面骨架」：先画出六栏四行的模块网格（a1）；标题、正文、方块都从同一条左边线开始（a2）；层级只靠字的大小和粗细（a3），一行粗黑、一行细浅；黑块正好占两栏两行（a4）。这就是{{term international-typographic-style|国际主义平面设计风格}}（International Typographic Style）：网格先于内容，{{term sans-serif|无衬线体}}，左对齐、右边参差，换一种语言、换一段内容放进去照样清楚。网格的原理在 {{ch 2.7}} 讲过，这里要看它在反对什么：个人手笔和装饰。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.07,
+                0.9,
+                0.86
+              ],
+              "label": "六栏四行的模块网格。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.04
+                ],
+                [
+                  0.05,
+                  0.96
+                ]
+              ],
+              "closed": false,
+              "label": "所有元素共用同一条左边线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.09,
+                0.42,
+                0.32
+              ],
+              "label": "一行粗黑、一行细浅，只靠大小粗细分级。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.661,
+                0.071,
+                0.289,
+                0.417
+              ],
+              "label": "黑块正好占两栏两行。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "sottsass-carlton-1981",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "「卡尔顿」书架隔断",
+        "en": "\"Carlton\" Room Divider",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "埃托·索特萨斯",
+          "en": "Ettore Sottsass",
+          "role": "设计",
+          "life": "1917–2007"
+        },
+        {
+          "zh": "孟菲斯米兰",
+          "en": "Memphis Milano",
+          "role": "制造",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1981 年",
+        "start": 1981,
+        "end": 1981,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "木、塑料贴面",
+      "dimensions": "194.9 × 189.9 × 40 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1997.460.1a–d",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/486989",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内（Met 标 © Estate of Ettore Sottsass，isPublicDomain=false），不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-sottsass-carlton-1981.svg",
+      "alternatives": [],
+      "elements": [
+        "color",
+        "composition"
+      ],
+      "summary": "彩色贴面、斜伸隔板的书架：后现代把功能变成玩笑。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "索特萨斯（Ettore Sottsass）1981 年的「卡尔顿」书架隔断由孟菲斯（Memphis Milano）制作，Met 记录媒材为木与塑料贴面，原作仍在版权期。它是家具不是海报，但后现代（Postmodernism）的态度相通。示意图用中性元素画出「后现代版面骨架」：背景有网格（a1），元素偏偏不守它；粉色块斜着压上去（a2），黄、青、黑三块错成台阶（a3），点阵（a4）像廉价贴面的花纹，粉、黄、青撞在一起（a5）。国际主义说「少而清楚」，后现代回答「多一点、俗一点、好玩一点」：它反对的是千篇一律的冷静。看原作时留意：那些斜伸的隔板，是在放书，还是在开玩笑？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.356,
+                  0.033
+                ],
+                [
+                  0.356,
+                  0.967
+                ]
+              ],
+              "closed": false,
+              "label": "背景虚线是网格，色块和字都越过它。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.24,
+                0.2,
+                0.6,
+                0.43
+              ],
+              "label": "粉色块斜着压在中间。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.11,
+                0.62,
+                0.5,
+                0.28
+              ],
+              "label": "三块长条错位叠成台阶。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.67,
+                0.6,
+                0.22,
+                0.2
+              ],
+              "label": "点阵像廉价贴面的花纹。"
+            },
+            {
+              "id": "a5",
+              "type": "swatch",
+              "point": [
+                0.694,
+                0.521
+              ],
+              "hex": "#E05A9B",
+              "label": "粉、黄、青三色故意撞在一起。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kare-mac-icons-1982",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "苹果 Macintosh 图标草图本",
+        "en": "Apple Macintosh OS icon sketchbook",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "苏珊·卡雷",
+          "en": "Susan Kare",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1982 年",
+        "start": 1982,
+        "end": 1982,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "纸上墨水与毡头笔，装订草图本",
+      "dimensions": "18.1 × 16.5 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "112.2015",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/188382",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片；藏品页对脚本返回 403，2026-11-25 经检索确认条目、年代、媒材与编号"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-kare-mac-icons-1982.svg",
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "在方格纸上一格一像素地画图标：屏幕时代的新约束。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.4",
+          "text": "苏珊·卡雷（Susan Kare）为第一代苹果 Macintosh 设计图标时用的是方格纸，MoMA 的说明是：一格等于屏幕上的一个像素。草图本仍在版权期，示意图只画这个约束：16 × 16 格（a1），任何斜线和圆弧都只能变成台阶（a2）；缩回实际大小（a3），台阶反而读成一盆植物。屏幕时代的设计问题变了：不再是印刷能印多细，而是点极少、尺寸极小，还要一眼认得出。今天的图标、界面和响应式网页仍在解这道题：同一个版面，要在手机和大屏上重新排列。示意图里的盆栽是本站自己画的，不是卡雷的任何图标。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.356,
+                0.207,
+                0.039,
+                0.048
+              ],
+              "label": "红框里这一格就是一个像素。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.122,
+                0.303,
+                0.194,
+                0.241
+              ],
+              "label": "斜边只能画成台阶。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.72,
+                0.54,
+                0.17,
+                0.18
+              ],
+              "label": "缩回实际大小，台阶读成了形。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "morris-peacock-dragon-1878",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "孔雀与龙",
+        "en": "Peacock and Dragon",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·莫里斯",
+          "en": "William Morris",
+          "role": "设计",
+          "life": "1834–1896"
+        }
+      ],
+      "date": {
+        "display": "1878 年",
+        "start": 1878,
+        "end": 1878,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "羊毛复合斜纹纬面织物",
+      "dimensions": "206.6 × 174.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1953.330",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1953.330/1953.330_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1953.330/1953.330_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1953.330/1953.330_print.jpg",
+        "display_w": 728,
+        "large_w": 2752,
+        "aspect": 0.809,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一大块绿、粉、红、蓝交织的毛织物，成对的鸟、龙形和大朵植物纹左右对称地排开，同一组图案上下重复两次。",
+      "source_url": "https://clevelandart.org/art/1953.330",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "成对的鸟与龙、对称的花叶，织成可以无限重复的图案。",
+      "today_question": "找一条竖直的对称轴：它左右两边一样吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "grasset-sculptress-1897",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "女雕塑家",
+        "en": "Sculptress",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "欧仁·格拉塞",
+          "en": "Eugène Grasset",
+          "role": null,
+          "life": "1841–1917"
+        }
+      ],
+      "date": {
+        "display": "1897 年",
+        "start": 1897,
+        "end": 1897,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "石版画，手工加水彩",
+      "dimensions": "纸张 64.5 × 49.5 cm；图像 53.1 × 37 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1986.136",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1986.136/1986.136_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1986.136/1986.136_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1986.136/1986.136_print.jpg",
+        "display_w": 634,
+        "large_w": 2396,
+        "aspect": 0.704,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一位头扎浅蓝头巾的年轻女子手持锤子，在一块灰白石头上凿刻；背景是橙红与浅橙的平涂色块，四周有一圈黑色边框。",
+      "source_url": "https://clevelandart.org/art/1986.136",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "粗黑轮廓、平涂橙色和撑满画面的人物。",
+      "today_question": "人物的轮廓线是粗是细？它和背景怎么分开？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vanrysselberghe-lembree-1897",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "朗布雷画廊海报",
+        "en": "Poster for the Lembrée Gallery",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "泰奥·范里斯尔伯格",
+          "en": "Théo van Rysselberghe",
+          "role": null,
+          "life": "1862–1926"
+        }
+      ],
+      "date": {
+        "display": "1897 年",
+        "start": 1897,
+        "end": 1897,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": "图像 62.5 × 44.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1968.257",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1968.257/1968.257_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1968.257/1968.257_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1968.257/1968.257_print.jpg",
+        "display_w": 669,
+        "large_w": 2529,
+        "aspect": 0.743,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一位披橙红斗篷的女子背对观者，站在画架前翻看版画；左边墙上挂着电话，下方一个横框里排着一行大写字母和地址。",
+      "source_url": "https://clevelandart.org/art/1968.257",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "人物、陈设与店名各占一区，画面规整。",
+      "today_question": "店名和图像之间有没有一条清楚的分界线？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mucha-documents-decoratifs-38-1901",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《装饰资料》图版 38",
+        "en": "Documents Decoratifs: Plate 38",
+        "original": "Documents Décoratifs, pl. 38"
+      },
+      "creators": [
+        {
+          "zh": "阿尔丰斯·穆夏",
+          "en": "Alphonse Mucha",
+          "role": null,
+          "life": "1860–1939"
+        }
+      ],
+      "date": {
+        "display": "1901–1902 年",
+        "start": 1901,
+        "end": 1902,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "石版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1969.237",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_print.jpg",
+        "display_w": 645,
+        "large_w": 2435,
+        "aspect": 0.717,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张图版：上方左右两个小格画着红色花朵与弯曲的线；下方大格是深褐底上一排细长的花茎，顶端开着橙红色的花，底部叶片层层堆叠。",
+      "source_url": "https://clevelandart.org/art/1969.237",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "花茎被拉成整齐竖线，叶片卷成曲线，分格组织成图版。",
+      "today_question": "花茎是弯的还是直的？叶子呢？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

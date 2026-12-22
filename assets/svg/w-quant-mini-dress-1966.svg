@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360">
+  <title>抽象的连衣裙外轮廓示意：两侧从胸到下摆几乎是直线、略向外斜，不收腰，下摆停在一条代表膝盖的虚线上方</title>
+  <circle cx="100" cy="30" r="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M80 56 L120 56 L130 70 L128 120 L138 215 L62 215 L72 120 L70 70 Z"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"><line x1="90" y1="217" x2="90" y2="345"/><line x1="110" y1="217" x2="110" y2="345"/></g>
+  <line x1="50" y1="245" x2="150" y2="245" stroke="#D9822B" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="158" y="250" font-size="13" fill="currentColor">膝</text>
+</svg>

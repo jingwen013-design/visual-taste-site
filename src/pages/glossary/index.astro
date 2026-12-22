@@ -1,0 +1,49 @@
+---
+// T-GLOSSARY 术语表：按拼音首字母分组
+import Base from '../../layouts/Base.astro';
+import { glossary, chapterById } from '../../lib/data';
+import { url, chapterUrl } from '../../lib/url';
+const coll = new Intl.Collator('zh-CN-u-co-pinyin');
+const bounds = '阿八嚓哒妸发旮哈讥咔垃妈拏噢妑七呥仨他屲夕丫帀'.split('');
+const letters = 'ABCDEFGHJKLMNOPQRSTWXYZ'.split('');
+const initial = (s: string) => {
+  const ch = s.trim()[0] || '#';
+  if (/[A-Za-z]/.test(ch)) return ch.toUpperCase();
+  if (!/[㐀-鿿]/.test(ch)) return '#';
+  let r = '#';
+  for (let i = 0; i < bounds.length; i++) if (coll.compare(ch, bounds[i]) >= 0) r = letters[i];
+  return r;
+};
+const sorted = [...glossary].sort((a, b) => coll.compare(a.zh, b.zh));
+const groups = new Map<string, any[]>();
+for (const g of sorted) { const k = initial(g.zh); if (!groups.has(k)) groups.set(k, []); groups.get(k)!.push(g); }
+const keys = [...groups.keys()].sort();
+const byId = new Map(glossary.map((g) => [g.id, g]));
+---
+<Base title="术语表" navKey="glossary">
+  <div class="wrap" data-pagefind-ignore>
+    <header class="page-head"><h1>术语表</h1><p class="lead">共 {glossary.length} 条。每条只有一句解释；想看清楚，去主讲的那一章。</p></header>
+    <nav class="az" aria-label="首字母">{keys.map((k) => <a href={`#g-${k}`}>{k}</a>)}</nav>
+    {keys.map((k) => (
+      <section class="gl-group" id={`g-${k}`}>
+        <h2>{k}</h2>
+        <ul class="gl">
+          {groups.get(k)!.map((g) => {
+            const owner = chapterById.get(g.chapters?.[0]);
+            return (
+              <li id={g.id}>
+                <div class="h">{g.zh}{g.en && <span>{g.en}</span>}</div>
+                <p>{g.short}</p>
+                {g.aliases?.length > 0 && <p class="meta" style="font-size:13px">又称：{g.aliases.join('、')}</p>}
+                <div class="ln">
+                  {owner && (owner.available ? <a href={chapterUrl(owner)}>主讲章节：{owner.id} {owner.title} ›</a> : <span class="meta" style="min-height:44px;display:inline-flex;align-items:center">主讲章节：{owner.id} {owner.title}（撰写中）</span>)}
+                  {(g.related || []).filter((r: string) => byId.has(r)).map((r: string) => <a href={`#${r}`}>相关：{byId.get(r).zh}</a>)}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

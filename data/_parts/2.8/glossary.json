@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "decisive-moment",
+      "zh": "决定性瞬间",
+      "en": "decisive moment",
+      "aliases": [],
+      "short": "动作与构图同时到位的那一刹那，按下快门把它留住。",
+      "related": [
+        "long-exposure"
+      ]
+    },
+    {
+      "id": "long-exposure",
+      "zh": "长曝光",
+      "en": "long exposure",
+      "aliases": [],
+      "short": "快门开得很久，运动的东西在照片上拖成模糊或消失。",
+      "related": [
+        "decisive-moment",
+        "chronophotography"
+      ]
+    },
+    {
+      "id": "chronophotography",
+      "zh": "连续摄影",
+      "en": "chronophotography",
+      "aliases": [],
+      "short": "在极短间隔里连拍或叠拍，把一个动作分解成一连串瞬间。",
+      "related": [
+        "long-exposure"
+      ]
+    },
+    {
+      "id": "camera-movement",
+      "zh": "镜头运动",
+      "en": "camera movement",
+      "aliases": [],
+      "short": "拍摄时摄影机本身推、拉、摇、移、升降。",
+      "related": [
+        "long-take"
+      ]
+    },
+    {
+      "id": "long-take",
+      "zh": "长镜头",
+      "en": "long take",
+      "aliases": [],
+      "short": "一个镜头持续很久不剪断。",
+      "related": [
+        "camera-movement",
+        "editing-rhythm"
+      ]
+    },
+    {
+      "id": "editing-rhythm",
+      "zh": "剪辑节奏",
+      "en": "editing rhythm",
+      "aliases": [],
+      "short": "镜头长短交替形成的快慢感。",
+      "related": [
+        "long-take",
+        "montage"
+      ]
+    },
+    {
+      "id": "handscroll",
+      "zh": "手卷",
+      "en": "handscroll",
+      "aliases": [
+        "长卷"
+      ],
+      "short": "横向很长、一段段展开看的书画形制。",
+      "related": [
+        "hanging-scroll",
+        "moving-viewpoint"
+      ]
+    },
+    {
+      "id": "bi-shi",
+      "zh": "笔势",
+      "en": null,
+      "aliases": [],
+      "short": "笔画运行的方向与力道，以及它带出下一笔的趋势。",
+      "related": [
+        "bi-duan-yi-lian"
+      ]
+    }
+  ]
+}

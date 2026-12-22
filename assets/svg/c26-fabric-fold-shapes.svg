@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>两条布料褶子的剖面线：左边是薄而挺的面料，折出锐利的锯齿尖角；右边是厚而软的面料，起伏是宽而圆的波浪</title>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" stroke-linecap="round">
+    <path d="M20 120 L 45 60 L 65 130 L 90 55 L 110 125 L 135 62 L 160 120"/>
+    <path d="M200 120 C 215 60, 245 60, 260 110 C 275 150, 300 150, 315 105 C 325 75, 340 75, 345 95"/>
+  </g>
+  <g fill="#F2C94C" stroke="none">
+    <circle cx="45" cy="60" r="4"/><circle cx="90" cy="55" r="4"/><circle cx="135" cy="62" r="4"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="90" y="170">薄而挺：尖折，棱上一点亮</text>
+    <text x="272" y="170">厚而软：圆褶，几乎不亮</text>
+  </g>
+  <line x1="180" y1="30" x2="180" y2="180" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+</svg>

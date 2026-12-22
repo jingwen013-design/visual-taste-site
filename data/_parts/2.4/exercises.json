@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-4-01",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "去掉地面还深吗",
+      "question": "哪一个版本让你觉得画面更「深」，眼睛能走得更远？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": "裁掉下部",
+          "view": {
+            "crop": [
+              0.0,
+              0.0,
+              1.0,
+              0.62
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的纵深几乎都在下面四分之一：路面两侧的车辙和树脚从底边两角斜着收向画面中央地平线上的一点，眼睛顺着这两条线一路被拉进去，经过路中间带狗的行人，停在路的尽头。B 把地平线以下全部裁掉，只剩树干和云：树干一根根竖着，没有一条线带你往里走，画面变成一排竖线贴在天上。也有人选 B，因为中间几棵树明显比两边的矮，仍有一点远近——但「越远越小」只是弱线索，「收拢的线」才是这张画纵深的骨架。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-02",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 2,
+      "title": "站着看还是走着看",
+      "question": "两张都是横长的画。哪一张让你觉得自己是站在一个地方看出去的？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhaomengfu-autumn-colors-1295",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "qingcourt-qingming-hongqiao-1736",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的两座山（右边尖三角、左边圆顶）都落在画面中段同一条水平线上，前面的沙洲和水岸一层层水平铺开，越远越往上摆，像站在一处高地上平平望出去，视点是一个。B 的桥、屋顶、街道都从斜上方俯看，左下桥头的人和右上角路上的人只差一点大小，画得一样清楚，没有一个点让视线收住，你只能沿着人流一段一段看过去——这是边走边看。也有人选 B：这一段被单独截出来，像一个固定的窗口；但想象它向左右接下去，每一段的俯看角度都一样，你始终在移动。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-03",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 3,
+      "title": "有没有尽头",
+      "question": "哪一张你能「一直往旁边走下去」，而不会走到尽头？",
+      "options": [
+        {
+          "key": "A",
+          "work": "qingcourt-qingming-hongqiao-1736",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里屋檐、桥栏、街道的边线大致彼此平行，向左上斜去却不汇聚到任何一点；画面左右两边被切断的屋顶和人群，看起来都还会接着往外延伸。B 的路沿和两排树全部收向中央地平线上那一点，那一点就是「终点」，视线走到那里就停了。也有人选 B：路的尽头之外还有天空和远方，好像还能继续走；但在画面里，所有的线都在那一点结束。消失点给你一个终点，平行的斜线给你一条路。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-04",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 4,
+      "title": "远山贴在哪一层",
+      "question": "哪一张里，远处的山（或海）更像「贴」在画面上，而不是退到远处？",
+      "options": [
+        {
+          "key": "A",
+          "work": "bruegel-harvesters-1565",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "cezanne-sainte-victoire-1902",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的山在上方偏左，轮廓被一道深色线描出来；右上角天空的蓝绿色块和山体的色块一样大、一样浓；山脚下远处田里的土黄，和画面底部近处的土黄几乎是同一个颜色。远处没有变淡，于是它和近处站在同一层表面上。A 左上的海湾和村庄变成发蓝的浅灰、房子没有细节，和右下饱和的金黄麦田差别很大，一层层往后退。也有人选 A：左上那片远景颜色接近天空，像一块平涂的布景——空气透视做到极致，远景也会显得平，但它是向后平，而不是向前贴。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-4-05",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 5,
+      "title": "前景是一把尺子",
+      "question": "哪个版本里，雪中的寺门显得更远？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-kinryuzan-1856",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hiroshige-kinryuzan-1856",
+          "svg": null,
+          "label": "去掉灯笼和红柱",
+          "view": {
+            "crop": [
+              0.24,
+              0.37,
+              0.7,
+              0.58
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 顶部的大灯笼被画框切掉上缘，左边的红柱上下都被切断，它们大得像贴在眼前；对比之下，中间的红色寺门只有灯笼的几分之一，距离一下子被拉开。B 裁掉了灯笼和红柱，寺门成了画面里最大的东西之一，雪景变成一张普通的远景，深度只剩撑伞行人的大小差。也有人选 B：没有前景挡着，寺门四周的空间更开阔、更像「远处」——但「远」需要一个近处来对照，前景就是那把尺子。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-4-06",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 6,
+      "title": "空白有没有形状",
+      "question": "只看方框里的白色部分：哪一张里，空白也像一个有形状的东西？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c24-fg-plain.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c24-fg-reversible.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 中央一块深色，四周的白是一片均匀的空，离四条边各不相等，眼睛不会去看它的形状——白只是底。B 的锯齿线把方框分成两半，右边白色的每个齿都伸进左边的黑里，左边黑色的齿也伸进白里；你会在「黑的是形」和「白的是形」之间来回切换，这就是图与底可以互换。写字时，「口」「日」框内的空白、两个字之间的空隙，好的时候就像 B 的白：有自己的形状。也有人选 A：色块居中、边缘柔和，它和方框之间那一圈白也像一个「环」——这说明只要你去看，任何空白都能被看成形。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-07",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 7,
+      "title": "哪个空间可信",
+      "question": "两张图都有一片往里伸的地面。哪一个空间你更「信」，愿意走进去？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wiene-caligari-asylum-1920",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种选择都成立。B 的路沿和树脚收向同一点，树的高矮随距离均匀变小，地面的明暗也平缓自然，多数人觉得可以走进去。A 地上的明暗条纹从三个拱门下扇形铺开，越往右越斜，彼此的角度和拱门对不上；右边那把真实的扶手椅放进这个画出来的空间，比例显得别扭——这种「不可信」正是影片想要的梦魇感。选 A 的人往往是被这种不安吸引：空间不一定要可信，它也可以故意让你站在门口犹豫。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-08",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 8,
+      "title": "哪个形说得出",
+      "question": "闭上眼回想，哪一个的「形状」更容易用一句话说出来？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-pantheon-oculus-118",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "gaudi-casa-batllo-1904",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 可以说成「一个圆孔，外面一圈光面，再外面一圈圈向中心变小的方格」，圆和方都能命名，你几乎能用圆规和直尺把它画出来。B 中间那栋楼的鳞片屋顶、骨头状的阳台、拉长的底层窗框都不规则，每个洞口形状都不一样，记得住「像活的」这种感觉，却很难说出具体形状。也有人选 B：它右边的邻楼是一整面方格窗，很好描述——但题目问的是中间那栋。几何形给人秩序和可把握感，有机形给人生命感和不确定。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "edit-2-4-01",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "框住消失点",
+      "question": "拖动取景框，找到让这张画看起来「最深」的位置。",
+      "work": "hobbema-middelharnis-1689",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.0,
+            "size": 0.45
+          },
+          "initial": [
+            0.5,
+            0.32
+          ],
+          "target": [
+            0.48,
+            0.68
+          ],
+          "tolerance": 0.12,
+          "unit": null
+        }
+      ],
+      "explanation": "一开始取景框停在上面，只框住树干和云，画面是平的。往下拖，当框里同时出现底部的路面和中央地平线上路的尽头时，两条车辙忽然收拢，纵深一下子出现。停在中心约 (0.48, 0.68) 处：框的下缘是路面，中间是带狗的行人，上部是树列收拢的地方。纵深来自「收拢的线 + 低地平线」，而不是来自树本身。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "edit-2-4-02",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 2,
+      "title": "去掉颜色还远吗",
+      "question": "把饱和度拉到 0 变成黑白，左上方的海湾还远吗？再推到 200 看看有什么变化。",
+      "work": "bruegel-harvesters-1565",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 时，左上方的海湾和村庄仍然很远：它们的明度接近天空，和周围几乎没有对比；右下前景的麦田、人物衣服和树干明暗反差很强。空气透视的骨架是「越远越浅、对比越弱」，颜色去掉了，骨架还在。推到 200 时，近处的金黄更刺眼，远处的蓝也更蓝，冷暖拉开，距离感略有增加——颜色是加强项，明暗才是骨架。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-4-03",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 3,
+      "title": "把门框框进来",
+      "question": "拖动取景框：让雪中的寺门显得最远，框要放在哪里？",
+      "work": "hiroshige-kinryuzan-1856",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.7,
+            "size": 0.6
+          },
+          "initial": [
+            0.6,
+            0.66
+          ],
+          "target": [
+            0.5,
+            0.45
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "一开始取景框在右下，只框住雪地、寺门和行人，看起来是一张平淡的雪景。往左上拖，让框的上缘吃进灯笼的下半部、左缘吃进红柱：近处有了又大又被切断的东西，寺门立刻退后。停在中心约 (0.5, 0.45) 处，灯笼的底、红柱、寺门、五重塔都在框里，三层前后关系最清楚。前景是纵深的尺子；这里看的是层次，不是主体放在哪里。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "ana-2-4",
+      "type": "analysis",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "一座没讲过的教堂",
+      "question": "用三到五句话分析这张画里的空间：你站在哪里？深度从哪里来？画里的形状给你什么感觉？",
+      "work": "saenredam-assendelft-1649",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "视点很低，几乎就在长椅顶的高度，而且站在中轴线上：地面石板的接缝、两侧长椅的边线都向中央通道尽头那扇门收拢，这是一张清楚的一点透视。深度还来自重复：一排排圆柱和拱券越往里越小、越密，像尺子上的刻度；中间跪着的小人和尽头的门又给出尺度。前景左边的木长椅和右边的灰色石台像两扇门板，把你「钉」在近处，后面的空间因此更深。画里几乎全是几何形——圆柱、半圆拱、矩形长椅、方格屋梁，没有一个有机形；白墙和拱顶几乎没有阴影，形体靠轮廓和细微的明度差立住，整个空间显得空、亮、安静，甚至有点冷。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了自己站的位置（高低、居中还是偏一侧）"
+        },
+        {
+          "id": "c2",
+          "text": "我找到了制造纵深的具体线索（收拢的线、重复变小、前景）"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了形状是几何形还是有机形，并说了它带来的感觉"
+        },
+        {
+          "id": "c4",
+          "text": "我提到了前景、中景、远景中的至少两层"
+        },
+        {
+          "id": "c5",
+          "text": "我的每个判断都指向了画面上的具体位置"
+        }
+      ],
+      "explanation": "先找地面上的线往哪里收，再找最近的东西是什么、它在画面的哪个角；然后数一数画里有没有一条曲线不是圆弧。",
+      "elements": [
+        "form_space"
+      ]
+    }
+  ]
+}

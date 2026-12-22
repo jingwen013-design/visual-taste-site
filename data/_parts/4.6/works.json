@@ -1,0 +1,1390 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vankerm-evening-gown-1894",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "晚礼服",
+        "en": "Evening Gown",
+        "original": "Avondjapon"
+      },
+      "creators": [
+        {
+          "zh": "范克姆夫人时装屋",
+          "en": "Mme Van Kerm",
+          "role": "时装屋",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1894–1895 年",
+        "start": 1894,
+        "end": 1895,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、丝绒、纱、蚀刻花边、鲸须",
+      "dimensions": "前长 148 cm，后长 205 cm，腰围 65 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "BK-1973-342",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/DcwAc/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/DcwAc/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/DcwAc/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.747,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/DcwAc",
+        "photo_credit": "照片：荷兰国立博物馆"
+      },
+      "alt": "灰色背景前，白色人台穿着一件米白色缎面长裙：两只鼓起的短袖上覆着白色花边，腰间一条尖角腰带，裙面织着竖直的粉绿玫瑰花枝，裙脚两侧露出拖地的边角。",
+      "source_url": "https://id.rijksmuseum.nl/200115576",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可为公有领域标记（PDM 1.0）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "泡泡袖撑宽肩、尖腰带收紧腰、长裙放开：一眼就是 X。",
+      "today_question": "这件裙子哪里最宽、哪里最窄？用手指描一圈外轮廓。",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "布鲁塞尔的范克姆夫人时装屋（Mme Van Kerm）约 1894 年做的这件晚礼服，先眯眼看外轮廓：肩部被两只泡泡袖撑到最宽，往下在尖角腰带处收到最窄，再从腰下一路放开到地——一个标准的 X。再看料子：缎面上一道道竖直的长亮条，是厚缎从腰下撑成的管状褶，褶子是立着的，不贴腿。最后提醒自己，这是一张正面照。荷兰国立博物馆的记录写着：裙子前长 148 厘米、后长 205 厘米，后中是系带开口，背后还有两道深褶——这些在正面照里只剩裙脚两侧一点拖尾的边角。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.115,
+                  0.17
+                ],
+                [
+                  0.885,
+                  0.17
+                ],
+                [
+                  0.62,
+                  0.385
+                ],
+                [
+                  0.87,
+                  0.93
+                ],
+                [
+                  0.13,
+                  0.93
+                ],
+                [
+                  0.38,
+                  0.385
+                ]
+              ],
+              "closed": true,
+              "label": "肩被泡泡袖撑宽，腰收窄，裙摆放开：一个 X。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.37,
+                0.355,
+                0.26,
+                0.06
+              ],
+              "label": "尖角腰带压在最窄处，把视线引到腰上。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.35,
+                0.45,
+                0.3,
+                0.45
+              ],
+              "label": "缎面上一道道竖直亮条：厚缎撑成管状的褶。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.8,
+                0.1,
+                0.15
+              ],
+              "label": "两侧露出的拖尾：后长比前长多出 57 厘米。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-gazette-bon-ton-eros-1924",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《高雅品味报》1924 年第 9 期第 51 图：爱神（沃斯晚装与外套）",
+        "en": "Gazette du Bon Ton, 1924, No. 9, Pl. 51: Eros. Robe et manteau pour le soir, de Worth",
+        "original": "Eros. Robe et manteau, pour le soir, de Worth"
+      },
+      "creators": [
+        {
+          "zh": "乔治·巴尔比耶",
+          "en": "George Barbier",
+          "role": "原画",
+          "life": "1882–1932"
+        },
+        {
+          "zh": "沃斯时装屋",
+          "en": "House of Worth",
+          "role": "服装设计",
+          "life": null
+        },
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": "印制",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1924 年",
+        "start": 1924,
+        "end": 1924,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "纸本照相制版印刷，模板手工上色",
+      "dimensions": "24.6 × 19.1 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-2009-1815",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/NDaag/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/NDaag/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/NDaag/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.778,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/NDaag",
+        "photo_credit": null
+      },
+      "alt": "米色纸上画着两位短发女子站在一根紫色大理石柱两侧，柱顶是一尊男子半身石像；左边女子穿细肩带的棕金色长裙，胯部系一条打褶宽带，右边女子裹着带灰色流苏的宽大斗篷。",
+      "source_url": "https://id.rijksmuseum.nl/200519479",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可为公有领域标记（PDM 1.0）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "直筒长裙、胯部腰线、被拉长到九个多头高的人：读时装版画的比例。",
+      "today_question": "左边那件裙子的腰线落在哪里？离肩有几个头长？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "这张 1924 年《高雅品味报》（Gazette du Bon Ton）的时装版画，按乔治·巴尔比耶（George Barbier）的原画印制，画的是沃斯时装屋（House of Worth）的晚装与外套。先看左边那件：从肩带到下摆几乎是一个竖长方形，不收腰、不放摆，是 H 型。腰线在哪？那条打褶的宽带落在胯部，躯干被拉成一整段。再用头长量一下：画中人有九个多头高，比真人修长得多——时装版画会把身体拉长，看比例时要打个折扣。右边的斗篷把全身裹住，轮廓圆鼓，看不出腰。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.235,
+                  0.42
+                ],
+                [
+                  0.33,
+                  0.42
+                ],
+                [
+                  0.345,
+                  0.76
+                ],
+                [
+                  0.225,
+                  0.76
+                ]
+              ],
+              "closed": true,
+              "label": "左边这件从肩到下摆几乎是一个竖长方形。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.22,
+                  0.55
+                ],
+                [
+                  0.345,
+                  0.55
+                ]
+              ],
+              "closed": false,
+              "label": "腰线落在胯部，躯干被拉成一整段。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.215,
+                0.34,
+                0.06,
+                0.058
+              ],
+              "label": "以头长为尺：画中人有九个多头高。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.58,
+                0.38,
+                0.16,
+                0.4
+              ],
+              "label": "右边的斗篷裹住全身，轮廓圆鼓，看不出腰。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-dress-1795",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "连衣裙",
+        "en": "Dress",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1795–1797 年",
+        "start": 1795,
+        "end": 1797,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、棉",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "C.I.37.46.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/DP101986.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ci/web-large/DP101986.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ci/original/DP101986.jpg",
+        "display_w": 555,
+        "large_w": 1777,
+        "aspect": 0.888,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "灰色背景前，人台穿着一件白色长裙，斜侧面朝左；胸下系一条黄白条纹饰带，裙身直落到地，裙脚一圈荷叶边，一条黄白条纹长带从肩后垂下，在身后拖到地上。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/82284",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：API isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "腰线提到胸下，裙身直落：身体被拉成一根柱子。",
+      "today_question": "这条裙子的腰线在哪里？下身因此显得长还是短？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "这件英国连衣裙做于 1795–1797 年，用来练“找腰线”。黄白条纹的饰带系在胸部正下方，离肩只有一掌宽；腰线以下，白色布料几乎不受阻挡地直落到地，整个人被拉成一根柱子。用头长来量：这条腰线大约在第二个头长处，比自然腰高出一截，所以下身显得格外长。这张照片是斜侧面拍的，因此还能看到正面照里藏起来的东西：一条条纹长带从肩后垂下，在身后拖成后裾。裙脚一圈荷叶边压住下摆，让直筒稳稳落地。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.33,
+                  0.31
+                ],
+                [
+                  0.53,
+                  0.32
+                ]
+              ],
+              "closed": false,
+              "label": "腰线（饰带）在胸下，离肩只有一掌宽。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.43,
+                  0.34
+                ],
+                [
+                  0.43,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "腰线以下布料直落到地，不撑也不收。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.42,
+                0.26,
+                0.52
+              ],
+              "label": "从肩后垂下的条纹长带：转到侧面才看得见。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.31,
+                0.82,
+                0.31,
+                0.1
+              ],
+              "label": "裙脚一圈荷叶边压住下摆。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "grapanche-dinner-dress-1884",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "晚宴礼服",
+        "en": "Dinner dress",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "格拉庞什夫人",
+          "en": "Mme. Grapanche",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1884–1886 年",
+        "start": 1884,
+        "end": 1886,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "C.I.63.23.3a, b",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/DT200601.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ci/web-large/DT200601.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ci/original/DT200601.jpg",
+        "display_w": 500,
+        "large_w": 2978,
+        "aspect": 0.8,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "灰色背景前，人台穿着一件深红色丝绸长裙，侧面朝左；上身贴合，腰后堆起一大团向后突出的褶，裙身前片有黑色丝绒斜条和细密竖褶，裙尾向右后方拖在地上。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/82880",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：API isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "侧面一看，腰后伸出一个平台：正面照看不见的廓形。",
+      "today_question": "描一下这条裙子背后的轮廓线，它在哪里突然转弯？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "格拉庞什夫人（Mme. Grapanche）1884–1886 年做的这件晚宴礼服，大都会艺术博物馆特意从侧面拍。描一下前后两条轮廓：前面几乎是一条直线，从胸口顺下来到地；后面却在腰下突然向后伸出一个平台，再顺着斜坡拖成后裾。这个平台靠里面的{{term bustle|裙撑}}撑起，丝绸在上面堆成大团的褶。如果只有正面照，你会以为这是一条普通的长裙。所以看馆藏照片的第一条习惯：找有没有侧面图或背面图；没有，就提醒自己，轮廓只看到了一半。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.37,
+                  0.14
+                ],
+                [
+                  0.36,
+                  0.33
+                ],
+                [
+                  0.58,
+                  0.4
+                ],
+                [
+                  0.6,
+                  0.58
+                ],
+                [
+                  0.82,
+                  0.74
+                ],
+                [
+                  0.97,
+                  0.84
+                ]
+              ],
+              "closed": false,
+              "label": "背后轮廓：腰下突然向后伸出，再顺坡拖到地。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.2,
+                  0.18
+                ],
+                [
+                  0.2,
+                  0.32
+                ],
+                [
+                  0.15,
+                  0.6
+                ],
+                [
+                  0.12,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "前面的轮廓几乎是一条直线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.33,
+                0.3,
+                0.27,
+                0.24
+              ],
+              "label": "腰后堆起的大团褶：下面撑着裙撑。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.72,
+                0.42,
+                0.16
+              ],
+              "label": "拖在地上的后裾：穿着走路时跟在身后。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "worcester-corset-1880",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "紧身胸衣",
+        "en": "Corset",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "伍斯特紧身胸衣公司",
+          "en": "Worcester Corset Company",
+          "role": null,
+          "life": "1872–1901"
+        }
+      ],
+      "date": {
+        "display": "约 1880 年",
+        "start": 1880,
+        "end": 1880,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "棉、金属、骨",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2009.300.3110a, b",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/50.105.43_CP4.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ci/web-large/50.105.43_CP4.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ci/original/50.105.43_CP4.jpg",
+        "display_w": 600,
+        "large_w": 1947,
+        "aspect": 0.974,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "白色人台躯干上穿着一件浅灰蓝色胸衣，上宽、腰窄、下宽；表面布满竖向缝线，正中一排金属钩扣从上到下，胸口两侧各有一片横向细密的绗缝，边缘滚着驼色布边。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/158012",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：API isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "礼服外面的细腰，是里面这副骨架压出来的。",
+      "today_question": "胸衣上的竖线在哪里最密？那里正好是身体的哪个部位？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "伍斯特紧身胸衣公司（Worcester Corset Company）约 1880 年的这件胸衣，是那一代礼服里面的骨架。先看外轮廓：上宽、腰窄、下宽，一个沙漏——你在同时期礼服外面看到的细腰，就是它压出来的。再看表面：一道道竖向的缝线是骨撑的槽，越靠近腰越密，把布变成一个硬壳；正中一根挺直的前撑，钩扣一路扣下；胸口两片横向的绗缝加强了弧度。以后看人台上的旧礼服，可以多问一句：人台里面有没有垫出这样一个形？没有的话，礼服的腰就撑不出当年的样子。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.17,
+                  0.11
+                ],
+                [
+                  0.79,
+                  0.11
+                ],
+                [
+                  0.66,
+                  0.47
+                ],
+                [
+                  0.83,
+                  0.74
+                ],
+                [
+                  0.5,
+                  0.93
+                ],
+                [
+                  0.14,
+                  0.74
+                ],
+                [
+                  0.33,
+                  0.47
+                ]
+              ],
+              "closed": true,
+              "label": "外轮廓：上宽、腰窄、下宽，一个沙漏。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.2,
+                0.08,
+                0.62
+              ],
+              "label": "正中一根挺直的前撑，钩扣一路扣下。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.25,
+                0.2,
+                0.45
+              ],
+              "label": "竖向缝线是骨撑的槽，越近腰越密。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.26,
+                0.13,
+                0.18,
+                0.15
+              ],
+              "label": "胸口横向的绗缝加强胸部的弧度。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-habit-a-la-disposition-1780",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "\"按位刺绣\"男装上衣面料",
+        "en": "Habit à la disposition",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1780–1790 年",
+        "start": 1780,
+        "end": 1790,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1998.191a–d",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/1998.191a_F.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ci/web-large/1998.191a_F.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ci/original/1998.191a_F.jpg",
+        "display_w": 600,
+        "large_w": 3057,
+        "aspect": 1.373,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "一块平铺的金黄色缎子，上半部散布着一朵朵小花枝，下半部中间绣着成排的白色垂带、花环和花束，最下面是一排粉色与白色的玫瑰，左右两侧留出空地。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/80608",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：API isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "texture"
+      ],
+      "summary": "还没裁开的布上，刺绣已经按衣片的位置绣好。",
+      "today_question": "这块布上，刺绣最密的区域有清楚的边界吗？边界在哪里？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "这块金黄色缎子是 1780–1790 年意大利一件男装上衣的面料，还没有裁开。这种做法叫“按位刺绣”（à la disposition）：先在整块料子上按衣片的位置把刺绣绣好，再裁剪缝制。看图：花环、垂带和一排玫瑰只集中在下半部的一块区域里，边界清楚，两侧留着空地；上面则撒着一朵朵小花，怎么裁都不会切断主图。最下面那排玫瑰排成一条直线，像一条预先定好的边。大都会藏品页上同一套的另一块布，刺绣沿着一条弯曲的前襟线走——衣服的形状，在布上就已经画好了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.43,
+                0.67,
+                0.49
+              ],
+              "label": "花环和垂带只绣在这一块，边界清楚。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.16,
+                  0.895
+                ],
+                [
+                  0.83,
+                  0.895
+                ]
+              ],
+              "closed": false,
+              "label": "最下一排玫瑰排成直线，像预先定好的边。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.04,
+                0.04,
+                0.92,
+                0.36
+              ],
+              "label": "上面散点小花铺满：怎么裁都不切断主图。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.45,
+                0.13,
+                0.5
+              ],
+              "label": "主图两侧留出空地，裁剪时有余地。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-uncut-robe-1890",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "未裁剪的袍料",
+        "en": "Uncut Robe",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1890 年代",
+        "start": 1890,
+        "end": 1900,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝纱、刺绣",
+      "dimensions": "共三幅：142.2 × 77.5 cm；279.4 × 77.5 cm；279.4 × 77.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1976.1088",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1976.1088/1976.1088_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1976.1088/1976.1088_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1976.1088/1976.1088_print.jpg",
+        "display_w": 517,
+        "large_w": 1953,
+        "aspect": 0.574,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：克利夫兰艺术博物馆"
+      },
+      "alt": "一幅竖长的浅蓝色丝纱平铺着，左半边和上部空白；右下部有一块用金线勾边的区域，边线从右上斜下再竖直落下，区域里绣着金色凤鸟、粉白牡丹和圆形寿字。",
+      "source_url": "https://clevelandart.org/art/1976.1088",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "金线先勾出衣片轮廓，刺绣只绣在线内：裁剪前就知道会落在哪。",
+      "today_question": "金线勾出的那块形状，像衣服的哪一部分？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "这件约 1890 年代的“未裁剪的袍料”，是同一个思路在中国的版本。克利夫兰艺术博物馆的说明写得很直白：这三幅丝纱本来要裁开、缝成一件袍子。图上是其中一幅。看金线勾的那条边：它从右上斜着下来，再竖直落下、横着收住，围出一块衣片的形状；凤鸟、牡丹和寿字只绣在这条线以内，线外是大片空白的浅蓝纱。也就是说，刺绣在裁剪之前，就已经知道自己会落在身体的哪个位置。和上一件意大利面料对照着看，两地的匠人在做同一件事。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.93,
+                  0.19
+                ],
+                [
+                  0.72,
+                  0.31
+                ],
+                [
+                  0.51,
+                  0.43
+                ],
+                [
+                  0.51,
+                  0.8
+                ],
+                [
+                  0.97,
+                  0.81
+                ]
+              ],
+              "closed": false,
+              "label": "金线勾出衣片的轮廓，刺绣只在线内。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.05,
+                0.4,
+                0.88
+              ],
+              "label": "线外大片留空：裁片时这里不在轮廓之内。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.55,
+                0.5,
+                0.4,
+                0.25
+              ],
+              "label": "凤鸟、牡丹与寿字都排在轮廓之内。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-noh-costume-1675",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "能剧戏服（縫箔）：垂樱与花卉",
+        "en": "Nō Costume (Nuihaku) with Blossoming Trees and Flowers",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1675–1699 年",
+        "start": 1675,
+        "end": 1699,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "绸地刺绣，贴金箔",
+      "dimensions": "164 × 138 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1974.36",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1974.36/1974.36_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1974.36/1974.36_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1974.36/1974.36_print.jpg",
+        "display_w": 750,
+        "large_w": 1714,
+        "aspect": 1.116,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：克利夫兰艺术博物馆"
+      },
+      "alt": "深蓝背景前，一件金色长袍展开挂在黑漆衣架上，两只袖子和衣身组成一个大 T 字；肩背和下摆绣着垂樱花树与插着鸢尾的花篮，腰部一段几乎空白。",
+      "source_url": "https://clevelandart.org/art/1974.36",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "展开就是一个 T：直边裁片上，花树跨过中缝连成一幅画。",
+      "today_question": "这件衣服摊开像哪个字母？上面哪棵花树跨过了中线？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "这件能剧戏服（nuihaku，縫箔）展开挂在衣架上，正好让我们看清{{term flat-pattern-cutting|平面裁剪}}：两只袖子和衣身都是直边的长方形，摊开是一个 T。正中有一道竖线，是两幅布缝合的背中缝；看上面那棵垂樱，它横跨中缝，左右两幅接成一棵完整的树——纹样是把整件衣服当成一张画来布置的。再看腰臀一带，几乎空着，花树集中在肩背和下摆。克利夫兰艺术博物馆的说明提到，腰部不饰纹样是当时的风尚，这类戏服穿在外衣里面，只露出一部分：纹样的位置，是按穿在身上会露出来的地方排的。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.145,
+                  0.065
+                ],
+                [
+                  0.84,
+                  0.065
+                ],
+                [
+                  0.84,
+                  0.35
+                ],
+                [
+                  0.66,
+                  0.35
+                ],
+                [
+                  0.66,
+                  0.86
+                ],
+                [
+                  0.31,
+                  0.86
+                ],
+                [
+                  0.31,
+                  0.35
+                ],
+                [
+                  0.145,
+                  0.35
+                ]
+              ],
+              "closed": true,
+              "label": "摊开是一个 T：袖和身全是直边。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.485,
+                  0.065
+                ],
+                [
+                  0.485,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "背中缝：两幅布在这里缝合。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.38,
+                0.24,
+                0.18,
+                0.19
+              ],
+              "label": "这棵垂樱跨过中缝，左右接成一棵树。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.32,
+                0.43,
+                0.33,
+                0.08
+              ],
+              "label": "腰臀一段几乎不绣：纹样按露出的位置排。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "breitner-girl-white-kimono-1894",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "穿白色和服的女孩",
+        "en": "Girl in a White Kimono",
+        "original": "Meisje in witte kimono"
+      },
+      "creators": [
+        {
+          "zh": "乔治·亨德里克·布赖特纳",
+          "en": "George Hendrik Breitner",
+          "role": null,
+          "life": "1857–1923"
+        }
+      ],
+      "date": {
+        "display": "1894 年",
+        "start": 1894,
+        "end": 1894,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "59 × 57 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-3584",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/cQMKz/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/cQMKz/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/cQMKz/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.971,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/cQMKz",
+        "photo_credit": null
+      },
+      "alt": "深色室内，一个女孩斜躺在堆着靠垫和毯子的长榻上，一只手臂枕在脑后；她穿着白色和服，一只宽大的袖子被抬起的手臂拉成斜线垂下，另一只袖子直直垂着，袖面上点缀着红色小花。",
+      "source_url": "https://id.rijksmuseum.nl/200108304",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可为公有领域标记（PDM 1.0）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "form_space"
+      ],
+      "summary": "同样的直边袖子，挂在抬起的手臂上，就成了一条斜线。",
+      "today_question": "两只袖子各被身体的什么动作拉成了什么形状？",
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "布赖特纳（George Hendrik Breitner）1894 年画的这幅《穿白色和服的女孩》，画的是一件“穿着”的和服。把它和上面展开的能剧戏服对照：同样的直边袖子，挂在抬起的手臂上，就被拉成一条斜线，布顺着重力折下来；另一只袖子垂着，下缘仍是一条平直的边——它还是那块长方形。膝下的布料层层堆叠，没有腰线，形状全由躺姿给出。领口和袖口露出一点红色，那是里面一层，平铺展示时几乎看不到。看馆藏服装时，找一张同时代的穿着图像来对照，就能补上人台丢掉的那一半：重量、姿态和动作。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.3,
+                0.22,
+                0.39
+              ],
+              "label": "垂下的袖子仍是一块直角长方形。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.73,
+                  0.1
+                ],
+                [
+                  0.5,
+                  0.2
+                ],
+                [
+                  0.27,
+                  0.42
+                ]
+              ],
+              "closed": false,
+              "label": "另一只袖子被抬起的手臂拉成一条斜线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.33,
+                0.55,
+                0.36,
+                0.38
+              ],
+              "label": "膝下布料堆叠：没有腰线，形状由躺姿给出。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.52,
+                0.24,
+                0.12,
+                0.12
+              ],
+              "label": "领口露出的一点红：穿着时才看得到的里层。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "fortuny-delphos-1920",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "\"德尔斐\"褶裥长裙",
+        "en": "Delphos",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "福图尼",
+          "en": "Fortuny",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1920 年代",
+        "start": 1920,
+        "end": 1929,
+        "precision": "decade",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、玻璃",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2005.328",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/123027",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met API isPublicDomain=false，无开放图片，只给藏品页链接与自绘示意图"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-fortuny-delphos-1920.svg",
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "time_motion"
+      ],
+      "summary": "静止时是一根柱子，走起来褶子才打开：只看照片会漏掉一半。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.6",
+          "text": "福图尼（Fortuny）的“德尔斐”（Delphos）长裙，大都会艺术博物馆这件登记为 1920 年代，图片仍在版权期内，只能点链接看。它最适合练“静止和运动的差别”。博物馆照片里，它穿在人台上：极细密的竖褶挤在一起，整条裙像一根柱子，几乎看不出布有多软。一旦有人穿着走动，褶子会在下半段像扇子一样打开，再随步子合上——示意图只画了这个变化。所以看这类衣服的照片，要问一句：它的好处，是不是只在动起来时才出现？藏品页的材质栏写着“丝、玻璃”，可以去找找玻璃用在了哪里。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0.08,
+                0.14,
+                0.82
+              ],
+              "label": "静止时竖褶挤在一起，整条裙是一根柱子。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.64,
+                0.66,
+                0.3,
+                0.25
+              ],
+              "label": "迈步时下摆被腿带起，褶子像扇子打开。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.794,
+                  0.087
+                ],
+                [
+                  0.817,
+                  0.5
+                ],
+                [
+                  0.922,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "同一道褶：上半段贴身，下半段才展开。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

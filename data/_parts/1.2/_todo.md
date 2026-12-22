@@ -1,0 +1,9 @@
+- [删除] anon-pont-du-gard-c1（加尔桥照片，owner 1.2）：Commons 图在本地缓存中只有 960px 一档 status=ok，1920px 为 pending、500px 未抓，三档未核齐；建造年代（清单标 †）也无权威页。按规则不入库，节奏图例改用 anon-cordoba-mezquita-786。请总控把加尔桥从登记表移出或转 retired。
+- [换作品] 节奏图例 → anon-cordoba-mezquita-786（科尔多瓦大清真寺内景老照片，2.5 已入库，owner 2.5）：只作 {{fig}}，不写 patch。请总控在其 used_by 加 1.2（uses: figure）。
+- [换作品] cmp-1-2-01 选项 B whistler-nocturne-1878 → monet-low-tide-pourville-1882（2.3 已入库）：惠斯勒一条 owner 1.3、status planned，尚无完整记录，本章不能引用。请总控在 monet-low-tide-pourville-1882 的 used_by 加 1.2（uses: compare），并从 whistler-nocturne-1878 的 used_by 去掉 1.2。
+- [换作品] cmp-1-2-01 选项 A latour-st-peter-repentant-1645 → dou-night-school-1665（2.2 已入库）：拉图尔已在本章"明暗"图例里被点名为低调，留在对比题里等于泄题。拉图尔仍以本章为 owner 写完整记录，只作图例。请总控在 dou-night-school-1665 的 used_by 加 1.2（uses: compare），并把 latour-st-peter-repentant-1645 的 1.2 uses 改为 figure。
+- [登记] legray-effect-sun-1856（清单旧写法 legray-effect-of-sun-1856）、hokusai-great-wave-1830：均用 owner 记录，只作图例，不写 patch。示范里七句样板按 2.5 记录的 Met 45434 图写成。
+- [更正] 清单"线"一节说庄野的坡道"从左下升到右上"，看图实际是蓝色坡道从左上斜到右下、雨线从右上落向左下，正文按图写。
+- [数据] hiroshige-shono-rain-1833 的 dimensions 按 CMA 来源页原样写"38 × 25.4 cm"（画面为横幅，来源页数字顺序如此）；canaletto-dolo-1735 来源页无尺寸，dimensions 为 null。
+- [术语] 本章未新增术语，正文 {{term}} 只用 _terms.json 已登记的 22 个 id；清单拟议的 contour 用已有的 contour-line，positive-negative-shape 用已有的 positive-shape + negative-space。
+- [说明] 小练习数：本章 2 个（schema 3.6 第一部分"合计 1–2 个"与本次任务"2–4 个"的交集）。

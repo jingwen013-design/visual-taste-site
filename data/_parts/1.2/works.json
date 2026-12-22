@@ -1,0 +1,418 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "hiroshige-shono-rain-1833",
+      "title": {
+        "zh": "东海道五十三次·庄野 白雨",
+        "en": "Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō",
+        "original": "東海道五十三次之内　庄野　白雨"
+      },
+      "creators": [
+        {
+          "zh": "歌川广重",
+          "en": "Utagawa Hiroshige",
+          "role": null,
+          "life": "1797–1858"
+        }
+      ],
+      "date": {
+        "display": "1833 年",
+        "start": 1833,
+        "end": 1833,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "彩色木版画",
+      "dimensions": "38 × 25.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1948.306",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.498,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "暴雨中一条蓝色的坡道从左上斜向右下，左边几个人抬着轿子弓身上坡，右边一人举着伞往下跑，满幅是斜落的细雨线，右侧竹丛被风压弯。",
+      "source_url": "https://clevelandart.org/art/1948.306",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "elements": [
+        "line_rhythm",
+        "time_motion"
+      ],
+      "summary": "斜坡、斜雨、弯腰的人和压弯的竹子，整张画都被风推着。",
+      "today_question": "雨线朝哪边斜？竹丛又被吹向哪边？"
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "vangogh-two-poplars-1889",
+      "title": {
+        "zh": "圣雷米附近阿尔皮耶山中的两棵白杨",
+        "en": "Two Poplars in the Alpilles near Saint-Rémy",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "文森特·梵高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "1889 年",
+        "start": 1889,
+        "end": 1889,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "61.6 × 45.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1958.32",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+        "display_w": 673,
+        "large_w": 2543,
+        "aspect": 0.748,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "两棵细高的黄橙色白杨树立在画面中央，背后是笔触翻卷的深蓝天空和蓝绿色的山坡，树间露出一座房子，右下是一条浅色小路和石块。",
+      "source_url": "https://clevelandart.org/art/1958.32",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "elements": [
+        "color",
+        "texture"
+      ],
+      "summary": "两棵黄橙色的白杨，插在一片翻卷的蓝色里。",
+      "today_question": "画里最暖的颜色在哪？紧挨着它的是什么颜色？"
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "latour-st-peter-repentant-1645",
+      "title": {
+        "zh": "忏悔的圣彼得",
+        "en": "Saint Peter Repentant",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "乔治·德·拉图尔",
+          "en": "Georges de La Tour",
+          "role": null,
+          "life": "1593–1652"
+        }
+      ],
+      "date": {
+        "display": "1645 年",
+        "start": 1645,
+        "end": 1645,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "114 × 95 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1951.454",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
+        "display_w": 727,
+        "large_w": 2769,
+        "aspect": 0.814,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "昏暗的屋里，一位头发稀疏、留着胡子的老人侧身坐着，双手合握，抬头望向右上方；左上方台面上站着一只公鸡，左下角地上的提灯透出亮光，照亮他的脸、手和脚。",
+      "source_url": "https://clevelandart.org/art/1951.454",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "elements": [
+        "light"
+      ],
+      "summary": "一盏提灯照亮暗屋里的一张脸和一双手，其余都沉在暗褐里。",
+      "today_question": "这幅画里亮的地方有几处？它们加起来占画面多大？"
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "canaletto-dolo-1735",
+      "title": {
+        "zh": "《景色》组画：布伦塔河畔的多洛镇",
+        "en": "Views: View of Dolo, A Town on the Brenta, West of Venice",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "卡纳莱托",
+          "en": "Antonio Canaletto",
+          "role": null,
+          "life": "1697–1768"
+        }
+      ],
+      "date": {
+        "display": "1735–1746 年",
+        "start": 1735,
+        "end": 1746,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "蚀刻版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1925.1239.4",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1925.1239.4/1925.1239.4_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1925.1239.4/1925.1239.4_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1925.1239.4/1925.1239.4_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.421,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白线刻的河边小镇：一条河从画面左下向中间远处延伸，左岸是一栋大宅和一排房子，右岸是一座带高钟楼的教堂，前景河岸上有行人、推车，水里有小船和一排木桩。",
+      "source_url": "https://clevelandart.org/art/1925.1239.4",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "河岸的房子一路变小，把眼睛带进画面深处。",
+      "today_question": "左岸的房子哪一栋最远？它比最近的那栋小多少？"
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "heda-gilt-cup-1635",
+      "title": {
+        "zh": "有镀金酒杯的静物",
+        "en": "Still Life with a Gilt Cup",
+        "original": "Stilleven met vergulde bokaal"
+      },
+      "creators": [
+        {
+          "zh": "威廉·克拉斯·赫达",
+          "en": "Willem Claesz Heda",
+          "role": null,
+          "life": "1594–1680"
+        }
+      ],
+      "date": {
+        "display": "1635 年",
+        "start": 1635,
+        "end": 1635,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板油画",
+      "dimensions": "87.8 × 112.6 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "accession": "SK-A-4830",
+      "image": {
+        "thumb": "https://iiif.micr.io/UjEro/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/UjEro/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/UjEro/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.288,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/UjEro",
+        "photo_credit": null
+      },
+      "alt": "铺着白桌布的桌上摆着一只高高的金色带盖酒杯、一把带盖的锡壶、一只盛着淡绿酒的大玻璃杯、一只倒下的银杯、几盘牡蛎和面包，右边垂着一条削了一半的柠檬皮。",
+      "source_url": "https://id.rijksmuseum.nl/200109354",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "金、锡、玻璃、亚麻、柠檬皮：一张桌上摆满了不同的“手感”。",
+      "today_question": "不用手摸，你怎么分出哪件是金属、哪件是玻璃？"
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "embed": "image",
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "hokusai-red-fuji-1830",
+      "title": {
+        "zh": "富岳三十六景·凯风快晴",
+        "en": "South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji",
+        "original": "冨嶽三十六景　凱風快晴"
+      },
+      "creators": [
+        {
+          "zh": "葛饰北斋",
+          "en": "Katsushika Hokusai",
+          "role": null,
+          "life": "1760–1849"
+        }
+      ],
+      "date": {
+        "display": "1830 年代初",
+        "start": 1830,
+        "end": 1835,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "彩色木版画",
+      "dimensions": "25.6 × 37.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1930.189",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.459,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一座红褐色的大山占满画面右半部，山顶残留着白色的雪纹，背后是蓝天和一排排白色的鳞状云，左下角山脚是深蓝色、密密麻麻的小点状树林。",
+      "source_url": "https://clevelandart.org/art/1930.189",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "elements": [
+        "color",
+        "form_space"
+      ],
+      "summary": "一座红褐色的三角形大山，衬在一排排白云和蓝天前面。",
+      "today_question": "山的两条坡线一样斜吗？哪一边更陡？"
+    }
+  ]
+}

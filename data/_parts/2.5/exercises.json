@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-5-01",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "哪条线写出了手速",
+      "question": "两件都布满弯曲的线。哪一件的线更能让你感觉到手的快慢？",
+      "options": [
+        {
+          "key": "A",
+          "work": "huangtingjian-lianpo-1095",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的线在一笔之内由粗变细：右边几行墨浓、线粗，往左几行墨枯、线发灰并露出白丝，右起第三行上方的大圈还拖出一根极细的游丝——快慢和轻重写在线里。B 的发丝线从左到右粗细几乎一样，边缘光滑，间距均匀，是匀速画出来的。也有人选 B，因为 B 的波浪线更多、看上去更「流动」；但那种流动来自形状的弯曲，不来自手的轻重。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-02",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 2,
+      "title": "哪一张更有分量",
+      "question": "两件都只用黑白的线。哪一件里的东西更有分量、像能摸到？",
+      "options": [
+        {
+          "key": "A",
+          "work": "durer-knight-death-devil-1513",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "ingres-bentinck-1815",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的马臀、马腹铺满顺着肌肉走的平行弧线，骑士身后右上方的树丛是交叉排线压出来的深黑，线叠成了「面」和「体」。B 的脸只有轻轻一圈轮廓，衣服靠右侧一条长轮廓线交代，只在两侧毛皮镶边处有一片短笔触，大面积是白纸。B 轻盈，A 厚重。也有人选 B：它的长轮廓线干净准确，人站得很稳；但「分量」主要取决于线有没有去铺暗部。",
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-5-03",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 3,
+      "title": "哪一张更静",
+      "question": "两件画面里都有大量平行的线。哪一件更静？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "seurat-circus-sideshow-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的栏杆是一道横线，中间的乐手、左边三人、左侧树干都是竖的，画面顶上一排灯饰等距排开，像被钉在墙上。A 的雨线略向左下斜，桥从左下斜向右上，桥上的人弯腰前冲，几组斜线互相交叉。横竖让人站住，斜线让人往前倒。也有人觉得 A 更静，因为雨幕把一切声音都盖住了——那是情绪上的静，不是线的静。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-04",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 4,
+      "title": "排队还是节奏",
+      "question": "两件画面里都是一群相似的身体。哪一件的重复更像音乐里的节奏，而不只是排队？",
+      "options": [
+        {
+          "key": "A",
+          "work": "muybridge-animal-locomotion-horses-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "degas-dance-class-1874",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的格子等大等距，马的姿态只在腿上一点点变，整体像一张表格，秩序很强。B 的舞者有大有小：左下角近处的舞者占了一大块，中间几个中等，右后方站成一排的很小，间距忽密忽疏、高低错落，眼睛会在她们之间跳着走，最后停在右边拄杖老师那根竖线上。选 A 的理由也成立：沿一排读，马腿的变化有清楚的拍子，像节拍器；B 更像一段即兴。",
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-5-05",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 5,
+      "title": "情绪变了吗",
+      "question": "哪一件更像写字的人情绪在中途变了？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhuyunming-winter-journey-ming",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-jinsushan-sutra-1060",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 右半边的字大而黑，笔画挤在一起，越往左越小越淡，行距也松开，最左几个字轻得像收尾时吐出的一口气；起伏不规则。B 每行字数相同，字一样大，行距相等，从右端到左端像同一个心跳。也有人选 B：细看它每个字的撇捺长短不同，也有微小的变化；但那是稳定之中的细节，不是情绪的转折。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-06",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 6,
+      "title": "哪一张想往里走",
+      "question": "哪一张更让你想往里走？",
+      "options": [
+        {
+          "key": "A",
+          "work": "delamotte-upper-gallery-1854",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-cordoba-mezquita-786",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两者都靠「重复 + 透视渐变」。A 的圆环一个套一个、越来越小，中轴上的木板把眼睛直接送到中心，是一条单线的吸力。B 的柱子和双层拱往各个方向排开，深浅交替的拱石一层叠一层，中间一条通道汇到右侧远处的亮点，但两旁还有无数岔路。喜欢目标明确的人会选 A；喜欢被一片节奏包围、有点迷路感的人会选 B。区别在于节奏是一条线，还是一片面。",
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-5-07",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 7,
+      "title": "哪件显得修长",
+      "question": "只看衣服本身，哪一件让穿的人显得更修长？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-robe-printed-cotton-1775",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-robe-brocade-1765",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的细竖条纹从肩一路往下，到裙子上顺着裙撑微微斜开，眼睛跟着条纹上下走。B 的花枝向四面蔓延，深色叶片一簇簇散在左右两大片裙面上，眼睛在花与花之间横向停留；裙撑又把两侧撑得很宽。A 赢在线的方向。补一句：竖条纹不是万能的，粗而宽的竖条或横条纹会有别的效果，关键看线把眼睛往哪里带。也有人选 B，因为 B 前襟中间两道竖向褶边也拉出了一条竖线。",
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-5-08",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 8,
+      "title": "哪一排有拍子",
+      "question": "两排木桩，哪一排让你更想跟着打拍子？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c25-cmp-posts-even.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c25-cmp-posts-grouped.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的九根木桩一样高、一样宽、间距相等，看两根就知道全部，眼睛很快就不再往右走。B 的六根木桩分成三组：左边两根、中间一根、右边三根，组内挨得紧，组与组之间留出空，右边那组中间还有一根更高。眼睛会在组与组之间停一下再出发，这就是拍子。也有人选 A，觉得均匀才安心——那是秩序感，不是节奏感。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "edit-2-5-01",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "框住三格看马跑",
+      "question": "取景框现在只框住一匹马和一个空格。把它挪到别处，让马的动作变成一段可以「读」的变化。停在你觉得马最像在跑的位置。",
+      "work": "muybridge-animal-locomotion-horses-1887",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 3.2,
+            "size": 0.36
+          },
+          "initial": [
+            0.78,
+            0.665
+          ],
+          "target": [
+            0.31,
+            0.525
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "停在第三排左边三格时，三匹马的前腿依次从收拢到伸出，变化有了方向，一格格读下去就像看见马在跑。只框住一格，马只是一个姿态；框到第四排的空格或格子外的白纸，节奏就断了。也可以试第二排左边三格：变化更小，像慢动作。重复要连续出现三次左右，变化才读得出来。",
+      "elements": [
+        "line_rhythm",
+        "time_motion"
+      ]
+    },
+    {
+      "id": "edit-2-5-02",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 2,
+      "title": "对比度与交替",
+      "question": "把对比度往两头推。拱上深浅相间的楔石，在哪一头最先消失、在哪一头最跳？",
+      "work": "anon-cordoba-mezquita-786",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 20,
+          "max": 200,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 140,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 50% 左右，拱石的深浅几乎融成一片灰，只剩柱子的竖线，交替的节奏就消失了；推到 140% 左右，正上方和左上方的拱石一深一浅清清楚楚，像黑白琴键，往深处排的每一道拱都在重复同一个拍子。再往上推，暗部糊成一团，远处的拱反而看不清。交替的节奏靠的是两种单元之间的明度差。",
+      "elements": [
+        "line_rhythm",
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-5-03",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 3,
+      "title": "去掉颜色还在下雨吗",
+      "question": "把颜色关掉。画面里的「动」还在吗？它靠的是什么？",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 0,
+          "unit": null
+        }
+      ],
+      "explanation": "变成黑白后，蓝绿的河水和土黄的桥都褪成灰，但雨还在下：天空里那些细长的斜线、斜向右上的桥面、弯腰前冲的行人都还在，动感几乎没少。这说明这张画的动势主要来自线的方向，而不是颜色。颜色负责的是湿冷的气氛——切回彩色时，你会觉得是温度回来了，而不是动作回来了。",
+      "elements": [
+        "line_rhythm",
+        "color"
+      ]
+    },
+    {
+      "id": "ana-2-5",
+      "type": "analysis",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "一张没讲过的速写",
+      "question": "用三到五句话说说这幅小画里的线：有几种不同的线？它们分别在做什么？哪里快、哪里慢？",
+      "work": "rembrandt-cottage-among-trees-1645",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画里至少有三种线。小屋的屋檐和墙用较直、较稳的线画出，下笔慢，房子因此「站住」了；左右两丛树冠是短促、打着圈的曲线和小点，笔尖压下又迅速提起，线时粗时细、断断续续，树叶像在风里动；画面下方的小路和栅栏用几根拖长的横线和斜线一带而过，最快也最省。线的粗细有明显的提按：屋顶下方和树干根部墨色最深，树冠外缘的线细而断，能看出手的快慢，和毛笔行笔很接近。另外，线几乎全集中在中间一条横带上，上方大片纸面空着，这块留白让树梢的节奏更清楚，也给了画面空气。整幅画不追求把形体描尽，而是用不同性格的线分别概括屋子、树和空气。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我区分出了至少两种性格不同的线，并说出它们各画了什么"
+        },
+        {
+          "id": "c2",
+          "text": "我提到了线的方向（横、竖、斜、曲）和它带来的静或动"
+        },
+        {
+          "id": "c3",
+          "text": "我从线的粗细或断续判断了下笔的快慢"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到了没有线的地方（留白）对节奏的作用"
+        },
+        {
+          "id": "c5",
+          "text": "我的每个判断都能在画面上指出位置"
+        }
+      ],
+      "explanation": "先找最直的线和最弯的线，它们各在哪一块；再看同一根线里有没有粗细变化；最后看纸上哪里空着。",
+      "elements": [
+        "line_rhythm"
+      ]
+    }
+  ]
+}

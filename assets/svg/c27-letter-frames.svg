@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 370" role="img">
+  <title>上半部分四个汉字各占一个等大的方格，下半部分几个几何化的拉丁字母站在上伸线、x 高线、基线、下伸线四条横线之间</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="8" y="8" width="344" height="136" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+    <text font-size="13" font-weight="700" x="20" y="30">汉字：一个字一个方格</text>
+    <rect x="28" y="44" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-dasharray="3 2"/>
+    <rect x="33" y="49" width="54" height="54" fill="#3a86c8" fill-opacity="0.12"/>
+    <text font-size="54" x="60.0" y="76.0" text-anchor="middle" dominant-baseline="central">永</text>
+    <rect x="108" y="44" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-dasharray="3 2"/>
+    <rect x="113" y="49" width="54" height="54" fill="#3a86c8" fill-opacity="0.12"/>
+    <text font-size="54" x="140.0" y="76.0" text-anchor="middle" dominant-baseline="central">字</text>
+    <rect x="188" y="44" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-dasharray="3 2"/>
+    <rect x="193" y="49" width="54" height="54" fill="#3a86c8" fill-opacity="0.12"/>
+    <text font-size="54" x="220.0" y="76.0" text-anchor="middle" dominant-baseline="central">八</text>
+    <rect x="268" y="44" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-dasharray="3 2"/>
+    <rect x="273" y="49" width="54" height="54" fill="#3a86c8" fill-opacity="0.12"/>
+    <text font-size="54" x="300.0" y="76.0" text-anchor="middle" dominant-baseline="central">法</text>
+    <text font-size="11" x="20" y="134" fill-opacity="0.8">虚线是字身框，浅蓝是字面：字字等大，可横可竖</text>
+    <rect x="8" y="160" width="344" height="200" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+    <text font-size="13" font-weight="700" x="20" y="182">拉丁字母：靠四条线排齐</text>
+    <line x1="20" y1="206" x2="270" y2="206" stroke="#d9482b" stroke-width="1" stroke-opacity="0.8"/>
+    <text font-size="12" x="276" y="210" fill="#d9482b">上伸线</text>
+    <line x1="20" y1="246" x2="270" y2="246" stroke="#3a86c8" stroke-width="1" stroke-opacity="0.8"/>
+    <text font-size="12" x="276" y="250" fill="#3a86c8">x 高线</text>
+    <line x1="20" y1="290" x2="270" y2="290" stroke="#d9482b" stroke-width="1" stroke-opacity="0.8"/>
+    <text font-size="12" x="276" y="294" fill="#d9482b">基线</text>
+    <line x1="20" y1="320" x2="270" y2="320" stroke="#3a86c8" stroke-width="1" stroke-opacity="0.8"/>
+    <text font-size="12" x="276" y="324" fill="#3a86c8">下伸线</text>
+    <rect x="30" y="214" width="6" height="76"/>
+    <rect x="56" y="214" width="6" height="76"/>
+    <rect x="30" y="249.0" width="32" height="6"/>
+    <path d="M78 246 L86 246 L114 290 L106 290 z M106 246 L114 246 L86 290 L78 290 z"/>
+    <rect x="130" y="206" width="6" height="84"/>
+    <path d="M133 260 Q133 246 146 246 Q160 246 160 260 L160 290 L154 290 L154 260 Q154 252 146 252 Q138 252 136 262 z"/>
+    <rect x="180" y="246" width="6" height="74"/>
+    <ellipse cx="198" cy="268.0" rx="15" ry="19.0" fill="none" stroke="currentColor" stroke-width="6"/>
+    <ellipse cx="244" cy="268.0" rx="15" ry="19.0" fill="none" stroke="currentColor" stroke-width="6"/>
+    <text font-size="11" x="20" y="350" fill-opacity="0.8">字母宽窄、高低各不相同，只有基线把它们排成一行</text>
+  </g>
+</svg>

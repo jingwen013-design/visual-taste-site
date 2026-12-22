@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220">
+  <title>四个方格各画一种抽象的皴笔样式：密集的短竖点，回旋的弧线，斜切的方块，松长平行的长线；方格下分别标注雨点皴、卷云皴、斧劈皴、披麻皴</title>
+  <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.5">
+    <rect x="10" y="10" width="145" height="160"/><rect x="170" y="10" width="145" height="160"/>
+    <rect x="330" y="10" width="145" height="160"/><rect x="490" y="10" width="140" height="160"/>
+  </g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3">
+    <line x1="30" y1="30" x2="31" y2="40"/><line x1="44" y1="34" x2="45" y2="44"/><line x1="58" y1="28" x2="59" y2="38"/><line x1="72" y1="36" x2="73" y2="46"/><line x1="86" y1="30" x2="87" y2="40"/><line x1="100" y1="34" x2="101" y2="44"/><line x1="114" y1="28" x2="115" y2="38"/><line x1="128" y1="34" x2="129" y2="44"/>
+    <line x1="36" y1="56" x2="37" y2="66"/><line x1="50" y1="60" x2="51" y2="70"/><line x1="64" y1="54" x2="65" y2="64"/><line x1="78" y1="62" x2="79" y2="72"/><line x1="92" y1="56" x2="93" y2="66"/><line x1="106" y1="60" x2="107" y2="70"/><line x1="120" y1="54" x2="121" y2="64"/><line x1="134" y1="60" x2="135" y2="70"/>
+    <line x1="30" y1="84" x2="31" y2="94"/><line x1="44" y1="88" x2="45" y2="98"/><line x1="58" y1="82" x2="59" y2="92"/><line x1="72" y1="90" x2="73" y2="100"/><line x1="86" y1="84" x2="87" y2="94"/><line x1="100" y1="88" x2="101" y2="98"/><line x1="114" y1="82" x2="115" y2="92"/><line x1="128" y1="88" x2="129" y2="98"/>
+    <line x1="36" y1="110" x2="37" y2="120"/><line x1="50" y1="114" x2="51" y2="124"/><line x1="64" y1="108" x2="65" y2="118"/><line x1="78" y1="116" x2="79" y2="126"/><line x1="92" y1="110" x2="93" y2="120"/><line x1="106" y1="114" x2="107" y2="124"/><line x1="120" y1="108" x2="121" y2="118"/><line x1="134" y1="114" x2="135" y2="124"/>
+    <line x1="30" y1="136" x2="31" y2="146"/><line x1="58" y1="134" x2="59" y2="144"/><line x1="86" y1="136" x2="87" y2="146"/><line x1="114" y1="134" x2="115" y2="144"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M190 150 Q200 90 240 80 Q280 74 286 110 Q288 136 262 136 Q244 134 248 116"/>
+    <path d="M205 150 Q214 110 244 104 Q270 100 272 122"/>
+    <path d="M182 70 Q196 30 236 28 Q268 28 270 52 Q270 66 254 64"/>
+    <path d="M236 150 Q250 128 274 132 Q300 138 296 160"/>
+  </g>
+  <g fill="currentColor" opacity="0.85">
+    <path d="M345 40 L400 28 L388 66 L350 74 Z"/>
+    <path d="M395 70 L455 56 L446 98 L402 104 Z" opacity="0.7"/>
+    <path d="M348 92 L392 82 L384 124 L344 132 Z" opacity="0.8"/>
+    <path d="M398 112 L458 104 L450 146 L404 156 Z" opacity="0.6"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M505 30 Q520 80 512 150"/><path d="M520 28 Q536 80 528 152"/><path d="M536 34 Q552 84 545 150"/>
+    <path d="M552 30 Q570 82 562 150"/><path d="M568 36 Q586 84 579 152"/><path d="M584 32 Q602 82 596 150"/><path d="M600 40 Q616 86 612 150"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="82" y="192">雨点皴：短、密、近于竖</text>
+    <text x="242" y="192">卷云皴：回旋、湿润</text>
+    <text x="402" y="192">斧劈皴：侧锋、方硬</text>
+    <text x="560" y="192">披麻皴：长、松、平行</text>
+    <text x="320" y="214" font-size="13" opacity="0.75">只是笔触形状的示意，不是任何一幅画的局部</text>
+  </g>
+</svg>

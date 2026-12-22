@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "hue",
+      "zh": "色相",
+      "en": "hue",
+      "aliases": [],
+      "short": "颜色\"是什么色\"，红、黄、蓝、绿等。",
+      "related": [
+        "saturation",
+        "value",
+        "color-wheel"
+      ]
+    },
+    {
+      "id": "saturation",
+      "zh": "饱和度",
+      "en": "saturation",
+      "aliases": [
+        "彩度"
+      ],
+      "short": "颜色有多纯多鲜，越接近灰越低。",
+      "related": [
+        "hue",
+        "value"
+      ]
+    },
+    {
+      "id": "color-temperature",
+      "zh": "冷暖",
+      "en": "color temperature",
+      "aliases": [
+        "色温"
+      ],
+      "short": "颜色给人的冷热感：偏橙红为暖，偏蓝绿为冷。",
+      "related": [
+        "hue"
+      ]
+    },
+    {
+      "id": "color-wheel",
+      "zh": "色相环",
+      "en": "color wheel",
+      "aliases": [],
+      "short": "按彩虹顺序首尾相接排成的一圈颜色。",
+      "related": [
+        "complementary-colors",
+        "analogous-colors"
+      ]
+    },
+    {
+      "id": "complementary-colors",
+      "zh": "互补色",
+      "en": "complementary colors",
+      "aliases": [],
+      "short": "色相环上正对面的两种颜色，并置时彼此显得更鲜。",
+      "related": [
+        "color-wheel",
+        "simultaneous-contrast"
+      ]
+    },
+    {
+      "id": "analogous-colors",
+      "zh": "邻近色",
+      "en": "analogous colors",
+      "aliases": [],
+      "short": "色相环上相邻的几种颜色，放在一起温和统一。",
+      "related": [
+        "color-wheel",
+        "monochromatic"
+      ]
+    },
+    {
+      "id": "monochromatic",
+      "zh": "同类色",
+      "en": "monochromatic",
+      "aliases": [],
+      "short": "同一色相只变深浅与鲜灰的一组颜色。",
+      "related": [
+        "analogous-colors",
+        "limited-palette"
+      ]
+    },
+    {
+      "id": "equiluminance",
+      "zh": "等明度",
+      "en": "equiluminance",
+      "aliases": [],
+      "short": "两种颜色色相不同而亮度相同，并置时交界发软、浮动。",
+      "related": [
+        "value",
+        "hue"
+      ]
+    },
+    {
+      "id": "simultaneous-contrast",
+      "zh": "同时对比",
+      "en": "simultaneous contrast",
+      "aliases": [
+        "色彩的相互作用"
+      ],
+      "short": "同一块颜色放在不同底色上，看起来会不一样。",
+      "related": [
+        "complementary-colors"
+      ]
+    },
+    {
+      "id": "limited-palette",
+      "zh": "限制用色",
+      "en": "limited palette",
+      "aliases": [],
+      "short": "主动只用很少几种颜色完成一整幅画面。",
+      "related": [
+        "monochromatic"
+      ]
+    },
+    {
+      "id": "qing-lv-shan-shui",
+      "zh": "青绿山水",
+      "en": "blue-and-green landscape",
+      "aliases": [],
+      "short": "以石青、石绿等矿物颜料为主色的山水画法。",
+      "related": [
+        "mo-fen-wu-se"
+      ]
+    },
+    {
+      "id": "mo-fen-wu-se",
+      "zh": "墨分五色",
+      "en": null,
+      "aliases": [],
+      "short": "用焦、浓、重、淡、清概括一管墨能画出的深浅层次。",
+      "related": [
+        "value",
+        "zhang-mo"
+      ]
+    }
+  ]
+}

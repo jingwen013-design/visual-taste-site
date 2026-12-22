@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "thomson-yuen-fu-monastery-1873",
+      "group": null,
+      "owner": "3.6",
+      "used_by": [],
+      "title_zh": "闽江畔的 Yuen Fu 寺",
+      "creator_zh": "约翰·汤姆森",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.6": [
+          "identify"
+        ]
+      },
+      "source_hint": "克利夫兰艺术博物馆 2026.63（碳素照片）；cma:2026.63",
+      "note": "顶替 anon-horyuji-c7 在 id-3-6-05 的辨认用途（法隆寺已在代表作精讲中揭晓答案）",
+      "status": "planned",
+      "list_refs": {}
+    }
+  ]
+}

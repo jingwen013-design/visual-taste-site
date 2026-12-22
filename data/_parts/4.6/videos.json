@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-met-sleeping-beauties-tour",
+      "title": {
+        "zh": "《睡美人：唤醒时装》展览导览",
+        "original": "Sleeping Beauties: Reawakening Fashion—Exhibition Tour with Andrew Bolton | Met Exhibitions"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "q2bOFdvcLEc",
+      "url": "https://www.youtube.com/watch?v=q2bOFdvcLEc",
+      "start": 0,
+      "end": null,
+      "duration": 1164,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "服装研究院主管策展人安德鲁·博尔顿带看 2024 年展览。留意人台的姿势与朝向、灯从哪边打来，以及展览怎样用影像和投影补回衣服“动”与“被穿”的一面。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-chanel-ss24-couture-show",
+      "title": {
+        "zh": "香奈儿 2024 春夏高级定制秀",
+        "original": "CHANEL Spring-Summer 2024 Haute Couture Show — CHANEL Shows"
+      },
+      "channel": "CHANEL",
+      "channel_url": "https://www.youtube.com/@CHANEL",
+      "kind": "trailer",
+      "youtube_id": "r3rSwIUXBr4",
+      "url": "https://www.youtube.com/watch?v=r3rSwIUXBr4",
+      "start": 0,
+      "end": null,
+      "duration": 893,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "品牌官方频道发布的秀场影像。从第一套到最后一套只盯一个变量，比如裙长或颜色；再留意模特迈步时，哪些料子跟着摆、哪些纹丝不动。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-met-court-suit-conservation",
+      "title": {
+        "zh": "18 世纪宫廷礼服：服装研究院修复室幕后",
+        "original": "18th-Century Court Suit: Behind the Scenes at The Costume Institute Conservation Laboratory"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "RznVyqjjUBk",
+      "url": "https://www.youtube.com/watch?v=RznVyqjjUBk",
+      "start": 0,
+      "end": null,
+      "duration": 74,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "修复师贴近看一套 18 世纪宫廷男装。留意刺绣沿着哪些边缘走，镜头贴近时丝线的光泽和针脚方向；对照本章那块还没裁开的按位刺绣面料。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

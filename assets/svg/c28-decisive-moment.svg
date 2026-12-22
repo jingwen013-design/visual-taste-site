@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>一条抛物线上一个圆点的五个位置，中间最高处的一点被方框框出，前后各两点用浅色表示</title>
+  <path d="M20 180 Q180 -40 340 180" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <g fill="currentColor" opacity="0.35">
+    <circle cx="60" cy="112" r="9"/><circle cx="115" cy="62" r="9"/><circle cx="245" cy="62" r="9"/><circle cx="300" cy="112" r="9"/>
+  </g>
+  <circle cx="180" cy="46" r="11" fill="#D9822B"/>
+  <rect x="150" y="18" width="60" height="56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="60" y="140">前</text><text x="300" y="140">后</text><text x="180" y="96">这一刻</text>
+  </g>
+</svg>

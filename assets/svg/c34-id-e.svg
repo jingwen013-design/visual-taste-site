@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img">
+  <title>竖长版面：左上一块高高的黑色长条，上面竖排一行白字；右上一个粗黑圆环，中部一根红色横条；一条粗黑斜线从左下穿到右上，左下一个红色三角，右边两行小字</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="0.5" y="0.5" width="359" height="479" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+    <rect x="24" y="24" width="140" height="300" fill="#d9482b"/>
+    <rect x="164" y="160" width="172" height="26" fill="currentColor"/>
+    <circle cx="260" cy="90" r="46" fill="none" stroke="currentColor" stroke-width="10"/>
+    <text x="0" y="0" font-size="30" font-weight="800" fill="#ffffff" transform="translate(110 300) rotate(-90)">造型课</text>
+    <line x1="24" y1="440" x2="336" y2="250" stroke="currentColor" stroke-width="6"/>
+    <text x="186" y="360" font-size="16" font-weight="700">学生作品</text>
+    <text x="186" y="382" font-size="13">开放三天</text>
+    <polygon points="40,360 100,360 40,420" fill="currentColor"/>
+  </g>
+</svg>

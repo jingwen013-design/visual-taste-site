@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 176">
+  <title>两个相同的三角形体块：左边受光面橙、背光面蓝，右边只有浅灰和深灰</title>
+  <rect x="20" y="20" width="150" height="120" fill="#9DB4CC"/>
+  <polygon points="45,140 95,70 145,140" fill="#E8A66A"/>
+  <polygon points="95,70 145,140 160,140 110,70" fill="#5E6FA3"/>
+  <rect x="190" y="20" width="150" height="120" fill="#B5B5B5"/>
+  <polygon points="215,140 265,70 315,140" fill="#C9C9C9"/>
+  <polygon points="265,70 315,140 330,140 280,70" fill="#6E6E6E"/>
+  <text x="95" y="162" font-size="13" text-anchor="middle" fill="currentColor">暖光、冷影</text>
+  <text x="265" y="162" font-size="13" text-anchor="middle" fill="currentColor">只有明暗</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>三层剪影：两侧被画框切掉的深色门柱和顶上的横梁是前景，中间一个小人是中景，最后面是一条浅色山脊是远景</title>
+  <path d="M0,150 L60,110 L120,130 L190,95 L260,125 L360,105 V220 H0 Z" fill="currentColor" fill-opacity="0.2"/>
+  <g fill="currentColor" fill-opacity="0.6"><circle cx="180" cy="148" r="7"/><rect x="174" y="156" width="12" height="26"/></g>
+  <g fill="currentColor"><rect x="0" y="0" width="38" height="220"/><rect x="322" y="0" width="38" height="220"/><rect x="0" y="0" width="360" height="26"/></g>
+  <g font-size="13" text-anchor="middle">
+    <text x="180" y="18" fill="#C0392B">前景（被切断）</text>
+    <text x="230" y="172" fill="currentColor">中景</text>
+    <text x="250" y="96" fill="currentColor">远景</text>
+  </g>
+</svg>

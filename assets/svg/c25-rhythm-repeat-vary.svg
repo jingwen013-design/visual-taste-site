@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+  <title>上排七个大小相同、间距相同的圆点；下排七个圆点从左到右先由小变大再变小，间距也随之疏密变化</title>
+  <g fill="currentColor">
+    <circle cx="30" cy="40" r="9"/><circle cx="80" cy="40" r="9"/><circle cx="130" cy="40" r="9"/><circle cx="180" cy="40" r="9"/><circle cx="230" cy="40" r="9"/><circle cx="280" cy="40" r="9"/><circle cx="330" cy="40" r="9"/>
+    <circle cx="24" cy="104" r="4"/><circle cx="52" cy="104" r="7"/><circle cx="92" cy="104" r="11"/><circle cx="148" cy="104" r="16"/><circle cx="214" cy="104" r="12"/><circle cx="268" cy="104" r="8"/><circle cx="318" cy="104" r="5"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="6" y="20">完全重复</text><text x="6" y="142">重复中有变化</text>
+  </g>
+</svg>

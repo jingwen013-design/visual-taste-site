@@ -1,0 +1,28 @@
+---
+// C-Gallery（{{gallery}}）：2–4 张 thumb，点开进作品页；署名合并折叠，任何时候都能点开
+import Stage from './Stage.astro';
+import Credit from './Credit.astro';
+import { readSvg } from '../lib/data';
+import { workUrl } from '../lib/url';
+interface Props { list: any[]; chapter: string }
+const { list, chapter } = Astro.props;
+const n = list.length;
+---
+<div class="figure">
+  <div class="bleed">
+    <div class={`gallery n${n}`}>
+      {list.map((w, i) => (
+        <a class="cell" href={workUrl(w.id, chapter)} aria-label={`第 ${i + 1} 张：${w.alt || '仅链接作品'}`}>
+          <span class="k" data-pagefind-ignore>{i + 1}</span>
+          {w.embed === 'image' ? <Stage w={w} tier="thumb" band={false} hideId eager={i < 2} /> : (
+            w.diagram_svg && readSvg(w.diagram_svg) ? <div class="stage" style="--a:1" set:html={readSvg(w.diagram_svg)!.html} /> : <div class="stage"><div class="fallback" data-pagefind-ignore style="display:flex">仅链接作品</div></div>
+          )}
+        </a>
+      ))}
+    </div>
+  </div>
+  <details class="src" data-pagefind-ignore data-credit>
+    <summary><span aria-hidden="true">ⓘ</span> 来源与许可 <small>（展开会看到作者和作品名）</small></summary>
+    {list.map((w, i) => w.embed === 'image' ? <div style="display:flex;gap:8px"><span class="credit" data-pagefind-ignore>{i + 1}.</span><Credit w={w} /></div> : <p class="credit" data-pagefind-ignore>{i + 1}. {w.title.zh} · 仅链接 · <a href={w.source_url} target="_blank" rel="noopener">官方页面 ↗</a></p>)}
+  </details>
+</div>

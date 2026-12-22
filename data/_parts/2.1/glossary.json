@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "composition",
+      "zh": "构图",
+      "en": "composition",
+      "aliases": [],
+      "short": "画面里各样东西放在哪里、占多大、彼此怎样排布。",
+      "related": [
+        "visual-weight",
+        "balance",
+        "rule-of-thirds"
+      ]
+    },
+    {
+      "id": "visual-weight",
+      "zh": "视觉重量",
+      "en": "visual weight",
+      "aliases": [],
+      "short": "画面某处吸引眼睛、让人觉得\"重\"的程度，大、暗、鲜艳的地方通常更重。",
+      "related": [
+        "balance",
+        "composition"
+      ]
+    },
+    {
+      "id": "balance",
+      "zh": "平衡",
+      "en": "balance",
+      "aliases": [],
+      "short": "画面左右上下的轻重彼此抵消，让人觉得站得稳。",
+      "related": [
+        "visual-weight"
+      ]
+    },
+    {
+      "id": "leading-lines",
+      "zh": "引导线",
+      "en": "leading lines",
+      "aliases": [],
+      "short": "画面里把眼睛一路带向某处的线条，如路、河岸、栏杆。",
+      "related": [
+        "implied-line",
+        "composition"
+      ]
+    },
+    {
+      "id": "rule-of-thirds",
+      "zh": "三分法",
+      "en": "rule of thirds",
+      "aliases": [],
+      "short": "横竖各两条线把画面分成九格，把重要的东西放在线上或交点附近。",
+      "related": [
+        "golden-ratio",
+        "composition"
+      ]
+    },
+    {
+      "id": "golden-ratio",
+      "zh": "黄金比例",
+      "en": "golden ratio",
+      "aliases": [],
+      "short": "约 1 比 1.618 的比例，常被用来安排长短与分割。",
+      "related": [
+        "rule-of-thirds"
+      ]
+    },
+    {
+      "id": "empty-space",
+      "zh": "留白",
+      "en": "empty space",
+      "aliases": [],
+      "short": "有意空着不画的区域，让主体透气，也给眼睛停留的地方。",
+      "related": [
+        "negative-space",
+        "bu-bai"
+      ]
+    },
+    {
+      "id": "frame-within-frame",
+      "zh": "框中框",
+      "en": "frame within a frame",
+      "aliases": [],
+      "short": "用门、窗、拱等在画面里再围出一个框，把视线圈向框内。",
+      "related": [
+        "composition"
+      ]
+    },
+    {
+      "id": "bu-bai",
+      "zh": "布白",
+      "en": null,
+      "aliases": [],
+      "short": "书法里安排字内与字间空白的大小和形状，使黑白都匀称。",
+      "related": [
+        "ji-bai-dang-hei",
+        "zhang-fa",
+        "empty-space"
+      ]
+    },
+    {
+      "id": "zhang-fa",
+      "zh": "章法",
+      "en": null,
+      "aliases": [],
+      "short": "一整幅字里行与行、字与字的整体安排。",
+      "related": [
+        "bu-bai",
+        "xing-qi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+- [站点] 台北故宫：2026-11-25 iiifod.npm.gov.tw 请求 info.json 连接被重置（本次脚本连发 6 个均失败，未在首次失败后立即停，记录在此）；等待 65 s 后再试仍被重置，停止访问 npm.gov.tw 全站（含 digitalarchive）。
+- [站点] Commons：API 两次 429（与其他子代理共用出口），均按 60 s 退避后恢复；最后一次请求 upload.wikimedia.org 原图（非缩略图）连续两次 429，此后停止访问 Commons。
+- [作品] huizong-shitie-song（宋徽宗诗帖）：台北故宫不通；Commons 上只有全卷长条（宽高比 > 12）或标 CC0 的台北故宫带色卡图（许可存疑、不能裁切），均不合规。未入库，本章不用。正负形的书法入口改为正文 ✎ 引用块 + 自绘 c24-counter-spaces。
+- [作品] worth-evening-dress-1882（沃斯晚礼服）：Met web-large 只有 484 px（display_w < 500）；Commons Met OA 镜像 Evening_dress_MET_DP285734.jpg（1551×2000，CC0）thumb 500/1280 均 200，但 large 档（原图 URL，原图宽 < 1920）两次 429，未测到 200。未入库，本章不用。复测通过后可按：thumb/display 用 500px-/1280px-，large 用原图 URL，display_w 1280、large_w 1551、aspect 0.775（已看图，标注草稿：外轮廓 structure、腰 region [0.44,0.31,0.21,0.09]、裙尾 region [0.13,0.62,0.25,0.27]）。
+- [换图源] hiroshige-kinryuzan-1856：改用 Commons 上 Met OA 批量上传的同一张 DP121552（2624×3840，CC0），解决 edit-2-4-03 与 cmp-2-4-05 的分辨率问题（Met web-large 只有 427 px）。
+- [换图源] bruegel-harvesters-1565：改用 Commons File:The_Harvesters.jpg（3811×2809，PD-Art），作品信息按 Met 435809。
+- [换图源] zhaomengfu-autumn-colors-yuan：台北故宫不通，改用 Commons File:鵲華秋色圖.jpg（Yorck Project，2717×786，PD-Art-YorckProject），不再用 IIIF pct:59.5,0,17,100。画上有元贞元年纪年，按规则录为 1295 年（precision year），date.source_url 为 Commons 上转录台北故宫说明文字的文件页（台北故宫原页本次无法访问）。登记表 id 年代段为 yuan，与 date 不一致，请总控决定是否改 id（如 zhaomengfu-autumn-colors-1295）。dimensions 两个来源不一致（28.4×90.2 / 28.4×93.2），填 null；accession 未核到，填 null。
+- [换图源] qingcourt-qingming-hongqiao-1736：台北故宫不通，改用 Commons File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version)_08.jpg（3080×2036，虹桥段，PD），不再用 IIIF 区域。2.8 写 note 时请按这张图定坐标。
+- [年代] anon-pantheon-oculus-125：建造年代 118–125 取自 Google Arts & Culture 上意大利联合国教科文组织全国委员会青年委员会提供的条目（文化部 cultura.gov.it 页面当天拒绝连接，pantheonroma.com 无年代）。按 range 录入 start=118，与 id 年代段 125 不一致；2.2 的 anon-pantheon-lightspot-125 应用同一年代。建议总控复核或换 UNESCO 页面。
+- [备选] anon-pantheon-oculus-125 为室内照片（意大利无全景自由，但建筑本身为古代公有领域）：核验日 Commons 文件页未见删除模板。备选：若被删，cmp-2-4-08 可改用 c24-geometric-organic 两侧图形作 SVG 选项。
+- [作者] gaudi-casa-batllo-1904：高迪生卒未在本次来源页核到，life 填 null。巴特罗之家年代 1904–1906 为高迪改建年代（casabatllo.es），原建筑 1877 年。
+- [patch 依赖] fankuan-travelers-song（2.1 owner）因台北故宫不通未入库，本章已从先看再讲、精讲、对比中全部撤下（先看再讲改用鹊华秋色；cmp-2-4-02 改为鹊华秋色 vs 清院本）。guoxi-early-spring-1072（2.2 owner）同为台北故宫图源，本章不再引用（概念段改用自绘 c24-three-distances；视频仍链台北故宫官方《早春图》短片）。两件恢复后可补回精讲（现 13 件，上限 20）。
+- [patch 依赖] rothstein-dust-storm-1936（2.2 owner，Commons 同一文件、无 region）：本章 patch 的标注按该文件 1280px 档实测；若 2.2 未能入库，合并会失败，届时需删本章 patch 与正文那一行。
+- [patch] welles-citizen-kane-1941：diagram_svg 归 2.1（w-welles-citizen-kane-1941），本章 note 不画标注（annotations: []，不足精讲 2–5 条的要求），改在正文紧跟自绘概念图 c24-deep-focus-layers。请总控决定是否接受这一例外，或改为不计入本章精讲。
+- [对比] 清单 cmp-2-4-06（龙袍 vs 沃斯）因沃斯未入库改为 SVG 正负形对比；cmp-2-4-07（诗帖 vs 祭姪文稿）因两件都依赖台北故宫改为卡里加里 vs 霍贝玛（开放题）。本章不再用 yanzhenqing-jizhi-tang。
+- [视频] vid-npm-guoxi-early-spring：浏览器内确认可播放，约 0:40 处画面字幕点出高远、深远、平远，start 取 30；全片为配乐与舞蹈的艺术短片，无口播讲解。KU 讲座（62 分钟）未能定出 15 分钟内的片段，只放延伸链接。B 站均未找到官方上传。
+- [术语] data/_parts/_terms.json 不存在，本章 glossary.json 为空，正文未用 {{term}}。建议登记（owner 2.4）：geometric-shape 几何形、organic-shape 有机形、negative-space 负形（若 2.1 未登记）、figure-ground 图底关系、vanishing-point 消失点、linear-perspective 线性透视、aerial-perspective 空气透视、san-yuan 三远、moving-viewpoint 散点透视、foreground 前景、deep-focus 深焦、bokeh 焦外虚化、flatness 平面性、silhouette 廓形。登记后可在正文首次出现处加 {{term}}。
+- [标注] 所有标注在 1280 px（卡里加里 960 px、Met 两件 599 px）display 档上加网格目测；阶段 3 需在真实页面复核。

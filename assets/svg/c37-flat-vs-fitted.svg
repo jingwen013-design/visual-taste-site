@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+  <title>左边是平面裁剪：几块直边长方形布拼成一个平放的 T 字形，接缝全是直线；右边是立体裁剪：前片、后片和袖片都是曲线裁片，前片上有两个三角形的省道</title>
+  <line x1="300" y1="20" x2="300" y2="300" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M30 50 L270 50 L270 150 L200 150 L200 270 L100 270 L100 150 L30 150 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="100" y1="50" x2="100" y2="150"/><line x1="200" y1="50" x2="200" y2="150"/>
+    <line x1="150" y1="50" x2="150" y2="270"/>
+  </g>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M330 60 Q350 52 366 58 Q372 80 392 84 L398 120 Q400 160 404 200 L404 250 L330 250 Z"/>
+    <path d="M430 60 Q446 52 466 58 L470 90 Q464 120 470 160 L474 250 L432 250 L430 160 Z"/>
+    <path d="M500 120 Q520 70 545 70 Q570 70 590 120 L582 270 L508 270 Z"/>
+  </g>
+  <g fill="#D9822B" fill-opacity="0.85" stroke="none">
+    <path d="M352 250 L358 170 L364 250 Z"/>
+    <path d="M378 250 L382 180 L388 250 Z"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="150" y="296">平面裁剪：直布拼成 T 字</text>
+    <text x="150" y="316">平放就是平的，靠穿法成形</text>
+    <text x="455" y="296">立体裁剪：曲线裁片加省道</text>
+    <text x="455" y="316">缝起来是一个贴身的壳</text>
+  </g>
+</svg>

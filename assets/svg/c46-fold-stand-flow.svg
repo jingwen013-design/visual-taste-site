@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>两条裙子的褶对比：左边厚而挺的料子，褶从腰下发出后保持成直的管状，下摆离开身体张开；右边薄而软的料子，褶线弯曲、贴着腿往下流，下摆收拢</title>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M70 24 L110 24 L150 196 L30 196 Z"/>
+    <path d="M250 24 L290 24 C298 80 300 140 296 196 L244 196 C240 140 242 80 250 24 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+    <path d="M80 30 L58 196 M90 30 L84 196 M100 30 L112 196 M108 30 L136 196"/>
+    <path d="M258 30 C252 90 266 140 254 196 M268 30 C262 90 278 140 266 196 M278 30 C272 90 290 140 280 196 M286 30 C282 90 296 140 290 196"/>
+  </g>
+  <g fill="none" stroke="#D9822B" stroke-width="2.2" stroke-linecap="round">
+    <path d="M30 196 Q44 186 58 196 Q72 186 84 196 Q98 186 112 196 Q124 186 136 196 Q144 190 150 196"/>
+    <path d="M244 196 Q252 200 258 196 Q266 200 272 196 Q282 200 288 196 Q292 199 296 196"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="90" y="220"><tspan>褶子立着：料子自己撑住</tspan></text>
+    <text x="270" y="220"><tspan>褶子流下来：跟着身体走</tspan></text>
+  </g>
+</svg>

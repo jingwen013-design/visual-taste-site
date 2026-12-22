@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "actual-line",
+      "zh": "实线",
+      "en": "actual line",
+      "aliases": [],
+      "short": "真正画出来、看得见的线。",
+      "related": [
+        "implied-line",
+        "contour-line"
+      ]
+    },
+    {
+      "id": "implied-line",
+      "zh": "隐含线",
+      "en": "implied line",
+      "aliases": [],
+      "short": "没有画出来，但眼睛会把几个点或方向连成的线。",
+      "related": [
+        "actual-line",
+        "leading-lines"
+      ]
+    },
+    {
+      "id": "contour-line",
+      "zh": "轮廓线",
+      "en": "contour line",
+      "aliases": [
+        "轮廓"
+      ],
+      "short": "沿着物体外缘描出它形状的线。",
+      "related": [
+        "actual-line",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "hatching",
+      "zh": "排线",
+      "en": "hatching",
+      "aliases": [],
+      "short": "用一组组平行细线的疏密来表现明暗。",
+      "related": [
+        "value"
+      ]
+    },
+    {
+      "id": "ti-an",
+      "zh": "提按",
+      "en": null,
+      "aliases": [],
+      "short": "书写时笔锋上提与下按，使线条变细变粗。",
+      "related": [
+        "zhong-feng"
+      ]
+    },
+    {
+      "id": "zhong-feng",
+      "zh": "中锋",
+      "en": null,
+      "aliases": [],
+      "short": "笔尖始终走在线条中间，线条圆实饱满。",
+      "related": [
+        "ti-an"
+      ]
+    },
+    {
+      "id": "bi-duan-yi-lian",
+      "zh": "笔断意连",
+      "en": null,
+      "aliases": [],
+      "short": "笔画在纸上断开，但书写的动作与气势仍然接续。",
+      "related": [
+        "bi-shi",
+        "xing-qi"
+      ]
+    },
+    {
+      "id": "xing-qi",
+      "zh": "行气",
+      "en": null,
+      "aliases": [],
+      "short": "一行字上下贯通的气势与连贯感。",
+      "related": [
+        "zhang-fa",
+        "bi-duan-yi-lian"
+      ]
+    },
+    {
+      "id": "rhythm",
+      "zh": "节奏",
+      "en": "rhythm",
+      "aliases": [],
+      "short": "形、线、色按一定间隔反复出现，形成有快慢起伏的拍子。",
+      "related": [
+        "repetition",
+        "interval",
+        "variation"
+      ]
+    },
+    {
+      "id": "movement",
+      "zh": "动势",
+      "en": "movement",
+      "aliases": [],
+      "short": "静止画面里让人感到正在运动或将要运动的方向感。",
+      "related": [
+        "rhythm"
+      ]
+    },
+    {
+      "id": "unity-with-variety",
+      "zh": "变化中的统一",
+      "en": "unity with variety",
+      "aliases": [],
+      "short": "大处一致、小处各不相同，既不乱也不呆板。",
+      "related": [
+        "repetition",
+        "variation"
+      ]
+    },
+    {
+      "id": "repetition",
+      "zh": "重复",
+      "en": "repetition",
+      "aliases": [],
+      "short": "同一个形或颜色在画面里多次出现。",
+      "related": [
+        "rhythm",
+        "interval"
+      ]
+    },
+    {
+      "id": "interval",
+      "zh": "间隔",
+      "en": "interval",
+      "aliases": [],
+      "short": "相邻重复单元之间的距离。",
+      "related": [
+        "repetition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "variation",
+      "zh": "变化",
+      "en": "variation",
+      "aliases": [],
+      "short": "重复的单元在大小、方向或颜色上逐个改变。",
+      "related": [
+        "repetition",
+        "unity-with-variety"
+      ]
+    }
+  ]
+}

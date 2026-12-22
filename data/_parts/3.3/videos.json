@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-va-how-daguerreotype",
+      "title": {
+        "zh": "它是怎么做出来的？达盖尔银版",
+        "original": "How was it made? The Daguerreotype | V&A"
+      },
+      "channel": "Victoria and Albert Museum",
+      "channel_url": "https://www.youtube.com/@vamuseum",
+      "kind": "museum",
+      "youtube_id": "DAPgdo5H7ZY",
+      "url": "https://www.youtube.com/watch?v=DAPgdo5H7ZY",
+      "start": 0,
+      "end": null,
+      "duration": 203,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 3 分钟。看银版怎样在一块镀银铜板上直接成像：这解释了早期照片为什么独一无二、为什么要人一动不动。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-smarthistory-migrant-mother",
+      "title": {
+        "zh": "一张名作的背后：兰格的《移民母亲》",
+        "original": "Behind the icon, Dorothea Lange's Migrant Mother"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "Ae1n1JQ0wKc",
+      "url": "https://www.youtube.com/watch?v=Ae1n1JQ0wKc",
+      "start": 0,
+      "end": null,
+      "duration": 413,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 7 分钟。FSA 摄影最有名的一张：留意同一次拍摄里其他几张底片和最终那张的差别，看一张照片怎样变成时代的符号。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

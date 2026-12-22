@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "kurosawa-seven-samurai-1954",
+      "group": null,
+      "owner": "3.5",
+      "used_by": [],
+      "title_zh": "七武士",
+      "creator_zh": "黑泽明",
+      "embed": "link_only",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.5": [
+          "representative"
+        ]
+      },
+      "source_hint": "link_only；来源页 https://www.janusfilms.com/films/1015",
+      "note": "东亚单元需要与小津对照的黑泽明作品；清单原无。示意图 assets/svg/w-kurosawa-seven-samurai-1954.svg。"
+    }
+  ]
+}

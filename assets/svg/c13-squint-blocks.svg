@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>左右两格：左格是五列大小不一的小方块，像竖排的字；右格把同样的五列糊成深浅不同的灰色块面，只剩疏密和走向</title>
+  <g fill="currentColor">
+    <rect x="140" y="30" width="22" height="22"/><rect x="138" y="58" width="26" height="28"/><rect x="141" y="92" width="22" height="24"/><rect x="146" y="124" width="12" height="12"/>
+    <rect x="108" y="30" width="20" height="20"/><rect x="110" y="56" width="16" height="16"/><rect x="113" y="80" width="8" height="56"/><rect x="112" y="144" width="10" height="10"/>
+    <rect x="72" y="36" width="26" height="28"/><rect x="74" y="72" width="22" height="26"/><rect x="72" y="106" width="26" height="26"/>
+    <rect x="40" y="40" width="24" height="30"/><rect x="40" y="78" width="26" height="30"/><rect x="42" y="116" width="22" height="24"/>
+    <rect x="10" y="44" width="22" height="26"/><rect x="8" y="80" width="26" height="30"/><rect x="10" y="120" width="24" height="30"/>
+  </g>
+  <g fill="#8a8a8a" fill-opacity="0.75" stroke="currentColor" stroke-width="1">
+    <rect x="326" y="28" width="28" height="110" rx="12"/>
+    <rect x="294" y="28" width="22" height="128" rx="10" fill-opacity="0.4"/>
+    <rect x="258" y="34" width="28" height="100" rx="12"/>
+    <rect x="226" y="38" width="28" height="104" rx="12"/>
+    <rect x="194" y="42" width="28" height="110" rx="12"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="30" y="186">先看单字</text>
+    <text x="212" y="186">眯起眼：只剩块面</text>
+  </g>
+  <line x1="180" y1="20" x2="180" y2="170" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+</svg>

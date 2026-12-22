@@ -1,0 +1,26 @@
+---
+// T-SEARCH：作品、作者、术语、章节用自建索引子串匹配；Pagefind 只管章节正文全文。
+import Base from '../../layouts/Base.astro';
+---
+<Base title="搜索" navKey="search">
+  <div class="wrap" data-search-page>
+    <header class="page-head" style="padding-bottom:0"><h1>搜索</h1></header>
+    <div class="search-box">
+      <label class="visually-hidden" for="q">搜索章节、作品、作者、术语</label>
+      <input type="search" id="q" data-q placeholder="搜索章节、作品、作者、术语" autocomplete="off" enterkeyhint="search" autofocus />
+      <div class="filters" role="group" aria-label="结果类型" data-q-type style="margin-top:8px">
+        <button type="button" aria-pressed="true" data-t="">全部</button>
+        <button type="button" aria-pressed="false" data-t="chapter">章节</button>
+        <button type="button" aria-pressed="false" data-t="work">作品</button>
+        <button type="button" aria-pressed="false" data-t="term">术语</button>
+      </div>
+    </div>
+    <div data-q-results aria-live="polite"></div>
+    <div class="sr-group" data-q-full hidden>
+      <h2>正文中提到</h2>
+      <ul class="sr" data-q-full-list></ul>
+      <p class="sr-note" data-q-full-note></p>
+    </div>
+    <noscript><p>搜索需要 JavaScript。可以从 <a href="../works/">作品墙</a> 或 <a href="../glossary/">术语表</a> 浏览。</p></noscript>
+  </div>
+</Base>

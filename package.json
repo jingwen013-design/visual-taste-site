@@ -1,0 +1,29 @@
+{
+  "name": "visual-taste",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "data:merge": "node scripts/merge-data.mjs",
+    "dev": "npm run data:merge -- --lenient && astro dev",
+    "build": "npm run data:merge && astro build && pagefind --site dist",
+    "build:lenient": "npm run data:merge -- --lenient && VT_LENIENT=1 astro build && pagefind --site dist",
+    "build:pages": "SITE_BASE=${SITE_BASE:-/visual-taste/} npm run build",
+    "check": "npm run data:merge && node scripts/check.mjs",
+    "check:lenient": "npm run data:merge -- --lenient && node scripts/check.mjs --lenient",
+    "linkcheck": "node scripts/linkcheck.mjs",
+    "preview": "serve dist -l 3000"
+  },
+  "dependencies": {
+    "astro": "^7.4.13",
+    "marked": "^18.3.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0",
+    "serve": "^14.2.8"
+  }
+}

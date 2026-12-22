@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "huangtingjian-lianpo-1095",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "廉颇蔺相如列传",
+      "creator_zh": "黄庭坚",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部",
+      "uses": {
+        "2.5": [
+          "look_first",
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 39918（1989.363.4），web-large DP153769",
+      "note": "台北故宫三件书法当日无法复测，以 Met CC0 草书顶替松风阁与自叙帖在本章的位置。"
+    },
+    {
+      "id": "zhuyunming-winter-journey-ming",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "北行冬旅（扇面）",
+      "creator_zh": "祝允明",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.5": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 42683（1989.363.52）",
+      "note": "Met 只标明代，无纪年，按 dynasty 录入。顶替寒食帖的「节奏起伏」角色。"
+    },
+    {
+      "id": "anon-jinsushan-sutra-1060",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "金粟山藏经·杂阿含经卷第二十五",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：卷首",
+      "uses": {
+        "2.5": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 39914（1989.363.2），web-large 1989_363_2_sec01_CRD",
+      "note": "等距重复的书法例子，与草书对照。"
+    },
+    {
+      "id": "ingres-bentinck-1815",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "威廉·亨利·卡文迪什-本廷克夫人像",
+      "creator_zh": "安格尔",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.5": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-T-1953-209（IIIF NlQiB）",
+      "note": "顶替 ingres-madame-ingres-1814 在本章的位置（Met web-large 仅 473 px < 500，Commons 镜像当日被限流）。"
+    },
+    {
+      "id": "anon-robe-printed-cotton-1775",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "法式长袍（印花条纹面料）",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.5": [
+          "lecture",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "Rijksmuseum BK-15996（IIIF GCzvZ）",
+      "note": "顶替 anon-robe-a-la-francaise-1750（Met web-large 495 px < 500）。"
+    },
+    {
+      "id": "anon-robe-brocade-1765",
+      "group": null,
+      "owner": "2.5",
+      "used_by": [],
+      "title_zh": "法式长袍（金银线织锦）",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.5": [
+          "compare"
+        ]
+      },
+      "source_hint": "Rijksmuseum BK-NM-8432（IIIF LlkpL）",
+      "note": "顶替 worth-ball-gown-1895（Met web-large 410 px < 500）。"
+    }
+  ]
+}

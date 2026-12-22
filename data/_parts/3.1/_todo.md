@@ -1,0 +1,12 @@
+- [新增] cima-virgin-saints-donors-1515（圣母子与圣徒和供养人，CMA 1942.636）：顶替 raphael-school-athens-1509 作文艺复兴代表作，已在本章 works.json 建完整记录。
+- [新增] mondrian-red-yellow-blue-1927（红、黄、蓝构成，CMA 1967.215）：顶替 kandinsky-composition-vii-1913 与 malevich-black-square-1915 作抽象代表作，已建完整记录。
+- [新增] honthorst-samson-delilah-1616（参孙与大利拉，CMA 1968.23）：辨认 id-3-1-01 用，已建完整记录。
+- [新增] cezanne-brook-1895（小溪，CMA 1958.20）：辨认 id-3-1-04 用，已建完整记录。
+- [作品] raphael-school-athens-1509、kandinsky-composition-vii-1913、malevich-black-square-1915：本章为 owner，但三件均为 Commons 图，本地缓存只有 960px display 档，thumb/large 档未取得（large 为 pending）；按本轮规则不请求 Commons，视为本次不可用，未写记录。请总控决定移入 retired 或另派。
+- [作品] latour-st-peter-repentant-1645（owner 1.2）、cezanne-pigeon-tower-1890（owner 1.4）：登记表 status 为 planned，未入库；本章辨认题改用 honthorst-samson-delilah-1616、cezanne-brook-1895，登记表里两件的 used_by 可去掉 3.1。
+- [作品] 第三方 Met 图 Fra Carnevale《圣母诞生》（Met 435848）曾作文艺复兴候选：web-large 仅 419 px 宽（< 500），未用。
+- [核对] picasso-demoiselles-1907、pollock-one-number-31-1950、warhol-campbells-soup-1962：MoMA 藏品页对脚本与抓取工具返回 403，年代、媒材、尺寸、馆藏号经搜索引擎对该页的索引确认；creators.life 未能从来源页取得，填 null（同 2.5 蒙德里安先例）。
+- [核对] kirchner-on-the-street-1914：CMA API 无尺寸数据，dimensions 填 null。
+- [核对] kirchner-wrestlers-1909：CMA API 报 web 档 1046 px，实测下载为 750 × 640，按实测填 display_w 750、aspect 1.172。
+- [视频] vid-smarthistory-caravaggio-calling 已由 2.2 录入，本章只引用；新增 vid-smarthistory-cezanne-sainte-victoire（oEmbed 200，playableInEmbed true，328 秒）。
+- [术语] 新增并写入本章 glossary.json（_terms.json 未登记）：renaissance 文艺复兴、romanticism 浪漫主义、plein-air 外光写生、broken-color 色彩并置、fauvism 野兽派、cubism 立体主义、de-stijl 风格派、all-over-painting 满幅构图、minimalism 极简主义。

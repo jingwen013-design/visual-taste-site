@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "daguerreotype",
+      "zh": "达盖尔银版",
+      "en": "daguerreotype",
+      "aliases": [
+        "银版照相",
+        "达盖尔法"
+      ],
+      "short": "直接成像在镀银铜板上、不能复制的早期照片，影像极其清晰。",
+      "related": [
+        "calotype"
+      ]
+    },
+    {
+      "id": "calotype",
+      "zh": "卡罗法",
+      "en": "calotype",
+      "aliases": [
+        "卡罗式摄影"
+      ],
+      "short": "先得到纸底片、再反复印出正片的早期摄影法，影像柔和。",
+      "related": [
+        "daguerreotype",
+        "albumen-print"
+      ]
+    },
+    {
+      "id": "albumen-print",
+      "zh": "蛋白照片",
+      "en": "albumen print",
+      "aliases": [
+        "蛋白印相"
+      ],
+      "short": "用蛋清涂纸印成、19 世纪后半最常见的照片，多呈暖褐色。",
+      "related": [
+        "calotype"
+      ]
+    },
+    {
+      "id": "pictorialism",
+      "zh": "画意摄影",
+      "en": "pictorialism",
+      "aliases": [],
+      "short": "让照片模仿绘画的柔焦、构图与手工效果，以争取艺术地位的潮流。",
+      "related": [
+        "straight-photography",
+        "photogravure"
+      ]
+    },
+    {
+      "id": "straight-photography",
+      "zh": "直接摄影",
+      "en": "straight photography",
+      "aliases": [
+        "纯粹摄影"
+      ],
+      "short": "不做手工修饰，发挥镜头清晰与真实特性的摄影主张。",
+      "related": [
+        "pictorialism"
+      ]
+    },
+    {
+      "id": "photogravure",
+      "zh": "照相凹版",
+      "en": "photogravure",
+      "aliases": [
+        "凹版照相"
+      ],
+      "short": "把照片蚀刻到铜版上再用油墨印出的方法，灰调细腻柔和。",
+      "related": [
+        "pictorialism"
+      ]
+    },
+    {
+      "id": "documentary-photography",
+      "zh": "纪实摄影",
+      "en": "documentary photography",
+      "aliases": [
+        "社会纪实摄影"
+      ],
+      "short": "以记录真实人物与社会处境为目的、让照片充当见证的摄影。",
+      "related": [
+        "street-photography"
+      ]
+    },
+    {
+      "id": "street-photography",
+      "zh": "街头摄影",
+      "en": "street photography",
+      "aliases": [],
+      "short": "在公共街道上抓拍陌生人和偶然情景的摄影。",
+      "related": [
+        "documentary-photography",
+        "decisive-moment"
+      ]
+    },
+    {
+      "id": "staged-photography",
+      "zh": "编排摄影",
+      "en": "staged photography",
+      "aliases": [
+        "导演式摄影"
+      ],
+      "short": "摄影师事先布置场景、人物与动作，再拍下来的照片。",
+      "related": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>左右两格同一条街：左格曝光短，街上有五个人影；右格曝光长，房子不变，走动的人消失，只剩一个站着不动的人影和一个淡淡的虚影</title>
+  <g fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="8.5" y="28.5" width="164" height="150"/>
+    <rect x="187.5" y="28.5" width="164" height="150"/>
+  </g>
+  <g font-size="13" fill="currentColor">
+    <text x="12" y="20">曝光几分之一秒</text>
+    <text x="191" y="20">曝光几分钟</text>
+  </g>
+  <g fill="currentColor" opacity="0.3">
+    <rect x="14" y="60" width="44" height="88"/><rect x="118" y="48" width="48" height="100"/>
+    <rect x="193" y="60" width="44" height="88"/><rect x="297" y="48" width="48" height="100"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="9" y1="150" x2="172" y2="150"/><line x1="188" y1="150" x2="351" y2="150"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="64" y="128" width="7" height="22" rx="3"/><rect x="80" y="130" width="7" height="20" rx="3"/>
+    <rect x="96" y="127" width="7" height="23" rx="3"/><rect x="108" y="131" width="7" height="19" rx="3"/>
+    <rect x="40" y="152" width="7" height="22" rx="3"/>
+    <rect x="219" y="152" width="7" height="22" rx="3"/>
+  </g>
+  <rect x="268" y="128" width="7" height="22" rx="3" fill="currentColor" opacity="0.15"/>
+  <circle cx="222.5" cy="163" r="16" fill="none" stroke="#D9822B" stroke-width="1.5"/>
+</svg>

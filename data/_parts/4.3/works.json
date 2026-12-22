@@ -1,0 +1,1012 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bradley-chapbook-blue-lady-1894",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《书本》杂志海报（蓝衣女子）",
+        "en": "The Blue Lady, poster for The Chap-Book",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威尔·布拉德利",
+          "en": "Will H. Bradley",
+          "role": null,
+          "life": "1868–1962"
+        }
+      ],
+      "date": {
+        "display": "1894 年",
+        "start": 1894,
+        "end": 1894,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "石版印刷海报",
+      "dimensions": "50.8 × 35.6 cm",
+      "institution": {
+        "zh": "库珀·休伊特史密森尼设计博物馆",
+        "en": "Cooper Hewitt, Smithsonian Design Museum",
+        "url": "https://www.cooperhewitt.org/"
+      },
+      "location": null,
+      "accession": "2003-6-1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg/500px-William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg/1280px-William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg/1920px-William_Henry_Bradley_-_The_Blue_Lady%2C_poster_for_The_Chap-Book_-_Google_Art_Project.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.705,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长海报：深蓝树林前，一位穿蓝色大衣、戴帽的女子侧身回望，三行橙红色大写拉丁字母叠在她的大衣和树干前，四周留一圈米色纸边。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:William_Henry_Bradley_-_The_Blue_Lady,_poster_for_The_Chap-Book_-_Google_Art_Project.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art (PD-1923)，图为 Google Art Project 所摄库珀·休伊特藏本（登录号 2003-6-1）。作者卒于 1962 年，作品 1894 年在美国出版，按「美国与来源国（美国）均为公有领域」规则使用；大都会博物馆对其另一藏本（36.23.20）标非公有领域，依据不同。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "color",
+        "form_space"
+      ],
+      "summary": "三种颜色、一个剪影、一组大字，字和人叠成同一个形。",
+      "today_question": "橙红色的字和蓝衣女子，哪一个在前面？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "这是为文学刊物《书本》（The Chap-Book）做的宣传海报，要在一堆印刷品里先被认出来。布拉德利（Will H. Bradley）只用了三种颜色：深藏青、蓝和橙红，再加纸的米色。人、树和大衣都是平涂的色块，没有明暗，只靠细细的白线和红线分开。最大胆的是字：「THE CHAP-BOOK」三行大字直接压在女子的大衣和树干上，没给字留一块干净的底；可橙红是全幅唯一的暖色，蓝越深，它跳得越出来。远看，你记住的是一个蓝色剪影和一组橙字；走近，才看到女子的侧脸和树林后那一道白色地平线。字和图不是分开摆，而是叠成了同一个形。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.137,
+                0.498,
+                0.6,
+                0.25
+              ],
+              "label": "三行橙字压在大衣与树干上，是全幅唯一的暖色。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.54,
+                  0.19
+                ],
+                [
+                  0.62,
+                  0.45
+                ],
+                [
+                  0.35,
+                  0.58
+                ],
+                [
+                  0.45,
+                  0.73
+                ]
+              ],
+              "label": "视线：侧脸→蓝大衣→橙字 THE→BOOK。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.62,
+                0.42
+              ],
+              "hex": "#2E5BA5",
+              "label": "大衣是一块平涂的蓝，没有明暗。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.09,
+                0.185,
+                0.8,
+                0.06
+              ],
+              "label": "唯一一道白：树林后的地平线。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
+      "id": "dux-see-america-1937",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "“看看美国”旅游海报",
+        "en": "See America",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "亚历山大·达克斯",
+          "en": "Alexander Dux",
+          "role": "设计",
+          "life": null
+        },
+        {
+          "zh": "公共事业振兴署联邦艺术计划（纽约）",
+          "en": "Works Progress Administration, Federal Art Project, New York",
+          "role": "出品",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1937 年",
+        "start": 1937,
+        "end": 1937,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "丝网印刷海报",
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/See_America%2C_WPA_poster%2C_ca._1937.jpg/500px-See_America%2C_WPA_poster%2C_ca._1937.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/See_America%2C_WPA_poster%2C_ca._1937.jpg/1280px-See_America%2C_WPA_poster%2C_ca._1937.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/See_America%2C_WPA_poster%2C_ca._1937.jpg/1920px-See_America%2C_WPA_poster%2C_ca._1937.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.777,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长海报：深蓝色的溶洞里，一根巨大的浅蓝石柱从顶上垂到地面，柱脚站着两个黑色小人影，画面底部是一行浅蓝大字和一行深蓝小字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:See_America,_WPA_poster,_ca._1937.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标公有领域：美国联邦政府公共事业振兴署（WPA）项目作品，图源为美国国会图书馆。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "composition",
+        "typography"
+      ],
+      "summary": "几种蓝加一块黑，两个小人把石柱撑成了巨物。",
+      "today_question": "画面最亮的一块在哪里？两个人影站在它的什么位置？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "海报底部印着发布者：美国旅行局（United States Travel Bureau），由公共事业振兴署（WPA）的联邦艺术计划制作。它的任务只有一个：让人想去看。达克斯（Alexander Dux）几乎只用蓝，从近白的浅蓝到深蓝，再加一块近黑；色块边缘都是硬的，没有渐变，所以远看格外清楚。最亮的是左边那根石柱，从顶一直垂到地；柱脚两个黑色小人只有指甲大，可它们一出现，石柱就有了尺度——你立刻知道它有多高。字全放在最下面的黑色地带：「SEE AMERICA」笔画细、字距拉得很开，像一句平静的邀请；下一行深蓝小字交代是谁发的。图负责「想去」，字负责「谁请你去」，上下分开，互不打扰。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.0,
+                0.43,
+                0.82
+              ],
+              "label": "全幅最亮的一块：从顶垂到地的石柱。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.665,
+                0.12,
+                0.135
+              ],
+              "label": "两个小人给石柱定了尺度。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.065,
+                0.885,
+                0.87,
+                0.04
+              ],
+              "label": "大字细而宽，字距拉开，放在黑色地带。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.33,
+                  0.12
+                ],
+                [
+                  0.37,
+                  0.5
+                ],
+                [
+                  0.35,
+                  0.74
+                ],
+                [
+                  0.5,
+                  0.905
+                ],
+                [
+                  0.5,
+                  0.958
+                ]
+              ],
+              "label": "视线：石柱顶→柱身→人影→大字→小字。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "behrens-aeg-metallfadenlampe-1907",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "AEG 金属丝灯泡海报",
+        "en": "AEG Metal Filament Lamp",
+        "original": "AEG-Metallfadenlampe"
+      },
+      "creators": [
+        {
+          "zh": "彼得·贝伦斯",
+          "en": "Peter Behrens",
+          "role": null,
+          "life": "1868–1940"
+        }
+      ],
+      "date": {
+        "display": "1907 年",
+        "start": 1907,
+        "end": 1907,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "印刷海报",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg/500px-1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg/1280px-1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg",
+        "display_w": 1280,
+        "large_w": 1537,
+        "aspect": 0.768,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "深褐近黑的底上，上方金色长方框里三行黑色大写字母；中间一只白色灯泡向下洒出由密到疏的白点，组成一个三角形；点线连成的圆弧和方格罩住全幅，下方一行白色大字，最下一块金色长条里一行黑字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1907_Peter_Behrens_Plakat_AEG-Metallfadenlampe.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标公有领域；作者卒于 1940 年，作品 1907 年出版。原图宽 1537 px，大图档用 1280 px 标准宽度。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "composition",
+        "form_space"
+      ],
+      "summary": "点线网格把公司名、灯泡和卖点锁进同一套秩序。",
+      "today_question": "点线组成的格子，把画面分成了几块？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "贝伦斯（Peter Behrens）为德国通用电气公司（AEG）统一了字体、标志和产品的样子，这张灯泡海报能看出他怎样做到。整张纸被点线分成格子：上面一个长方框放公司全名，下面一个长方框放一句卖点「约一瓦一烛光」，中间一道大圆弧和一个三角形套在格子里。灯泡在正中，白色光点从灯泡往下撒开，越往下越稀，铺成一个三角形——这既是图，也是在说「亮」。字全用同一种方硬的大写字母，排进框里，和点线一样规矩。远看，第一眼是黑底上的白灯和光点，第二眼是上下两块金色；层级很清楚。把同一套字、框和点线换到别的产品上，人一看就知道是同一家公司：标志不只是一个图形，而是一整套反复使用的规矩。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0.01,
+                0.61,
+                0.215
+              ],
+              "label": "公司全名关在金色长方框里。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.43,
+                0.26,
+                0.12,
+                0.18
+              ],
+              "label": "白灯泡在正中，是远看第一眼。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.25
+                ],
+                [
+                  0.12,
+                  0.77
+                ],
+                [
+                  0.88,
+                  0.77
+                ]
+              ],
+              "closed": true,
+              "label": "光点由密到疏，铺成一个三角形。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.085,
+                0.82,
+                0.82,
+                0.105
+              ],
+              "label": "卖点一句放在下方金框里。"
+            },
+            {
+              "id": "a5",
+              "type": "gaze",
+              "points": [
+                [
+                  0.49,
+                  0.35
+                ],
+                [
+                  0.5,
+                  0.6
+                ],
+                [
+                  0.5,
+                  0.785
+                ],
+                [
+                  0.5,
+                  0.87
+                ],
+                [
+                  0.5,
+                  0.12
+                ]
+              ],
+              "label": "视线：灯泡→光点→品名→卖点→回到顶上公司名。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "minard-carte-figurative-1869",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "1812–13 年俄国战役法军兵力递减图",
+        "en": "Figurative Map of the Successive Losses in Men of the French Army in the Russian Campaign 1812–1813",
+        "original": "Carte figurative des pertes successives en hommes de l'Armée Française dans la campagne de Russie 1812–1813"
+      },
+      "creators": [
+        {
+          "zh": "夏尔·约瑟夫·米纳尔",
+          "en": "Charles Joseph Minard",
+          "role": null,
+          "life": "1781–1870"
+        }
+      ],
+      "date": {
+        "display": "1869 年",
+        "start": 1869,
+        "end": 1869,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "石版印刷图表",
+      "dimensions": null,
+      "institution": {
+        "zh": "法国国家图书馆",
+        "en": "Bibliothèque nationale de France",
+        "url": "https://www.bnf.fr/"
+      },
+      "location": null,
+      "accession": "Ge Don 4182",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg/500px-Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg/1280px-Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg/1920px-Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.157,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张泛黄的印刷图页分上下两半：上半一条浅红宽带从左往右穿过地图；下半一条浅红宽带从左边起越走越窄地伸到右上角，再由一条黑带折回左边，最下方是一条折线图，四处是手写体小字和数字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carte_figurative_des_pertes_successives_en_hommes_de_l%27arm%C3%A9e_fran%C3%A7aise_dans_la_Campagne_de_Russie_1812-13.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标公有领域；原件为法国国家图书馆藏，经 Gallica。图页上半为同一作者的汉尼拔行军图，年代据图上署「Paris, le 20 Novembre 1869」。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ],
+      "summary": "一条越走越窄的带子，同时画出兵力、路线、方向与严寒。",
+      "today_question": "浅红带子和黑带子，哪一条更宽？宽多少？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "这张印页上半是另一张图（汉尼拔行军），这里只看下半。它要回答的问题是：法军进俄国时有多少人，出来时还剩多少。米纳尔（Charles Joseph Minard）把兵力画成一条带子，标题下的说明写明：带宽一毫米代表一万人，红色是进入俄国的人，黑色是撤出的人。眼睛顺着浅红带子从左边的科夫诺（Kowno）走到右上角的莫斯科（Moscou），旁边的数字从 422,000 降到 100,000；再顺着黑带折回来，回到左边时只写着 10,000。带子同时记下了位置和方向；最下方另配一条气温折线，与黑带上的地点用竖线对齐。五件事放在一张图里并不乱，因为最重要的那件——人越来越少——用最粗的形说了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.1,
+                  0.72
+                ],
+                [
+                  0.3,
+                  0.68
+                ],
+                [
+                  0.47,
+                  0.66
+                ],
+                [
+                  0.61,
+                  0.7
+                ],
+                [
+                  0.7,
+                  0.68
+                ],
+                [
+                  0.77,
+                  0.6
+                ],
+                [
+                  0.92,
+                  0.55
+                ]
+              ],
+              "label": "浅红带：进军，从左往右越走越窄。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.93,
+                  0.56
+                ],
+                [
+                  0.91,
+                  0.64
+                ],
+                [
+                  0.81,
+                  0.62
+                ],
+                [
+                  0.69,
+                  0.69
+                ],
+                [
+                  0.54,
+                  0.77
+                ],
+                [
+                  0.44,
+                  0.795
+                ],
+                [
+                  0.12,
+                  0.77
+                ]
+              ],
+              "label": "黑带：撤退，折回左边只剩细线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.52,
+                0.76,
+                0.07
+              ],
+              "label": "说明：一毫米宽代表一万人。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.845,
+                0.86,
+                0.13
+              ],
+              "label": "气温折线，与撤退路线上下对齐。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.03,
+                0.94,
+                0.43
+              ],
+              "label": "上半是另一张图：汉尼拔行军。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "dubois-acres-of-land-1900",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "佐治亚州黑人拥有的土地面积",
+        "en": "Acres of Land Owned by Negroes in Georgia",
+        "original": "Acres of land owned by Negroes in Georgia"
+      },
+      "creators": [
+        {
+          "zh": "W. E. B. 杜波依斯",
+          "en": "W. E. B. Du Bois",
+          "role": "主持",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1900 年",
+        "start": 1900,
+        "end": 1900,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "纸上手绘图表",
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": "LCCN 2013650438",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Georgia_Negro_LCCN2013650438.jpg/500px-The_Georgia_Negro_LCCN2013650438.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Georgia_Negro_LCCN2013650438.jpg/1280px-The_Georgia_Negro_LCCN2013650438.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Georgia_Negro_LCCN2013650438.jpg/1920px-The_Georgia_Negro_LCCN2013650438.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.793,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "米色纸上，顶部两行黑色大写标题；左侧一列年份自上而下排开，每个年份右边一根红色横条，越往下越长；第一根和最后一根横条里各写着一个数字。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Georgia_Negro_LCCN2013650438.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标公有领域；图源为美国国会图书馆，为 1900 年巴黎博览会制作的图表之一。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "color"
+      ],
+      "summary": "一年一根红条，二十多年的增长从上往下长出来。",
+      "today_question": "最上面一根和最下面一根，长度差了大约几倍？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "这是杜波依斯（W. E. B. Du Bois）主持制作、在 1900 年巴黎博览会展出的一组图表之一。它要让展厅里的陌生观众迅速看懂一件事：佐治亚州黑人拥有的土地在增加。整张图只用一种编码——长度。左边一列年份，每年一根红条，条越长土地越多；只有第一根和最后一根写了数字：338,769 和 1,062,223 英亩。中间不标数，因为不需要：所有红条从同一条竖线起头，眼睛扫一遍右端，就看到一道从左上斜向右下的边，这道边本身就是增长曲线。再细看，年份从 1880 直接跳到 1882。没有坐标格，没有图例，一种颜色，手绘；清晰来自克制。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.21,
+                0.04,
+                0.6,
+                0.05
+              ],
+              "label": "标题说清量的是什么：土地英亩数。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.095,
+                0.05,
+                0.865
+              ],
+              "label": "左列是年份，一年一行。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.36,
+                  0.105
+                ],
+                [
+                  0.55,
+                  0.35
+                ],
+                [
+                  0.85,
+                  0.63
+                ],
+                [
+                  0.94,
+                  0.8
+                ],
+                [
+                  0.92,
+                  0.95
+                ]
+              ],
+              "closed": false,
+              "label": "红条右端连成一道斜边：增长曲线。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.094,
+                0.26,
+                0.02
+              ],
+              "label": "第一根：338,769。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.938,
+                0.82,
+                0.02
+              ],
+              "label": "最后一根：1,062,223。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "nightingale-causes-of-mortality-1858",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "东方战场军队死亡原因图",
+        "en": "Diagram of the Causes of Mortality in the Army in the East",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗洛伦斯·南丁格尔",
+          "en": "Florence Nightingale",
+          "role": "图表",
+          "life": "1820–1910"
+        },
+        {
+          "zh": "哈丽雅特·马蒂诺",
+          "en": "Harriet Martineau",
+          "role": "书作者",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1858 年初版，此为 1859 年印本",
+        "start": 1858,
+        "end": 1859,
+        "precision": "range",
+        "source_url": "https://archive.org/details/dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002"
+      },
+      "field": "graphic_design",
+      "medium": "彩色印刷书中插页",
+      "dimensions": "19 × 35 cm",
+      "institution": {
+        "zh": "大卫·拉姆齐地图收藏（斯坦福大学图书馆）",
+        "en": "David Rumsey Map Collection, Stanford Libraries",
+        "url": "https://www.davidrumsey.com/"
+      },
+      "location": null,
+      "accession": "10563.002",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg/500px-Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg/1280px-Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg/1920px-Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._%28IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002%29.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.746,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张横向书页上两个由扇形拼成的圆形图：右边大、左边小，中间一条虚线把两者连起来；扇形分浅蓝、浅红、深灰三色，外圈写着月份，左下有几段手写体说明。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_Causes_of_Mortality_in_the_Army_in_the_East._(IA_dr_diagram-of-the-causes-of-mortality-in-the-army-in-the-east-10563002).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标公有领域：1858/1859 年出版的平面作品，扫描是对原件的忠实复制，不产生新的版权。扫描来源 David Rumsey 收藏（经 Internet Archive）对其扫描图另标 CC BY-NC-SA 3.0；本站按「以 Commons 页面标注为准」使用（DECISIONS D-74）。年代据 Internet Archive 元数据：1858 年报告初印，此为 1859 年 Smith Elder & Co. 印本。"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "form_space"
+      ],
+      "summary": "十二个扇形是一年，浅蓝的病亡远远大过战伤。",
+      "today_question": "浅蓝、浅红、深灰三种扇形，哪一种面积最大？",
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "南丁格尔（Florence Nightingale）做这组图，是为了说服人改善军队卫生。每个扇形代表一个月，扇形从圆心量起的面积代表死亡人数：浅蓝是可预防的传染病，浅红是伤，深灰是其他原因——这些都写在左下的说明里。读它要先找说明，再注意顺序：标「1」的第一年在右边，标「2」的第二年在左边，中间一条虚线把两年接起来。右边那张大图里，浅蓝扇形大到越过页面中线，浅红的战伤只是中心一小圈。眼睛不用读一个数字，就知道死于疾病的远比死于战伤的多。面积编码有代价：面积不容易精确比较（见上文长度与面积的示意图）；但这张图要的不是精确，而是让人一眼看到差距有多悬殊。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.515,
+                0.15,
+                0.335,
+                0.715
+              ],
+              "label": "第一年（右）：浅蓝扇形大得越过中线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.13,
+                0.155,
+                0.19,
+                0.345
+              ],
+              "label": "第二年（左）：整体缩小。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.137,
+                  0.375
+                ],
+                [
+                  0.336,
+                  0.52
+                ],
+                [
+                  0.54,
+                  0.375
+                ]
+              ],
+              "closed": false,
+              "label": "虚线把两年接起来：先右后左。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.115,
+                0.6,
+                0.36,
+                0.32
+              ],
+              "label": "说明：三种颜色各代表什么死因。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "rand-ibm-logo-1972",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "IBM 八条纹标志",
+        "en": "IBM logo (8-bar)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "保罗·兰德",
+          "en": "Paul Rand",
+          "role": null,
+          "life": "1914–1996"
+        }
+      ],
+      "date": {
+        "display": "1972 年",
+        "start": 1972,
+        "end": 1972,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "企业标志",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.ibm.com/history/logo",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "企业标志，商标与版权均在保护期，只链接官方历史页，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-rand-ibm-logo-1972.svg",
+      "alternatives": [
+        "behrens-aeg-metallfadenlampe-1907"
+      ],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "等距横纹把字切开，缩小、单色、反白都还是同一个它。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.3",
+          "text": "据 IBM 官方历史页，八条纹标志由兰德（Paul Rand）设计，1972 年定稿后一直沿用。真标志受版权保护，本站不放，只画一张示意图：一个方块和一个圆都被八道等距横纹切开。看示意图就能明白条纹的好处——它只有「有」和「没有」两种状态，不靠细节，也不靠颜色。放大成一面墙，条纹是条纹；缩到很小，细纹挤在一起，可整体轮廓还在；在黑底上反白，条纹照样是条纹。一个要印在名片、产品、屏幕和楼顶上的记号，最怕的就是只在一种尺寸、一种颜色下好看。去官方历史页看真标志时，对它做三个测试：缩小、去色、反白，再和本章贝伦斯那套点线规矩比一比。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.033,
+                0.097,
+                0.45,
+                0.35
+              ],
+              "label": "原大：八道横纹切开方块与圆。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.72,
+                0.22,
+                0.08,
+                0.1
+              ],
+              "label": "很小：细纹挤拢，轮廓仍在。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.033,
+                0.592,
+                0.933,
+                0.35
+              ],
+              "label": "黑底反白：条纹仍是条纹。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

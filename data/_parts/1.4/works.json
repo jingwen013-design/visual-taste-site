@@ -1,0 +1,736 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bouguereau-rest-1879",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "休憩",
+        "en": "Rest",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·布格罗",
+          "en": "William-Adolphe Bouguereau",
+          "role": null,
+          "life": "1825–1905"
+        }
+      ],
+      "date": {
+        "display": "1879 年",
+        "start": 1879,
+        "end": 1879,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "164.5 × 117.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1915.722",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1915.722/1915.722_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1915.722/1915.722_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1915.722/1915.722_print.jpg",
+        "display_w": 640,
+        "large_w": 2416,
+        "aspect": 0.711,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "树荫下一位穿白衫红裙的年轻母亲坐在草地上，怀里抱着一个卷发小孩，脚边一个男孩仰躺着睡觉；右侧远处是一座圆顶建筑。",
+      "source_url": "https://clevelandart.org/art/1915.722",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "light"
+      ],
+      "summary": "皮肤光滑、衣褶清楚、人物可爱，完成度极高的一幅画。",
+      "today_question": "母亲、小孩、睡着的男孩，三个人排成了什么形状？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "很容易一眼喜欢的画。母亲和小孩的脸画得光滑无痕，看不到一笔笔触；小孩的腿、男孩的赤脚都有柔和的明暗，像真的有体温。三个人排成一个稳稳的三角：顶点是母亲的头，左下是铺开的红裙，右下是男孩伸出的脚。右边远处的圆顶建筑用淡淡的灰蓝退到后面，不抢戏。每一样东西都交代得清清楚楚，这份完成度是实打实的本事——你喜欢它，不需要任何辩护。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.3,
+                  0.25
+                ],
+                [
+                  0.07,
+                  0.72
+                ],
+                [
+                  0.97,
+                  0.68
+                ]
+              ],
+              "closed": true,
+              "label": "三个人排成稳稳的三角形。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.31,
+                0.37,
+                0.15,
+                0.11
+              ],
+              "label": "小孩的脸和皮肤光滑，看不到笔触。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.79,
+                0.35,
+                0.16,
+                0.1
+              ],
+              "label": "远处的圆顶用淡灰蓝退到后面。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "manet-morisot-muff-1871",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "戴手笼的贝尔特·莫里索",
+        "en": "Berthe Morisot with a Muff",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "爱德华·马奈",
+          "en": "Édouard Manet",
+          "role": null,
+          "life": "1832–1883"
+        }
+      ],
+      "date": {
+        "display": "约 1871–1872 年",
+        "start": 1871,
+        "end": 1872,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "74 × 60 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1958.34",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg",
+        "display_w": 726,
+        "large_w": 2744,
+        "aspect": 0.807,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "深褐色背景前，一位戴羽毛帽、穿厚皮毛外套的女子侧身向左，双手藏在一个毛皮手笼里；外套和手笼由许多粗而快的笔触扫成。",
+      "source_url": "https://clevelandart.org/art/1958.34",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "皮毛和帽子几笔扫成，像一眼瞥见的人。",
+      "today_question": "外套和手笼一共用了大概多少笔？你能找到单独的一笔吗？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "第一眼可能觉得「没画完」：帽子上的羽毛是几团白灰的刷痕，外套和手笼是一道道又宽又快的笔触，有的地方能看到底下的画布纹理，背景也只是来回刷过的褐色。可是退后两步，皮毛的蓬松、手笼的厚重、人被冬衣裹着的样子全出来了。脸是全画收得最紧的地方，侧脸、鼻尖、嘴唇用几块明暗就定住了。马奈要画的不是一个被打磨过的理想形象，而是「一眼看到的人」，所以笔触的速度本身就是画的内容。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.35,
+                0.26,
+                0.14,
+                0.19
+              ],
+              "label": "脸是全画收得最紧的地方。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.66,
+                0.4,
+                0.31
+              ],
+              "label": "手笼和皮毛：又宽又快的笔触扫成。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.36,
+                0.05,
+                0.33,
+                0.17
+              ],
+              "label": "帽上的羽毛只是几团白灰刷痕。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "castiglione-qianlong-consorts-1736",
+      "group": null,
+      "part_label": "局部：乾隆帝像",
+      "title": {
+        "zh": "乾隆帝及后妃图卷",
+        "en": "Portraits of the Qianlong Emperor and His Twelve Consorts",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "郎世宁",
+          "en": "Giuseppe Castiglione",
+          "role": "画家（卷首三像）",
+          "life": "1688–1766"
+        },
+        {
+          "zh": "清宫画家",
+          "en": "Chinese court painters",
+          "role": "画家（其余诸像）",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1736 年至 1770 年代",
+        "start": 1736,
+        "end": 1779,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，绢本设色",
+      "dimensions": "53.8 × 1154.5 cm（全卷）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1969.31",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1969.31/1969.31_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1969.31/1969.31_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1969.31/1969.31_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.479,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅黄绢地上一位年轻男子的正面半身像，戴黑色暖帽，颈间一圈黑色毛领，身穿绣满金龙、海水和彩云的黄色龙袍；脸右侧有一行竖写的小字。",
+      "source_url": "https://clevelandart.org/art/1969.31",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "color"
+      ],
+      "summary": "脸上有柔和的明暗起伏，龙袍纹样一丝不苟。",
+      "today_question": "这张脸的明暗是从哪边到哪边过渡的？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "这一段是卷首的乾隆帝像，旁边小字写着乾隆元年八月。脸是正面的，几乎不靠线条勾边，而是用极淡的明暗把额头、颧骨、鼻梁一点点「推」出来——这是郎世宁（Giuseppe Castiglione）带进宫廷的西洋画法，但他刻意把阴影压得很轻，不让脸上出现脏的暗面。龙袍上的金龙、海水、彩云一针一线似的画得清清楚楚。它的意图是给皇帝留一张端正、可信、体面的像，意图和实现几乎没有缝隙。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.35,
+                0.27,
+                0.2,
+                0.34
+              ],
+              "label": "脸用极淡的明暗推出体积，几乎不靠勾边。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.64,
+                0.57,
+                0.36
+              ],
+              "label": "龙袍纹样一丝不苟，色彩齐整。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.61,
+                0.27,
+                0.04,
+                0.22
+              ],
+              "label": "小字题记：乾隆元年八月。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "zhashibiao-after-nizan-1684",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "四季山水图册·仿倪瓒山水",
+        "en": "Landscape Album in Various Styles: Landscape after Ni Zan",
+        "original": "四季山水圖冊"
+      },
+      "creators": [
+        {
+          "zh": "查士标",
+          "en": "Zha Shibiao",
+          "role": null,
+          "life": "1615–1698"
+        }
+      ],
+      "date": {
+        "display": "1684 年",
+        "start": 1684,
+        "end": 1684,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，纸本水墨",
+      "dimensions": "29.9 × 39.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1955.37.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1955.37.1/1955.37.1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1955.37.1/1955.37.1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1955.37.1/1955.37.1_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.573,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "淡墨的水边小景：左边一丛细瘦的树，中间一座空着的小亭，右边一棵柳树和几块石头，中景是一大片没画的水面，远处一抹低山；右上角有几行题字和一方红印。",
+      "source_url": "https://clevelandart.org/art/1955.37.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "texture"
+      ],
+      "summary": "几棵树、一座空亭、一大片空水：少到几乎什么都没有。",
+      "today_question": "亭子里有人吗？这片空水占了画面多少？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "查士标（Zha Shibiao）在这一开里仿倪瓒（Ni Zan）的路数：近岸几棵细瘦的树、一座空亭，中间一大片什么都没画的水，远处一抹低山——典型的「一河两岸」。墨色淡，笔多半是干的，亭子里没有人。初看「什么都没有」，可每样东西都在为一种清冷、疏离的心境服务：空亭让人想到「人不在」，空水把近岸和远山隔得很远。更有意思的是他在右上角的题字，大意是：倪瓒原学董源，晚年自成一家，后人只学他的枯淡，这就把他学丢了。学一个人的样子，不等于懂他想做的事。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.52,
+                0.26,
+                0.18
+              ],
+              "label": "空亭：画里一个人也没有。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.36,
+                0.5,
+                0.25
+              ],
+              "label": "中间一大片没画的水，把两岸隔远。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.68,
+                0.07,
+                0.27,
+                0.17
+              ],
+              "label": "题字：后人只学枯淡，便学丢了。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "white-old-canal-1896",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "旧运河边",
+        "en": "Along the Old Canal",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "克拉伦斯·H·怀特",
+          "en": "Clarence H. White",
+          "role": null,
+          "life": "1871–1925"
+        }
+      ],
+      "date": {
+        "display": "1896 年",
+        "start": 1896,
+        "end": 1896,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "铂金印相照片",
+      "dimensions": "影像 15.3 × 21.1 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1980.128",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1980.128/1980.128_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1980.128/1980.128_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1980.128/1980.128_print.jpg",
+        "display_w": 1251,
+        "large_w": 3400,
+        "aspect": 1.401,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "雾气中的一条运河向远处延伸，左岸有高烟囱和厂房，倒影落在水里；右岸是长草的河堤，几个小小的人影站在路边，远处的房屋和树都化在灰雾里。",
+      "source_url": "https://clevelandart.org/art/1980.128",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "form_space"
+      ],
+      "summary": "烟囱、房屋、人影都溶在雾里，像一幅淡墨画。",
+      "today_question": "画面里哪一处最清楚？离你最远的东西还看得清吗？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "雾把一切都调软了：远处的房屋和树只剩灰色的影子，近处的烟囱也没有锐利的边，倒影比实物还淡。这种柔、这种「像一幅画」，正是 1900 年前后很多摄影家刻意追求的效果。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.22,
+                0.17,
+                0.06,
+                0.73
+              ],
+              "label": "烟囱和它的倒影，边缘都是软的。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.35,
+                0.33,
+                0.45,
+                0.2
+              ],
+              "label": "远处的房屋和树化在灰雾里。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "atget-rue-du-regard-1899",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "雷加尔街",
+        "en": "Rue du Regard",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "欧仁·阿杰",
+          "en": "Eugène Atget",
+          "role": null,
+          "life": "1857–1927"
+        }
+      ],
+      "date": {
+        "display": "1899 年",
+        "start": 1899,
+        "end": 1899,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白照片，金调色",
+      "dimensions": "影像 21.9 × 18.1 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1980.35",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1980.35/1980.35_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1980.35/1980.35_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1980.35/1980.35_print.jpg",
+        "display_w": 743,
+        "large_w": 2830,
+        "aspect": 0.832,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "正对一座石砌建筑的临街立面：中间是一扇高大的双开木门，门上方有拱形窗和雕刻的人面装饰，两侧是装铁栏的窗和百叶窗，前面是空荡的人行道和街面。",
+      "source_url": "https://clevelandart.org/art/1980.35",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "正对着一扇门拍，每块石头、每根铁栏都清清楚楚。",
+      "today_question": "这张照片里有没有哪一处是模糊的？",
+      "notes": [
+        {
+          "chapter": "1.4",
+          "text": "正对着一座老房子的门脸拍，没有雾，没有人，没有戏剧性的光。门上的人面雕饰、窗上的铁栏、石块之间的缝都清清楚楚，像一份给后人看的记录。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.375,
+                0.23,
+                0.17,
+                0.12
+              ],
+              "label": "门楣上的人面雕饰，细节清清楚楚。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.375,
+                0.54,
+                0.2,
+                0.32
+              ],
+              "label": "高大的双开木门，正对镜头。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cezanne-pigeon-tower-1890",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "贝尔维的鸽楼",
+        "en": "The Pigeon Tower at Bellevue",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "保罗·塞尚",
+          "en": "Paul Cézanne",
+          "role": null,
+          "life": "1839–1906"
+        }
+      ],
+      "date": {
+        "display": "1890 年",
+        "start": 1890,
+        "end": 1890,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "65.6 × 81.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1936.19",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.245,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "蓝天下一座圆柱形的浅色塔楼，周围是一团团绿树和几棵深色柏树，右后方有一栋房子；前景是一大片橙黄色的田地，中间夹着一条绿色的地带。",
+      "source_url": "https://clevelandart.org/art/1936.19",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "color"
+      ],
+      "summary": "天、楼和树、田地，像三层色块砌起来的风景。",
+      "today_question": "这幅画可以分成几条横向的色带？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

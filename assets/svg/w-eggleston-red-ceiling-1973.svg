@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 208">
+  <title>一整块饱和的红色平面，偏中处一个白色小圆，几条白色细线从圆心向四周放射</title>
+  <defs><clipPath id="c"><rect x="20" y="16" width="320" height="176"/></clipPath></defs>
+  <rect x="20" y="16" width="320" height="176" fill="#B3121B"/>
+  <g clip-path="url(#c)">
+  <line x1="196" y1="104" x2="346.0" y2="104.0" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="302.1" y2="210.1" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="196.0" y2="254.0" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="89.9" y2="210.1" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="46.0" y2="104.0" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="89.9" y2="-2.1" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="196.0" y2="-46.0" stroke="#F4F1EA" stroke-width="1.5"/>
+  <line x1="196" y1="104" x2="302.1" y2="-2.1" stroke="#F4F1EA" stroke-width="1.5"/>
+  </g>
+  <circle cx="196" cy="104" r="10" fill="#F4F1EA"/>
+  <rect x="20" y="16" width="320" height="176" fill="none" stroke="currentColor" stroke-width="1"/>
+</svg>

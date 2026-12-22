@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-7-01",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "哪段能一口气读下去",
+      "question": "两段是同一段话，只有字与字之间的空隙不同。哪一段你能一口气读下去？读的时候眼睛在哪一段停得更多？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-tracking-loose.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-tracking-tight.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 每个字之间都塞了约三分之一个字宽的空，看第一行「看 一 页 字」时，眼睛是一个字一个字跳的，词组被拆开，整段像撒了一把豆子。B 字挨着字，「眯起眼睛」「字连成词」这些词自己抱成团，五行变四行，整段是一块均匀的灰。汉字的字面框里本来就带着一圈空白，所以正文通常「实排」，不再额外加字距。有人会选 A，因为它看起来更「透气」、更像海报标题——字距放开适合几个字的大标题，不适合要连着读的段落。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-02",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 2,
+      "title": "回行时眼睛落在哪",
+      "question": "读完第一行，回头找第二行的开头：哪一张里你的眼睛更容易落对地方？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-leading-tight.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-leading-open.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的行高只有字高的 1.15 倍左右，行与行之间的白比字与字之间的白还窄，第一行末尾「读完一行」读完，回到左边时，第二行和第三行几乎贴在一起，很容易跳行。B 行高约 1.75 倍，每两行之间有一条明显的白路，眼睛顺着它回到下一行开头。经验上正文行距取字高的 1.5–1.8 倍，让「行间的白」大于「字间的白」。A 也不是全错：它更紧凑、像一块整齐的砖，适合很短的说明文字。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-03",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 3,
+      "title": "一臂外先看到什么",
+      "question": "把手机拿到一臂外，只看两秒：哪一张让你先知道「这是什么展、在哪几天」？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-hierarchy-flat.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-hierarchy-clear.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 五行字一样大、一样粗，居中排成五条，等于五个人同时用同样的音量说话，你只能从第一行读起。B 把展名放到左上、加大加粗，第一眼就落在那里；日期用中号数字排在下面，是第二眼；地点、票价、主办缩成小字放到左下，留给走近的人。一张海报通常三级就够。A 的好处是「平静」，有人觉得它更有书卷气，但在街上它会被别的海报盖过去。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-04",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 4,
+      "title": "下一行从哪开始",
+      "question": "读到第 6 行时，哪一张你更容易找到下一行从哪里开始？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-align-center.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-align-left.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 每行都居中，所以每行的起点都在不同位置：第 5 行「周日下午 2:30 举行」起点偏左，第 6 行「主讲人是 Dr. Lin」起点又往右缩，眼睛每次回行都要重新找。B 所有行都从同一条竖线开始，回行时眼睛直接回到那条线上，右边参差也不碍事。居中适合两三行的标题、请柬，不适合十几行的通知。选 A 的人通常喜欢它左右对称的轮廓，那是「看」的好处，不是「读」的好处。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-05",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 5,
+      "title": "哪一列像一行字",
+      "question": "两张图都是把字竖着叠起来。哪一张更像「一行字」，哪一张更像一串散开的珠子？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-vertical-hanzi.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-vertical-latin.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的七个汉字每个都占一样大的方格，叠起来左右边缘几乎是两条直线，字与字的间距一样，中轴笔直——这就是竖写的「行」。B 的字母宽窄不一：大写 I 只有一根竖，M 却很宽；小写那列 i 和 l 窄、m 宽，a 只有半高，于是轮廓忽宽忽窄，字与字之间的空隙看起来也不一样大。拉丁字母是靠基线横着排齐的，竖叠就丢掉了这条线。所以中文能自由竖排，西文竖排多半只出现在招牌上。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-06",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 6,
+      "title": "哪一件更像排版",
+      "question": "哪一件更接近「排版」——每个字占一样大的格子？说出你在画面上看到的证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-shichen-rubbing-c19",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "yueshandaozong-calligraphy-1660",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 每面三行，每行五六个字，字的大小几乎一样，横着看也能连成行；中缝两边的字块一样高，像被放进了格子。B 右边一个字占满整个纸高，左边四行小字只有它的几分之一，字的大小随笔势起落，行也有长有短，最左还挤着落款与印章。A 的秩序在下笔（下刀）之前就定好了，B 的秩序是写出来的。两者都好看，只是一个靠格子，一个靠呼吸。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-07",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 7,
+      "title": "去掉颜色以后",
+      "question": "两张图只差颜色。只看字：哪一张里，你的眼睛更快读到字？",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": "去色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里红字压在黄底上，红与黄对比强，底部那两行大红字和顶部的红字最先跳出来，读到它们几乎不费力。B 去色后，红字变成和右前方那个灰色男子差不多的中灰：底部「BAL MASQUÉ」几个字母和他的身体糊成一片，中部红字也贴着白裙变淡；这时最先抓住眼睛的，变成中部那一排黑色人影和顶部的黑字「LA GOULUE」。字的层级一半靠大小，一半靠颜色：颜色一去，原来最响的红字就退到了第二、第三级。",
+      "elements": [
+        "typography",
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-7-08",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 8,
+      "title": "字和图怎么相处",
+      "question": "两张海报都有大字和人物。哪一张里字和图分得更开？你更喜欢哪一种，为什么？",
+      "options": [
+        {
+          "key": "A",
+          "work": "mucha-job-1896",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "说说你选的那张里，字和人物的边界在哪",
+      "preferred": null,
+      "explanation": "A 的三个大字母被女子的头发盖住一块，背景里还有字母拼成的花纹，字退到了图的后面，和头发、花边是同一种弯线，整张像一块织锦。B 的字守着自己的地盘：顶部一条、中部左侧一组、底部两行，都填在人物留出的空处，没有一个字被人物挡住，远远就能读。两种都成立：A 好看但读得慢，适合拿在手里细看的纸品；B 读得快，适合贴在街上。你更偏哪一种，正好说明你更看重「看」还是「读」。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-09",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 9,
+      "title": "哪一页的字块更清楚",
+      "question": "只看正文的字块，不看插图：哪一页的字块像一块边界清楚、深浅均匀的灰？",
+      "options": [
+        {
+          "key": "A",
+          "work": "colonna-hypnerotomachia-1499",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "morris-well-worlds-end-1896",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 左页的字是细而轻的罗马体，行距适中，整块是浅灰色，四边齐整，周围留着宽白边，字块的轮廓一眼就看得出来，连下半部收窄的倒三角也看得清。B 右页的字粗、行距紧，整块偏黑，又被同样黑白相间的藤蔓花边紧紧围住，字块和花边的边界要仔细找。B 的浓密是设计者有意为之，它追求的是一页像织物一样满；但若问「边界清楚、深浅均匀」，A 更接近。",
+      "elements": [
+        "typography",
+        "texture"
+      ]
+    },
+    {
+      "id": "edit-2-7-01",
+      "type": "edit",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "手机上只露一块",
+      "question": "这张海报在手机上只能露出一块 4:5 的竖长缩略图。拖动取景框：留哪一块，别人一眼就知道「这是哪里、有什么」？",
+      "work": "toulouselautrec-moulin-rouge-1891",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.8,
+            "size": 0.6
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.38,
+            0.27
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "取景框放在中间，能看到扬起的白裙和黑色人影，画面最热闹，可没有一个完整的词，你不知道这是哪儿。往左上推到顶，顶部的红色大字和下面一行黑字进了框，舞者的头也还在，名字和画面同时成立。海报的第一级信息就是那几个最大的词；缩略图只保留一块时，先保住第一级，再看能带上多少图。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-7-02",
+      "type": "edit",
+      "chapter": "2.7",
+      "order": 2,
+      "title": "提亮看版面骨架",
+      "question": "把明度往上推。细线和小字先消失以后，这个跨页还剩下哪几块形状？它们之间的白边一样宽吗？",
+      "work": "colonna-hypnerotomachia-1499",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 100,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 170,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 170% 左右，字母的细节和插图里的线条都褪成浅灰，剩下三块形状：左页一块上方下尖的字块，右页一个方形图框，图框下一条窄字块。这就是版面的骨架。再看白边：左页字块几乎贴着中缝，离外侧书边却很远，字块并不在页面正中——这样两页合起来，左右两块像一对，被同一圈外侧宽白边围住。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "ana-2-7",
+      "type": "analysis",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "一块店铺招牌",
+      "question": "用三到五句话说说这块招牌上的字：字是怎么排的？哪里看得出排字的人在跟空间较劲？字和画怎么分工？",
+      "work": "griekschea-shop-sign-1778",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "第一眼先落在中间那艘大帆船上，字要第二眼才读到：画占了上方六成，字压在下方四成。五行字全是同样高的大写字母、同一种蓝，没有用大小分级，只靠位置排先后，最后一行是店主的名字。最有意思的是排字的人在跟宽度较劲：第一行「VEEL:DER:HANDE:SOORTEN:VAN」太长，越往右字母越窄、越挤；第二行开头孤零零一个逗号，本该跟在上一行末尾，挤不下就被推了下来。往下几行越来越短，第四行「TE: KOOP. BY」最短、居中；最后一行店名又变长，两端几乎碰到角上凸起的小花。词与词之间用冒号或圆点隔开，像罗马碑文用圆点断词。字和画用同一种钴蓝，四周一圈花边把两者框成一块，所以虽然一上一下，看起来仍是一体。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了第一眼落在哪里，是画还是字"
+        },
+        {
+          "id": "c2",
+          "text": "我描述了几行字的长短变化"
+        },
+        {
+          "id": "c3",
+          "text": "我找到至少一处「挤不下」的痕迹：字变窄、标点被推到下一行"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到字没有大小分级，只靠上下位置排先后"
+        },
+        {
+          "id": "c5",
+          "text": "我说了字和画在颜色和位置上怎么分工"
+        }
+      ],
+      "explanation": "先找第一眼的落点，再一行一行比较长短：哪一行最挤，哪一行最空。看每行的两端和下一行的开头，排字时的难处往往留在那里。",
+      "elements": [
+        "typography"
+      ]
+    }
+  ]
+}

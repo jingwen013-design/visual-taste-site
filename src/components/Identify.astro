@@ -1,0 +1,42 @@
+---
+// C-Identify 辨认练习：有客观答案，提交后显示对错与依据。
+import Stage from './Stage.astro';
+import LinkOnly from './LinkOnly.astro';
+import Credit from './Credit.astro';
+import { workById, readSvg } from '../lib/data';
+import { renderMd } from '../lib/chapter';
+interface Props { e: any }
+const { e } = Astro.props;
+const w = e.work ? workById.get(e.work) : null;
+const opts = (e.options || []).map((o: any) => ({ ...o, w: o.work ? workById.get(o.work) : null, svg: o.svg ? readSvg(o.svg) : null }));
+const visual = opts.some((o: any) => o.w || o.svg);
+const answerText = (e.answer || []).map((k: string) => { const o = opts.find((x: any) => x.key === k); return `${k}${o?.label ? ' ' + o.label : ''}`; }).join('、');
+---
+<div class="ex ex-id" id={e.id} data-ex={e.id} data-type="identify" data-multi={e.multi ? '1' : '0'} data-answer={(e.answer || []).join(',')} data-reason-required={e.reason_required ? '1' : '0'}>
+  <p class="ex-title">辨认 {e.order} · {e.title}</p>
+  <div class="q prose" set:html={renderMd(e.question, e.chapter)} />
+  {w && (w.embed === 'image' ? <div class="bleed"><Stage w={w} hideId /></div> : <div class="bleed"><LinkOnly w={w} hideId /></div>)}
+  {w && <Credit w={w} collapsed />}
+  <div class:list={['id-opts', { visual }]}>
+    {opts.map((o: any) => (
+      <div class="id-opt" data-opt={o.key}>
+        {o.w && o.w.embed === 'image' && <div class="thumbwrap"><Stage w={o.w} tier="thumb" band={false} hideId /></div>}
+        {o.svg && <div class="thumbwrap" set:html={o.svg.html} />}
+        <label class="pick"><input type={e.multi ? 'checkbox' : 'radio'} name={`pick-${e.id}`} value={o.key} /><span class="dot"></span>{o.key}{o.label && <span class="lbl">{o.label}</span>}<span class="mark" data-mark></span></label>
+      </div>
+    ))}
+  </div>
+  {e.reason_required && <div class="reason-row" data-pagefind-ignore><label for={`r-${e.id}`}>你的依据（必填）</label><input type="text" id={`r-${e.id}`} data-reason maxlength="2000" autocomplete="off" placeholder="说出你看到的一两个特征" /></div>}
+  {!e.reason_required && <div class="reason-row" data-pagefind-ignore><label for={`r-${e.id}`}>依据（可选）</label><input type="text" id={`r-${e.id}`} data-reason maxlength="2000" autocomplete="off" /></div>}
+  <div class="submit-row" data-pagefind-ignore><button class="btn primary" type="button" data-submit disabled>提交</button><span class="hint" data-pagefind-ignore data-hint></span></div>
+  <details class="reveal-wrap" data-reveal-wrap>
+    <summary class="nojs-reveal">看答案</summary>
+    <div class="reveal">
+      <p class="verdict" data-verdict>正确答案：{answerText}</p>
+      <p class="mine" data-mine></p>
+      <div class="prose" set:html={renderMd(e.explanation, e.chapter)} />
+      {opts.filter((o: any) => o.w).map((o: any) => <div style="display:flex;gap:6px"><span class="credit" data-pagefind-ignore>{o.key}.</span>{o.w.embed === 'image' ? <Credit w={o.w} /> : <p class="credit" data-pagefind-ignore>{o.w.title.zh} · <a href={o.w.source_url} target="_blank" rel="noopener">官方页面 ↗</a></p>}</div>)}
+      <div class="tools" data-pagefind-ignore><button class="btn small" type="button" data-redo>重新作答</button></div>
+    </div>
+  </details>
+</div>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140">
+  <title>左边一排由大到小的圆点沿斜线排开，眼睛会把它们连成一条线；右边两段弧线之间断开，一段虚线标出断口处眼睛自己补上的走向</title>
+  <g fill="currentColor">
+    <circle cx="24" cy="112" r="7"/><circle cx="50" cy="96" r="6.2"/><circle cx="76" cy="80" r="5.4"/><circle cx="102" cy="64" r="4.6"/><circle cx="128" cy="48" r="3.8"/><circle cx="154" cy="32" r="3"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M200 40 C230 20 262 30 262 58" stroke-width="5"/>
+    <path d="M282 78 C300 100 330 104 344 88" stroke-width="5"/>
+    <path d="M262 58 C264 66 272 72 282 78" stroke="#D9822B" stroke-width="2.5" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="90" y="134">点排成线</text><text x="272" y="134">笔断意连</text>
+  </g>
+</svg>

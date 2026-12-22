@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-met-seurat-circus-sideshow-lighting",
+      "title": {
+        "zh": "灯光怎样改变一幅画：修拉《马戏团游行》",
+        "original": "How Lighting Can Change a Painting: Seurat’s “Circus Sideshow” | Met Exhibitions"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "8-0AH6ZJSXI",
+      "url": "https://www.youtube.com/watch?v=8-0AH6ZJSXI",
+      "start": 0,
+      "end": null,
+      "duration": 118,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "修复师用模拟煤气灯照这幅画：对照精讲里的彩点，看同一幅画在不同灯光下冷暖怎样变。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-national-gallery-egg-tempera",
+      "title": {
+        "zh": "蛋彩颜料是怎么做的",
+        "original": "How is egg tempera paint made? | National Gallery"
+      },
+      "channel": "The National Gallery",
+      "channel_url": "https://www.youtube.com/@nationalgallery",
+      "kind": "museum",
+      "youtube_id": "QcLUgzRicn4",
+      "url": "https://www.youtube.com/watch?v=QcLUgzRicn4",
+      "start": 0,
+      "end": null,
+      "duration": 155,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "看蛋黄怎样和色粉调成颜料、为什么只能一笔一笔排：回头再看金底板画上的细笔。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-rijksmuseum-night-watch-varnish",
+      "title": {
+        "zh": "我们怎样为《夜巡》去除上光层",
+        "original": "How We Are Removing Varnish From The Night Watch"
+      },
+      "channel": "Rijksmuseum",
+      "channel_url": "https://www.youtube.com/@RijksmuseumAmsterdam",
+      "kind": "museum",
+      "youtube_id": "S-2tIXR0Sb4",
+      "url": "https://www.youtube.com/watch?v=S-2tIXR0Sb4",
+      "start": 0,
+      "end": null,
+      "duration": 240,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从右下角的鼓手讲起：老化的上光层怎样让颜色发黄发暗，去掉之后又会怎样。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

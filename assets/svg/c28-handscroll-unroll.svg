@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170">
+  <title>一条横长的卷轴，左右两端卷起成圆柱，中间只露出一段约一臂宽的画面，箭头从右指向左</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="12" y="40" width="40" height="80" rx="20"/>
+    <rect x="308" y="40" width="40" height="80" rx="20"/>
+    <line x1="52" y1="46" x2="308" y2="46"/>
+    <line x1="52" y1="114" x2="308" y2="114"/>
+  </g>
+  <rect x="110" y="46" width="140" height="68" fill="#D9822B" opacity="0.25"/>
+  <rect x="110" y="46" width="140" height="68" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6">
+    <path d="M60 100 Q80 70 100 95 T140 90 T180 80 T220 95 T260 85 T300 100"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <line x1="290" y1="145" x2="70" y2="145"/>
+    <polyline points="82,137 70,145 82,153"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="328" y="30">卷首</text><text x="32" y="30">卷尾</text><text x="180" y="34">一次只看这一段</text>
+  </g>
+</svg>

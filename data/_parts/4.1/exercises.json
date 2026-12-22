@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-1-01",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 1,
+      "title": "哪张是退远用长焦拍的",
+      "question": "两张示意图里，前景的人一样大，背后是同一条街。哪一张是摄影者往后退、换长焦拍的？说出你在画面上看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c41-id-scene-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c41-id-scene-b.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看人背后的东西，不看人。第一，B 里只剩一座房子，它的窗户和人头差不多大，屋顶被上边切掉；A 的地平线上排着八座小房子，每座都比人头小。退远换长焦，视角变窄，背景里收进的东西变少，留下的那一部分就被放大、贴到人身后。第二，B 的房子线条发虚，A 的房子线条是实的：长焦在同样光圈下更容易把背景化开。回头对照本章那对铜像照片，上图与下图正是 A 与 B 的关系。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-1-02",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 2,
+      "title": "相机放在多高",
+      "question": "这张街景的相机大约放在什么高度？说出画面上的依据。",
+      "work": "talbot-boulevards-paris-1843",
+      "options": [
+        {
+          "key": "A",
+          "label": "从高处往下看",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "和路上行人的眼睛差不多高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "从低处往上看",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "三处可以看出来。第一，右下那家店门口的遮阳篷，我们看到的是它斜斜的顶面，而人站在街上只能看到篷子的下沿。第二，街心那辆小车，看得到车顶，车子四周的路面也一览无余。第三，石子路面占了画面下方很大一块，一直铺向远处的楼脚：相机越高，地面露得越多。所以相机是从楼上的窗口往下拍的，不是站在街上平视。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-1-03",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 3,
+      "title": "同一组里哪张最远",
+      "question": "这四张出自同一次拍摄。哪一张拍摄者离得最远、画面里帐篷外的环境最多？说出依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "lange-migrant-mother-1936",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "lange-migrant-mother-8b29523-1936",
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": "lange-migrant-mother-8b29525-1936",
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": null,
+          "work": "lange-migrant-mother-8b29527-1936",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "C 是唯一看得到全身的一张：母亲的裙摆一直落到沙地上，左上大半幅是帐篷的布面，前景横着一只木箱和一个平底盘，右边木杆外是空地和远处的树。B 是横幅，人在膝盖处被切断，右侧还留着一片空地；D 是方幅，油灯和纸箱还在，远处只剩右缘一窄条；A 只剩脸、手和两个孩子的背，环境只剩右缘一截支杆。从 C 到 A，拍摄者一步步走近，框外的东西越来越多。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-1-04",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 4,
+      "title": "焦点落在哪里",
+      "question": "这张近距离肖像里，最清楚的是哪一处？说出你怎么判断的。",
+      "work": "cameron-herschel-1867",
+      "options": [
+        {
+          "key": "A",
+          "label": "头顶外缘的白发",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "眼睛和鼻梁一带",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "下巴下面的白领巾",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "画面下方的深色衣服",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "比较边缘。眼睛周围的皱纹、下眼袋的线和鼻梁上的折痕都能一条条分开，左眼里还有一个小小的亮点；往外走，白发的边缘化成一圈发光的雾，看不出一根根的发丝；白领巾的边是软的；衣服干脆和暗背景融在一起。清晰从眼睛向四周很快衰减，说明景深很浅、焦点落在眼睛一带：拍摄者让你先看的，就是这双眼睛。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-1-05",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 5,
+      "title": "这抹红是怎么来的",
+      "question": "这张 1850 年代的肖像照片上有红色。这颜色最可能是怎么来的？说出画面上的依据。",
+      "work": "anon-workman-red-shirt-1855",
+      "options": [
+        {
+          "key": "A",
+          "label": "照片拍好后手工涂上去",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "三张分色底片合成",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "用彩色胶卷拍的",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看颜色落在哪里、怎么落的。第一，只有衬衫是砖红，脸颊有一点淡淡的肉粉，背景、头发和裤子都还是银灰：真正的彩色照片会把每样东西的颜色都记下来。第二，红色像一层薄薄刷上去的颜料，深浅一块一块的，并不跟着衣褶的明暗走，而那两条白背带被留成了白色，像是绕着它们涂的。再加上年代：彩色胶卷要到二十世纪三十年代才出现。",
+      "elements": [
+        "color"
+      ]
+    }
+  ]
+}

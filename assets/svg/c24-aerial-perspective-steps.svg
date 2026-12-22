@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>同一条起伏山脊重复五层，由下往上越来越浅、越来越偏蓝，最远一层几乎融进背景</title>
+  <path d="M0,70 L40,52 L80,64 L130,40 L180,60 L230,45 L290,62 L360,48 V200 H0 Z" fill="#6E8FB8" fill-opacity="0.18"/>
+  <path d="M0,95 L50,75 L95,90 L150,68 L200,86 L255,72 L310,88 L360,76 V200 H0 Z" fill="#5F84AF" fill-opacity="0.32"/>
+  <path d="M0,120 L45,102 L100,116 L155,96 L210,112 L265,98 L320,114 L360,104 V200 H0 Z" fill="#577C9E" fill-opacity="0.5"/>
+  <path d="M0,145 L55,126 L105,140 L160,122 L215,138 L270,124 L325,140 L360,132 V200 H0 Z" fill="#4E6B7A" fill-opacity="0.72"/>
+  <path d="M0,172 L50,152 L110,166 L165,148 L220,164 L275,150 L330,166 L360,158 V200 H0 Z" fill="#3B4A40" fill-opacity="0.95"/>
+  <g fill="currentColor" font-size="13"><text x="8" y="22">远：浅、冷、对比弱</text><text x="200" y="194">近：深、暖、对比强</text></g>
+</svg>

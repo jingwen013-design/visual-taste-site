@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>两列抽象的方形字，每个字框里有大小不同的空白；箭头分别指出字内的空白、上下两字之间的空白和两列之间的空白</title>
+  <g fill="none" stroke="currentColor" stroke-width="7">
+    <rect x="210" y="24" width="50" height="50"/>
+    <path d="M210 108 h50 M235 108 v52 M214 160 h42"/>
+    <rect x="110" y="24" width="50" height="50"/>
+    <path d="M118 112 h34 v44 h-34 z M118 134 h34"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="276" y="54">字内的白</text>
+    <text x="276" y="96">字间的白</text>
+    <text x="150" y="206">行间的白</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <path d="M274 50 L248 50"/>
+    <path d="M274 92 L250 92"/>
+    <path d="M185 192 L185 140"/>
+    <path d="M168 30 L168 160 M202 30 L202 160" stroke-dasharray="3 4" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "actual-texture",
+      "zh": "真实质感",
+      "en": "actual texture",
+      "aliases": [
+        "实际肌理"
+      ],
+      "short": "物体表面本身摸得到的凹凸，比如堆起的颜料、石墙的层理。",
+      "related": [
+        "visual-texture",
+        "impasto"
+      ]
+    },
+    {
+      "id": "visual-texture",
+      "zh": "视觉质感",
+      "en": "visual texture",
+      "aliases": [
+        "视觉肌理"
+      ],
+      "short": "表面本身平滑，却被画出来或拍出来让人觉得摸得到的质感。",
+      "related": [
+        "actual-texture"
+      ]
+    },
+    {
+      "id": "impasto",
+      "zh": "厚涂",
+      "en": "impasto",
+      "aliases": [
+        "厚涂法"
+      ],
+      "short": "颜料涂得很厚、留下凸起笔痕的画法，光照上去会有真实的明暗起伏。",
+      "related": [
+        "actual-texture"
+      ]
+    },
+    {
+      "id": "fei-bai",
+      "zh": "飞白",
+      "en": null,
+      "aliases": [
+        "枯笔"
+      ],
+      "short": "笔快墨少时，笔毫分叉在纸上留下的丝丝白痕。",
+      "related": [
+        "impasto"
+      ]
+    },
+    {
+      "id": "raking-light",
+      "zh": "掠射光",
+      "en": "raking light",
+      "aliases": [
+        "侧光"
+      ],
+      "short": "几乎贴着表面斜照的光，凸处亮、凹处暗，最能显出表面起伏。",
+      "related": [
+        "actual-texture"
+      ]
+    },
+    {
+      "id": "truth-to-materials",
+      "zh": "材料诚实",
+      "en": "truth to materials",
+      "aliases": [],
+      "short": "不掩饰材料本来的样子，让石头像石头、木头像木头。",
+      "related": []
+    }
+  ]
+}

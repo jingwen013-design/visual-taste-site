@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-salk-architecture-concrete",
+      "title": {
+        "zh": "萨尔克研究所的建筑：混凝土",
+        "original": "Salk Architecture: concrete"
+      },
+      "channel": "Salk Institute",
+      "channel_url": "https://www.youtube.com/@salkinstitute",
+      "kind": "museum",
+      "youtube_id": "bODwSD2aa1o",
+      "url": "https://www.youtube.com/watch?v=bODwSD2aa1o",
+      "start": 0,
+      "end": null,
+      "duration": 259,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "退休建筑师讲康为什么只用现浇混凝土、浇完不再加工；对照精讲里那面带小圆孔的灰墙看。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-met-worth-ball-gown-conservation",
+      "title": {
+        "zh": "沃斯舞会礼服：服装研究院修复室幕后",
+        "original": "House of Worth Ball Gown: Behind the Scenes at The Costume Institute Conservation Laboratory"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "vQBuIGFUgX4",
+      "url": "https://www.youtube.com/watch?v=vQBuIGFUgX4",
+      "start": 0,
+      "end": null,
+      "duration": 78,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "片中是沃斯时装屋 1898 年的另一件礼服（不是本章那套舞会服）；留意镜头贴近时丝面的光泽和织纹。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-met-van-gogh-materials-process",
+      "title": {
+        "zh": "梵高的材料与作画过程",
+        "original": "Van Gogh’s Materials and Process I Sunday at The Met"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "lecture",
+      "youtube_id": "jYhYi2l_AbQ",
+      "url": "https://www.youtube.com/watch?v=jYhYi2l_AbQ",
+      "start": 744,
+      "end": 1011,
+      "duration": 2896,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "片段取自视频自带章节标记「Painting techniques」（12:24–16:51），讲《麦田与柏树》的作画方法；起止依章节标记确定，未逐段观看。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

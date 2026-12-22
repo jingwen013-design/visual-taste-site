@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 260">
+  <title>一个抽象服装轮廓：圆而窄的肩，腰部收得极细，腰下先鼓起一圈，裙摆张开到小腿，比肩宽得多</title>
+  <circle cx="80" cy="22" r="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M44 118 L116 118 Q140 160 150 200 Q80 210 10 200 Q20 160 44 118 Z"/>
+    <path d="M68 40 Q54 42 50 54 L54 80 Q62 96 70 102 Q56 110 46 122 L114 122 Q104 110 90 102 Q98 96 106 80 L110 54 Q106 42 92 40 Z"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"><line x1="70" y1="204" x2="70" y2="250"/><line x1="90" y1="204" x2="90" y2="250"/></g>
+  <line x1="68" y1="102" x2="92" y2="102" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

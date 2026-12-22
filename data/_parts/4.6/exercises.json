@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-6-01",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 1,
+      "title": "这条长裙是哪种廓形",
+      "question": "眯起眼睛，只看这条长裙的外轮廓。它最接近哪一种廓形？写下你是看哪几处得出的。",
+      "work": "vankerm-evening-gown-1894",
+      "options": [
+        {
+          "key": "A",
+          "label": "A 型：上窄下宽，一路放开",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H 型：上下一样宽的直筒",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "X 型：肩和下摆宽，腰窄",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "O 型：中段鼓起，两头收",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三处一起看：肩部两只鼓起的短袖把上身撑到最宽；尖角腰带那里收到最窄，宽度不到肩宽的一半；腰以下裙摆一路放开，到地面又和肩差不多宽。上宽、中窄、下宽，就是 X。容易误选 A，是因为只看了腰以下——别漏掉被袖子撑宽的肩。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-02",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 2,
+      "title": "左边那件是什么型",
+      "question": "只看画面左边那位女子的长裙（不看右边的斗篷）。它的廓形最接近哪一种？",
+      "work": "anon-gazette-bon-ton-eros-1924",
+      "options": [
+        {
+          "key": "A",
+          "label": "A 型",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H 型",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "X 型",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "从肩带往下描：胸口、胯部和下摆的宽度几乎一样，左右两条边是两条竖直线，像一个竖长方形；身上没有任何一处向里收的腰，下摆也没有向外张开。没有收腰、没有放摆，就是 H。画面中段那条宽带虽然打着褶，却没有把轮廓勒细。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-03",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 3,
+      "title": "腰线在哪里",
+      "question": "这条裙子的腰线落在身体的哪个高度？说出你在图上依据的位置。",
+      "work": "anon-dress-1795",
+      "options": [
+        {
+          "key": "A",
+          "label": "胸部正下方",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "自然腰",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "胯部",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两处依据：一是那条黄白条纹饰带紧贴在胸部下缘，离肩只有一掌宽；二是饰带以下裙身立刻直落到地，下面再没有任何收紧或分割的线。用头长量，这条线大约在第二个头长处，比自然腰高出将近一个头长。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-04",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 4,
+      "title": "哪一件是平面裁剪",
+      "question": "下面两件衣服，哪一件主要用平面裁剪做成——由直边的布片拼起来，拆开后能摊成一个平面？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "anon-noh-costume-1675",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "vankerm-evening-gown-1894",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 摊开是一个 T：袖子和衣身的边全是直线，袖子是两块长方形，正中一道竖直的缝把两幅布接起来，上面的花树还跨过这道缝连成一棵。B 的上身贴着胸和腰鼓起又收紧，尖角腰带下的裙子越往下越宽——这些曲面只能靠边缘弯曲的裁片缝出来，拆开后摊不平。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-05",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 5,
+      "title": "摊开会是什么形",
+      "question": "画中这件衣服是穿在身上的。如果把它脱下来摊平，你认为它更可能是哪一种形状？说出画面上的依据。",
+      "work": "breitner-girl-white-kimono-1894",
+      "options": [
+        {
+          "key": "A",
+          "label": "由直边长方形拼成的 T 字形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "收腰、贴合身体曲线的立体形",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两处依据：右侧那只垂下来的袖子，下缘是一条平直的边，转角接近直角，是一块挂在手臂上的长方形；全身找不到一条收腰的线，胸、腰、膝的形状全由躺姿和布的堆叠给出，衣服本身没有塑形。布在身上起伏，是身体撑起来的，不是裁出来的。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-06",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 6,
+      "title": "这是成衣还是待裁的料",
+      "question": "这件织物是已经缝好的衣服，还是还没裁开的料子？说出你在图上看到的依据。",
+      "work": "anon-uncut-robe-1890",
+      "options": [
+        {
+          "key": "A",
+          "label": "已经缝好的衣服的一部分",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "还没裁开、刺绣已按衣片位置绣好的料子",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "第一，金线勾出的那条边从右上斜着下来、再竖直落下，围出一块衣片的形状，刺绣只在这条线以内，线外是大片空白——如果已经裁好，空白部分早被剪掉了。第二，整幅料子是一个规整的竖长方形，四边是布的原边，找不到领口、袖口或缝合的接缝。",
+      "elements": [
+        "composition"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-3-01",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "哪一张更冷",
+      "question": "同一个人、同一类海边风景。哪一张整体让你觉得**更冷**？请说出让你觉得冷的不是「哪一块是蓝的」，而是哪里的颜色关系。",
+      "options": [
+        {
+          "key": "A",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-gardeners-house-antibes-1888",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "例如：哪种颜色占的面积最大",
+      "preferred": "A",
+      "explanation": "A 的天空和海水都是蓝，占去八成以上的面积，暖色只剩右边一段浅米色崖壁和它在水里的倒影；B 虽然天空、远海和屋檐下的阴影也是蓝，但画面中间横着一大条橙粉色的屋顶和泛粉的墙，暖色面积和冷色差不多。所以冷暖是**整体比例**，不是某一块颜色。也有人选 B，因为 B 的蓝更「纯」、阴影里的蓝紫很显眼——这说明单块冷色越鲜越会被注意到，但整张画的温度仍由面积决定。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-02",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 2,
+      "title": "印章还压得住吗",
+      "question": "两个版本里，左边那两方印哪一个更显眼？去掉颜色以后，它们还压得住整幅字吗？",
+      "options": [
+        {
+          "key": "A",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里左缘那两方朱印是全幅唯一的高饱和色，第一眼就被看到；B 去色后，印泥的红变成和绢地差不多深的浅灰，几乎退进底色里，反倒是右边两行浓墨成了最显眼的东西。印章的分量来自**饱和度**，不是深浅。也有人觉得 B 里印章还能看出来——它们确实比绢地略深一点，但已经不再「抢」，只是一个灰块。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-03",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 3,
+      "title": "清晨还是傍晚",
+      "question": "哪一张更像清晨从北窗透进来的光？",
+      "options": [
+        {
+          "key": "A",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": "调暖",
+          "view": {
+            "crop": null,
+            "filter": {
+              "temperature": 60
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里白头巾受光处带一点蓝灰，墙面是偏冷的浅灰，光清而冷，像清早；B 整体泛黄后，头巾的白变成奶黄，墙也暖了，更像傍晚或室内灯光，左边窗户反而不像光的来源了。色温决定时刻感。选 B 的人常说它「更温馨」——这没有错，只是温馨的代价是失去了那种清醒、安静的早晨感。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-3-04",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 4,
+      "title": "先立明度",
+      "question": "把颜色去掉以后，哪一个版本里人物和背景分得更开？还是差不多？说出你看到的依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-may-milton-1895",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-may-milton-1895",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种看法都成立。B 里米白的长裙在近黑的底上依然一刀切开，人形完整清楚——这张海报的骨架本来就是**明度**，颜色是加在上面的第二层。但 A 里金黄的头发和左边一角珊瑚红，让脸和裙摆成了两个落点，眼睛有了先后顺序；B 去色后头发变成浅灰，和裙子几乎一样亮，这个顺序就没了。好的海报先靠明度立住，再用色彩分层。",
+      "elements": [
+        "color",
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-3-05",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 5,
+      "title": "去色谁损失大",
+      "question": "如果把两张都变成黑白，哪一张损失更大？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhaomengfu-river-village-1302",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "malin-scholar-clouds-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的远山和右下角坡石用的是石青石绿，地面和水是赭黄的绢地，这两组颜色本来靠**色相**分出冷暖、远近，去色后只剩深灰和浅灰，青绿山水最有味道的那层冷暖对照就没了。B 本来就是一张墨画：左下浓墨的崖石、中间淡墨的人、右上几乎看不见的远山，全靠明度排开，去色几乎不损失什么，只少了裱边那两方印的红。先判断一张画是「靠色」还是「靠墨」。也有人选 B，觉得绢地的黄褐去掉后会变冷——这是色调的损失，比 A 的小。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-06",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 6,
+      "title": "哪一张更像旧照片",
+      "question": "哪一个版本更像「一百多年前」的照片？为什么？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-workman-red-shirt-1855",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-workman-red-shirt-1855",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种看法都成立。B 符合我们对老照片的预期：只有银灰的深浅，人显得遥远。A 里衬衫上那层砖红让人一下子近了——你会想到布料的质地、这个人当天穿了什么。可这层红本来就是一百多年前有人手工涂上去的：当时的人同样想让照片「更像真的」。黑白不等于更真实，只是一种我们看惯了的语言（摄影史见 {{ch 3.3}}）。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-07",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 7,
+      "title": "冷底上的暖点",
+      "question": "两张都是冷色为主、只有一点暖色。哪一张的暖色**更能抓住你的眼睛**？",
+      "options": [
+        {
+          "key": "A",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-water-lilies-agapanthus-1915",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的暖色是右边受光的崖壁，又在水面上拖出一条暖黄的倒影，等于出现了两次，还比四周的蓝亮得多；B 的暖色是右下角几点橙色的花，面积极小，又挤在角落里，眼睛要找一会儿才看到。同样是「冷底加暖点」，暖点的面积、明度和重复次数决定它的分量。选 B 的人往往是先被那几点橙吸引——它们饱和度更高，单看一点确实更「纯」，只是太小、太偏，撑不起整张画的焦点。",
+      "elements": [
+        "color",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-3-08",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 8,
+      "title": "冷色用得省",
+      "question": "两件都被暖色铺满。哪一件里的冷色用得**更省，却更醒目**？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-festival-robe-qing-1750",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "adam-croome-tapestry-room-1763",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的冷色只有壁炉上方那一小块深蓝，四周是大片玫瑰红和白色壁炉框，它是整面墙上唯一成块的冷色，所以一眼就落上去。A 的冷色其实不少：云纹里散着蓝和绿的小块，下摆的海水纹里蓝一层层堆起来，但它们被分散成图案的一部分，读起来是「花纹」而不是「焦点」。也有人选 A，因为下摆那一圈蓝最密、最热闹——这是用量换来的醒目，和 B 用稀少换来的醒目是两种办法。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-3-01",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "把颜色拉到零",
+      "question": "慢慢把饱和度往下拉。拉到 0 时，画的上半和下半还分得开吗？再往上拉到 200，看看哪里先变「吵」。",
+      "work": "monet-water-lilies-agapanthus-1915",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 时，上半的灰紫和下半的灰绿变成几乎一样的中灰，原来那条软软的分界消失了，只剩上方浅黄白的睡莲叶还亮着——它们是靠明度跳出来的，紫和绿却只靠色相区分。这就是等明度：色相不同、明度相同的颜色挨在一起，彩色时显得浮动、迷离，去色后就合成一片。再往上拉到 200，画面并没有变亮，只是右下角那几点橙色和紫色更刺眼了。色相和明度是两回事。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-3-02",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 2,
+      "title": "冷暖往哪边推",
+      "question": "把色温往暖推，再往冷推。哪一个方向先毁掉「阳光照在屋顶上」的感觉？",
+      "work": "monet-gardeners-house-antibes-1888",
+      "params": [
+        {
+          "param": "temperature",
+          "control": "slider",
+          "label": "色温",
+          "min": -100,
+          "max": 100,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 0,
+          "target": 0,
+          "tolerance": 15,
+          "unit": null
+        }
+      ],
+      "explanation": "往暖推，屋檐下的蓝影变成灰褐，天和海也发黄，整张画像蒙了一层旧滤镜，屋顶的橙粉反而不跳了——因为它失去了对面的蓝。往冷推，屋顶的暖退成灰粉，阳光的温度没了，只剩阴天。原图之所以像正午的阳光，正是因为冷暖同框：暖的受光面挨着冷的阴影。停在 0 附近最好；你也可以记下自己能接受的范围，看看它有多窄。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-3-03",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 3,
+      "title": "去色看骨架",
+      "question": "打开开关把颜色去掉，再打开。去色时浪的结构还在吗？加回颜色时，你注意到它其实用了几种颜色？",
+      "work": "hokusai-great-wave-1830",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 0,
+          "unit": null
+        }
+      ],
+      "explanation": "去色后，大浪的弧线、浪尖的爪形、远处的富士山和三条船都还在，深蓝变成深灰，纸色变成浅灰，结构一点没丢——这张版画的骨架是一种蓝的**深浅**。加回颜色时数一数：深蓝、浅蓝、纸色的米黄、船身的淡黄、天空的淡灰，差不多就是全部。限制用色往往建立在清楚的明度结构上；颜色少，所以每一种都看得见。解析建议停在原图，因为那几种颜色的分工本身就是这张画的味道。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "ana-2-3",
+      "type": "analysis",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "一个空房间的颜色",
+      "question": "用三到五句话分析这张画的颜色：它用了哪些颜色？颜色之间是什么关系？这种用色让你感到什么？请指出画面上的具体位置。",
+      "work": "hammershoi-moonlight-strandgade-1900",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "整张画几乎只有一个色相族：墙板、门和地板都是带褐的灰，窗格和门框偏一点灰紫，饱和度低到接近无色，这是同类色加限制用色。冷暖差非常小：墙面是偏暖的灰，地板上那几块窗格形状的光斑是偏冷的灰白，要眯起眼才分得出来，而正是这一点冷，让人相信那是月光而不是灯光。画里最亮的是窗格和地上的光斑，它们是唯一的强调，靠的是明度，而不是色相。低饱和让房间显得空、静、时间像停住了；如果把右边那扇门换成饱和的蓝或红，画面会立刻变成「有事要发生」。它没有任何暖色点，连一点暖都不给，所以比一般的夜景更冷清。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了画面大致有几种颜色，以及它们是否属于同一色相族"
+        },
+        {
+          "id": "c2",
+          "text": "我提到了饱和度（鲜还是灰）"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了冷暖，并指出冷暖各在哪里"
+        },
+        {
+          "id": "c4",
+          "text": "我把颜色和感受联系起来，并给出画面上的依据"
+        },
+        {
+          "id": "c5",
+          "text": "我想象了「如果改掉某一块颜色会怎样」"
+        }
+      ],
+      "explanation": "先眯起眼数颜色，再找最亮的地方，问自己它亮是因为颜色还是因为深浅；最后比较墙和地上光斑的冷暖。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    }
+  ]
+}

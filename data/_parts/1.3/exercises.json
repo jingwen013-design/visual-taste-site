@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-1-3-01",
+      "type": "compare",
+      "chapter": "1.3",
+      "order": 1,
+      "title": "哪一件在用空白",
+      "question": "书法讲「计白当黑」：白和黑一样要被安排。下面两件都不是书法。哪一件更接近这个做法？写一句依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "whistler-nocturne-1878",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "用一句话说出：空白在哪里、它在做什么",
+      "preferred": "A",
+      "explanation": "A 把下面大半张纸留给雾和水，只在中下方偏左放一条小船；上方远岸压成一条深灰带子。这片空不是没画完：它的面积和灰度让那一小块黑格外醒目，空白本身就是构图的主体。B 几乎没有空白：两个人物背后铺满一圈圈波浪线，左上角的方框里也排满图案，连裙子上都印满花，力量来自「满」。也有人选 B，因为 B 线与线之间的浅底在均匀地透气，像字里的匀称布白；但那是「匀」，不是「计白当黑」——A 才把空白当成一块有形状、有分量的东西来用。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-1-3-01",
+      "type": "identify",
+      "chapter": "1.3",
+      "order": 1,
+      "title": "用哪个书法词来看",
+      "question": "这张照片最适合用哪一组书法概念来描述？选一项，并说出画面上的依据。",
+      "work": "cameron-herschel-1867",
+      "options": [
+        {
+          "key": "A",
+          "label": "章法：行气连贯、字组疏密",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布白：字内与行间的空白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "线质：提按与速度",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "墨色：浓淡与明度层次",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "D"
+      ],
+      "reason_required": true,
+      "explanation": "答案 D。两条看得见的依据：第一，背景和肩上的衣服几乎都是深褐，像一大片浓墨，只有脸和一头蓬起的白发是亮的，亮处集中在画面中上部；第二，脸上从额头、颧骨的亮到眼窝、嘴角的暗有好几级过渡，白发边缘也一点点融进暗背景里。画面里没有可以追踪的线，也没有几组元素在排列，它的力量来自明暗的落差和层次——正是「墨色」那把尺子。",
+      "elements": [
+        "light"
+      ]
+    }
+  ]
+}

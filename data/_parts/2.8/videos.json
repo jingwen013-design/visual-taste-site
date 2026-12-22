@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-efap-spielberg-oner",
+      "title": {
+        "zh": "斯皮尔伯格的一镜到底",
+        "original": "The Spielberg Oner"
+      },
+      "channel": "Every Frame a Painting",
+      "channel_url": "https://www.youtube.com/@everyframeapainting",
+      "kind": "video_essay",
+      "youtube_id": "8q4X2vDRfRk",
+      "url": "https://www.youtube.com/watch?v=8q4X2vDRfRk",
+      "start": 0,
+      "end": null,
+      "duration": 479,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从头看（未细定段落）：留意一场戏里没有切镜头，摄影机和演员一起移动，景别却换了好几次。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-efap-satoshi-kon-editing",
+      "title": {
+        "zh": "今敏：剪辑空间与时间",
+        "original": "Satoshi Kon - Editing Space & Time"
+      },
+      "channel": "Every Frame a Painting",
+      "channel_url": "https://www.youtube.com/@everyframeapainting",
+      "kind": "video_essay",
+      "youtube_id": "oz49vQwSoTE",
+      "url": "https://www.youtube.com/watch?v=oz49vQwSoTE",
+      "start": 0,
+      "end": null,
+      "duration": 457,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从头看（未细定段落）：留意一个剪辑点怎样一下跳过几天或换一个地方，而你并不觉得断。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-met-chinese-handscroll-1",
+      "title": {
+        "zh": "山水：认识中国手卷（上）",
+        "original": "Mountains and Water: Exploring the Chinese Handscroll - Part 1 of 2"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "mGEXh1-3wrY",
+      "url": "https://www.youtube.com/watch?v=mGEXh1-3wrY",
+      "start": 0,
+      "end": null,
+      "duration": 509,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从头看（未细定段落）：留意手卷是怎样一段段展开、一段段卷起的，镜头移动的方向就是看画的方向。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

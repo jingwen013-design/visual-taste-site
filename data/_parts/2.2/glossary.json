@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "chiaroscuro",
+      "zh": "明暗对照法",
+      "en": "chiaroscuro",
+      "aliases": [
+        "明暗法"
+      ],
+      "short": "用亮和暗的渐变过渡，在平面上把形体塑造出体积的画法。",
+      "related": [
+        "tenebrism",
+        "value-structure"
+      ]
+    },
+    {
+      "id": "tenebrism",
+      "zh": "暗色调主义",
+      "en": "tenebrism",
+      "aliases": [
+        "暗调主义"
+      ],
+      "short": "让画面大部分沉在黑暗里，只用强光挑出少数人和物，像舞台聚光。",
+      "related": [
+        "chiaroscuro",
+        "low-key"
+      ]
+    },
+    {
+      "id": "value-structure",
+      "zh": "明度结构",
+      "en": "value structure",
+      "aliases": [
+        "明暗结构"
+      ],
+      "short": "把画面眯眼简化成三到五级灰之后，亮、中、暗各块的大小和排布。",
+      "related": [
+        "high-contrast",
+        "chiaroscuro"
+      ]
+    },
+    {
+      "id": "hard-light",
+      "zh": "硬光",
+      "en": "hard light",
+      "aliases": [],
+      "short": "来自小而远的光源，影子边缘利落，亮面转到暗面很快。",
+      "related": [
+        "soft-light"
+      ]
+    },
+    {
+      "id": "soft-light",
+      "zh": "软光",
+      "en": "soft light",
+      "aliases": [
+        "柔光"
+      ],
+      "short": "来自大而近的光源，如整扇窗，影子边缘发虚，亮暗之间慢慢过渡。",
+      "related": [
+        "hard-light",
+        "diffuse-light"
+      ]
+    },
+    {
+      "id": "diffuse-light",
+      "zh": "漫射光",
+      "en": "diffuse light",
+      "aliases": [
+        "散射光"
+      ],
+      "short": "阴天或经大面积反射后四面八方均匀来的光，几乎不产生投影。",
+      "related": [
+        "soft-light"
+      ]
+    },
+    {
+      "id": "backlight",
+      "zh": "逆光",
+      "en": "backlight",
+      "aliases": [
+        "背光"
+      ],
+      "short": "光源在主体背后、朝着观看者，主体轮廓发亮或变成剪影。",
+      "related": [
+        "rim-light"
+      ]
+    },
+    {
+      "id": "high-contrast",
+      "zh": "高反差",
+      "en": "high contrast",
+      "aliases": [
+        "强反差"
+      ],
+      "short": "画面最亮和最暗相差很远，中间的层级少，显得有力、戏剧。",
+      "related": [
+        "value-structure"
+      ]
+    },
+    {
+      "id": "key-light",
+      "zh": "主光",
+      "en": "key light",
+      "aliases": [],
+      "short": "布光时最亮、决定光线方向的那一盏灯。",
+      "related": [
+        "fill-light",
+        "rim-light"
+      ]
+    },
+    {
+      "id": "fill-light",
+      "zh": "补光",
+      "en": "fill light",
+      "aliases": [
+        "辅助光"
+      ],
+      "short": "比主光弱的灯，用来提亮暗部，决定阴影有多黑。",
+      "related": [
+        "key-light",
+        "rim-light"
+      ]
+    },
+    {
+      "id": "rim-light",
+      "zh": "轮廓光",
+      "en": "rim light",
+      "aliases": [
+        "背光灯",
+        "发光"
+      ],
+      "short": "从人物背后打来的灯，在头发和肩膀边上勾出一圈亮边，把人和背景分开。",
+      "related": [
+        "key-light",
+        "backlight"
+      ]
+    },
+    {
+      "id": "low-key",
+      "zh": "低调",
+      "en": "low key",
+      "aliases": [
+        "低调布光"
+      ],
+      "short": "画面以大面积的暗为主，只有少量亮处的布光方式。",
+      "related": [
+        "high-key",
+        "tenebrism"
+      ]
+    },
+    {
+      "id": "high-key",
+      "zh": "高调",
+      "en": "high key",
+      "aliases": [
+        "高调布光"
+      ],
+      "short": "画面以大面积的亮为主，阴影少而浅的布光方式。",
+      "related": [
+        "low-key"
+      ]
+    },
+    {
+      "id": "value",
+      "zh": "明度",
+      "en": "value",
+      "aliases": [
+        "亮度"
+      ],
+      "short": "颜色或灰度有多亮多暗。",
+      "related": [
+        "contrast",
+        "value-structure"
+      ]
+    },
+    {
+      "id": "contrast",
+      "zh": "明暗对比",
+      "en": "contrast",
+      "aliases": [
+        "对比度"
+      ],
+      "short": "画面里亮处与暗处相差的程度。",
+      "related": [
+        "value",
+        "high-contrast"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+---
+// C-Task 拍摄任务卡：自评勾选、反思、标记完成；照片不上传。
+import Stage from './Stage.astro';
+import { workById, readSvg } from '../lib/data';
+import { workUrl } from '../lib/url';
+interface Props { t: any }
+const { t } = Astro.props;
+const r = t.requirements || {};
+const setting = { indoor: '室内', outdoor: '户外', any: '室内户外均可' }[r.setting] || '';
+---
+<div class="task" id={t.id} data-task={t.id}>
+  <div class="task-head"><h3>任务 {t.order} · {t.title}</h3><span class="status" data-status>待完成</span></div>
+  <dl>
+    <dt>目的</dt><dd>{t.purpose}</dd>
+    <dt>要拍</dt><dd>{r.what}<br /><b>{r.count}</b></dd>
+    {r.constraints?.length > 0 && <><dt>限制</dt><dd><ul>{r.constraints.map((c: string) => <li>{c}</li>)}</ul></dd></>}
+    <dt>用时</dt><dd>预计 {r.minutes} 分钟 · {setting}</dd>
+  </dl>
+  {t.examples?.length > 0 && (
+    <>
+      <p class="ex-title">示例参考</p>
+      <div class="examples">
+        {t.examples.map((x: any) => {
+          const w = x.work ? workById.get(x.work) : null;
+          const s = x.svg ? readSvg(x.svg) : null;
+          return (
+            <div class="example">
+              {w && w.embed === 'image' && <a class="thumb" href={workUrl(w.id, t.chapter)} aria-label={`作品页：${w.title.zh}`}><Stage w={w} tier="thumb" band={false} /></a>}
+              {w && w.embed !== 'image' && <a class="thumb" href={workUrl(w.id, t.chapter)}><span class="stage"><span class="fallback" data-pagefind-ignore style="display:flex">仅链接</span></span></a>}
+              {s && <span class="thumb" set:html={s.html} />}
+              <span>{x.text}{w && <> <a href={workUrl(w.id, t.chapter)}>{w.title.zh} ›</a></>}</span>
+            </div>
+          );
+        })}
+      </div>
+    </>
+  )}
+  <div class="divider">拍完之后</div>
+  <p class="ex-title">自评</p>
+  <ul class="checks">{(t.checklist || []).map((c: any) => <li><label><input type="checkbox" data-check={c.id} />{c.text}</label></li>)}</ul>
+  <div class="refl">
+    {(t.reflection || []).map((q: string, i: number) => <><label for={`${t.id}-r${i}`}>{q}</label><textarea id={`${t.id}-r${i}`} data-refl={i} maxlength="2000" placeholder="写一两句"></textarea></>)}
+  </div>
+  <div class="submit-row" data-pagefind-ignore><button class="btn primary" type="button" data-done>标记完成</button><span class="hint" data-pagefind-ignore data-saved></span></div>
+  <p class="privacy" data-pagefind-ignore>照片留在你的相册里，本站不上传、不保存照片，只在这台设备上记下完成状态、自评和反思。</p>
+</div>

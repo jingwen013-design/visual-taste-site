@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "colophon",
+      "zh": "题跋",
+      "en": "colophon",
+      "aliases": [
+        "跋",
+        "题记"
+      ],
+      "short": "写在书画前后或空白处的题记、诗文与评语，常带署名和年月。",
+      "related": [
+        "yin-shou",
+        "tuo-wei",
+        "kuan-zhi"
+      ]
+    },
+    {
+      "id": "yin-shou",
+      "zh": "引首",
+      "en": null,
+      "aliases": [],
+      "short": "手卷中画心之前的一段纸绢，多写卷名大字，展开时最先看到。",
+      "related": [
+        "ge-shui"
+      ]
+    },
+    {
+      "id": "tuo-wei",
+      "zh": "拖尾",
+      "en": null,
+      "aliases": [
+        "尾纸"
+      ],
+      "short": "手卷中画心之后接出的长纸，供后人写题跋。",
+      "related": [
+        "colophon"
+      ]
+    },
+    {
+      "id": "ge-shui",
+      "zh": "隔水",
+      "en": null,
+      "aliases": [],
+      "short": "装裱时夹在画心与前后各段之间的绫绢窄条。",
+      "related": [
+        "yin-shou",
+        "tuo-wei"
+      ]
+    },
+    {
+      "id": "kuan-zhi",
+      "zh": "款识",
+      "en": "signature and inscription",
+      "aliases": [
+        "落款",
+        "款"
+      ],
+      "short": "作者自己在作品上写的名号、年月或短句。",
+      "related": [
+        "colophon",
+        "jian-cang-yin"
+      ]
+    },
+    {
+      "id": "jian-cang-yin",
+      "zh": "鉴藏印",
+      "en": "collector's seal",
+      "aliases": [
+        "收藏印"
+      ],
+      "short": "收藏者或宫廷在书画上盖的印，记下曾经过谁的手。",
+      "related": [
+        "kuan-zhi"
+      ]
+    }
+  ]
+}

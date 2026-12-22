@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "mifu-wu-river-1095",
+      "group": null,
+      "owner": "1.3",
+      "used_by": [],
+      "title_zh": "吴江舟中诗",
+      "creator_zh": "米芾",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：卷首一段",
+      "uses": {
+        "1.3": [
+          "demo",
+          "cover"
+        ]
+      },
+      "source_hint": "Met 39919（1984.174），图 DP118649_CRD.jpg",
+      "note": "顶替 sushi-hanshi-latter-beisong（台北故宫 IIIF 不可用）作 1.3 章法示范与封面。"
+    },
+    {
+      "id": "songlizong-poem-1259",
+      "group": null,
+      "owner": "1.3",
+      "used_by": [],
+      "title_zh": "五言诗句",
+      "creator_zh": "宋理宗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "1.3": [
+          "figure"
+        ]
+      },
+      "source_hint": "CMA 1978.69",
+      "note": "顶替 huizong-shitie-song（台北故宫 IIIF 不可用）作布白图例。"
+    }
+  ]
+}

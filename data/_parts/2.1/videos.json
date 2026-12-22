@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-efap-bad-sleep-well-geometry",
+      "title": {
+        "zh": "黑泽明《坏人睡得香》（1960）：一场戏的几何",
+        "original": "The Bad Sleep Well (1960) - The Geometry of a Scene"
+      },
+      "channel": "Every Frame a Painting",
+      "channel_url": "https://www.youtube.com/@everyframeapainting",
+      "kind": "video_essay",
+      "youtube_id": "jGc-K7giqKM",
+      "url": "https://www.youtube.com/watch?v=jGc-K7giqKM",
+      "start": 0,
+      "end": null,
+      "duration": 191,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 3 分钟，从头看：留意人物站位在画面里连成的线和三角，谁站在哪里，谁就是这一刻的主角。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

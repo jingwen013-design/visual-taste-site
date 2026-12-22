@@ -1,0 +1,11 @@
+- [替换] sushi-hanshi-latter-beisong（黄州寒食帖，owner 1.3）：台北故宫 IIIF 在本地缓存中为 pending，本次不可用；未写记录。示范与封面改用新增 mifu-wu-river-1095（Met 39919）。
+- [替换] huizong-shitie-song（宋徽宗诗帖，owner 1.3）：同上，台北故宫不可用；未写记录。布白图例改用新增 songlizong-poem-1259（CMA 1978.69）。
+- [替换] wangduo-nigu-1646（王铎拟古帖，owner 1.3）：同上，台北故宫不可用；未写记录。墨色图例改用已入库 yueshandaozong-calligraphy-1660（owner 2.7）。
+- [替换] huaisu-zixu-777（自叙帖，owner 3.2）：台北故宫不可用且 owner 未入库，本章不再引用；线质图例改用已入库 huangtingjian-lianpo-1095（owner 2.5）。登记表可去掉 1.3 的 used_by。
+- [替换] barbier-robe-du-soir-1913（owner 3.7，planned）：owner 未入库，本章不引用；服装剪裁线一例改用已入库 toulouselautrec-may-milton-1895（owner 2.3）的裙子轮廓线。登记表可去掉 1.3 的 used_by。
+- [替换] cameron-julia-jackson-cma-1867（owner 3.3，planned）：owner 未入库，本章不引用；墨色图例改用 legray-great-wave-sete-1857（owner 2.2），辨认题 id-1-3-01 改用 cameron-herschel-1867（owner 2.2）。登记表可去掉 1.3 的 used_by。
+- [未用] chenjiru-four-poems-c16（owner 3.2）、yueshandaozong 作备选的条目：本章未用 chenjiru（CMA _web 图宽高比 6.6，超出 [0.3, 6]）。
+- [作品] wenzhengming-running-script-1525（owner 1.3，used_by 3.2）：CMA _web 档实测 265 × 893（display_w < 500，aspect 0.297 < 0.3），CMA 无 IIIF 区域裁切，不合规，未写记录。3.2 的 identify 需另找图源或换作品，请总控处理 owner。
+- [新增] mifu-wu-river-1095（米芾《吴江舟中诗》卷首段，Met 39919 / 1984.174）：已在本章 works.json 建完整记录，见 _registry-additions.json。注意 Met web-large 只有 598 px，本章只用作章法示范（看块面），不做放大细看。
+- [新增] songlizong-poem-1259（宋理宗《五言诗句》册页，CMA 1978.69）：已建完整记录。CMA API 报 _web 为 932 × 893，实测下载为 750 × 718，记录按实测填。
+- [术语] ji-bai-dang-hei（计白当黑）、zhang-mo（涨墨）：_terms.json 未登记，已写入本章 glossary.json（owner 1.3），正文未用 {{term}} 引用，等总控登记。

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+  <title>侧视示意：左边一块竖立的画面，右侧远处一只眼睛的视野张开成一个大三角，正好装下整幅画；靠近画面的另一只眼睛视野只覆盖画面上一小段，旁边放大显示这一小段里的短笔触</title>
+  <rect x="40" y="40" width="10" height="180" fill="#C9A24A" fill-opacity="0.5" stroke="currentColor" stroke-width="1.2"/>
+  <line x1="20" y1="240" x2="700" y2="240" stroke="currentColor" stroke-width="1"/>
+  <!-- far eye -->
+  <g stroke="currentColor" fill="none" stroke-width="1.2">
+    <path d="M610 130 L 50 40 M610 130 L 50 220" stroke-dasharray="6 4"/>
+    <ellipse cx="620" cy="130" rx="12" ry="7"/>
+  </g>
+  <circle cx="616" cy="130" r="3" fill="currentColor"/>
+  <!-- near eye -->
+  <g stroke="currentColor" fill="none" stroke-width="1.2">
+    <path d="M150 120 L 50 100 M150 120 L 50 140"/>
+    <ellipse cx="160" cy="120" rx="12" ry="7"/>
+  </g>
+  <circle cx="156" cy="120" r="3" fill="currentColor"/>
+  <rect x="50" y="100" width="4" height="40" fill="#B5563E"/>
+  <!-- zoom bubble -->
+  <g stroke="currentColor" fill="none" stroke-width="1">
+    <path d="M54 100 L 220 42 M54 140 L 220 120" stroke-dasharray="2 3"/>
+    <rect x="220" y="30" width="140" height="100" rx="4"/>
+  </g>
+  <g stroke="#4C7A9E" stroke-width="5" stroke-linecap="round">
+    <path d="M235 50 l18 -8 M262 56 l18 -8 M290 50 l18 -8 M318 58 l18 -8"/>
+    <path d="M240 78 l18 -8 M268 84 l18 -8 M296 76 l18 -8 M325 86 l18 -8"/>
+  </g>
+  <g stroke="#B5563E" stroke-width="5" stroke-linecap="round">
+    <path d="M236 108 l16 -6 M262 114 l16 -6 M290 106 l16 -6 M318 116 l16 -6"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="440" y="70"><tspan x="440">退远：一眼装下整幅</tspan><tspan x="440" dy="18">看大形、明暗、构图</tspan></text>
+    <text x="170" y="146"><tspan x="170">走近：只看得到一小块</tspan><tspan x="170" dy="17">看笔触的方向、厚薄、快慢</tspan></text>
+    <text x="45" y="262" text-anchor="middle">画面</text>
+  </g>
+</svg>

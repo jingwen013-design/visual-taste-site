@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bustle",
+      "zh": "裙撑",
+      "en": "bustle",
+      "aliases": [
+        "臀垫",
+        "tournure"
+      ],
+      "short": "系在后腰、把裙子向身后撑起的衬架或衬垫，流行于 1870–1880 年代。",
+      "related": [
+        "silhouette"
+      ]
+    },
+    {
+      "id": "new-look",
+      "zh": "新风貌",
+      "en": "New Look",
+      "aliases": [
+        "新造型"
+      ],
+      "short": "迪奥 1947 年推出的轮廓：圆肩、细腰、垫起的胯和张开到小腿的长裙。",
+      "related": [
+        "silhouette"
+      ]
+    },
+    {
+      "id": "corset",
+      "zh": "紧身胸衣",
+      "en": "corset",
+      "aliases": [
+        "束腰",
+        "胸衣"
+      ],
+      "short": "内衬撑条、系紧后把躯干塑成固定形状的内衣，用来收细腰身、托高胸部。",
+      "related": [
+        "silhouette"
+      ]
+    },
+    {
+      "id": "pannier",
+      "zh": "侧裙撑",
+      "en": "pannier",
+      "aliases": [
+        "裙撑架",
+        "帕尼耶"
+      ],
+      "short": "18 世纪系在腰两侧的撑架，把裙子向左右撑宽，侧面看却很薄。",
+      "related": [
+        "bustle"
+      ]
+    },
+    {
+      "id": "leg-of-mutton-sleeve",
+      "zh": "羊腿袖",
+      "en": "leg-of-mutton sleeve",
+      "aliases": [
+        "gigot sleeve",
+        "泡袖"
+      ],
+      "short": "上臂鼓成大泡、肘下收紧的袖子，形状像一条羊腿，1890 年代最盛。",
+      "related": []
+    },
+    {
+      "id": "bias-cut",
+      "zh": "斜裁",
+      "en": "bias cut",
+      "aliases": [
+        "斜纹裁剪"
+      ],
+      "short": "把布料斜过来、沿对角方向裁剪，让衣服顺着身体拉伸和下垂。",
+      "related": []
+    },
+    {
+      "id": "empire-waist",
+      "zh": "帝政高腰",
+      "en": "empire waist",
+      "aliases": [
+        "高腰线",
+        "帝政式"
+      ],
+      "short": "腰线提到胸下、裙身由此直落的样式，盛行于约 1800–1820 年。",
+      "related": [
+        "silhouette"
+      ]
+    }
+  ]
+}

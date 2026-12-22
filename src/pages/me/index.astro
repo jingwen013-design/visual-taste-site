@@ -1,0 +1,13 @@
+---
+import MeShell from '../../components/MeShell.astro';
+---
+<MeShell tab="fav" title="品味库 · 收藏" catalog={['works']}>
+  <div class="nudge-bar" data-backup-nudge hidden><span data-nudge-text></span><a class="btn small" href="data/">去导出</a><button class="icon-btn" type="button" data-nudge-close aria-label="关闭提醒">✕</button></div>
+  <div class="chips" data-tagbar role="group" aria-label="我的标签"></div>
+  <div class="tools" style="justify-content:space-between">
+    <span class="meta" data-fav-count></span>
+    <label class="meta">排序 <select data-fav-sort style="min-height:44px;border:1px solid var(--rule);border-radius:10px;background:var(--card);padding:0 8px"><option value="recent">最近收藏</option><option value="updated">最近修改</option><option value="title">作品名</option></select></label>
+  </div>
+  <ul class="favlist" data-favlist></ul>
+  <p class="empty" data-fav-empty hidden>还没有收藏。在任何作品上点 ♡ 就能收藏，并写下为什么。</p>
+</MeShell>

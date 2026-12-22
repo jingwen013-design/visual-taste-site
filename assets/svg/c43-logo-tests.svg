@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 192" role="img">
+  <title>同一个抽象标志（圆里挖出方块和一道缺口）的四种状态：彩色原样、缩到很小、只剩灰色单色、黑底上反成白色</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <circle cx="50" cy="70" r="36.0" fill="#3b7dd8"/><rect x="35.6" y="55.6" width="28.799999999999997" height="28.799999999999997" fill="#d9482b"/><rect x="45.2" y="34.0" width="9.6" height="21.599999999999998" fill="#d9482b"/>
+    <circle cx="140" cy="86" r="12.0" fill="#3b7dd8"/><rect x="135.2" y="81.2" width="9.600000000000001" height="9.600000000000001" fill="#d9482b"/><rect x="138.4" y="74.0" width="3.2" height="7.2" fill="#d9482b"/>
+    <g fill="currentColor"><circle cx="220" cy="70" r="36.0" fill="currentColor"/><rect x="205.6" y="55.6" width="28.799999999999997" height="28.799999999999997" fill="#888888"/><rect x="215.2" y="34.0" width="9.6" height="21.599999999999998" fill="#888888"/></g>
+    <rect x="268" y="22" width="88" height="96" rx="4" fill="#1c1c1c" stroke="currentColor" stroke-opacity="0.5"/>
+    <circle cx="312" cy="70" r="36.0" fill="#ffffff"/><rect x="297.6" y="55.6" width="28.799999999999997" height="28.799999999999997" fill="#1c1c1c"/><rect x="307.2" y="34.0" width="9.6" height="21.599999999999998" fill="#1c1c1c"/>
+    <text x="50" y="150" font-size="15" font-weight="700" text-anchor="middle">原样</text>
+    <text x="140" y="150" font-size="15" font-weight="700" text-anchor="middle">缩小</text>
+    <text x="220" y="150" font-size="15" font-weight="700" text-anchor="middle">去色</text>
+    <text x="312" y="150" font-size="15" font-weight="700" text-anchor="middle">反白</text>
+    <text x="180" y="180" font-size="13" text-anchor="middle" fill-opacity="0.85">四种情况下，它还是同一个记号吗？</text>
+  </g>
+</svg>

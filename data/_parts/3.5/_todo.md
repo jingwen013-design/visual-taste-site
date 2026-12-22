@@ -1,0 +1,12 @@
+- [作品] murnau-nosferatu-1922：缓存里唯一的 display 档（seek=600）是一张绿色染色的德文字幕卡，不是正片画面；按规则不另取新秒数，本章未写记录。《诺斯费拉图》只在正文"延伸"里链接 Commons 影片页。同片另两帧 murnau-nosferatu-field-1922、murnau-nosferatu-window-1922 归 4.4。请总控把 murnau-nosferatu-1922 移入 retired 或另派。
+- [新增] kurosawa-seven-samurai-1954（七武士，link_only，Janus Films 片页 /films/1015）：东亚单元需要与小津对照的黑泽明作品，已在本章 works.json 建完整记录并写 _registry-additions.json；示意图 w-kurosawa-seven-samurai-1954.svg。
+- [登记] kubrick-barry-lyndon-1975（owner 2.2，已入库）：本章在"当代摄影指导"单元写了 patch note，登记表 used_by 需加 3.5。
+- [登记] desica-bicycle-thieves-1948 的跳转页由清单里的 Criterion 改为 Janus Films（criterion.com 对脚本 403；Janus 页 200，导演、年份据该页）。
+- [登记] godard-breathless-1960 的跳转页改为 BFI 馆藏检索单片页 https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150066265（200；片名原文、导演、1960-03-16 上映据该页）；摄影指导拉乌尔·库塔尔据 BFI 专题页与 StudiocanalUK 官方预告片说明。
+- [图片] 六件 Commons 真图的 large 档在缓存里为 pending：按本轮规则 large 与 display 同档（960px；卡里加里海报原图约 509 px，三档均 500px）。阶段 4 若确认原图宽 ≥ 1280，可把 large 升为 1280px（影片帧为 1280px-seek）。thumb 档按标准宽度 500px 拼写，未单独请求。
+- [图片] eisenstein-potemkin-steps-high-1925：本章用 960px-seek%3D3150 作 display；4.4 清单的同帧用的是 500px 档，合并时身份键相同（同文件同秒），4.4 应只写 patch。
+- [视频] 新增 vid-criterion-notorious-famous-shot（CRITERION 官方，190 秒）、vid-studiocanal-breathless-trailer（StudiocanalUK 官方，78 秒）、vid-janus-seven-samurai-trailer（JANUS 官方，98 秒）；三者 oEmbed 200、playableInEmbed true。预告片 language 按影片原语言填 fr / ja，未能从页面读出音轨语言。
+- [视频] 复用 vid-studiobinder-cinematic-lighting（2.2 已录入）。Bicycle Thieves 只找到 Rotten Tomatoes Classic Trailers 上传的预告片，非片方官方，未收。
+- [视频] 4.4 清单拟录 doaQC-S8de8（Kurosawa - Composing Movement），本章未用，避免同 youtube_id 不同 id 的合并冲突。
+- [术语] 新增并写入本章 glossary.json（_terms.json 未登记）：jump-cut 跳切、continuity-editing 连续性剪辑、three-point-lighting 三点布光、intertitle 字幕卡、pillow-shot 空镜。
+- [协调] 4.4 清单计划画 ozu-low-camera.svg、mood-for-love-frames.svg；本章的低机位概念图是 c35-ozu-camera-height（侧视机位高度），与 4.4 角度不同，请总控留意是否合并。

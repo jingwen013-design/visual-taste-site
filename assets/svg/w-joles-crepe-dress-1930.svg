@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360">
+  <title>抽象的长袖连衣裙外轮廓示意：肩头微微蓬起，腰线在自然腰处细细收拢，裙子先贴着胯部垂下，再轻轻展开到小腿，衣面散布不规则的小碎形</title>
+  <circle cx="100" cy="30" r="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M66 64 Q56 70 56 84 L50 170 L58 172 L68 96 Z"/>
+    <path d="M134 64 Q144 70 144 84 L150 170 L142 172 L132 96 Z"/>
+    <path d="M88 56 Q72 56 66 64 Q62 72 68 96 Q74 120 84 136 Q72 160 70 186 Q60 250 50 300 Q100 308 150 300 Q140 250 130 186 Q128 160 116 136 Q126 120 132 96 Q138 72 134 64 Q128 56 112 56 Z"/>
+  </g>
+  <g fill="currentColor" opacity="0.35">
+    <circle cx="92" cy="90" r="2.5"/><circle cx="110" cy="104" r="2"/><circle cx="84" cy="176" r="2.5"/><circle cx="114" cy="196" r="2"/>
+    <circle cx="96" cy="222" r="2.5"/><circle cx="78" cy="256" r="2"/><circle cx="122" cy="248" r="2.5"/><circle cx="102" cy="282" r="2"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.7">
+    <path d="M90 130 L90 142"/><path d="M95 130 L95 142"/><path d="M100 130 L100 142"/><path d="M105 130 L105 142"/><path d="M110 130 L110 142"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"><line x1="90" y1="304" x2="90" y2="350"/><line x1="110" y1="304" x2="110" y2="350"/></g>
+  <line x1="84" y1="136" x2="116" y2="136" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

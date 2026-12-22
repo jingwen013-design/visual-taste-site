@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+<Base title="找不到这一页">
+  <div class="wrap"><header class="page-head"><h1>找不到这一页</h1><p class="lead">可能是链接写错了，或者这一页还在撰写。</p></header>
+  <p><a class="btn primary" href={url('')}>回首页</a> <a class="btn" href={url('search/')}>搜索</a></p></div>
+</Base>

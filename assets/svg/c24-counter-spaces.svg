@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <title>三个同样大小的方框：第一个中间不分隔，第二个用一道横线分成两格，第三个用两道横线分成三格；框内空白依次变小，用浅色填出</title>
+  <g stroke="currentColor" stroke-width="7" fill="#4A7FB5" fill-opacity="0.25">
+    <rect x="30" y="30" width="80" height="100"/>
+    <rect x="140" y="30" width="80" height="100"/>
+    <rect x="250" y="30" width="80" height="100"/>
+  </g>
+  <g stroke="currentColor" stroke-width="7">
+    <line x1="140" y1="80" x2="220" y2="80"/>
+    <line x1="250" y1="63" x2="330" y2="63"/>
+    <line x1="250" y1="97" x2="330" y2="97"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="70" y="158">一块空白</text>
+    <text x="180" y="158">两块空白</text>
+    <text x="290" y="158">三块空白</text>
+  </g>
+</svg>

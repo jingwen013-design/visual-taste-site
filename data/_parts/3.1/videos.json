@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-smarthistory-cezanne-sainte-victoire",
+      "title": {
+        "zh": "塞尚《圣维克多山》",
+        "original": "Cézanne, Mont Sainte-Victoire"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "KJuYXFHvRaY",
+      "url": "https://www.youtube.com/watch?v=KJuYXFHvRaY",
+      "start": 0,
+      "end": null,
+      "duration": 328,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "讲的是费城艺术博物馆那一幅（1902–1904），与本章克利夫兰那一幅同题。留意讲解者怎样描述色块「砌」出空间、冷暖怎样分出远近。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

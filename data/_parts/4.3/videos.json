@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-numberphile-minard",
+      "title": {
+        "zh": "史上最佳信息图",
+        "original": "The Greatest Ever Infographic - Numberphile"
+      },
+      "channel": "Numberphile",
+      "channel_url": "https://www.youtube.com/@numberphile",
+      "kind": "video_essay",
+      "youtube_id": "3T7jMcstxY0",
+      "url": "https://www.youtube.com/watch?v=3T7jMcstxY0",
+      "start": 0,
+      "end": null,
+      "duration": 379,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "对照米纳尔那张图：数一数视频里讲到它同时画了几样东西，各用什么来画。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-tapestry-du-bois",
+      "title": {
+        "zh": "杜波依斯团队的数据图表",
+        "original": "Jason Forrest at Tapestry 2018: The Data Visualizations of W.E.B. Du Bois"
+      },
+      "channel": "Tapestry: The Data Storytelling Conference",
+      "channel_url": "https://www.youtube.com/@TapestryConference",
+      "kind": "lecture",
+      "youtube_id": "MYeAO18EFDU",
+      "url": "https://www.youtube.com/watch?v=MYeAO18EFDU",
+      "start": 0,
+      "end": null,
+      "duration": 849,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "看这组手绘图表怎样为博览会上的陌生观众设计：每张只说一件事，用的编码各不相同。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

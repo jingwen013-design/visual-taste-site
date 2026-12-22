@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+  <title>一座教堂的横剖面：中间高高的中殿顶着尖拱拱顶，两侧是较低的侧廊；中殿高墙上开着大窗，外侧有斜伸出去的拱臂连到更外面的墩子上，橙色箭头沿拱臂把推力一路引到地面</title>
+  <defs>
+    <marker id="gh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#E07B39"/></marker>
+  </defs>
+  <g fill="#4A90C2" fill-opacity="0.35" stroke="none">
+    <rect x="148" y="78" width="12" height="56"/><rect x="200" y="78" width="12" height="56"/>
+    <rect x="106" y="160" width="10" height="44"/><rect x="244" y="160" width="10" height="44"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <line x1="10" y1="250" x2="350" y2="250" stroke-width="1.2"/>
+    <!-- 中殿墙与拱顶 -->
+    <path d="M140 250 L140 70 M220 250 L220 70"/>
+    <path d="M140 70 A84 84 0 0 1 180 22 A84 84 0 0 1 220 70"/>
+    <path d="M128 70 L180 6 L232 70" stroke-width="1.4"/>
+    <!-- 侧廊 -->
+    <path d="M140 150 L96 150 L96 250 M220 150 L264 150 L264 250"/>
+    <path d="M96 150 L140 128 M264 150 L220 128" stroke-width="1.4"/>
+    <!-- 扶壁墩 -->
+    <rect x="52" y="120" width="22" height="130"/><rect x="286" y="120" width="22" height="130"/>
+    <path d="M52 120 L63 100 L74 120 M286 120 L297 100 L308 120" stroke-width="1.4"/>
+    <!-- 飞扶壁 -->
+    <path d="M74 132 Q100 92 140 84" stroke-width="2.4"/>
+    <path d="M74 148 Q104 118 140 112" stroke-width="1.2"/>
+    <path d="M286 132 Q260 92 220 84" stroke-width="2.4"/>
+    <path d="M286 148 Q256 118 220 112" stroke-width="1.2"/>
+  </g>
+  <g stroke="#E07B39" stroke-width="2.4" fill="none" marker-end="url(#gh)">
+    <path d="M146 64 Q120 80 92 102"/>
+    <line x1="63" y1="160" x2="63" y2="240"/>
+    <path d="M214 64 Q240 80 268 102"/>
+    <line x1="297" y1="160" x2="297" y2="240"/>
+  </g>
+  <g fill="currentColor" font-size="12">
+    <text x="180" y="270" text-anchor="middle">推力不压在墙上，被拱臂送到外侧墩子，再落到地面</text>
+    <text x="232" y="20">尖拱拱顶</text>
+    <text x="8" y="94">飞扶壁</text>
+    <text x="8" y="200">扶壁墩</text>
+    <text x="150" y="146" font-size="11">大窗</text>
+  </g>
+</svg>

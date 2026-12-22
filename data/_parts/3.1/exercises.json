@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-1-01",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 1,
+      "title": "这幅画属于哪个风格",
+      "question": "这幅画最可能属于哪个风格？写下你在画面上看到的两条依据。",
+      "work": "honthorst-samson-delilah-1616",
+      "options": [
+        {
+          "key": "A",
+          "label": "文艺复兴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "巴洛克",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "新古典",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "印象派",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是光：画面中央偏左那支蜡烛是唯一的光源，只照亮三张脸、年轻女子的手和前景男人的背，其余大半个画面沉在黑里——这种强烈的明暗对照（暗色调主义）是巴洛克的标志。二是时刻感：左边老妇把手指竖在唇边示意噤声，年轻女子正低头在熟睡男人的头发上动手，故事停在「正在发生」的一瞬。文艺复兴会把人物照得均匀、排成稳定的三角形；新古典也讲清晰的造型，但不会让暗部吞掉大半画面；印象派则不会有这样平滑的明暗过渡和看不见笔触的表面。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-1-02",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 2,
+      "title": "哪一件更接近新古典",
+      "question": "下面两件作品，哪一件更接近新古典的做法？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "ingres-antiochus-stratonice-1838",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "turner-burning-parliament-1835",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 的依据：左边倚柱站立的女子轮廓清楚，衣褶一条条交代分明；凹槽石柱和回纹地砖都是笔直的线，空间像一层浅而规整的舞台。B 正好相反：中间一团火光没有边，远处的塔楼溶在烟雾里，水面上的倒影是一片暖色笔触。线条优先、秩序优先是新古典；光与大气优先、让形体溶开是浪漫主义。A 右半边的人物颜色较淡、较模糊，但最清楚的左侧女子和建筑线条已经说明了它的取向。",
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-1-03",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 3,
+      "title": "光、结构还是情绪",
+      "question": "这幅画最可能属于哪一种画法？写下你在画面上看到的两条依据。",
+      "work": "monet-gardeners-house-antibes-1888",
+      "options": [
+        {
+          "key": "A",
+          "label": "新古典：清晰轮廓、平滑表面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "印象派：并置短笔触，捕捉光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "后印象派：方向一致的色块，建立结构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "表现主义：颜色脱离物体，表达情绪",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "房子、树和天空都由细碎的短笔触并排组成，粉、紫、蓝、绿互相夹杂，走近看几乎找不到一块平涂；屋顶和墙几乎溶进光里，没有勾边，树枝也只是几道浅色的笔。画的重点是「那一刻的光」，不是房子的结构。若是后印象派那种用色块建立结构的画法，色块会更大、方向更一致，形体更沉；表现主义的颜色会更冲，轮廓常是粗黑线；新古典则不会露出笔触。",
+      "elements": [
+        "color",
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-1-04",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 4,
+      "title": "哪一条出路",
+      "question": "这件作品最可能属于哪一类？写下你在画面上看到的两条依据。",
+      "work": "cezanne-brook-1895",
+      "options": [
+        {
+          "key": "A",
+          "label": "印象派：捕捉瞬间的光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "后印象派：用色块建立结构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "野兽派：颜色脱离物体表达情绪",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "立体主义：多视点拆解物体",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "树叶、河岸和水面都被概括成一块块方向相近的斜向色块，像砌上去的，画面稳、有分量；水面的倒影也是横向的色块，而不是闪烁的碎光。颜色仍贴近自然的绿、蓝、土黄（排除 C）；物体没有被拆成多个角度的碎面（排除 D）；也不追求某一刻的光感（排除 A）。",
+      "elements": [
+        "color",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-1-05",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 5,
+      "title": "这件版画属于哪个流派",
+      "question": "这件版画最可能属于哪个流派？写下你在画面上看到的两条依据。",
+      "work": "kirchner-on-the-street-1914",
+      "options": [
+        {
+          "key": "A",
+          "label": "印象派",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "新古典",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "表现主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "至上主义",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "人物被拉得又瘦又长，脸是尖的，表情僵硬；刻线急促、交错，像刻得很快，背景的人影挤成一片。街上的人走在一起却互不相看，城市显得紧张疏离——形体服从情绪。它不追求光的捕捉（A），没有古典的清晰与平静（B），也不是只剩几何形的抽象（D）。",
+      "elements": [
+        "line_rhythm"
+      ]
+    }
+  ]
+}

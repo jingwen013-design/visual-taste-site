@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>画框里五个大小相近的圆点四散分布，彼此之间没有线把它们连起来</title>
+  <rect x="10" y="10" width="340" height="220" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor">
+    <circle cx="60" cy="60" r="12"/><circle cx="290" cy="70" r="12"/><circle cx="180" cy="125" r="12"/><circle cx="80" cy="190" r="12"/><circle cx="300" cy="190" r="12"/>
+  </g>
+</svg>

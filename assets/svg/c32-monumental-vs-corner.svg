@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+  <title>两种山水构图的抽象示意：左边竖长画面中一座大山居中、占满上方大半，底部只有一排极小的点代表行人；右边方形画面里山石和树压在左下角，其余大半是空白，只有几道淡淡的横线</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <!-- 左：全景，主峰居中压顶 -->
+    <rect x="20" y="16" width="130" height="230"/>
+    <path d="M38 170 L62 70 L85 30 L108 64 L132 170 Z" fill="currentColor" fill-opacity="0.22"/>
+    <path d="M22 200 L60 176 L90 188 L148 172 L148 210 L22 210 Z" fill="currentColor" fill-opacity="0.12"/>
+    <path d="M22 230 H148" stroke-dasharray="2 4"/>
+    <g fill="currentColor" stroke="none">
+      <circle cx="96" cy="224" r="1.6"/><circle cx="102" cy="224" r="1.6"/><circle cx="108" cy="224" r="1.6"/><circle cx="114" cy="224" r="1.6"/>
+    </g>
+    <path d="M85 20 V160" stroke-dasharray="4 4"/>
+    <!-- 右：一角 -->
+    <rect x="200" y="56" width="140" height="140"/>
+    <path d="M202 194 L202 130 L226 112 L238 140 L262 150 L282 194 Z" fill="currentColor" fill-opacity="0.22"/>
+    <path d="M214 128 C232 102 250 96 274 90" />
+    <path d="M286 120 H330 M300 136 H334 M292 152 H326" stroke-width="1" stroke-dasharray="6 5"/>
+    <g fill="currentColor" stroke="none">
+      <circle cx="244" cy="176" r="2"/>
+    </g>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="85" y="268">主峰居中，人极小</text>
+    <text x="270" y="222">重量压在一角</text>
+    <text x="270" y="240">大片空白是雾与水</text>
+  </g>
+</svg>

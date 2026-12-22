@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "mifu-wu-river-1095",
+      "group": null,
+      "part_label": "局部：卷首一段（馆方主图）",
+      "title": {
+        "zh": "吴江舟中诗",
+        "en": "Poem Written in a Boat on the Wu River",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "米芾",
+          "en": "Mi Fu",
+          "role": null,
+          "life": "1051–1107"
+        }
+      ],
+      "date": {
+        "display": "约 1095 年",
+        "start": 1095,
+        "end": 1095,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，纸本水墨",
+      "dimensions": "31.1 × 556.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1984.174",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP118649_CRD.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP118649_CRD.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP118649_CRD.jpg",
+        "display_w": 598,
+        "large_w": 1941,
+        "aspect": 2.309,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长的纸上从右往左写着五行大字，每行三到四个字，大小悬殊；最右侧另贴一张偏黄的纸，写满密密的小字，四周散着几方红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39919",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "line_rhythm"
+      ],
+      "summary": "五行大字没有两个一样大，整段的疏密就是章法。",
+      "today_question": "五行字里哪个字最大、哪个最小？它们各在行的什么位置？",
+      "notes": [
+        {
+          "chapter": "1.3",
+          "text": "这是一段手卷的开头，从右往左读。先不认字，只看黑块：最右一行的「风」「起」几乎撑满行宽，到行底的「西」却突然缩小，贴着纸边，像一句话说到末尾压低了声音。第二行中段有一个字被拉得又长又细，笔画发干，像一根绳子垂下来，在一排粗重的字中间成了最轻的一块。再往左，三行每行只写三个字，字更大、更开，行与行之间的空也更宽，节奏从「挤」变成「放」。最右边另一张纸上的小字密密麻麻，眯起眼是一片均匀的灰，正好衬出正文的大起大落。整段没有两个字一样大，也没有一行是笔直的：第一行的中轴从上往下慢慢往左偏。大小、轻重、松紧和一条会摆动的行轴，加在一起，就是章法。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.73,
+                  0.08
+                ],
+                [
+                  0.735,
+                  0.4
+                ],
+                [
+                  0.725,
+                  0.62
+                ],
+                [
+                  0.69,
+                  0.93
+                ]
+              ],
+              "closed": false,
+              "label": "第一行的中轴往下渐渐偏左，行气在摆动。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.66,
+                0.86,
+                0.07,
+                0.13
+              ],
+              "label": "行底的「西」缩得很小，贴着纸边收住。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.52,
+                0.47,
+                0.12,
+                0.4
+              ],
+              "label": "这个字拉得又长又细，是正文里最轻的一块。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.795,
+                0.02,
+                0.2,
+                0.96
+              ],
+              "label": "另一张纸上的小字，眯眼看是一片匀灰。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "songlizong-poem-1259",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "五言诗句",
+        "en": "Poem",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "宋理宗",
+          "en": "Song Lizong",
+          "role": null,
+          "life": "1205–1264"
+        }
+      ],
+      "date": {
+        "display": "1259 年",
+        "start": 1259,
+        "end": 1259,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本墨书",
+      "dimensions": "24.5 × 25.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1978.69",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1978.69/1978.69_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1978.69/1978.69_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1978.69/1978.69_print.jpg",
+        "display_w": 750,
+        "large_w": 3400,
+        "aspect": 1.045,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "近方形的褐色绢面上写着两行竖排大字，每行五个，右行靠右、左行靠左，两行之间空出一大条；左下和右侧各有红色印章。",
+      "source_url": "https://clevelandart.org/art/1978.69",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "两行字之间空出的那一条，比任何一个字都宽。",
+      "today_question": "两行字中间的空白有多宽？它让你觉得松还是紧？",
+      "notes": [
+        {
+          "chapter": "1.3",
+          "text": "两行字各五个，右行贴右、左行贴左，中间留出一条比字还宽的空。每个字自己也留白：「明」「月」框里的空，和两行之间的空，是同一种分寸。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.08,
+                0.17,
+                0.84
+              ],
+              "label": "两行之间留出的一条空，比字还宽。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.64,
+                0.41,
+                0.14,
+                0.31
+              ],
+              "label": "「明」「月」字框里的白，也被安排过。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "whistler-nocturne-1878",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "夜曲",
+        "en": "Nocturne",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "詹姆斯·惠斯勒",
+          "en": "James McNeill Whistler",
+          "role": null,
+          "life": "1834–1903"
+        }
+      ],
+      "date": {
+        "display": "1878 年",
+        "start": 1878,
+        "end": 1878,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "石版画，中国纸贴裱（chine collé）",
+      "dimensions": "17.1 × 26 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1941.89",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1941.89/1941.89_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1941.89/1941.89_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1941.89/1941.89_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.496,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "灰蒙蒙的河面占去画面下大半，上方远岸是一条深灰的建筑剪影，有几根烟囱；中下方偏左一只小船上站着一个撑船的人。",
+      "source_url": "https://clevelandart.org/art/1941.89",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "light"
+      ],
+      "summary": "大半张纸是雾和水，只放一条小船，空白反而成了主角。",
+      "today_question": "把小船遮住，这张画还剩什么？它还像一张画吗？",
+      "notes": [
+        {
+          "chapter": "1.3",
+          "text": "画面下大半是雾和水，几乎什么都没画，只在中下方偏左放了一条小船和撑船的人。远岸的建筑压成一条深灰带子，停在上方。空出来的水面不是背景：它的大小和灰度，决定了那条小船显得有多孤单。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.3,
+                0.66,
+                0.27,
+                0.16
+              ],
+              "label": "全画最黑的一小块：船和撑船人。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.15,
+                0.95,
+                0.25
+              ],
+              "label": "远岸压成一条深灰的带子。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.45,
+                0.37,
+                0.45
+              ],
+              "label": "大片几乎没画的水面和雾。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "rembrandt-tobias-1640",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "托比亚斯为父亲治眼",
+        "en": "Tobias Healing His Father's Blindness",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "伦勃朗",
+          "en": "Rembrandt van Rijn",
+          "role": null,
+          "life": "1606–1669"
+        }
+      ],
+      "date": {
+        "display": "约 1640–1645 年",
+        "start": 1640,
+        "end": 1645,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "钢笔、褐色墨水，局部白色水粉提亮",
+      "dimensions": "21.1 × 17.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1969.69",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1969.69/1969.69_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1969.69/1969.69_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1969.69/1969.69_print.jpg",
+        "display_w": 758,
+        "large_w": 2863,
+        "aspect": 0.842,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "泛黄纸上的褐色钢笔素描：左边垂着床帐，中间一位老人坐着，一个年轻人俯身凑近他的脸，后面站着一位老妇；右边一个人独自站着，双手交握。",
+      "source_url": "https://clevelandart.org/art/1969.69",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "同一张纸上的线有快有慢，要紧处线最密最重。",
+      "today_question": "这张素描里，哪里的线最密？哪里只有几根线？",
+      "notes": [
+        {
+          "chapter": "1.3",
+          "text": "同一张纸上，线有三种速度。左边的床帐是几根又长又快的线，一笔拉下来不回头；中间父子凑在一起的地方，线短、密、反复叠，颜色最深；右边站着的人轮廓清楚，衣摆右侧有几笔加重的深线。哪里线多、线重，哪里就是画家要你看的地方。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.05,
+                0.25,
+                0.75
+              ],
+              "label": "床帐只用几根又快又长的线带过。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.22,
+                0.36,
+                0.45,
+                0.5
+              ],
+              "label": "父子相对处线条短而密，反复叠加。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.75,
+                0.3,
+                0.22,
+                0.62
+              ],
+              "label": "站立者轮廓清楚，衣摆右侧几笔加重。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

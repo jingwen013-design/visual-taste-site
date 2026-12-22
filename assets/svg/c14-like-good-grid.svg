@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <title>四格图：横向分为我喜欢与我不喜欢，纵向分为说得出它好在哪与说不出，四格各写一句该怎么做</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="60" y="40" width="280" height="200"/>
+    <line x1="200" y1="40" x2="200" y2="240"/>
+    <line x1="60" y1="140" x2="340" y2="140"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="130" y="28">我喜欢</text>
+    <text x="270" y="28">我不喜欢</text>
+    <text x="130" y="84"><tspan x="130">喜欢，也说得出</tspan><tspan x="130" dy="20">写下理由存进品味库</tspan></text>
+    <text x="270" y="84"><tspan x="270">不喜欢，但说得出</tspan><tspan x="270" dy="20">眼光最开阔的一格</tspan></text>
+    <text x="130" y="184"><tspan x="130">喜欢，却说不出</tspan><tspan x="130" dy="20">回到画面找原因</tspan></text>
+    <text x="270" y="184"><tspan x="270">不喜欢，也说不出</tspan><tspan x="270" dy="20">先描述，放进想再看</tspan></text>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="8" y="86"><tspan x="8">说得出</tspan><tspan x="8" dy="18">好在哪</tspan></text>
+    <text x="8" y="186"><tspan x="8">说不出</tspan></text>
+  </g>
+</svg>

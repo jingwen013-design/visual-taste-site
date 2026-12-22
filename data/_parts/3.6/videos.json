@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-smarthistory-gothic-explained",
+      "title": {
+        "zh": "哥特建筑讲解",
+        "original": "Gothic architecture explained"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "G94jFWH8NSM",
+      "url": "https://www.youtube.com/watch?v=G94jFWH8NSM",
+      "start": 0,
+      "end": null,
+      "duration": 271,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "讲解在一座英格兰哥特教堂现场进行：跟着镜头看尖拱、肋拱顶和大窗怎样一起把墙变轻。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-smarthistory-classical-orders",
+      "title": {
+        "zh": "古典柱式",
+        "original": "The classical orders"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "museum",
+      "youtube_id": "nrRJkzXl4a4",
+      "url": "https://www.youtube.com/watch?v=nrRJkzXl4a4",
+      "start": 0,
+      "end": null,
+      "duration": 668,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "两位讲解者逐一比较多立克、爱奥尼、科林斯：留意他们从柱头、柱础和粗细比例去分辨。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

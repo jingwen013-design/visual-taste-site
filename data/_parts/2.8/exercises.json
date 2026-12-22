@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-8-01",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "哪匹马跑得更快",
+      "question": "只凭感觉：哪一张让你觉得马跑得更快？说出画面上让你这么觉得的一处地方。",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-jockey-1899",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-horse-galloping-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的大棕马从左下角蹬地的后腿一路斜冲到右边的马头，身体朝画面深处扎进去；左边另一匹马被画框切掉半个身子，像刚冲出画外；地面的绿色短笔触都斜向同一边。B 是十二格大小一样、侧面朝左的小马，整整齐齐排在格子里，每一格都\"停\"着，第二排中间两格四条腿收在肚子下面，看上去更像在跳。\n\nB 才是真实的步伐，但速度感来自统一方向的斜线和被切断的边，不来自正确的腿。也有人选 B：顺着格子上的编号从右往左连着读，马就在脑子里跑起来了——那是你的眼睛在替它\"放映\"。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-8-02",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 2,
+      "title": "哪种剪法更合适",
+      "question": "两条色带代表同一场 60 秒的戏，每个色块是一个镜头，色块的长度就是它在银幕上停留的时间。如果这场戏是「一群人在台阶上惊慌奔逃」，你会选哪一种剪法？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c28-rhythm-long.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c28-rhythm-short.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "B 把 60 秒切成二十段，平均三秒一切，色带上两种颜色快速交替——每一次切换都是一次小冲击，观众来不及喘气，混乱和恐慌被\"剪\"了出来。A 只有三个长色块，每个镜头停十几二十秒，观众被迫在一个画面里一直看下去，紧张来自\"逃不掉、躲不开\"。\n\n两种都成立。本章讲的敖德萨阶梯走的是 B 的路；视频里那种不切镜头、让人物和摄影机一起移动的长镜头走的是 A 的路。关键是你要的紧张是\"碎\"的还是\"闷\"的。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "cmp-2-8-03",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 3,
+      "title": "哪个瞬间更紧张",
+      "question": "同一张画，B 裁掉了上面一部分。哪一张的「下一秒」让你更紧张？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hokusai-great-wave-1830",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hokusai-great-wave-1830",
+          "svg": null,
+          "label": "裁掉上部",
+          "view": {
+            "crop": [
+              0.0,
+              0.4,
+              1.0,
+              0.6
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 左上角的浪尖已经翻过来，碎成一排爪子似的白沫，悬在画面上方正中、正对着下面的船——浪还没砸下来，你已经替它砸下来了。B 裁掉了上面四成，浪尖和白沫都不见了，只剩起伏的浪身、船和浪谷里的小山：浪还是大，但\"悬着\"的那一刻没了。\n\n凝固一个动作，最有力的往往是顶点或顶点前一点。也有人选 B：画面只剩船和浪身，视点更低、更贴近船上的人，压迫感是另一种。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-8-04",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 4,
+      "title": "哪张更连续",
+      "question": "两张都是把一段动作拍进一张图。哪一张更容易让你感到这是「一个连续不断的动作」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "marey-heron-1883",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-leapfrog-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的十一只鹭都在同一块黑底上，没有边框隔开，鸟影首尾相接排成一条从左向右上扬的带子，眼睛顺着白色一口气滑过去。B 的每个瞬间都装在一个小格里，有格线、有背景网格，眼睛到每条格边都会停一下，像一张张翻卡片。\n\n去掉分格，时间就\"流\"起来；有了分格，时间就\"数\"起来。B 的好处是每一刻都能单独看清，比如上排中间那几格，人撑在背上的姿势一格比一格高。",
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-8-05",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 5,
+      "title": "哪张装着更长的时间",
+      "question": "哪一张画里装着更长的时间？找出画面上的证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "wanghui-kangxi-tour-1698",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 里有一整段路程：右下角山脚还有人马在赶路，中间广场上的人已经聚到牌坊前，再往上是城门、石阶和山顶的殿宇——不同的人处在行程的不同阶段，看完它要\"走\"好几站。A 讲的是几秒到几分钟的一场骤雨：桥上的人正低头赶路，河上的木筏还在漂。\n\n也有人选 A，而且有道理：那些密密的雨线本身就是\"一段时间\"的痕迹，一滴雨只有在落下的过程里才是一条线。B 的时间在空间里排开，A 的时间藏在每一根线里。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "cmp-2-8-06",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 6,
+      "title": "哪张曝光更久",
+      "question": "哪一张照片记录了更长的时间？你在画面里看到了什么证据？",
+      "options": [
+        {
+          "key": "A",
+          "work": "talbot-boulevards-paris-1843",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anschuetz-horse-1884",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 是一条热闹的林荫大道，可路面上一个行人也没有，只剩左边路边一排停着的马车和街心一辆停着的小车——走动的人在长时间的曝光里留不下影子。B 里马的鬃毛一缕缕散开，前蹄下的尘土团停在半空，连牵马人的衣角都清楚，是不到一秒的一瞬。\n\n\"不在\"也是证据：A 的空街说明时间很长，B 的飞尘说明时间很短。",
+      "elements": [
+        "time_motion",
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-8-07",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 7,
+      "title": "哪件写得更快",
+      "question": "两件书法，哪一件写得更快？从画面上找出两处证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "songguangzong-hanyu-couplet-nansong",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "huangtingjian-lianpo-1095",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的字与字连笔不断，有的一笔带下好几个字；字的大小剧烈变化——右边一个字忽然放大到占去大半行，紧挨着的一行却缩成一串小字；行的中轴左右摆动。A 的圆扇上两行各五个字，字字分开，大小相近，两行都笔直，每一笔的起笔和收笔都交代清楚。\n\n写字的速度会留下痕迹：连带、变形、大小的突变。你自己写行草时手一快，字就开始互相\"拉\"，就是这个道理。",
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-8-08",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 8,
+      "title": "动作还是姿势",
+      "question": "哪一张更像「一个动作」，而不是「一串姿势」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "demeny-fencer-1906",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-horse-galloping-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "A 把所有时刻叠在同一个人身上：右边最清楚的站姿，往左是几层半透明的弓步身影，剑扫过的位置排成左边一大片扇形细线，前后连成一片，读起来是一整个挥剑的动作。B 的十二格每格都清清楚楚地分开，你看到的是十二个姿势，要自己在脑子里把它们接起来。\n\n但 B 也有 A 给不了的东西：每一刻都看得清。第二排中间那两格四条腿收在肚子下面离开地面，只有把时间切开才看得到。要\"流动\"还是要\"看清\"，两种回答都对。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "edit-2-8-01",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "在一串鸟里选一刻",
+      "question": "这一串鹭是同一只鸟在不同时刻的样子。移动取景框，只框住一只，挑出你觉得形最完整、最能代表「飞」的那一刻。",
+      "work": "marey-heron-1883",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.0,
+            "size": 0.2
+          },
+          "initial": [
+            0.12,
+            0.47
+          ],
+          "target": [
+            0.76,
+            0.42
+          ],
+          "tolerance": 0.07,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在右起第二只（约在画面四分之三处）：翅膀整个举过背脊，和伸直的脖子连成一道舒展的弧，身体也已经比左边那些鸟高了一截——起飞的上升正好走到这里。画面正中那只翅膀高高举起的也成立。\n\n把框停在最左边几只上试试：翅膀半合半张，看起来像在\"过渡\"，单独拿出来不像一只在飞的鸟。决定性瞬间就是这样从连续动作里挑出来的；而一旦只框住一只，前后的时间就被藏到了框外。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-8-02",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 2,
+      "title": "像手卷一样展开",
+      "question": "这是一卷手卷开头的一段。把取景框当成你一次能展开的「一臂宽」，从最右边慢慢往左移，停在你觉得可以「喘一口气」的地方。",
+      "work": "wubin-greeting-spring-1600",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.4,
+            "size": 0.3
+          },
+          "initial": [
+            0.8,
+            0.5
+          ],
+          "target": [
+            0.48,
+            0.5
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在画面中间偏左：这里是一大片空湖，只有一只小船浮在正中。从右边开始，取景框里先是挤满的山石、瀑布、树丛和屋舍，眼睛要在里面钻来钻去；移到这里，框里忽然空了，像音乐里的一个休止；再往左，岸树、楼阁和拱桥又密起来。\n\n手卷就是这样一段一段\"走\"出来的：一次只看得到一段，前面的卷进去，后面的还没展开。画家用疏密安排你走路的快慢，和写长卷时一行紧、一行松是同一回事。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-8-03",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 3,
+      "title": "让雨下得更急",
+      "question": "先把对比度往下拉，看雨从哪里最先消失；再往上推，停在你觉得雨下得最急的位置。",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 20,
+          "max": 180,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 130,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "往下拉到一半左右，河面上的细雨线最先融进灰绿的底色，桥上的人看起来只是在走路，画面安静下来——雨线一淡，\"下雨\"这段时间就没了。往上推到 130% 上下，雨线在河面和远处树影前变黑变锐，顶上的乌云更沉，桥上弓背赶路的人也更显眼。\n\n再往上推过 160%，天空压成一片黑、桥面发白刺眼，画面反而变硬、变吵。雨线是\"一段时间\"留下的线，它清不清楚，决定了你能不能听见这场雨。",
+      "elements": [
+        "time_motion",
+        "light"
+      ]
+    },
+    {
+      "id": "ana-2-8",
+      "type": "analysis",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "一卷没讲过的马术图",
+      "question": "这是一卷手卷里的一段。用三到五句话说说：画里哪些在动、哪些不动，画面上的什么让你感到「这一刻」和「前后」？",
+      "work": "nardunbu-horsemanship-shunzhi-1662",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画面左边一匹马四条腿前后张开、腾空向左冲，马背上一个人直立着，双臂平举一件长物向左瞄——这是\"最快\"和\"最险\"叠在同一刻：马在飞奔，人还站在鞍上。马头向左，马尾和鞍下的饰物向右飘，两个方向相反的形让静止的马有了速度。右边和上下两排的人几乎全都静静站着，手里的彩旗整齐地斜指同一方向，他们是这一刻的观众，把唯一在动的马衬得更突出。上下两排人物像两条横线，把马夹在中间的一条\"跑道\"上；右边那张黄色签条像段落的标题，提示这只是长卷里的一段——往左展开，大概还有下一位骑手。动静对比、相反的方向和手卷一段接一段的形制，让一张没有景深的画也有了时间。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我指出了画面里在动的部分和静止的部分"
+        },
+        {
+          "id": "c2",
+          "text": "我说出了让马显得在动的具体画面证据（姿势、飘动的形、方向）"
+        },
+        {
+          "id": "c3",
+          "text": "我联想到本章的另一件作品并说出异同"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到这是手卷的一段，推测了前后可能是什么"
+        },
+        {
+          "id": "c5",
+          "text": "我的判断都落在画面上的具体位置，而不只是说「很生动」"
+        }
+      ],
+      "explanation": "先找画面里唯一在动的东西，再看它周围的东西是在帮它还是在挡它。别忘了这是手卷：想一想往右卷回去、往左展开会看到什么。",
+      "elements": [
+        "time_motion"
+      ]
+    }
+  ]
+}

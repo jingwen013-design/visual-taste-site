@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "berlinghiero-virgin-saints-1225",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "圣母子与圣徒（三联画）",
+      "creator_zh": "贝林吉耶罗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "representative"
+        ]
+      },
+      "source_hint": "CMA 1966.237，web/print",
+      "note": "顶替 duccio-madonna-child-1290（Met web-large 宽 475 < 500）。"
+    },
+    {
+      "id": "mirmusavvir-white-div-1522",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "鲁斯塔姆的第七关：杀死白魔（《列王纪》第 124 页）",
+      "creator_zh": "米尔·穆萨维尔（传）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "representative"
+        ]
+      },
+      "source_hint": "CMA 1988.96.a，web/print；与 Met《萨达节》同属塔赫马斯普《列王纪》",
+      "note": "顶替 sultanmuhammad-feast-of-sada-1525（Met web-large 宽 437 < 500）。"
+    },
+    {
+      "id": "durer-salvator-mundi-1505",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "救世主",
+      "creator_zh": "阿尔布雷希特·丢勒",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "representative"
+        ]
+      },
+      "source_hint": "Met 436243（32.100.64），DP-38479-001.jpg",
+      "note": "顶替 leonardo-adoration-magi-1481（Commons thumb/large 缓存 pending，本次不可用）。"
+    },
+    {
+      "id": "memmi-madonna-child-1350",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "圣母子",
+      "creator_zh": "利波·梅米",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1952.110",
+      "note": "辨认练习专用，避免与代表作精讲重复泄题。"
+    },
+    {
+      "id": "sargent-austrian-tyrol-1911",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "在奥地利蒂罗尔",
+      "creator_zh": "约翰·辛格·萨金特",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1921.1734",
+      "note": "辨认练习专用（透明水彩）。"
+    },
+    {
+      "id": "reni-adoration-magi-1642",
+      "group": null,
+      "owner": "4.2",
+      "used_by": [],
+      "title_zh": "三王来拜",
+      "creator_zh": "圭多·雷尼",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1969.132",
+      "note": "辨认练习专用（未完成、改笔痕迹）。"
+    }
+  ]
+}

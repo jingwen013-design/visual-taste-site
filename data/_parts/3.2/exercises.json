@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-2-01",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 1,
+      "title": "这是哪种书体",
+      "question": "这几个字最接近哪种书体？写下你在笔画上看到的两条依据。",
+      "work": "yangyisun-lezhi-1871",
+      "options": [
+        {
+          "key": "A",
+          "label": "篆书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "隶书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "楷书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "行书",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是线：每一笔从起到收几乎一样粗，没有楷书起笔一顿、收笔一按的棱角，也没有隶书横画末端上挑的波尾。二是转折：下排中间那个字右边的大弧、左上那个字外框的四角，都是圆转而不是方折。再加上字形偏长、结构大致左右对称、一格一字排在红色方格里，规整得像铭文——这是篆书。隶书会扁、会有波磔；楷书笔画起收分明；行书会出现牵丝连带，这里都没有。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-02",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 2,
+      "title": "哪个时期的构图",
+      "question": "这幅团扇上的山水，构图最接近哪个时期的做法？说出画面上的两条依据。",
+      "work": "malin-scholar-clouds-1256",
+      "options": [
+        {
+          "key": "A",
+          "label": "北宋：主峰居中的全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "南宋：偏在一角、大片留白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "元代：纸本干笔的文人山水",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "明末：块面堆叠的山体",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "一是重量的位置：坡岸、树和斜倚的人全挤在扇面左下角约四分之一处，看不到居中顶天立地的主峰，所以不是北宋全景。二是空白：圆形扇面大半只有极淡的云气，空白本身就是画的主题——人望出去的方向。笔墨上它是绢本、湿润的淡墨，不是元代纸本上一笔笔干擦的皴法，也没有明末那种块面拼接、故意扭转的山体。偏于一角、把其余交给空白，正是南宋画院的典型做法。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-2-03",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 3,
+      "title": "原本是什么形制",
+      "question": "这件作品原本最可能是哪种形制？说出画面上的依据。",
+      "work": "xiaoyuncong-album-leaf-1668",
+      "options": [
+        {
+          "key": "A",
+          "label": "手卷",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "立轴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "册页",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "团扇",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据。比例：画面略竖，宽高大约 3∶4，不是手卷那种极横长，也不是立轴那种高是宽两三倍以上的窄条。完整性：一景自足，石柱、小屋、远山都收在四边之内，左右没有延续下去的意思，不像手卷的一段。边界：四边方正，四周留着一圈衬纸，不是团扇的圆形或椭圆形。题诗与印章也都收在画心里——右上题诗、右下钤印，像一页书。馆方标注它是一套山水册页里的一开。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-2-04",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 4,
+      "title": "哪一件写得更快",
+      "question": "下面两件书法，哪一件写得更快、字与字之间的连带更多？说出依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "chenjiru-four-poems-1558",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "anon-jintang-xiaokai-c17",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 里许多字的最后一笔直接拖成下一个字的起笔，竖行中间能看到细长的牵丝一路往下，有的竖画拉过小半行；字形省略，大小、轻重起伏明显，整行是倾斜流动的。B 是黑底白字的拓本，左页每个字的笔画都独立，起笔收笔交代清楚，字的大小几乎一样，字与字之间留着清楚的空，没有任何牵连。前者是行草，后者是小楷：速度与连带，是区分这两类书体的第一眼依据。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-05",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 5,
+      "title": "工笔还是写意",
+      "question": "这幅花鸟属于工笔还是写意？说出画面上的两处依据。",
+      "work": "anon-purple-lychees-song",
+      "options": [
+        {
+          "key": "A",
+          "label": "工笔",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "写意",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "一是荔枝：每颗荔枝表面那层鳞片状的小凸起都一粒粒点出，再敷上深浅不同的紫红，颜色是一层层叠上去的。二是叶子和鸟：叶子先用细线勾出轮廓和叶脉，再填进深浅两种绿；鸟背的蓝羽也有细线分出层次。画面上没有一处是墨块直接晕开、几笔带过的写意画法。小小的圆形绢面上一丝不苟，正是宋代宫廷花鸟小品的样子。",
+      "elements": [
+        "color",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-06",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 6,
+      "title": "哪个时期的山水",
+      "question": "这幅山水最可能出自哪个时期？说出画面上的两条依据。",
+      "work": "wangmeng-writing-books-1308",
+      "options": [
+        {
+          "key": "A",
+          "label": "北宋",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "南宋",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "元",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "一是笔墨：山坡、树干、石头被密密的短笔、干笔和墨点一遍遍「写」出来，笔触本身就是看点；它画在纸上，墨色偏干，不是北宋绢本那种层层渲染出的湿润体积。二是题字：右上角空白里画家用带篆意的字题了诗，左侧还有一行署名和一方印，诗、书、画、印放进同一个画面，这是元代文人画确立的做法。再看构图：画面满而密，主体并不缩到一角、也没有大片留白，所以也不是南宋。",
+      "elements": [
+        "texture"
+      ]
+    }
+  ]
+}

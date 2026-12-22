@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "porter-great-train-robbery-1903",
+      "group": "porter-great-train-robbery",
+      "part_label": "影片 2:00 处一帧",
+      "title": {
+        "zh": "火车大劫案",
+        "en": "The Great Train Robbery",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "埃德温·S. 波特",
+          "en": "Edwin S. Porter",
+          "role": "导演",
+          "life": "1870–1941"
+        }
+      ],
+      "date": {
+        "display": "1903 年",
+        "start": 1903,
+        "end": 1903,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Great_Train_Robbery_%281903%29.webm/500px-seek%3D120-The_Great_Train_Robbery_%281903%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Great_Train_Robbery_%281903%29.webm/960px-seek%3D120-The_Great_Train_Robbery_%281903%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Great_Train_Robbery_%281903%29.webm/960px-seek%3D120-The_Great_Train_Robbery_%281903%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 120,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "铁路边一座木结构水塔下，交叉的斜撑和一架竖梯占满画面上半，三个戴帽子的男人蹲伏在塔柱之间，右侧铁轨伸向画外。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_(1903).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（1903 年美国出版的影片）；所取为正片画面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "摄影机像坐在剧场里：固定、平视、人从头到脚。",
+      "today_question": "三个人在画面里各占多高？摄影机离他们多远？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "这是《火车大劫案》（The Great Train Robbery）开场后不久的水塔一场。先量景别：三个人都从头到脚完整入画，头顶上方还空着一大截水塔——这是**全景**。再找机位：远处地平线大约在人的胸口高度，说明摄影机和站着的人眼睛一样高，不俯不仰。整场戏摄影机一动不动，人从画外走进来、蹲下、躲到柱子后面，全靠演员在这个固定的「舞台」里走位。导演埃德温·S. 波特（Edwin S. Porter）几乎每场戏都这样拍，像在剧场最好的座位看戏。记住这把尺子：后面看到更近、更高、更低的镜头时，你就知道摄影机离开了哪里。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.27,
+                0.52,
+                0.48,
+                0.42
+              ],
+              "label": "三个人都从头到脚，只占画面下半部。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.74,
+                  0.62
+                ],
+                [
+                  1.0,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "远处地平线约在人的胸口高：机位平视。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.19,
+                  0.06
+                ],
+                [
+                  0.46,
+                  0.72
+                ]
+              ],
+              "closed": false,
+              "label": "水塔斜撑把画面左半切成几块，像舞台布景。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.73,
+                  0.77
+                ],
+                [
+                  1.0,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "铁轨从右侧画外伸进来，下一刻火车会从这里进画。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "porter-great-train-robbery-final-1903",
+      "group": "porter-great-train-robbery",
+      "part_label": "片尾单镜头（Commons 单独片段文件 0:10 处一帧）",
+      "title": {
+        "zh": "火车大劫案",
+        "en": "The Great Train Robbery",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "埃德温·S. 波特",
+          "en": "Edwin S. Porter",
+          "role": "导演",
+          "life": "1870–1941"
+        }
+      ],
+      "date": {
+        "display": "1903 年",
+        "start": 1903,
+        "end": 1903,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm/500px-seek%3D10-Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm/960px-seek%3D10-Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm/1280px-seek%3D10-Edwin_Stanton_Porter_The_Great_Train_Robbery_%281903%29_-_Final_Scene.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.778,
+        "region": null,
+        "seek": 10,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "灰黑的烟雾背景上，一个留小胡子、戴宽檐帽、系花纹领巾的男人胸部以上正对镜头，右手持枪伸向前方，左右两侧是黑边。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_Stanton_Porter_The_Great_Train_Robbery_(1903)_-_Final_Scene.webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（1903 年美国出版的影片）；所取为正片画面；文件左右黑边为数字化时补上，不属原片画面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "全片少有的近景：劫匪直视镜头，朝观众开枪。",
+      "today_question": "他的眼睛看向哪里？你和他隔着多远？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "同一部片里，这个镜头和别的镜头完全不同：画框切在胸口，脸占了画面上部中央，背景是一片看不清的灰黑——这是**近景**。更特别的是方向：其他镜头里，人都在横着走、彼此看来看去；这里的劫匪正面朝向摄影机，眼睛直视镜头，最后把枪口对准你。景别从全景一下跳到近景，距离突然消失，观众从「看戏的人」变成了「被瞄准的人」。据说当年放映商可以自己决定把它放在片头还是片尾，因为它不属于任何一场戏，只负责一下子吓住观众。左右两条黑边是数字文件补的，原片画面更接近方形。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.41,
+                0.18,
+                0.2,
+                0.4
+              ],
+              "label": "脸在画面上部中央，眼睛直视镜头。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.34,
+                0.68,
+                0.17,
+                0.28
+              ],
+              "label": "枪口朝着摄影机，也就是朝着你。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.125,
+                1.0
+              ],
+              "label": "左右黑边是数字文件补的，不是原片。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
+      "id": "eisenstein-potemkin-mother-1925",
+      "group": "eisenstein-potemkin",
+      "part_label": "影片 50:50 处一帧",
+      "title": {
+        "zh": "战舰波将金号",
+        "en": "Battleship Potemkin",
+        "original": "Броненосец «Потёмкин»"
+      },
+      "creators": [
+        {
+          "zh": "谢尔盖·爱森斯坦",
+          "en": "Sergei Eisenstein",
+          "role": "导演",
+          "life": "1898–1948"
+        }
+      ],
+      "date": {
+        "display": "1925 年",
+        "start": 1925,
+        "end": 1925,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/500px-seek%3D3050-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3050-Battleship_Potemkin_%281925%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3050-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.266,
+        "region": null,
+        "seek": 3050,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "高处向下拍的石板地上，一个女人抱着闭眼垂头的男孩，张大嘴朝上喊叫；她身后的石阶上横躺着另一个人。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Russia-expired 与 PD-in（1925 年影片）；片源为 2005 年修复版，所取为正片画面，不是字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "time_motion"
+      ],
+      "summary": "近景加俯角：一张喊叫的脸压在石阶上。",
+      "today_question": "画面里有没有天空？你是从哪里看下去的？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "敖德萨阶梯（Odessa Steps）段落里，这一帧离人很近：女人只露出头、肩和抱着孩子的双臂，画框切在她的腰以上——这是**近景**。注意背景：没有天，没有远处的建筑，只有石板地和身后横躺的另一个人，说明摄影机在她上方往下拍。俯角把人压在地上，和她仰头喊叫的方向正好相反。在这一段里，谢尔盖·爱森斯坦（Sergei Eisenstein）把全景里滚滚而下的人群、近景里一张张脸、特写里的手和脚交替切在一起。这一帧单独看是一张悲痛的脸；放回段落里，它是「远—近—远」节奏中被突然拉近的那一下。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.3,
+                0.22,
+                0.32
+              ],
+              "label": "母亲张口喊叫的脸，在画面右中。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.14,
+                0.52,
+                0.2,
+                0.24
+              ],
+              "label": "怀里男孩的头垂在左侧，闭着眼。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.03,
+                0.92,
+                0.3
+              ],
+              "label": "身后只有石面和横躺的人，不见天：机位在上方。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "eisenstein-potemkin-baby-1925",
+      "group": "eisenstein-potemkin",
+      "part_label": "影片 54:10 处一帧",
+      "title": {
+        "zh": "战舰波将金号",
+        "en": "Battleship Potemkin",
+        "original": "Броненосец «Потёмкин»"
+      },
+      "creators": [
+        {
+          "zh": "谢尔盖·爱森斯坦",
+          "en": "Sergei Eisenstein",
+          "role": "导演",
+          "life": "1898–1948"
+        }
+      ],
+      "date": {
+        "display": "1925 年",
+        "start": 1925,
+        "end": 1925,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/500px-seek%3D3250-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3250-Battleship_Potemkin_%281925%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3250-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.266,
+        "region": null,
+        "seek": 3250,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一个婴儿躺在铺着花边枕头的藤编车里，头和举到脸边的小拳头几乎填满画面。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Russia-expired 与 PD-in（1925 年影片）；片源为 2005 年修复版，所取为正片画面，不是字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "time_motion"
+      ],
+      "summary": "特写：画框里只剩婴儿的脸和拳头。",
+      "today_question": "画框外面发生了什么？画面告诉你了吗？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "这是同一段落里最近的一种景别：**特写**。婴儿的头和举到脸边的小拳头占满画面中部，左上只露出一角花边枕头，左下一点藤编告诉你这是婴儿车，此外什么也看不到——阶梯、人群、士兵全被画框挡在外面。特写的力量正来自「看不到」：你知道外面正在发生什么，画框却只给你一张毫不知情的脸。它在段落里出现得很短，夹在人群奔逃的全景之间，像一次急刹。看这一段时，试着在每次切到特写时停一下，问自己：这一刀之前的镜头离人多远？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.27,
+                0.15,
+                0.47,
+                0.55
+              ],
+              "label": "婴儿的头几乎占满画面中部。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.3,
+                0.42
+              ],
+              "label": "左上只露一角花边枕头，看不出周围环境。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.72,
+                0.16,
+                0.28
+              ],
+              "label": "左下一点藤编：这是婴儿车的边。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "murnau-nosferatu-field-1922",
+      "group": "murnau-nosferatu",
+      "part_label": "影片 1:23:40 处一帧",
+      "title": {
+        "zh": "诺斯费拉图",
+        "en": "Nosferatu",
+        "original": "Nosferatu – Eine Symphonie des Grauens"
+      },
+      "creators": [
+        {
+          "zh": "F. W. 茂瑙",
+          "en": "F. W. Murnau",
+          "role": "导演",
+          "life": "1888–1931"
+        }
+      ],
+      "date": {
+        "display": "1922 年",
+        "start": 1922,
+        "end": 1922,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片（染色）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/500px-seek%3D5020-Nosferatu_%281922%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/960px-seek%3D5020-Nosferatu_%281922%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/1280px-seek%3D5020-Nosferatu_%281922%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 5020,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "青绿色的画面：大片天空压在一条低低的原野地平线上，一个很小的黑色人影在中下部奔跑，画面四角发暗。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired 与 PD-US-expired（1922 年影片，美国 1931 年前出版）；片源 1440×1080，所取为正片画面；青绿染色依据该版本"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "color"
+      ],
+      "summary": "大远景：人只剩原野上一个小黑点。",
+      "today_question": "人影占画面多高？天和地各占多少？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "《诺斯费拉图》（Nosferatu）接近片尾的一帧。人影只有画面高度的十分之一左右，落在中下部，地平线压在下三分之一附近，其余全是天——这是**大远景**。到了这个距离，你已经看不清这个人是谁、表情如何，只看得到他和环境的比例：一个人在空旷里奔逃，没有可以躲的地方。画面四角发暗、中间亮，是早期电影常用的遮光（mask）效果，把视线收向中央。这一版本把整段染成青绿色。默片常把一整段胶片染成一种颜色，F. W. 茂瑙（F. W. Murnau）这里的颜色不描写任何东西，只给这一段定了一个冷的调子。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.49,
+                0.65,
+                0.07,
+                0.12
+              ],
+              "label": "画面中下部一个奔跑的小人影。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.71
+                ],
+                [
+                  0.95,
+                  0.71
+                ]
+              ],
+              "closed": false,
+              "label": "地平线压得很低，上面全是天。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.04,
+                0.02,
+                0.92,
+                0.9
+              ],
+              "label": "四角发暗、中间亮：遮光把视线收向中央。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.5,
+                0.3
+              ],
+              "hex": "#5BA58E",
+              "label": "这一版本把整段染成青绿色。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "murnau-nosferatu-window-1922",
+      "group": "murnau-nosferatu",
+      "part_label": "影片 1:24:20 处一帧",
+      "title": {
+        "zh": "诺斯费拉图",
+        "en": "Nosferatu",
+        "original": "Nosferatu – Eine Symphonie des Grauens"
+      },
+      "creators": [
+        {
+          "zh": "F. W. 茂瑙",
+          "en": "F. W. Murnau",
+          "role": "导演",
+          "life": "1888–1931"
+        }
+      ],
+      "date": {
+        "display": "1922 年",
+        "start": 1922,
+        "end": 1922,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片（染色）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/500px-seek%3D5060-Nosferatu_%281922%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/960px-seek%3D5060-Nosferatu_%281922%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/1280px-seek%3D5060-Nosferatu_%281922%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 5060,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "青绿色的画面：一个光头、尖耳、瘦长的人站在一扇方格窗后，两只手抓着窗格横档往外看，右边是砖墙。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired 与 PD-US-expired（1922 年影片，美国 1931 年前出版）；片源 1440×1080，所取为正片画面；青绿染色依据该版本"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "窗格把人分进格子里：框中框。",
+      "today_question": "窗格的线条和人的身体，谁更显眼？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "这一帧的**场面调度**（mise-en-scène）几乎全靠一扇窗。窗框占了画面大半，横竖两道窗棂把它分成方格，人的脸正好落在中间一格里，双手抓着横档、手指伸过格线——人被「关」在格子后面，又像要从格子里挤出来。这就是{{term frame-within-frame|框中框}}（frame within a frame）：画框里再画一个框，把人圈住，也把观众和他隔开。景别是**中景**偏近，画框切在腰上；摄影机平视，所以窗格横平竖直，没有一点倾斜，格外僵硬。右边一条砖墙压住画面边缘，左边窗外是一片黑，画面里没有任何地方可以让眼睛逃开。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.355,
+                0.3,
+                0.23,
+                0.3
+              ],
+              "label": "脸正好落在中间一格里。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.14,
+                  0.0
+                ],
+                [
+                  0.81,
+                  0.0
+                ],
+                [
+                  0.81,
+                  0.92
+                ],
+                [
+                  0.14,
+                  0.92
+                ]
+              ],
+              "closed": true,
+              "label": "整扇窗占了画面大半：人在窗格之后。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.3,
+                0.52,
+                0.45,
+                0.12
+              ],
+              "label": "两只手抓着横档，手指伸过窗格线。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.83,
+                0.0,
+                0.17,
+                1.0
+              ],
+              "label": "右边砖墙压住画面边缘。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wiene-caligari-set-1920",
+      "group": "wiene-caligari",
+      "part_label": "影片 55:00 处一帧",
+      "title": {
+        "zh": "卡里加里博士的小屋",
+        "en": "The Cabinet of Dr. Caligari",
+        "original": "Das Cabinet des Dr. Caligari"
+      },
+      "creators": [
+        {
+          "zh": "罗伯特·维内",
+          "en": "Robert Wiene",
+          "role": "导演",
+          "life": "1873–1938"
+        }
+      ],
+      "date": {
+        "display": "1920 年",
+        "start": 1920,
+        "end": 1920,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片（染色）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/500px-seek%3D3300-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/960px-seek%3D3300-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm/1280px-seek%3D3300-The_Cabinet_of_Dr._Caligari_%281920%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 3300,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "琥珀色的画面：三个男人并排站在三个尖拱门洞前，左边一人穿深色斗篷、戴帽子，中间和右边两人穿白大褂，两侧墙边各有一把扶手椅。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-70-expired；片源为 Murnau 基金会 2014 年 4K 修复版，所取为正片画面；琥珀色染色依据该修复版"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "color"
+      ],
+      "summary": "三个人站成一排，背后三个拱门与人一一对位。",
+      "today_question": "三个人里，谁和另外两个不一样？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "《卡里加里博士的小屋》（The Cabinet of Dr. Caligari）疗养院大厅里的一帧。三个人几乎并排站成一行，头的高度差不多，背后正好是三个画出来的尖拱门洞，每个人头顶都有一个——像舞台上演员按布景站好位置。景别在**全景**与中景之间，画框切在小腿，足够看清身体姿态和衣服的区别：左边那人是一身深色斗篷和帽子，另外两人是白大褂，颜色已经把他和其他人分开。他侧身朝右，另两人朝向他，三个人的关系不用一句字幕就摆在画面上。整段染成琥珀色，这个修复版里琥珀色多用在室内和白天的段落。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.32,
+                  0.28
+                ],
+                [
+                  0.49,
+                  0.3
+                ],
+                [
+                  0.64,
+                  0.26
+                ]
+              ],
+              "closed": false,
+              "label": "三个头几乎一样高，排成一条横线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.04,
+                0.78,
+                0.52
+              ],
+              "label": "背后三个拱门与三个人一一对位，像舞台。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.13,
+                0.18,
+                0.25,
+                0.82
+              ],
+              "label": "唯一穿深色斗篷的人站在最左，与白大褂分开。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.5,
+                0.1
+              ],
+              "hex": "#B8955F",
+              "label": "整段染成琥珀色。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "murnau-sunrise-marsh-1927",
+      "group": null,
+      "part_label": "影片 16:40 处一帧",
+      "title": {
+        "zh": "日出",
+        "en": "Sunrise: A Song of Two Humans",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "F. W. 茂瑙",
+          "en": "F. W. Murnau",
+          "role": "导演",
+          "life": "1888–1931"
+        }
+      ],
+      "date": {
+        "display": "1927 年",
+        "start": 1927,
+        "end": 1927,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm/500px-seek%3D1000-Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm/960px-seek%3D1000-Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm/1280px-seek%3D1000-Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.199,
+        "region": null,
+        "seek": 1000,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "夜里的芦苇丛中，左上方一轮亮月，一个戴钟形帽的女人仰脸对着一个背对镜头的男人，男人的背影占了画面右边一大块暗处。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_(1927).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-US-expired（1927 年美国出版）；片源为 Masters of Cinema 蓝光，所取为正片画面；文件 1294×1080，画面比一般默片窄，是有声片光学声带占去片幅所致"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "月光从背后来，画面大半沉在暗里。",
+      "today_question": "画面最亮的地方在哪里？人物的脸亮不亮？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "《日出》（Sunrise: A Song of Two Humans）里沼泽边的一帧，导演仍是 F. W. 茂瑙。先看光：全画最亮的是左上角的月亮，它在人物身后，是**逆光**；芦苇被月光勾出一道道亮边，人身上几乎没有正面光。画面大半是暗的，只有月亮和女人的脸是亮点，这是{{term low-key|低调}}布光（low key）。再看调度：男人背对我们，占了右边一大块黑，像一个前景的遮挡；女人在他和月亮之间仰着脸，是画面里唯一能看到表情的人——摄影机站在男人身后，让你从他的位置看她。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.25,
+                  0.15
+                ],
+                [
+                  0.48,
+                  0.5
+                ]
+              ],
+              "label": "月亮在左上，光从人物身后来。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.56,
+                0.25,
+                0.44,
+                0.75
+              ],
+              "label": "男人背对镜头，成了右边一大块暗影。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.43,
+                0.42,
+                0.14,
+                0.18
+              ],
+              "label": "女人的脸是人物身上少有的亮处。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "vertov-man-movie-camera-street-1929",
+      "group": null,
+      "part_label": "影片 1:05:50 处一帧",
+      "title": {
+        "zh": "持摄影机的人",
+        "en": "Man with a Movie Camera",
+        "original": "Человек с киноаппаратом"
+      },
+      "creators": [
+        {
+          "zh": "吉加·维尔托夫",
+          "en": "Dziga Vertov",
+          "role": "导演",
+          "life": "1896–1954"
+        }
+      ],
+      "date": {
+        "display": "1929 年",
+        "start": 1929,
+        "end": 1929,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm/500px-seek%3D3950-Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm/960px-seek%3D3950-Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm/960px-seek%3D3950-Man_With_A_Movie_Camera_%28Dziga_Vertov%2C_1929%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 3950,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从很高处往下拍的城市大街：宽阔的路面向画面上方伸远收窄，路中间有电车和马车，行人只是小黑点，左边是一排楼房的屋顶。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Man_With_A_Movie_Camera_(Dziga_Vertov,_1929).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired；片源为网络上传的数字拷贝，所取为正片画面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "摄影机爬上高楼：屋顶、电车、行人全在脚下。",
+      "today_question": "你看到的是楼的墙面，还是屋顶？",
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "《持摄影机的人》（Man with a Movie Camera）里一帧大街。判断机位，不必知道摄影师站在哪栋楼上，看画面就够了：左边那排楼，你看到的是**屋顶**和烟囱，而不是墙面和窗户——摄影机比楼还高；画面顶端几乎没有天，大街像一块立起来的长三角从底边伸向远处；电车只有火柴盒大，行人缩成小黑点。这是**高机位俯拍**，接近鸟瞰。吉加·维尔托夫（Dziga Vertov）在这部片里不断把摄影机搬到人不会待的地方：高楼、铁轨边、行驶的车上。机位越离开人眼的高度，画面越不像「一个人看到的」，而像城市自己的一张平面图。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.38,
+                  1.0
+                ],
+                [
+                  0.6,
+                  0.1
+                ],
+                [
+                  0.8,
+                  1.0
+                ]
+              ],
+              "closed": false,
+              "label": "街面像一个立起来的三角，从底边伸向远处。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.38,
+                0.5
+              ],
+              "label": "左边看到的是屋顶而不是墙面：机位比楼高。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.57,
+                0.31,
+                0.15,
+                0.1
+              ],
+              "label": "电车只有火柴盒大，行人是黑点。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                1.0,
+                0.06
+              ],
+              "label": "画面顶端几乎没有天空。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "tati-playtime-1967",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "玩乐时间",
+        "en": "PlayTime",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "雅克·塔蒂",
+          "en": "Jacques Tati",
+          "role": "导演",
+          "life": "1907–1982"
+        }
+      ],
+      "date": {
+        "display": "1967 年",
+        "start": 1967,
+        "end": 1967,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "彩色电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.janusfilms.com/films/1131",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接为美国发行方 Janus Films 片页"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-tati-playtime-1967.svg",
+      "alternatives": [
+        "porter-great-train-robbery-1903"
+      ],
+      "elements": [
+        "composition"
+      ],
+      "summary": "70 毫米大画幅里同时发生好几件小事，由你自己挑着看。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.4",
+          "text": "《玩乐时间》（PlayTime）在版权期内，本站只给示意图和链接。示意图不描摹任何一帧，只画雅克·塔蒂（Jacques Tati）常用的调度方式：70 毫米大画幅（约 1.85∶1），细节极清楚，一排排玻璃隔断把空间分成许多格，几个人物很小，散在不同的格子和不同的深度里，各自做着一件小事。没有哪个人站在正中，也几乎不用近景去替你指出「该看这里」——镜头往往停得很长，摄影机也不动，笑点同时在左边、右边、远处发生，看哪一个、先看哪一个，由你自己决定。这是和爱森斯坦相反的做法：一个靠剪辑把你的眼睛推来推去，一个把剪刀放下，让调度去引导。本章第三个视频会讲其中一个笑点是怎样一步步布置起来的。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.111,
+                  0.798
+                ],
+                [
+                  0.278,
+                  0.666
+                ],
+                [
+                  0.422,
+                  0.829
+                ],
+                [
+                  0.578,
+                  0.647
+                ],
+                [
+                  0.728,
+                  0.808
+                ],
+                [
+                  0.883,
+                  0.657
+                ]
+              ],
+              "label": "眼睛在几处小事件之间来回跳，路线由你定。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.072,
+                0.727,
+                0.078,
+                0.142
+              ],
+              "label": "最近的人物也只是画面边上的一个小人。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.85,
+                0.596,
+                0.067,
+                0.121
+              ],
+              "label": "最远的一处小事件藏在右后方的格子里。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.042,
+                  0.757
+                ],
+                [
+                  0.958,
+                  0.757
+                ]
+              ],
+              "closed": false,
+              "label": "地面线横贯全画，没有哪个人站在正中。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

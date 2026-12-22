@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>两格对比：左格一排方盒的斜边彼此平行，画面左右都可以接着延伸；右格同样的方盒边线全部收向中间一个点</title>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M15,140 h30 l20,-20 h-30 z M45,140 v-25 l20,-20 v25 M15,140 v-25 l20,-20 h30"/>
+    <path d="M75,110 h30 l20,-20 h-30 z M105,110 v-25 l20,-20 v25 M75,110 v-25 l20,-20 h30"/>
+    <path d="M135,80 h30 l15,-15"/>
+    <path d="M200,160 h60 v-45 h-60 z M290,160 h50 v-45 h-50 z"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="5" y1="170" x2="175" y2="40"/><line x1="30" y1="175" x2="178" y2="62"/>
+    <line x1="200" y1="115" x2="270" y2="60"/><line x1="260" y1="115" x2="270" y2="60"/><line x1="290" y1="115" x2="270" y2="60"/><line x1="340" y1="115" x2="270" y2="60"/>
+  </g>
+  <circle cx="270" cy="60" r="4" fill="#C0392B"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle"><text x="90" y="194">平行斜线：可一直走下去</text><text x="270" y="194">汇聚：走到一个终点</text></g>
+</svg>

@@ -1,0 +1,35 @@
+---
+// C-Analysis 陌生作品分析：揭晓前隐藏作品名作者；提交后显示署名、参考分析、自评清单。
+import Stage from './Stage.astro';
+import LinkOnly from './LinkOnly.astro';
+import Credit from './Credit.astro';
+import { workById, creatorLine } from '../lib/data';
+import { renderMd } from '../lib/chapter';
+import { workUrl } from '../lib/url';
+interface Props { e: any }
+const { e } = Astro.props;
+const w = workById.get(e.work);
+---
+<div class="ex ex-ana" id={e.id} data-ex={e.id} data-type="analysis" data-min={e.min_sentences ?? 3} data-max={e.max_sentences ?? 5}>
+  <p class="ex-title">陌生作品分析 · {e.title}</p>
+  <div class="q prose" set:html={renderMd(e.question, e.chapter)} />
+  {w ? (w.embed === 'image' ? <div class="bleed"><Stage w={w} hideId /></div> : <div class="bleed"><LinkOnly w={w} hideId /></div>) : <p class="vt-missing">［作品 {e.work} 缺失］</p>}
+  <p class="hint" data-pagefind-ignore>作品信息在提交后显示。</p>
+  {w && <Credit w={w} collapsed />}
+  <label class="visually-hidden" for={`t-${e.id}`}>你的分析</label>
+  <textarea id={`t-${e.id}`} data-text maxlength="2000" placeholder="写三到五句：你看到了什么，它们怎样一起产生你的感受"></textarea>
+  <div class="submit-row" data-pagefind-ignore><button class="btn primary" type="button" data-submit>提交</button><span class="hint" data-pagefind-ignore data-count>已写 0 句（建议 {e.min_sentences ?? 3}–{e.max_sentences ?? 5} 句）</span></div>
+  <details class="reveal-wrap" data-reveal-wrap>
+    <summary class="nojs-reveal">看参考分析</summary>
+    <div class="reveal">
+      {w && <p class="verdict">{w.title.zh}{w.part_label && ` · ${w.part_label}`} · {creatorLine(w)} · {w.date?.display} <a href={workUrl(w.id, e.chapter)}>作品页 ›</a></p>}
+      <p class="ex-title">写作提示</p>
+      <div class="prose" set:html={renderMd(e.explanation, e.chapter)} />
+      <p class="ex-title">参考分析</p>
+      <div class="prose" set:html={renderMd(e.reference, e.chapter)} />
+      <p class="ex-title">自评：对照你写的，勾上做到的</p>
+      <ul class="checks">{(e.checklist || []).map((c: any) => <li><label><input type="checkbox" data-check={c.id} />{c.text}</label></li>)}</ul>
+      <p class="hint" data-pagefind-ignore data-saved></p>
+    </div>
+  </details>
+</div>

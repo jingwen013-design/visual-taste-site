@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+  <title>上下两条横向的线：上面一条从头到尾粗细完全一样；下面一条起笔重而粗，中段提细，收笔又按重后轻轻收尖</title>
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M30 40 C110 30 230 30 330 42" stroke-width="6"/>
+  </g>
+  <path fill="currentColor" d="M28 96 C26 84 40 80 52 84 C100 94 160 98 220 96 C260 94 292 88 312 92 C328 96 334 104 330 110 C326 116 312 112 300 108 C270 104 232 106 220 106 C160 108 100 108 56 112 C40 114 30 108 28 96 Z"/>
+  <g fill="currentColor" font-size="13">
+    <text x="30" y="20">匀速等粗</text>
+    <text x="30" y="140">提按：重—轻—重</text>
+  </g>
+</svg>

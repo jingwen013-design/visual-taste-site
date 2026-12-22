@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-4-01",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 1,
+      "title": "这块织物属于哪场运动",
+      "question": "这块织物最可能属于哪一场设计运动？写下你在画面上看到的两条依据。",
+      "work": "morris-peacock-dragon-1878",
+      "options": [
+        {
+          "key": "A",
+          "label": "工艺美术运动",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "包豪斯",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "瑞士国际主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "后现代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是题材和处理：成对的鸟、龙形和大朵花叶都取自自然，却被整理成平面，没有投影，也没有透视。二是结构：画面中线两侧几乎镜像对称，上半幅那组粉红鸟、蓝色龙头和红色翅膀，在下半幅原样又出现一次，是一个可以无限往下接的重复单元。包豪斯和瑞士国际主义会把这类装饰整个拿掉，只留几何与网格；后现代的纹样往往撞色、带玩笑意味，不会这样庄重、匀称。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-02",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 2,
+      "title": "这张海报来自哪个年代",
+      "question": "这张海报最可能来自哪个年代？写下你在画面上看到的两条依据。",
+      "work": "grasset-sculptress-1897",
+      "options": [
+        {
+          "key": "A",
+          "label": "1850 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1890 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1920 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "1960 年代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看三处。人物外缘、袖子和头巾都用粗而流畅的黑线勾出，线条本身有装饰感；背景是橙红和浅橙两块平涂，像剪纸一样一块压一块，没有空间深度；人物撑满整个画面，四周还围了一圈黑色边框。这是 1890 年代石版彩色海报和新艺术常见的面貌。1850 年代还很少有这样的大幅彩色海报；1920 年代的包豪斯会用几何块面和无衬线字；1960 年代的国际主义会用网格和照片，不会画这样的手绘轮廓。",
+      "elements": [
+        "line_rhythm",
+        "color"
+      ]
+    },
+    {
+      "id": "id-3-4-03",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 3,
+      "title": "哪张更像新艺术",
+      "question": "两张都是 1890 年代的海报。哪一张更接近「曲线主导、文字与图像缠在一起」的新艺术做法？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "vanrysselberghe-lembree-1897",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看线，不看年份。A 的长发化成成束的波浪线，从右上一路铺到左下，填满人物之间的所有空隙；顶上那行大字也被拉长、弯曲，和发丝是同一种线，字与图分不开。B 的画面要规整得多：窗格、画架、书本都是直线，店名老老实实排在底部一个横框里，图和字之间有一条清楚的分界线，只有左边竖排的几行字和下面的小花纹带一点装饰意味。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-04",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 4,
+      "title": "工艺美术还是新艺术",
+      "question": "这张图版更接近工艺美术运动，还是新艺术运动？写下依据。",
+      "work": "mucha-documents-decoratifs-38-1901",
+      "options": [
+        {
+          "key": "A",
+          "label": "工艺美术运动",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "新艺术运动",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是线：下方大格里的花茎被拉成一根根细长的竖线，左上小格里的叶子和背景线条卷成一道道甩开的弧线，自然形被夸张成了「线的表演」。二是组织：图版分成上面两小格、下面一大格，深褐底衬出顶端一排橙红花冠，有前后主次，更像一幅装饰画。工艺美术运动的布料（对照本章的郁金香印花布）是不分主次、满铺、可以无限接下去的重复单元，曲线收敛得多。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-05",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 5,
+      "title": "找出网格版面",
+      "question": "下面四个版面骨架都是本站画的。哪一个最接近 1950–60 年代瑞士国际主义的做法？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-b.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-d.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-a.svg"
+        },
+        {
+          "key": "D",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "C 有两条看得见的特征。第一，所有东西都落在同两条竖线上：左边的深色块、大标题、左栏文字共用一条左边线，右边的灰块和右栏文字共用另一条；文字左端对齐、右端参差。第二，层级只靠字的大小和粗细：一行粗黑、一行细浅，没有任何装饰。A 的粗条和标题整体斜放，配红圆和方框，是包豪斯式的不对称几何；B 用缠绕的曲线和左右对称的边框，是新艺术；D 的色块斜放、点阵撞色、字一大一小错开，是后现代故意打破规则。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-4-06",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 6,
+      "title": "包豪斯还是瑞士风格",
+      "question": "两个版面骨架内容相同，都是本站画的。哪一个更接近 1920 年代包豪斯，而不是 1950 年代瑞士风格？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-f.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-e.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 更像包豪斯。一是方向：一条粗黑斜线从左下穿到右上，标题竖着排在红色长条里，版面有意不横平竖直，制造动感。二是元素：红色长条、黑圆环、黑三角这些基本几何形本身就是画面的主角。A 则是瑞士风格：浅色虚线画出三栏四行的模块，深色块、红色块、文字都卡在格子里，标题水平排、左对齐，层级只靠大小和粗细，整体冷静、可以照着网格换内容。两者都不用装饰、都用无衬线字，区别在于一个追求动势，一个追求秩序。",
+      "elements": [
+        "composition",
+        "typography"
+      ]
+    }
+  ]
+}

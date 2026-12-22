@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>左半边是圆、正方形、三角形三个规则几何形，右半边是三个边缘弯曲、不规则的有机形，中间一条竖线分开</title>
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <circle cx="45" cy="80" r="28"/>
+    <rect x="95" y="52" width="56" height="56"/>
+    <polygon points="45,175 75,125 105,175"/>
+    <line x1="180" y1="20" x2="180" y2="185" stroke-dasharray="4 5" stroke-width="1.5"/>
+    <path d="M215,70 C205,45 245,35 258,55 C272,75 250,80 262,98 C270,112 230,120 222,100 C216,88 222,82 215,70 Z" fill="#4A7FB5" fill-opacity="0.35"/>
+    <path d="M290,60 C305,30 345,45 335,75 C328,95 300,92 296,108 C292,122 278,96 290,60 Z" fill="#4A7FB5" fill-opacity="0.35"/>
+    <path d="M205,165 C225,135 240,180 262,150 C282,124 300,175 322,148 C335,132 345,150 345,160"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="90" y="196">几何形</text>
+    <text x="275" y="196">有机形</text>
+  </g>
+</svg>

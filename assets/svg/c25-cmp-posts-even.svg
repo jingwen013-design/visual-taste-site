@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160">
+  <title>一条地平线上立着九根同样高、同样宽的竖桩，桩与桩之间的间距完全相等</title>
+  <line x1="10" y1="130" x2="350" y2="130" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor">
+    <rect x="24" y="50" width="10" height="80"/><rect x="61" y="50" width="10" height="80"/><rect x="98" y="50" width="10" height="80"/><rect x="135" y="50" width="10" height="80"/><rect x="172" y="50" width="10" height="80"/><rect x="209" y="50" width="10" height="80"/><rect x="246" y="50" width="10" height="80"/><rect x="283" y="50" width="10" height="80"/><rect x="320" y="50" width="10" height="80"/>
+  </g>
+</svg>

@@ -1,0 +1,2086 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "stillman-parthenon-portico-1882",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "帕特农神庙西门廊",
+        "en": "Western Portico of the Parthenon",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·詹姆斯·斯蒂尔曼",
+          "en": "William James Stillman",
+          "role": "摄影",
+          "life": "1828–1901"
+        },
+        {
+          "zh": "Autotype 公司",
+          "en": "The Autotype Company",
+          "role": "印制",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1882 年",
+        "start": 1882,
+        "end": 1882,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白照片（明胶干版底片）",
+      "dimensions": "38.2 × 36.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1993.34",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1993.34/1993.34_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1993.34/1993.34_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1993.34/1993.34_print.jpg",
+        "display_w": 857,
+        "large_w": 3262,
+        "aspect": 0.96,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "站在一排粗大石柱与右侧石墙之间往深处看，柱子一根接一根排向远方，尽头是横梁和一根柱子框住的天光，地面散着碎石和杂草。",
+      "source_url": "https://clevelandart.org/art/1993.34",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space",
+        "light"
+      ],
+      "summary": "站进柱廊里看：粗柱等距排向远方，梁柱就是全部结构。",
+      "today_question": "数一数左边能看清的柱子有几根？它们的间距一样吗？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "斯蒂尔曼（William James Stillman）1882 年站进帕特农神庙（Parthenon）的柱廊，镜头顺着柱列往深处看。左边的多立克柱（Doric）粗得像树干，柱身刻满竖向凹槽，没有柱础，直接立在台阶上；右边是内殿的石墙。尽头那根柱子顶着一条横梁——整座神庙的结构就这么两种构件：竖的柱、横的梁。石梁跨不远，柱子只能排得密，古希腊人把这种“不得不密”做成了“有规律地密”：柱径、柱距、柱高按同一套比例定下来，重复本身成了秩序。光只能从柱缝和头顶的缺口漏进来，落在碎石地上。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.13,
+                0.02,
+                0.17,
+                0.66
+              ],
+              "label": "柱身粗壮、刻满竖槽，没有柱础"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.14,
+                  0.67
+                ],
+                [
+                  0.33,
+                  0.61
+                ],
+                [
+                  0.42,
+                  0.58
+                ],
+                [
+                  0.49,
+                  0.565
+                ]
+              ],
+              "closed": false,
+              "label": "柱脚等距排向远处：重复就是秩序"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.43,
+                0.28,
+                0.12,
+                0.36
+              ],
+              "label": "一根柱、一条梁：结构只有横竖两种构件"
+            },
+            {
+              "id": "a4",
+              "type": "light",
+              "points": [
+                [
+                  0.48,
+                  0.06
+                ],
+                [
+                  0.47,
+                  0.6
+                ]
+              ],
+              "label": "光从头顶缺口和柱缝漏进来"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-erechtheion-caryatids-bc406",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "伊瑞克提翁神庙女像柱廊",
+        "en": "Porch of the Caryatids, Erechtheion",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "公元前 406 年完工",
+        "start": -406,
+        "end": -406,
+        "precision": "year",
+        "source_url": "https://whc.unesco.org/archive/advisory_body_evaluation/404.pdf"
+      },
+      "field": "architecture",
+      "medium": "大理石",
+      "dimensions": null,
+      "institution": null,
+      "location": "希腊 雅典 卫城",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg/500px-Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg/1280px-Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg/1920px-Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.5,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Coolcaesar，2025"
+      },
+      "alt": "蓝天下一座石砌门廊，六尊身穿长裙的少女石像代替柱子站成两排，头顶托着刻有细纹的横向檐部，脚下是一整段石墙平台，右侧是方石砌的墙。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg",
+      "license": {
+        "code": "CC-BY",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Coolcaesar",
+        "note": "Commons 文件页 LicenseShortName: CC BY 4.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "六位少女代替柱身，头顶仍托着爱奥尼式的檐部。",
+      "today_question": "少女们头顶的垫块像什么？它站在柱子的哪个位置？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "伊瑞克提翁神庙（Erechtheion）南侧的小门廊，用六位少女像代替了柱身，这种人像柱叫女像柱（caryatid）。看她们头顶：每人顶着一个刻花的垫块，正好落在柱头的位置；再往上，檐部分成几道细横带，下缘一排齿状小方块，比帕特农的多立克檐部轻巧、细密，属于爱奥尼（Ionic）的做法。人体被直接放进了柱式的比例里：身高就是柱高，间距依然均匀，前排四位、后排两位，左右对称。门廊下面是一整段实墙平台，把她们抬离地面，从东南方仰望，几位少女像站在半空，承重这件事被做成了一个优雅的姿态。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.255,
+                0.39,
+                0.065,
+                0.3
+              ],
+              "label": "第一位少女：头顶的垫块就是柱头"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.23,
+                0.18,
+                0.63,
+                0.13
+              ],
+              "label": "檐部分成细横带，下缘一排齿状小方块"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.69,
+                0.51,
+                0.24
+              ],
+              "label": "实墙平台把人像抬到半空"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "panini-pantheon-interior-1747",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "罗马万神殿内景",
+        "en": "Interior of the Pantheon, Rome",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "乔瓦尼·保罗·帕尼尼",
+          "en": "Giovanni Paolo Panini",
+          "role": null,
+          "life": "1691–1765"
+        }
+      ],
+      "date": {
+        "display": "1747 年",
+        "start": 1747,
+        "end": 1747,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "127 × 97.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1974.39",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_print.jpg",
+        "display_w": 693,
+        "large_w": 2648,
+        "aspect": 0.774,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一座圆形大厅的内部，巨大的穹顶布满方形凹格，正中开着一个圆洞露出蓝天，墙上落着一块阳光，下方一圈立柱和神龛，地面上许多穿十八世纪服装的人在走动交谈。",
+      "source_url": "https://clevelandart.org/art/1974.39",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "form_space"
+      ],
+      "summary": "罗马的穹顶一口气跨过圆厅，唯一的窗开在正顶上。",
+      "today_question": "这座大厅里唯一的窗在哪里？光落到了哪面墙上？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "帕尼尼（Giovanni Paolo Panini）1747 年画的罗马万神殿（Pantheon）内部。希腊人只有梁柱，罗马人有了拱和混凝土，才造得出这样一个中间没有一根柱子的圆形大厅。穹顶上一圈圈方形凹格越往上越小，把视线一路引到正中的圆洞；圆洞是全殿唯一的窗，阳光从这里斜射进来，在右上方的墙上落成一块亮斑，随时辰移动。下面一圈科林斯柱（Corinthian）立在墙龛前，主要是分隔墙面，托住穹顶的是厚实的圆墙本身。画里的人只有柱高的几分之一，帕尼尼用他们替观者量出这个空间有多大。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.41,
+                0.07,
+                0.22,
+                0.11
+              ],
+              "label": "穹顶正中的圆洞，是全殿唯一的窗"
+            },
+            {
+              "id": "a2",
+              "type": "light",
+              "points": [
+                [
+                  0.52,
+                  0.13
+                ],
+                [
+                  0.64,
+                  0.45
+                ]
+              ],
+              "label": "阳光斜射下来，在墙上落成亮斑"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.4
+                ],
+                [
+                  0.14,
+                  0.17
+                ],
+                [
+                  0.5,
+                  0.02
+                ],
+                [
+                  0.86,
+                  0.17
+                ],
+                [
+                  1.0,
+                  0.4
+                ]
+              ],
+              "closed": false,
+              "label": "穹顶一口气跨过圆厅，中间没有柱"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.86,
+                0.16,
+                0.12
+              ],
+              "label": "人只有柱高几分之一，用来量空间"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "baldus-notre-dame-1852",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "巴黎圣母院",
+        "en": "Notre-Dame, Paris",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "爱德华·巴尔杜斯",
+          "en": "Édouard Baldus",
+          "role": null,
+          "life": "1813–1889"
+        }
+      ],
+      "date": {
+        "display": "1852–1853 年",
+        "start": 1852,
+        "end": 1853,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "盐纸照片（湿版火棉胶底片）",
+      "dimensions": "29.5 × 44.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1991.35",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1991.35/1991.35_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1991.35/1991.35_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1991.35/1991.35_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.505,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从河对岸看一座大教堂的长侧面：左端两座方形高塔，中部墙上一扇大圆花窗，右半边一排细长的斜撑从外侧墩子伸向高墙，前景是河堤石墙和堆放石料的工棚。",
+      "source_url": "https://clevelandart.org/art/1991.35",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "哥特的秘密在侧面：一排飞扶壁把推力引到墙外。",
+      "today_question": "右半边那一排斜伸的“手臂”从哪里伸向哪里？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "巴尔杜斯（Édouard Baldus）1852 年前后从塞纳河对岸拍下巴黎圣母院（Notre-Dame de Paris）的南侧，正好把哥特（Gothic）的结构秘密摊在侧面。左端是西立面的两座方塔，竖线一层层往上；中部耳堂墙上开着一扇大圆花窗（玫瑰窗）；右半边，一排细长的斜臂从外侧墩子伸向中殿高墙，这就是飞扶壁（flying buttress）。拱顶往外推的力被这些斜臂接走，送到墙外的墩子上，高墙不必再厚，才开得出大片的窗。照片还记下了当年的修复工地：左侧几道飞扶壁上搭着脚手架，河堤上堆着石料和工棚。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.53,
+                0.37,
+                0.38,
+                0.22
+              ],
+              "label": "一排飞扶壁，把拱顶推力引到墙外"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.355,
+                0.375,
+                0.085,
+                0.125
+              ],
+              "label": "耳堂的圆花窗：高墙上开出的大洞"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.07,
+                0.05,
+                0.25,
+                0.6
+              ],
+              "label": "西端两座方塔，竖线一路向上"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.14,
+                0.43,
+                0.2,
+                0.2
+              ],
+              "label": "左侧飞扶壁上搭着修复脚手架"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-sainte-chapelle-upper-1241",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣礼拜堂上堂",
+        "en": "Sainte-Chapelle, upper chapel",
+        "original": "Sainte-Chapelle"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1241–1248 年（1248 年祝圣）",
+        "start": 1241,
+        "end": 1248,
+        "precision": "circa",
+        "source_url": "https://www.universalis.fr/encyclopedie/sainte-chapelle-de-paris-reperes-chronologiques/"
+      },
+      "field": "architecture",
+      "medium": "石构、彩色玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "法国 巴黎",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_Saint-Chapelle_in_Paris.jpg/500px-Interior_of_Saint-Chapelle_in_Paris.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_Saint-Chapelle_in_Paris.jpg/1280px-Interior_of_Saint-Chapelle_in_Paris.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_Saint-Chapelle_in_Paris.jpg/1920px-Interior_of_Saint-Chapelle_in_Paris.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.748,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Dudva，2023"
+      },
+      "alt": "仰视一座狭长的厅堂：两侧从下到上几乎全是彩色玻璃窗，窗间只有细长的石柱，柱子向上分成拱肋，在深蓝色缀满金星的拱顶上交叉，尽头是一扇圆形花窗。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Saint-Chapelle_in_Paris.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Dudva",
+        "note": "Commons 文件页 LicenseShortName: CC BY SA 4.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）。室内照片：建筑与室内装饰为 13 世纪原构及 19 世纪修复，不涉在世作者版权；未能当日复看文件页有无删除模板，已在 _todo.md 登记备选"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "color",
+        "line_rhythm"
+      ],
+      "summary": "墙几乎全换成了彩窗：哥特把墙变成了光。",
+      "today_question": "这间厅里还能找到多少面实墙？石头剩下的是什么形状？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "圣礼拜堂（Sainte-Chapelle）上堂几乎看不到墙。两侧从脚下到拱顶，整面都是彩色玻璃，石头只剩窗与窗之间一根根细柱；细柱一直升到顶上，分成拱肋，在缀满金星的蓝色拱顶上交叉。这就是哥特的算法：用尖拱和肋拱把屋顶的重量收拢到少数几个点，再在外面用扶壁顶住，墙从此不用承重，可以整片换成玻璃。尽头的玫瑰窗嵌在尖拱里，拱的两条弧在顶上相交成尖。照片里看不出光从哪个方向来，因为四面墙本身在发亮——中世纪的人把这样的光看作神的临在。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.24,
+                0.26,
+                0.56
+              ],
+              "label": "左墙整面是彩窗，石头只剩细柱"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.725,
+                  0.95
+                ],
+                [
+                  0.73,
+                  0.5
+                ],
+                [
+                  0.76,
+                  0.27
+                ]
+              ],
+              "closed": false,
+              "label": "细柱从地面直升拱顶，是仅剩的承重"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.24,
+                  0.22
+                ],
+                [
+                  0.51,
+                  0.07
+                ],
+                [
+                  0.78,
+                  0.22
+                ]
+              ],
+              "closed": false,
+              "label": "拱肋在顶上交叉，把重量收到柱上"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.32,
+                  0.79
+                ],
+                [
+                  0.35,
+                  0.64
+                ],
+                [
+                  0.49,
+                  0.575
+                ],
+                [
+                  0.63,
+                  0.64
+                ],
+                [
+                  0.66,
+                  0.79
+                ]
+              ],
+              "closed": false,
+              "label": "尖拱：两条弧在顶上相交"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "bramante-tempietto-1502",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "坦比哀多",
+        "en": "Tempietto of San Pietro in Montorio",
+        "original": "Tempietto di San Pietro in Montorio"
+      },
+      "creators": [
+        {
+          "zh": "多纳托·布拉曼特",
+          "en": "Donato Bramante",
+          "role": "建筑设计",
+          "life": "1444–1514"
+        }
+      ],
+      "date": {
+        "display": "约 1502–1509 年",
+        "start": 1502,
+        "end": 1509,
+        "precision": "circa",
+        "source_url": "https://www.turismoroma.it/it/luoghi/tempietto-del-bramante"
+      },
+      "field": "architecture",
+      "medium": "石构",
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Tempietto_di_Bramante02783.jpg/500px-Tempietto_di_Bramante02783.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Tempietto_di_Bramante02783.jpg/1280px-Tempietto_di_Bramante02783.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Tempietto_di_Bramante02783.jpg/1920px-Tempietto_di_Bramante02783.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.674,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Herbert Weber，2016"
+      },
+      "alt": "透过一道圆拱门看院子里的一座圆形小殿：一圈石柱环绕圆筒形的殿身，上面是一圈栏杆、开着壁龛的鼓座和半球形穹顶，顶端立着十字架，前方是几级宽石阶。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tempietto_di_Bramante02783.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Herbert Weber, Hildesheim",
+        "note": "Commons 文件页 LicenseShortName: CC BY SA 4.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "圆形平面、一圈柱、一个半球：文艺复兴的完美几何。",
+      "today_question": "从十字架往下画一条竖线，左右两半有哪里不一样？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "布拉曼特（Donato Bramante）的坦比哀多（Tempietto）建在罗马一座修道院的小院里，体量很小，却是文艺复兴（Renaissance）理想的样板。它回到古罗马的语汇：圆形平面，一圈多立克柱等距绕着圆筒形的殿身，柱上是一圈栏杆，再上是开着壁龛的鼓座和半球形穹顶。从顶上的十字架到下面的门洞，一根中轴把它切成完全相同的两半。和哥特一路向上的冲劲不同，它追求的是“刚刚好”：柱高、檐高、穹顶高彼此成简单的比例，水平线和竖直线彼此抵消，眼睛找不到可以增减的地方。摄影者站在门洞里拍，圆拱正好把它框住，像一张刻意构好的图。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.24,
+                0.42,
+                0.15
+              ],
+              "label": "半球形穹顶"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.14,
+                0.54,
+                0.62,
+                0.23
+              ],
+              "label": "一圈多立克柱，间距均等"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.455,
+                  0.1
+                ],
+                [
+                  0.455,
+                  0.78
+                ]
+              ],
+              "closed": false,
+              "label": "从十字架到门洞，一条中轴"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.75
+                ],
+                [
+                  0.09,
+                  0.27
+                ],
+                [
+                  0.46,
+                  0.07
+                ],
+                [
+                  0.86,
+                  0.27
+                ],
+                [
+                  0.92,
+                  0.7
+                ]
+              ],
+              "closed": false,
+              "label": "门洞的圆拱把它框成一幅对称的图"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "borromini-sant-ivo-1642",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "智慧圣依华堂",
+        "en": "Sant'Ivo alla Sapienza",
+        "original": "Sant'Ivo alla Sapienza"
+      },
+      "creators": [
+        {
+          "zh": "弗朗切斯科·博罗米尼",
+          "en": "Francesco Borromini",
+          "role": "建筑设计",
+          "life": "1599–1667"
+        }
+      ],
+      "date": {
+        "display": "1642–1660 年",
+        "start": 1642,
+        "end": 1660,
+        "precision": "range",
+        "source_url": "https://www.turismoroma.it/en/places/church-santivo-alla-sapienza"
+      },
+      "field": "architecture",
+      "medium": "砖石、灰泥",
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sant%27Ivo_alla_Sapienza_-Rome.jpg/500px-Sant%27Ivo_alla_Sapienza_-Rome.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sant%27Ivo_alla_Sapienza_-Rome.jpg/1280px-Sant%27Ivo_alla_Sapienza_-Rome.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sant%27Ivo_alla_Sapienza_-Rome.jpg/1920px-Sant%27Ivo_alla_Sapienza_-Rome.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.272,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Paris Orlando，2018"
+      },
+      "alt": "一个狭长庭院两侧是两层规整的拱廊，尽头是一座白色教堂：立面向里凹成弧形，上面是一凸一凹起伏的鼓座，最顶上是一个螺旋上升的尖顶。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sant%27Ivo_alla_Sapienza_-Rome.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Paris Orlando",
+        "note": "Commons 文件页 LicenseShortName: CC BY SA 4.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "规矩的拱廊尽头，一座教堂一凸一凹地旋转向上。",
+      "today_question": "顺着尖顶的螺旋往上看，它转了几圈？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "同在罗马，一百多年后的博罗米尼（Francesco Borromini）给出了和坦比哀多相反的回答。照片从大学旧址的长院一端拍过去：两侧两层拱廊规规矩矩地重复，这一部分和尽头凹进去的弧形立面，在他接手时已由前人建好；博罗米尼在上面加了一段起伏的鼓座，一段凸、一段凹，像在呼吸，再往上，采光亭拧成一圈螺旋，一直旋到顶上的铁花和十字。坦比哀多让眼睛停下来，这里让眼睛停不下来。这就是巴洛克（Baroque）：反宗教改革时代的教会要打动人，建筑就用曲线、凹凸和向上旋转的形，把静止的石头做成运动。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.455,
+                0.19,
+                0.08,
+                0.17
+              ],
+              "label": "采光亭拧成螺旋向上"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.46,
+                0.25,
+                0.15
+              ],
+              "label": "鼓座一凸一凹地起伏"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.3
+                ],
+                [
+                  0.2,
+                  0.42
+                ],
+                [
+                  0.35,
+                  0.52
+                ]
+              ],
+              "closed": false,
+              "label": "两侧拱廊规矩重复，衬出中间的动"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "gropius-bauhaus-dessau-1925",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "德绍包豪斯校舍",
+        "en": "Bauhaus Building, Dessau",
+        "original": "Bauhausgebäude Dessau"
+      },
+      "creators": [
+        {
+          "zh": "瓦尔特·格罗皮乌斯",
+          "en": "Walter Gropius",
+          "role": "建筑设计",
+          "life": "1883–1969"
+        }
+      ],
+      "date": {
+        "display": "1925–1926 年",
+        "start": 1925,
+        "end": 1926,
+        "precision": "range",
+        "source_url": "https://whc.unesco.org/archive/advisory_body_evaluation/729.pdf"
+      },
+      "field": "architecture",
+      "medium": "钢筋混凝土框架、玻璃幕墙",
+      "dimensions": null,
+      "institution": null,
+      "location": "德国 德绍",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bauhaus-Dessau_main_building.jpg/500px-Bauhaus-Dessau_main_building.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bauhaus-Dessau_main_building.jpg/1280px-Bauhaus-Dessau_main_building.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bauhaus-Dessau_main_building.jpg/1920px-Bauhaus-Dessau_main_building.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：作者未署名（Commons，PD-self）"
+      },
+      "alt": "傍晚阳光下的一组白色和灰色方盒建筑：左边一整面三层高的玻璃墙，中间一座灰色塔楼上竖排着几个大字母，右后方一栋白楼挑出几排小阳台。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-self（上传者本人放弃权利）；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "承重退到玻璃后面，外墙只剩一层透明的皮。",
+      "today_question": "左边那面玻璃后面，是什么在撑着这栋楼？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "格罗皮乌斯（Walter Gropius）1925–1926 年为迁到德绍的包豪斯（Bauhaus）建了这组校舍。照片左边是工坊楼：三层高的一整面玻璃，细细的竖框从底层一直拉到檐口，看不见一块承重墙。承重的是退在玻璃后面的钢筋混凝土框架，外墙于是只剩一层透明的皮，这就是玻璃幕墙（curtain wall）。玻璃盒子下面一条白色楼板、一排深色窗，让上部像浮着。中间灰色的楼梯塔上，竖排的 BAUHAUS 是全楼唯一的“装饰”，同时也是招牌。右后方的白楼挑出一个个小阳台，那是学生的工作室兼宿舍：每一块体的样子都直接来自用途和结构。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.27,
+                0.37,
+                0.5
+              ],
+              "label": "整面玻璃幕墙，看不到承重墙"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.76,
+                0.34,
+                0.14
+              ],
+              "label": "白色楼板和深色底层，让玻璃盒像浮着"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.33,
+                0.04,
+                0.41
+              ],
+              "label": "竖排字母：唯一的“装饰”，也是招牌"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.72,
+                0.54,
+                0.12,
+                0.24
+              ],
+              "label": "宿舍楼的小阳台：形体来自用途"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "miesvanderrohe-barcelona-pavilion-1929",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "巴塞罗那德国馆",
+        "en": "Barcelona Pavilion",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "路德维希·密斯·凡·德·罗",
+          "en": "Ludwig Mies van der Rohe",
+          "role": "建筑设计",
+          "life": "1886–1969"
+        },
+        {
+          "zh": "莉莉·赖希",
+          "en": "Lilly Reich",
+          "role": "建筑设计",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1929 年（1986 年原址重建）",
+        "start": 1929,
+        "end": 1929,
+        "precision": "year",
+        "source_url": "https://miesbcn.com/the-pavilion/"
+      },
+      "field": "architecture",
+      "medium": "钢、玻璃、大理石、石灰华",
+      "dimensions": null,
+      "institution": null,
+      "location": "西班牙 巴塞罗那",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/500px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/1280px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/1920px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.494,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Ashley Pomeroy，2010（建筑为 1986 年重建）"
+      },
+      "alt": "黄昏时一座低矮的平顶建筑：一块薄薄的屋顶板远远伸出，下面是深绿色石墙片、玻璃墙和几根细柱，左边一道浅色长石墙，前景是铺着卵石的浅水池映出屋檐。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+      "license": {
+        "code": "CC-BY",
+        "version": "3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Ashley Pomeroy at English Wikipedia",
+        "note": "Commons 文件页 LicenseShortName: CC BY 3.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "屋顶压在细柱上，墙片只是屏风，空间在其间流动。",
+      "today_question": "屋顶靠什么撑着？那片绿色石墙碰到屋顶了吗？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "密斯（Ludwig Mies van der Rohe）和莉莉·赖希（Lilly Reich）为 1929 年巴塞罗那国际博览会设计的德国馆，展后拆除，1986 年在原址重建。先看屋顶：一块很薄的平板，四边伸出很远，下面立着几根细细的钢柱，屋顶压在柱子上，而不是压在墙上。于是墙获得了自由：那片深绿色大理石墙、后面的玻璃、左边浅色的长墙，都只是分隔空间的屏风，不必围成封闭的房间，人在墙片之间绕着走。前景的水池把屋檐再倒映一遍，水平线又多了一道。全馆没有一处线脚和雕花，石材本身的纹理就是装饰。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.2,
+                  0.41
+                ],
+                [
+                  0.66,
+                  0.28
+                ],
+                [
+                  0.88,
+                  0.47
+                ]
+              ],
+              "closed": false,
+              "label": "屋顶是一块薄板，四边远远伸出"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.42,
+                0.025,
+                0.18
+              ],
+              "label": "细钢柱：屋顶其实压在这里"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.51,
+                0.37,
+                0.11,
+                0.24
+              ],
+              "label": "大理石墙片只分隔空间，不承重"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.62,
+                0.65,
+                0.3
+              ],
+              "label": "水池倒映屋檐，又添一道水平线"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wright-fallingwater-1936",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "流水别墅",
+        "en": "Fallingwater",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗兰克·劳埃德·赖特",
+          "en": "Frank Lloyd Wright",
+          "role": "建筑设计",
+          "life": "1867–1959"
+        }
+      ],
+      "date": {
+        "display": "1936–1937 年",
+        "start": 1936,
+        "end": 1937,
+        "precision": "range",
+        "source_url": "https://fallingwater.org/history/timeline/"
+      },
+      "field": "architecture",
+      "medium": "钢筋混凝土、当地石材",
+      "dimensions": null,
+      "institution": null,
+      "location": "美国 宾夕法尼亚州 米尔润",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg/500px-Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg/1280px-Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg/1920px-Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.524,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Carol M. Highsmith，2007"
+      },
+      "alt": "茂密的绿树间，一座房子的几层奶油色平台从岩石上方层层挑出，旁边竖着一道石砌墙体，平台正下方有瀑布落进溪谷。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fallingwater%2C_also_known_as_the_Edgar_J._Kaufmann%2C_Sr.%2C_residence%2C_Pennsylvania%2C_by_Carol_M._Highsmith.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（Carol M. Highsmith 照片）；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "混凝土平台层层挑出瀑布之上，像山里本来的岩层。",
+      "today_question": "平台和石墙，哪个是横的，哪个是竖的？水在哪里？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "赖特（Frank Lloyd Wright）为考夫曼（Kaufmann）一家设计的周末住宅，1936 年动工，次年完工。他没有把房子放在能望见瀑布的地方，而是直接骑在瀑布上。照片从下游林间仰望：几层奶油色的混凝土平台从岩石上一层层挑出去，大半悬在溪水上方；与之交叉的是一道用当地石块砌的竖向墙体。横的板、竖的石、落下的水，三种方向咬在一起。这是有机建筑（organic architecture）的意思：同样用现代材料、同样不要装饰，但不与自然对立，而是顺着地形长出来，混凝土的水平线学的是溪谷里的岩层。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.3,
+                0.19,
+                0.15
+              ],
+              "label": "混凝土平台层层挑出，悬在溪水上方"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.42,
+                0.22,
+                0.065,
+                0.22
+              ],
+              "label": "当地石块砌的竖墙，像从岩层里长出"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.56,
+                0.5,
+                0.07,
+                0.12
+              ],
+              "label": "瀑布就在平台正下方"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "gehry-guggenheim-bilbao-1993",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "毕尔巴鄂古根海姆博物馆",
+        "en": "Guggenheim Museum Bilbao",
+        "original": "Museo Guggenheim Bilbao"
+      },
+      "creators": [
+        {
+          "zh": "弗兰克·盖里",
+          "en": "Frank Gehry",
+          "role": "建筑设计",
+          "life": "1929–2025"
+        }
+      ],
+      "date": {
+        "display": "1993–1997 年",
+        "start": 1993,
+        "end": 1997,
+        "precision": "range",
+        "source_url": "https://www.guggenheim-bilbao.eus/en/the-building/the-construction"
+      },
+      "field": "architecture",
+      "medium": "钛板、石材、玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "西班牙 毕尔巴鄂",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg/500px-Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg/1280px-Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg/1920px-Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.6,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：José Ligero Loarte，2021"
+      },
+      "alt": "河岸边一座银灰色的巨大建筑，由许多弯曲翻卷的金属形体叠在一起，右侧是方正的石材体块，左边一座大桥从建筑上方穿过，岸边步道上有许多行人。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "José Ligero Loarte",
+        "note": "Commons 文件页 LicenseShortName: CC BY SA 4.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture",
+        "light"
+      ],
+      "summary": "找不到一面平直的墙：形体本身成了雕塑。",
+      "today_question": "在这栋楼上找一条直线，你能找到几条？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "盖里（Frank Gehry）的毕尔巴鄂古根海姆博物馆（Guggenheim Museum Bilbao），1993 年 10 月动工，1997 年 10 月建成。照片里找不到一面平直的墙：银灰色的形体一片片翻卷、交叠，像被风吹皱的金属花瓣，表面铺着鱼鳞般的钛板，向阳的一面泛暖，背阴的一面发冷。这样的曲面很难只靠传统图纸放样，要借助计算机建模才能把每一块板的形状算准，这就是当代建筑“形体自由”的前提。它也在回应城市：建筑贴着河岸展开，从大桥底下穿过去，与桥咬在一起；旁边仍留着方正的石材体块，给曲面一个对照。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.49,
+                0.1,
+                0.38,
+                0.32
+              ],
+              "label": "钛板曲面层层翻卷，找不到直墙"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.79,
+                0.3
+              ],
+              "hex": "#C9C2B8",
+              "label": "向阳的钛板泛暖灰"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.55,
+                0.62
+              ],
+              "hex": "#8E96A0",
+              "label": "背阴处偏冷的蓝灰"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.85,
+                0.33,
+                0.15,
+                0.42
+              ],
+              "label": "方正的石材体块，给曲面一个对照"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.24,
+                0.27,
+                0.15,
+                0.37
+              ],
+              "label": "建筑一直伸到桥的另一侧"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-foguang-east-hall-857",
+      "group": "anon-foguang",
+      "part_label": null,
+      "title": {
+        "zh": "佛光寺东大殿",
+        "en": "East Main Hall of Foguang Temple",
+        "original": "佛光寺东大殿"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "857 年（唐）",
+        "start": 857,
+        "end": 857,
+        "precision": "year",
+        "source_url": "https://whc.unesco.org/archive/advisory_body_evaluation/1279.pdf"
+      },
+      "field": "architecture",
+      "medium": "木构",
+      "dimensions": null,
+      "institution": null,
+      "location": "中国 山西 五台",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Foguang_Temple_4.JPG/500px-Foguang_Temple_4.JPG",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Foguang_Temple_4.JPG/1280px-Foguang_Temple_4.JPG",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Foguang_Temple_4.JPG/1920px-Foguang_Temple_4.JPG",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Angus Cepka，2008"
+      },
+      "alt": "薄雾中的寺院：石板路正对一段石阶，石阶通向一道开着拱门的高台墙，墙上方的高处是一座红柱木构大殿，前面被几棵高大的松树半遮着，两侧是花木。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_4.JPG",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Angus Cepka",
+        "note": "Commons 文件页 LicenseShortName: CC BY SA 3.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "唐代大殿坐在最高一层台地上，要一路向上才走得到。",
+      "today_question": "从照片底部到大殿，你要经过几道台阶和门？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "佛光寺东大殿（East Main Hall of Foguang Temple）建于唐大中十一年（857 年），UNESCO 的评估称它是仅存的四座唐代建筑之一。这张照片站在院中仰望：石板路正对台阶，台阶通向一道开着拱门的高台墙，大殿坐在最高一层台地上，被几棵古松半掩。寺院顺着山坡一层层抬高，人要一路向上走、穿过门洞，才到得了殿前。中国建筑表达尊卑，常常不靠一栋楼有多高，而靠沿中轴排开的院落与台地：越重要的殿，坐得越深、越高。大殿本身面宽而矮，屋顶平缓、出檐深远，檐下的木构件要走近才看得清。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.53,
+                  0.98
+                ],
+                [
+                  0.53,
+                  0.7
+                ],
+                [
+                  0.52,
+                  0.6
+                ],
+                [
+                  0.52,
+                  0.36
+                ]
+              ],
+              "closed": false,
+              "label": "石路、台阶、门洞、大殿：一条中轴向上"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.17,
+                0.41,
+                0.78,
+                0.2
+              ],
+              "label": "高台墙把大殿抬到院落之上"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.27,
+                0.6,
+                0.15
+              ],
+              "label": "大殿坐在最高一层，面宽而矮"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-horyuji-680",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "法隆寺金堂与五重塔",
+        "en": "Kondō and Five-storied Pagoda, Hōryū-ji",
+        "original": "法隆寺 金堂・五重塔"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 680–710 年",
+        "start": 680,
+        "end": 710,
+        "precision": "circa",
+        "source_url": "https://whc.unesco.org/archive/advisory_body_evaluation/660.pdf"
+      },
+      "field": "architecture",
+      "medium": "木构",
+      "dimensions": null,
+      "institution": null,
+      "location": "日本 奈良 斑鸠町",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Horyu-ji%2C_kondou_and_tou.jpg/500px-Horyu-ji%2C_kondou_and_tou.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Horyu-ji%2C_kondou_and_tou.jpg/1280px-Horyu-ji%2C_kondou_and_tou.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Horyu-ji%2C_kondou_and_tou.jpg/1920px-Horyu-ji%2C_kondou_and_tou.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.519,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Saigen Jiro，2019"
+      },
+      "alt": "白砂地上并立着两座木构建筑：左边一座殿有上下两重大屋顶，檐下是层层出挑的木构件，白墙配深色木柱，坐在石台基上；右边是一座五层的塔，每层屋檐向上逐层缩小，顶端一根细长的金属尖刹。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Horyu-ji%2C_kondou_and_tou.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 CC0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "木柱与斗拱撑起深远的出檐，墙只负责围合。",
+      "today_question": "金堂的屋檐伸出墙面多远？是什么把它托住的？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "法隆寺（Hōryū-ji）西院的金堂（Kondō，主殿）与五重塔并排而立。据 UNESCO 的评估，西院这几座建筑约建于 680–710 年，是世界现存最古老的木构建筑之一；它们沿用中国的开间与梁柱体系，层层出挑的木构件把沉重的瓦顶荷载传到粗大的木柱上。看金堂上层屋檐下：那一组组构件就是斗拱，法隆寺的轮廓如云，被称为云形斗拱。屋顶又大又深，墙身矮，白墙只负责围合。右边的五重塔每层屋檐都比下一层收小一点，五层叠上去，顶上一根相轮。两座建筑一左一右、一横一竖，并不对称，这也是法隆寺布局的特点。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.22,
+                0.32,
+                0.27,
+                0.18
+              ],
+              "label": "上层檐下层层出挑的云形斗拱"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.45
+                ],
+                [
+                  0.35,
+                  0.55
+                ],
+                [
+                  0.71,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "出檐深远，远远伸出墙面"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.64,
+                0.08,
+                0.31,
+                0.77
+              ],
+              "label": "五重塔：每层屋檐逐层收小"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.81,
+                0.68,
+                0.12
+              ],
+              "label": "石台基把木构抬离地面"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-taihedian-1695",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "太和殿",
+        "en": "Hall of Supreme Harmony",
+        "original": "太和殿"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1695 年重建（始建于 1420 年）",
+        "start": 1695,
+        "end": 1695,
+        "precision": "year",
+        "source_url": "https://www.dpm.org.cn/explore/building/236465.html"
+      },
+      "field": "architecture",
+      "medium": "木构，汉白玉台基",
+      "dimensions": null,
+      "institution": null,
+      "location": "中国 北京 故宫",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hall_of_Supreme_Harmony.JPG/500px-Hall_of_Supreme_Harmony.JPG",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hall_of_Supreme_Harmony.JPG/1280px-Hall_of_Supreme_Harmony.JPG",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hall_of_Supreme_Harmony.JPG/1920px-Hall_of_Supreme_Harmony.JPG",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.578,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Gisling，2008"
+      },
+      "alt": "蓝天下，一座重檐黄瓦大殿坐在三层白色石台基上，檐下一排红柱，两侧是对称的红墙配殿，前方宽阔的石砌广场中间一条路直通大殿，广场上满是游人。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony.JPG",
+      "license": {
+        "code": "CC-BY",
+        "version": "3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Gisling",
+        "note": "Commons 文件页 LicenseShortName: CC BY 3.0；许可与作者依本章清单 2026-11-25 对 Commons 文件页的核实结论；本次按限流规定未重新访问 Commons，display 档取自本地核验缓存（status ok）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space",
+        "color"
+      ],
+      "summary": "中轴、三层台基、重檐庑殿顶：等级写在每一处。",
+      "today_question": "从照片底部沿中间的路往上看，你最先到达大殿的哪一部分？",
+      "notes": [
+        {
+          "chapter": "3.6",
+          "text": "故宫太和殿（Hall of Supreme Harmony）始建于明永乐十八年（1420 年），今天看到的是清康熙三十四年（1695 年）重建后的形制。照片站在殿前广场的中轴上：脚下的御道一直指向大殿正中，左右配殿对称排开。大殿坐在三层汉白玉台基上，屋顶是上下两重檐的庑殿顶，在故宫博物院的说明里，这是屋顶式样中最尊贵的一种；檐下一排红柱，面阔十一间，是紫禁城里规模最大的殿。屋顶形式、开间数、台基层数、广场的空旷，全部在说同一件事：这是等级最高的殿。广场上的游人被缩成一粒粒小点，尺度本身就是权力。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.28,
+                0.4,
+                0.165
+              ],
+              "label": "重檐庑殿顶：最高等级的屋顶"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.31,
+                0.44,
+                0.37,
+                0.075
+              ],
+              "label": "檐下一排红柱，面阔十一间"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.07,
+                0.51,
+                0.84,
+                0.11
+              ],
+              "label": "三层汉白玉台基，把殿抬高"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  1.0
+                ],
+                [
+                  0.5,
+                  0.62
+                ],
+                [
+                  0.5,
+                  0.32
+                ]
+              ],
+              "closed": false,
+              "label": "御道正对殿中：一条中轴"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "piranesi-pantheon-1761",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "罗马景观：万神殿",
+        "en": "Views of Rome: The Pantheon",
+        "original": "Veduta del Pantheon d'Agrippa"
+      },
+      "creators": [
+        {
+          "zh": "乔瓦尼·巴蒂斯塔·皮拉内西",
+          "en": "Giovanni Battista Piranesi",
+          "role": null,
+          "life": "1720–1778"
+        }
+      ],
+      "date": {
+        "display": "1761 年",
+        "start": 1761,
+        "end": 1761,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "蚀刻与雕版",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1922.5",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1922.5/1922.5_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1922.5/1922.5_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1922.5/1922.5_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.438,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一幅黑白版画：一座建筑正面是三角形山花和一排粗大的石柱门廊，后面是巨大的圆筒形墙体和低矮的穹顶，屋顶两端各有一座小钟楼，前方广场上有零星人物，下缘刻着几行说明文字。",
+      "source_url": "https://clevelandart.org/art/1922.5",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "三角山花、柱廊、圆筒和穹顶：一张版画里的古罗马。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "negre-chartres-portal-1857",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "沙特尔大教堂王者门右门",
+        "en": "Chartres Cathedral: Right Door of the Royal Portal with Our Lady of Chartres",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "夏尔·内格尔",
+          "en": "Charles Nègre",
+          "role": null,
+          "life": "1820–1880"
+        }
+      ],
+      "date": {
+        "display": "1857 年",
+        "start": 1857,
+        "end": 1857,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "凹版照相",
+      "dimensions": "59.7 × 45.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1992.11",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1992.11/1992.11_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1992.11/1992.11_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1992.11/1992.11_print.jpg",
+        "display_w": 679,
+        "large_w": 2585,
+        "aspect": 0.76,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张老照片：石墙上一个门洞，门洞上方的半圆形区域刻着坐像和几排小人像，外圈几层拱边上排满雕像，门两侧是拉得很长的人像贴着细柱站立。",
+      "source_url": "https://clevelandart.org/art/1992.11",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "门洞两侧拉长的人像柱，竖线主导一切。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "robert-colonnade-st-peters-1769",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "教皇选举期间的圣彼得广场柱廊",
+        "en": "The Colonnade of Saint Peter's, Rome, during the Conclave",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "于贝尔·罗贝尔",
+          "en": "Hubert Robert",
+          "role": null,
+          "life": "1733–1808"
+        }
+      ],
+      "date": {
+        "display": "约 1769 年",
+        "start": 1769,
+        "end": 1769,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "42.6 × 33.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1976.97.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_print.jpg",
+        "display_w": 726,
+        "large_w": 2764,
+        "aspect": 0.813,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一幅椭圆形油画：几排巨大的圆柱撑起带方格凹饰的筒形拱顶，向远处退去，柱下有士兵和一门炮，几个人坐在地上歇息，一盏灯笼从拱顶吊下。",
+      "source_url": "https://clevelandart.org/art/1976.97.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "一排排巨柱推向远方，人小得像点缀。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "thomson-yuen-fu-monastery-1873",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "闽江畔的 Yuen Fu 寺",
+        "en": "Yuen Fu Monastery",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "约翰·汤姆森",
+          "en": "John Thomson",
+          "role": "摄影",
+          "life": "1837–1921"
+        },
+        {
+          "zh": "Autotype 美术公司",
+          "en": "Autotype Fine Art Company",
+          "role": "印制与出版",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1873 年",
+        "start": 1873,
+        "end": 1873,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "碳素照片",
+      "dimensions": "29.9 × 24.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2026.63",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2026.63/2026.63_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2026.63/2026.63_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2026.63/2026.63_print.jpg",
+        "display_w": 736,
+        "large_w": 2779,
+        "aspect": 0.818,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张深褐色老照片：陡峭的岩壁凹进处，一座两层的楼贴着崖壁而建，细长的柱子撑着挑出的走廊和栏杆，屋顶两角向上翘起，前景是杂树和竹子。",
+      "source_url": "https://clevelandart.org/art/2026.63",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（核验日 2026-11-25）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "细柱撑起贴着崖壁的楼，屋角向上翘起。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

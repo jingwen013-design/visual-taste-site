@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>五乘三的方格对称排列，中轴线贯穿中央，只有右下方一格转了一个角度</title>
+  <line x1="180" y1="10" x2="180" y2="210" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="45" y="30" width="40" height="40"/><rect x="105" y="30" width="40" height="40"/><rect x="160" y="30" width="40" height="40"/><rect x="215" y="30" width="40" height="40"/><rect x="275" y="30" width="40" height="40"/>
+    <rect x="45" y="90" width="40" height="40"/><rect x="105" y="90" width="40" height="40"/><rect x="160" y="90" width="40" height="40"/><rect x="215" y="90" width="40" height="40"/><rect x="275" y="90" width="40" height="40"/>
+    <rect x="45" y="150" width="40" height="40"/><rect x="105" y="150" width="40" height="40"/><rect x="160" y="150" width="40" height="40"/><rect x="275" y="150" width="40" height="40"/>
+  </g>
+  <rect x="215" y="150" width="40" height="40" fill="#d0553a" fill-opacity="0.8" stroke="currentColor" stroke-width="2" transform="rotate(18 235 170)"/>
+</svg>

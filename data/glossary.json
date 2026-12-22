@@ -1,0 +1,3063 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "a-la-disposition",
+      "zh": "按位刺绣",
+      "en": "à la disposition",
+      "aliases": [],
+      "short": "先在整块未裁的料子上按衣片位置绣好纹样，再裁剪缝制的做法。",
+      "related": [
+        "flat-pattern-cutting"
+      ],
+      "chapters": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "abstract-expressionism",
+      "zh": "抽象表现主义",
+      "en": "Abstract Expressionism",
+      "aliases": [
+        "抽象表现派"
+      ],
+      "short": "二战后纽约的绘画：巨大尺幅，画面是动作与情感留下的痕迹。",
+      "related": [
+        "all-over-painting",
+        "pop-art"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "actual-line",
+      "zh": "实线",
+      "en": "actual line",
+      "aliases": [],
+      "short": "真正画出来、看得见的线。",
+      "related": [
+        "implied-line",
+        "contour-line"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2"
+      ]
+    },
+    {
+      "id": "actual-texture",
+      "zh": "真实质感",
+      "en": "actual texture",
+      "aliases": [
+        "实际肌理"
+      ],
+      "short": "物体表面本身摸得到的凹凸，比如堆起的颜料、石墙的层理。",
+      "related": [
+        "visual-texture",
+        "impasto"
+      ],
+      "chapters": [
+        "2.6",
+        "1.2"
+      ]
+    },
+    {
+      "id": "aerial-perspective",
+      "zh": "空气透视",
+      "en": "aerial perspective",
+      "aliases": [
+        "大气透视"
+      ],
+      "short": "越远越淡、越偏冷、细节越少，借此造出远近。",
+      "related": [
+        "linear-perspective",
+        "foreground-middleground-background"
+      ],
+      "chapters": [
+        "2.4",
+        "3.1"
+      ]
+    },
+    {
+      "id": "album-leaf",
+      "zh": "册页",
+      "en": "album leaf",
+      "aliases": [
+        "册"
+      ],
+      "short": "把若干小幅书画装订成册、逐页翻看的形制。",
+      "related": [
+        "hanging-scroll"
+      ],
+      "chapters": [
+        "3.2",
+        "4.7"
+      ]
+    },
+    {
+      "id": "albumen-print",
+      "zh": "蛋白照片",
+      "en": "albumen print",
+      "aliases": [
+        "蛋白印相"
+      ],
+      "short": "用蛋清涂纸印成、19 世纪后半最常见的照片，多呈暖褐色。",
+      "related": [
+        "calotype"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "all-over-painting",
+      "zh": "满幅构图",
+      "en": "all-over painting",
+      "aliases": [
+        "满幅画"
+      ],
+      "short": "整张画面均匀铺满笔迹，没有中心，也没有主次。",
+      "related": [
+        "abstract-expressionism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "analogous-colors",
+      "zh": "邻近色",
+      "en": "analogous colors",
+      "aliases": [],
+      "short": "色相环上相邻的几种颜色，放在一起温和统一。",
+      "related": [
+        "color-wheel",
+        "monochromatic"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "art-nouveau",
+      "zh": "新艺术运动",
+      "en": "Art Nouveau",
+      "aliases": [
+        "新艺术"
+      ],
+      "short": "1900 年前后流行的装饰风格，用流动的曲线和植物形态统一海报、家具与建筑。",
+      "related": [
+        "arts-and-crafts",
+        "organic-shape"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "arts-and-crafts",
+      "zh": "工艺美术运动",
+      "en": "Arts and Crafts movement",
+      "aliases": [
+        "工艺美术"
+      ],
+      "short": "19 世纪后期英国兴起的运动，反对粗劣的机器制品，提倡手工、诚实用料与自然纹样。",
+      "related": [
+        "art-nouveau",
+        "repetition",
+        "truth-to-materials"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "aspect-ratio",
+      "zh": "画幅比",
+      "en": "aspect ratio",
+      "aliases": [
+        "画幅"
+      ],
+      "short": "画面宽与高的比例，如 1.33∶1、1.85∶1、2.39∶1。",
+      "related": [
+        "shot-scale"
+      ],
+      "chapters": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "autochrome",
+      "zh": "奥托克罗姆彩色干板",
+      "en": "autochrome",
+      "aliases": [
+        "天然彩色干板"
+      ],
+      "short": "1907 年上市的彩色照相玻璃板，用染色淀粉颗粒滤色，画面柔和带颗粒。",
+      "related": [],
+      "chapters": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "axis-of-action",
+      "zh": "轴线",
+      "en": "axis of action",
+      "aliases": [
+        "180 度规则",
+        "动作轴线"
+      ],
+      "short": "两个对话或相对运动的人之间的假想连线；机位留在同一侧，方向才不乱。",
+      "related": [
+        "eyeline-match"
+      ],
+      "chapters": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "backlight",
+      "zh": "逆光",
+      "en": "backlight",
+      "aliases": [
+        "背光"
+      ],
+      "short": "光源在主体背后、朝着观看者，主体轮廓发亮或变成剪影。",
+      "related": [
+        "rim-light"
+      ],
+      "chapters": [
+        "2.2",
+        "4.4"
+      ]
+    },
+    {
+      "id": "bai-miao",
+      "zh": "白描",
+      "en": "plain line drawing",
+      "aliases": [
+        "白画"
+      ],
+      "short": "只用墨线勾勒、不加或很少加颜色的画法。",
+      "related": [
+        "gong-bi"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "balance",
+      "zh": "平衡",
+      "en": "balance",
+      "aliases": [],
+      "short": "画面左右上下的轻重彼此抵消，让人觉得站得稳。",
+      "related": [
+        "visual-weight"
+      ],
+      "chapters": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "baroque",
+      "zh": "巴洛克",
+      "en": "Baroque",
+      "aliases": [
+        "巴洛克艺术"
+      ],
+      "short": "约 17 世纪的风格：强烈明暗、斜线与动势，让画面像戏剧一样打动人。",
+      "related": [
+        "tenebrism",
+        "renaissance"
+      ],
+      "chapters": [
+        "3.1",
+        "3.6"
+      ]
+    },
+    {
+      "id": "baseline",
+      "zh": "基线",
+      "en": "baseline",
+      "aliases": [],
+      "short": "拉丁字母站立的那条横线，多数字母的底部都落在它上面。",
+      "related": [
+        "x-height"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "bauhaus",
+      "zh": "包豪斯",
+      "en": "Bauhaus",
+      "aliases": [],
+      "short": "1919–1933 年的德国设计学校，主张艺术与工业结合，常用几何形、无衬线字和不对称构图。",
+      "related": [
+        "geometric-shape",
+        "sans-serif"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "bi-duan-yi-lian",
+      "zh": "笔断意连",
+      "en": null,
+      "aliases": [],
+      "short": "笔画在纸上断开，但书写的动作与气势仍然接续。",
+      "related": [
+        "bi-shi",
+        "xing-qi"
+      ],
+      "chapters": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "bi-shi",
+      "zh": "笔势",
+      "en": null,
+      "aliases": [],
+      "short": "笔画运行的方向与力道，以及它带出下一笔的趋势。",
+      "related": [
+        "bi-duan-yi-lian"
+      ],
+      "chapters": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "bias-cut",
+      "zh": "斜裁",
+      "en": "bias cut",
+      "aliases": [
+        "斜纹裁剪"
+      ],
+      "short": "把布料斜过来、沿对角方向裁剪，让衣服顺着身体拉伸和下垂。",
+      "related": [],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "bo-zhe",
+      "zh": "波磔",
+      "en": "wave-like flourish",
+      "aliases": [
+        "蚕头燕尾"
+      ],
+      "short": "隶书横画、捺画收笔时先压后向右上挑出的波形尾巴。",
+      "related": [
+        "clerical-script"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "bokeh",
+      "zh": "焦外虚化",
+      "en": "bokeh",
+      "aliases": [
+        "焦外"
+      ],
+      "short": "对焦以外的前后景化成柔和光斑，把主体剥离出来。",
+      "related": [
+        "depth-of-field",
+        "deep-focus"
+      ],
+      "chapters": [
+        "2.4",
+        "4.1"
+      ]
+    },
+    {
+      "id": "broken-color",
+      "zh": "色彩并置",
+      "en": "broken color",
+      "aliases": [
+        "色彩分割"
+      ],
+      "short": "不在调色盘上调匀，而把几种颜色的笔触并排放，让眼睛去混合。",
+      "related": [
+        "impressionism",
+        "simultaneous-contrast"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "bu-bai",
+      "zh": "布白",
+      "en": null,
+      "aliases": [],
+      "short": "书法里安排字内与字间空白的大小和形状，使黑白都匀称。",
+      "related": [
+        "ji-bai-dang-hei",
+        "zhang-fa",
+        "empty-space"
+      ],
+      "chapters": [
+        "2.1",
+        "1.3"
+      ]
+    },
+    {
+      "id": "bustle",
+      "zh": "裙撑",
+      "en": "bustle",
+      "aliases": [
+        "臀垫",
+        "tournure"
+      ],
+      "short": "系在后腰、把裙子向身后撑起的衬架或衬垫，流行于 1870–1880 年代。",
+      "related": [
+        "silhouette"
+      ],
+      "chapters": [
+        "3.7",
+        "4.6"
+      ]
+    },
+    {
+      "id": "calotype",
+      "zh": "卡罗法",
+      "en": "calotype",
+      "aliases": [
+        "卡罗式摄影"
+      ],
+      "short": "先得到纸底片、再反复印出正片的早期摄影法，影像柔和。",
+      "related": [
+        "daguerreotype",
+        "albumen-print"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "camera-angle",
+      "zh": "机位角度",
+      "en": "camera angle",
+      "aliases": [
+        "机位",
+        "拍摄角度",
+        "俯拍",
+        "仰拍",
+        "平视"
+      ],
+      "short": "相机或摄影机相对被拍对象的高低与朝向，分俯拍、平视、仰拍。",
+      "related": [],
+      "chapters": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "camera-movement",
+      "zh": "镜头运动",
+      "en": "camera movement",
+      "aliases": [],
+      "short": "拍摄时摄影机本身推、拉、摇、移、升降。",
+      "related": [
+        "long-take"
+      ],
+      "chapters": [
+        "2.8",
+        "4.4"
+      ]
+    },
+    {
+      "id": "cantilever",
+      "zh": "悬挑",
+      "en": "cantilever",
+      "aliases": [
+        "挑出"
+      ],
+      "short": "构件一端固定、另一端伸出去悬在空中，下面没有支撑。",
+      "related": [],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "caryatid",
+      "zh": "女像柱",
+      "en": "caryatid",
+      "aliases": [],
+      "short": "雕成站立女子形象、代替柱身托住檐部的柱子。",
+      "related": [
+        "classical-orders"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "chiaroscuro",
+      "zh": "明暗对照法",
+      "en": "chiaroscuro",
+      "aliases": [
+        "明暗法"
+      ],
+      "short": "用亮和暗的渐变过渡，在平面上把形体塑造出体积的画法。",
+      "related": [
+        "tenebrism",
+        "value-structure"
+      ],
+      "chapters": [
+        "2.2",
+        "3.1"
+      ]
+    },
+    {
+      "id": "chronophotography",
+      "zh": "连续摄影",
+      "en": "chronophotography",
+      "aliases": [],
+      "short": "在极短间隔里连拍或叠拍，把一个动作分解成一连串瞬间。",
+      "related": [
+        "long-exposure"
+      ],
+      "chapters": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "circulation",
+      "zh": "流线",
+      "en": "circulation",
+      "aliases": [
+        "动线",
+        "空间序列"
+      ],
+      "short": "人在建筑里从入口进来、穿过各个空间、再离开的路线和先后顺序。",
+      "related": [
+        "massing",
+        "scale"
+      ],
+      "chapters": [
+        "4.5",
+        "5.3"
+      ]
+    },
+    {
+      "id": "classical-orders",
+      "zh": "柱式",
+      "en": "classical orders",
+      "aliases": [
+        "古典柱式"
+      ],
+      "short": "古典建筑里柱子连同柱头、檐部的一整套样式与比例，常见多立克、爱奥尼、科林斯三种。",
+      "related": [
+        "caryatid"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "clerical-script",
+      "zh": "隶书",
+      "en": "clerical script",
+      "aliases": [
+        "八分"
+      ],
+      "short": "字形扁平取横势，横画收笔常向右上挑出波尾的书体。",
+      "related": [
+        "seal-script",
+        "regular-script",
+        "bo-zhe"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "colophon",
+      "zh": "题跋",
+      "en": "colophon",
+      "aliases": [
+        "跋",
+        "题记"
+      ],
+      "short": "写在书画前后或空白处的题记、诗文与评语，常带署名和年月。",
+      "related": [
+        "yin-shou",
+        "tuo-wei",
+        "kuan-zhi"
+      ],
+      "chapters": [
+        "4.7",
+        "5.1"
+      ]
+    },
+    {
+      "id": "color-temperature",
+      "zh": "冷暖",
+      "en": "color temperature",
+      "aliases": [
+        "色温"
+      ],
+      "short": "颜色给人的冷热感：偏橙红为暖，偏蓝绿为冷。",
+      "related": [
+        "hue"
+      ],
+      "chapters": [
+        "2.3",
+        "1.2"
+      ]
+    },
+    {
+      "id": "color-wheel",
+      "zh": "色相环",
+      "en": "color wheel",
+      "aliases": [],
+      "short": "按彩虹顺序首尾相接排成的一圈颜色。",
+      "related": [
+        "complementary-colors",
+        "analogous-colors"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "complementary-colors",
+      "zh": "互补色",
+      "en": "complementary colors",
+      "aliases": [],
+      "short": "色相环上正对面的两种颜色，并置时彼此显得更鲜。",
+      "related": [
+        "color-wheel",
+        "simultaneous-contrast"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "composition",
+      "zh": "构图",
+      "en": "composition",
+      "aliases": [],
+      "short": "画面里各样东西放在哪里、占多大、彼此怎样排布。",
+      "related": [
+        "visual-weight",
+        "balance",
+        "rule-of-thirds"
+      ],
+      "chapters": [
+        "2.1",
+        "1.3"
+      ]
+    },
+    {
+      "id": "continuity-editing",
+      "zh": "连续性剪辑",
+      "en": "continuity editing",
+      "aliases": [
+        "隐形剪辑",
+        "零度剪辑"
+      ],
+      "short": "让镜头之间的方向、视线、动作都接得上，观众察觉不到剪辑的做法。",
+      "related": [
+        "jump-cut",
+        "montage"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "contour-line",
+      "zh": "轮廓线",
+      "en": "contour line",
+      "aliases": [
+        "轮廓"
+      ],
+      "short": "沿着物体外缘描出它形状的线。",
+      "related": [
+        "actual-line",
+        "silhouette"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2",
+        "1.3",
+        "3.1"
+      ]
+    },
+    {
+      "id": "contrast",
+      "zh": "明暗对比",
+      "en": "contrast",
+      "aliases": [
+        "对比度"
+      ],
+      "short": "画面里亮处与暗处相差的程度。",
+      "related": [
+        "value",
+        "high-contrast"
+      ],
+      "chapters": [
+        "2.2",
+        "1.2",
+        "4.3"
+      ]
+    },
+    {
+      "id": "corset",
+      "zh": "紧身胸衣",
+      "en": "corset",
+      "aliases": [
+        "束腰",
+        "胸衣"
+      ],
+      "short": "内衬撑条、系紧后把躯干塑成固定形状的内衣，用来收细腰身、托高胸部。",
+      "related": [
+        "silhouette"
+      ],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "craquelure",
+      "zh": "龟裂",
+      "en": "craquelure",
+      "aliases": [
+        "裂纹"
+      ],
+      "short": "老画表面因颜料层与底子收缩而形成的细裂纹网。",
+      "related": [
+        "varnish"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "cubism",
+      "zh": "立体主义",
+      "en": "Cubism",
+      "aliases": [
+        "立体派"
+      ],
+      "short": "约 1907 年起：把物体拆成多个角度的碎面，拼在同一个平面上。",
+      "related": [
+        "flatness"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "cun-fa",
+      "zh": "皴法",
+      "en": "texture strokes",
+      "aliases": [
+        "皴"
+      ],
+      "short": "山水画里用各种短笔、擦笔表现山石纹理和体积的笔法。",
+      "related": [
+        "literati-painting"
+      ],
+      "chapters": [
+        "3.2",
+        "4.7"
+      ]
+    },
+    {
+      "id": "cursive-script",
+      "zh": "草书",
+      "en": "cursive script",
+      "aliases": [
+        "今草",
+        "狂草",
+        "章草"
+      ],
+      "short": "笔画高度省略、字与字连绵不断、速度最快的书体。",
+      "related": [
+        "running-script"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "curtain-wall",
+      "zh": "幕墙",
+      "en": "curtain wall",
+      "aliases": [
+        "玻璃幕墙"
+      ],
+      "short": "挂在结构框架外面、不承重的外墙，常常整面是玻璃。",
+      "related": [
+        "free-plan"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "daguerreotype",
+      "zh": "达盖尔银版",
+      "en": "daguerreotype",
+      "aliases": [
+        "银版照相",
+        "达盖尔法"
+      ],
+      "short": "直接成像在镀银铜板上、不能复制的早期照片，影像极其清晰。",
+      "related": [
+        "calotype"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "de-stijl",
+      "zh": "风格派",
+      "en": "De Stijl",
+      "aliases": [
+        "新造型主义"
+      ],
+      "short": "1917 年起于荷兰：只用横竖直线、黑白灰和红黄蓝来构成画面。",
+      "related": [
+        "suprematism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "decisive-moment",
+      "zh": "决定性瞬间",
+      "en": "decisive moment",
+      "aliases": [],
+      "short": "动作与构图同时到位的那一刹那，按下快门把它留住。",
+      "related": [
+        "long-exposure"
+      ],
+      "chapters": [
+        "2.8",
+        "4.1"
+      ]
+    },
+    {
+      "id": "deep-focus",
+      "zh": "深焦",
+      "en": "deep focus",
+      "aliases": [],
+      "short": "从近到远各层同时清楚的镜头。",
+      "related": [
+        "depth-of-field",
+        "bokeh"
+      ],
+      "chapters": [
+        "2.4",
+        "3.5",
+        "4.4"
+      ]
+    },
+    {
+      "id": "depth-of-field",
+      "zh": "景深",
+      "en": "depth of field",
+      "aliases": [],
+      "short": "照片里从近到远保持清楚的那段距离。",
+      "related": [
+        "focal-length",
+        "deep-focus",
+        "bokeh"
+      ],
+      "chapters": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "diffuse-light",
+      "zh": "漫射光",
+      "en": "diffuse light",
+      "aliases": [
+        "散射光"
+      ],
+      "short": "阴天或经大面积反射后四面八方均匀来的光，几乎不产生投影。",
+      "related": [
+        "soft-light"
+      ],
+      "chapters": [
+        "2.2",
+        "4.5"
+      ]
+    },
+    {
+      "id": "documentary-photography",
+      "zh": "纪实摄影",
+      "en": "documentary photography",
+      "aliases": [
+        "社会纪实摄影"
+      ],
+      "short": "以记录真实人物与社会处境为目的、让照片充当见证的摄影。",
+      "related": [
+        "street-photography"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "dome",
+      "zh": "穹顶",
+      "en": "dome",
+      "aliases": [
+        "圆顶"
+      ],
+      "short": "像倒扣的碗一样的屋顶，能不用中间立柱就盖住一个圆形大空间。",
+      "related": [],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "dougong",
+      "zh": "斗拱",
+      "en": "dougong",
+      "aliases": [
+        "斗栱",
+        "铺作"
+      ],
+      "short": "柱顶上由方木块与弓形横木层层叠起、向外挑出的构件组，把屋檐重量传到柱上。",
+      "related": [
+        "kaijian",
+        "cantilever"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "draping",
+      "zh": "立体裁剪",
+      "en": "draping",
+      "aliases": [
+        "立裁"
+      ],
+      "short": "按身体曲线裁出边缘弯曲的衣片，缝起来才鼓成贴身的立体形。",
+      "related": [
+        "flat-pattern-cutting",
+        "silhouette"
+      ],
+      "chapters": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "editing-rhythm",
+      "zh": "剪辑节奏",
+      "en": "editing rhythm",
+      "aliases": [],
+      "short": "镜头长短交替形成的快慢感。",
+      "related": [
+        "long-take",
+        "montage"
+      ],
+      "chapters": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "em-box",
+      "zh": "字身框",
+      "en": "em box",
+      "aliases": [
+        "字身",
+        "全角框"
+      ],
+      "short": "每个字所占的那一格方形空间；汉字的笔画只占格子中间的一部分。",
+      "related": [
+        "tracking"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "empire-waist",
+      "zh": "帝政高腰",
+      "en": "empire waist",
+      "aliases": [
+        "高腰线",
+        "帝政式"
+      ],
+      "short": "腰线提到胸下、裙身由此直落的样式，盛行于约 1800–1820 年。",
+      "related": [
+        "silhouette"
+      ],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "empty-space",
+      "zh": "留白",
+      "en": "empty space",
+      "aliases": [],
+      "short": "有意空着不画的区域，让主体透气，也给眼睛停留的地方。",
+      "related": [
+        "negative-space",
+        "bu-bai"
+      ],
+      "chapters": [
+        "2.1",
+        "1.3",
+        "3.4",
+        "4.3"
+      ]
+    },
+    {
+      "id": "equiluminance",
+      "zh": "等明度",
+      "en": "equiluminance",
+      "aliases": [],
+      "short": "两种颜色色相不同而亮度相同，并置时交界发软、浮动。",
+      "related": [
+        "value",
+        "hue"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "expressionism",
+      "zh": "表现主义",
+      "en": "Expressionism",
+      "aliases": [],
+      "short": "20 世纪初的倾向：颜色和形体被夸张扭曲，用来直接表达情绪。",
+      "related": [
+        "fauvism",
+        "post-impressionism"
+      ],
+      "chapters": [
+        "3.1",
+        "3.5"
+      ]
+    },
+    {
+      "id": "eyeline-match",
+      "zh": "视线匹配",
+      "en": "eyeline match",
+      "aliases": [],
+      "short": "前一个镜头里人朝某处看，下一个镜头接上他看到的东西，方向对得上。",
+      "related": [
+        "axis-of-action"
+      ],
+      "chapters": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "fauvism",
+      "zh": "野兽派",
+      "en": "Fauvism",
+      "aliases": [],
+      "short": "约 1905 年起的法国画风：用强烈、不照搬自然的纯色作画。",
+      "related": [
+        "expressionism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "fei-bai",
+      "zh": "飞白",
+      "en": null,
+      "aliases": [
+        "枯笔"
+      ],
+      "short": "笔快墨少时，笔毫分叉在纸上留下的丝丝白痕。",
+      "related": [
+        "impasto"
+      ],
+      "chapters": [
+        "2.6",
+        "1.3",
+        "4.7"
+      ]
+    },
+    {
+      "id": "figure-ground",
+      "zh": "图底关系",
+      "en": "figure-ground",
+      "aliases": [],
+      "short": "哪部分被看成形、哪部分被看成背景，有时两者可以互换。",
+      "related": [
+        "positive-shape",
+        "negative-space"
+      ],
+      "chapters": [
+        "2.4",
+        "4.3"
+      ]
+    },
+    {
+      "id": "fill-light",
+      "zh": "补光",
+      "en": "fill light",
+      "aliases": [
+        "辅助光"
+      ],
+      "short": "比主光弱的灯，用来提亮暗部，决定阴影有多黑。",
+      "related": [
+        "key-light",
+        "rim-light"
+      ],
+      "chapters": [
+        "2.2",
+        "3.5"
+      ]
+    },
+    {
+      "id": "flat-pattern-cutting",
+      "zh": "平面裁剪",
+      "en": "flat pattern cutting",
+      "aliases": [
+        "直线裁剪"
+      ],
+      "short": "衣片按平面直线裁出、摊开就是平面的做法。",
+      "related": [
+        "silhouette"
+      ],
+      "chapters": [
+        "4.6",
+        "3.7"
+      ]
+    },
+    {
+      "id": "flatness",
+      "zh": "平面性",
+      "en": "flatness",
+      "aliases": [],
+      "short": "画面不假装有纵深，坦白承认自己是一个平面。",
+      "related": [
+        "linear-perspective"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2",
+        "3.1"
+      ]
+    },
+    {
+      "id": "flying-buttress",
+      "zh": "飞扶壁",
+      "en": "flying buttress",
+      "aliases": [
+        "飞券"
+      ],
+      "short": "从外墙斜伸出去的拱形支撑，把屋顶向外的推力引到外侧墩子上。",
+      "related": [
+        "pointed-arch",
+        "rib-vault"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "focal-length",
+      "zh": "焦段",
+      "en": "focal length",
+      "aliases": [
+        "焦距"
+      ],
+      "short": "镜头视角宽窄的度量，决定远近物体在画面里的大小关系。",
+      "related": [
+        "depth-of-field"
+      ],
+      "chapters": [
+        "4.1",
+        "4.5",
+        "5.3"
+      ]
+    },
+    {
+      "id": "foreground-middleground-background",
+      "zh": "前景、中景、远景",
+      "en": "foreground, middleground, background",
+      "aliases": [
+        "前景",
+        "中景",
+        "远景"
+      ],
+      "short": "由近到远把画面分成三层，用来安排纵深。",
+      "related": [
+        "aerial-perspective",
+        "deep-focus"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2"
+      ]
+    },
+    {
+      "id": "frame-within-frame",
+      "zh": "框中框",
+      "en": "frame within a frame",
+      "aliases": [],
+      "short": "用门、窗、拱等在画面里再围出一个框，把视线圈向框内。",
+      "related": [
+        "composition"
+      ],
+      "chapters": [
+        "2.1",
+        "4.4"
+      ]
+    },
+    {
+      "id": "free-plan",
+      "zh": "自由平面",
+      "en": "free plan",
+      "aliases": [],
+      "short": "柱子承担重量后，内墙可以随意布置、不必上下对齐的平面做法。",
+      "related": [
+        "curtain-wall"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "fresco",
+      "zh": "湿壁画",
+      "en": "fresco",
+      "aliases": [
+        "壁画"
+      ],
+      "short": "趁墙面灰泥未干时上色，颜料随灰泥变硬成为墙的一部分，颜色哑光。",
+      "related": [
+        "tempera"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ge-shui",
+      "zh": "隔水",
+      "en": null,
+      "aliases": [],
+      "short": "装裱时夹在画心与前后各段之间的绫绢窄条。",
+      "related": [
+        "yin-shou",
+        "tuo-wei"
+      ],
+      "chapters": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "geometric-shape",
+      "zh": "几何形",
+      "en": "geometric shape",
+      "aliases": [],
+      "short": "能用直尺圆规画出、叫得出名字的形，如圆、方、三角。",
+      "related": [
+        "organic-shape"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2",
+        "3.4"
+      ]
+    },
+    {
+      "id": "glazing",
+      "zh": "罩染",
+      "en": "glazing",
+      "aliases": [
+        "透明罩色"
+      ],
+      "short": "把一层薄而透明的颜色盖在已干的颜色上，让下层透出来，得到深而亮的色。",
+      "related": [
+        "impasto",
+        "tempera"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "golden-ratio",
+      "zh": "黄金比例",
+      "en": "golden ratio",
+      "aliases": [],
+      "short": "约 1 比 1.618 的比例，常被用来安排长短与分割。",
+      "related": [
+        "rule-of-thirds"
+      ],
+      "chapters": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "gong-bi",
+      "zh": "工笔",
+      "en": "fine-line painting",
+      "aliases": [],
+      "short": "先用细线精确勾勒轮廓，再层层敷色的工整画法。",
+      "related": [
+        "xie-yi",
+        "bai-miao"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "grid-system",
+      "zh": "网格",
+      "en": "grid system",
+      "aliases": [
+        "版式网格",
+        "栅格"
+      ],
+      "short": "版面背后看不见的栏、格和基准线，用来决定内容放在哪里、对齐到哪里。",
+      "related": [
+        "justification",
+        "baseline"
+      ],
+      "chapters": [
+        "2.7",
+        "3.4"
+      ]
+    },
+    {
+      "id": "handscroll",
+      "zh": "手卷",
+      "en": "handscroll",
+      "aliases": [
+        "长卷"
+      ],
+      "short": "横向很长、一段段展开看的书画形制。",
+      "related": [
+        "hanging-scroll",
+        "moving-viewpoint"
+      ],
+      "chapters": [
+        "2.8",
+        "4.7"
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "zh": "立轴",
+      "en": "hanging scroll",
+      "aliases": [
+        "挂轴",
+        "条幅"
+      ],
+      "short": "竖长、装裱后悬挂在墙上观看的书画形制。",
+      "related": [
+        "album-leaf"
+      ],
+      "chapters": [
+        "3.2",
+        "4.7"
+      ]
+    },
+    {
+      "id": "hard-light",
+      "zh": "硬光",
+      "en": "hard light",
+      "aliases": [],
+      "short": "来自小而远的光源，影子边缘利落，亮面转到暗面很快。",
+      "related": [
+        "soft-light"
+      ],
+      "chapters": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "hatching",
+      "zh": "排线",
+      "en": "hatching",
+      "aliases": [],
+      "short": "用一组组平行细线的疏密来表现明暗。",
+      "related": [
+        "value"
+      ],
+      "chapters": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "high-contrast",
+      "zh": "高反差",
+      "en": "high contrast",
+      "aliases": [
+        "强反差"
+      ],
+      "short": "画面最亮和最暗相差很远，中间的层级少，显得有力、戏剧。",
+      "related": [
+        "value-structure"
+      ],
+      "chapters": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "high-key",
+      "zh": "高调",
+      "en": "high key",
+      "aliases": [
+        "高调布光"
+      ],
+      "short": "画面以大面积的亮为主，阴影少而浅的布光方式。",
+      "related": [
+        "low-key"
+      ],
+      "chapters": [
+        "2.2",
+        "1.2"
+      ]
+    },
+    {
+      "id": "hue",
+      "zh": "色相",
+      "en": "hue",
+      "aliases": [],
+      "short": "颜色\"是什么色\"，红、黄、蓝、绿等。",
+      "related": [
+        "saturation",
+        "value",
+        "color-wheel"
+      ],
+      "chapters": [
+        "2.3",
+        "1.2"
+      ]
+    },
+    {
+      "id": "impasto",
+      "zh": "厚涂",
+      "en": "impasto",
+      "aliases": [
+        "厚涂法"
+      ],
+      "short": "颜料涂得很厚、留下凸起笔痕的画法，光照上去会有真实的明暗起伏。",
+      "related": [
+        "actual-texture"
+      ],
+      "chapters": [
+        "2.6",
+        "3.1",
+        "4.2",
+        "5.1"
+      ]
+    },
+    {
+      "id": "implied-line",
+      "zh": "隐含线",
+      "en": "implied line",
+      "aliases": [],
+      "short": "没有画出来，但眼睛会把几个点或方向连成的线。",
+      "related": [
+        "actual-line",
+        "leading-lines"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2"
+      ]
+    },
+    {
+      "id": "impressionism",
+      "zh": "印象派",
+      "en": "Impressionism",
+      "aliases": [
+        "印象主义"
+      ],
+      "short": "19 世纪后期的画法：户外写生，并排的短笔触，画某一刻的光与空气。",
+      "related": [
+        "broken-color",
+        "plein-air",
+        "post-impressionism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "infographic",
+      "zh": "信息图",
+      "en": "infographic",
+      "aliases": [
+        "信息图表",
+        "数据图"
+      ],
+      "short": "把数量、位置、时间翻成长度、面积、颜色、方向，让人一眼就能比较的图。",
+      "related": [
+        "visual-encoding"
+      ],
+      "chapters": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "international-typographic-style",
+      "zh": "国际主义平面设计风格",
+      "en": "International Typographic Style",
+      "aliases": [
+        "瑞士风格",
+        "瑞士国际主义"
+      ],
+      "short": "20 世纪中期源自瑞士的设计风格，以网格、无衬线字和左对齐追求客观清晰。",
+      "related": [
+        "grid-system",
+        "sans-serif"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "intertitle",
+      "zh": "字幕卡",
+      "en": "intertitle",
+      "aliases": [
+        "插卡字幕"
+      ],
+      "short": "默片里插在镜头之间、写着对白或说明文字的整屏画面。",
+      "related": [],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "interval",
+      "zh": "间隔",
+      "en": "interval",
+      "aliases": [],
+      "short": "相邻重复单元之间的距离。",
+      "related": [
+        "repetition",
+        "rhythm"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2"
+      ]
+    },
+    {
+      "id": "ji-bai-dang-hei",
+      "zh": "计白当黑",
+      "en": "treating the blank as ink",
+      "aliases": [],
+      "short": "书法布白的说法：把纸上的空白当作和墨一样要安排的部分。",
+      "related": [
+        "bu-bai",
+        "negative-space"
+      ],
+      "chapters": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "jian-cang-yin",
+      "zh": "鉴藏印",
+      "en": "collector's seal",
+      "aliases": [
+        "收藏印"
+      ],
+      "short": "收藏者或宫廷在书画上盖的印，记下曾经过谁的手。",
+      "related": [
+        "kuan-zhi"
+      ],
+      "chapters": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "jump-cut",
+      "zh": "跳切",
+      "en": "jump cut",
+      "aliases": [],
+      "short": "同一机位、同样景别的镜头中间剪掉一段，人和物的位置突然跳一下。",
+      "related": [
+        "continuity-editing",
+        "new-wave"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "justification",
+      "zh": "两端对齐",
+      "en": "justification",
+      "aliases": [
+        "齐行"
+      ],
+      "short": "让每一行的左右两端都落在同一条竖线上，整段成为四边齐整的一块。",
+      "related": [
+        "grid-system"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "kaijian",
+      "zh": "开间",
+      "en": "bay",
+      "aliases": [
+        "面阔",
+        "间"
+      ],
+      "short": "木构建筑正面两根相邻柱子之间的一格，间数越多，等级通常越高。",
+      "related": [
+        "dougong"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "key-light",
+      "zh": "主光",
+      "en": "key light",
+      "aliases": [],
+      "short": "布光时最亮、决定光线方向的那一盏灯。",
+      "related": [
+        "fill-light",
+        "rim-light"
+      ],
+      "chapters": [
+        "2.2",
+        "3.5"
+      ]
+    },
+    {
+      "id": "kuan-zhi",
+      "zh": "款识",
+      "en": "signature and inscription",
+      "aliases": [
+        "落款",
+        "款"
+      ],
+      "short": "作者自己在作品上写的名号、年月或短句。",
+      "related": [
+        "colophon",
+        "jian-cang-yin"
+      ],
+      "chapters": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "leading",
+      "zh": "行距",
+      "en": "leading",
+      "aliases": [
+        "行间距",
+        "行高"
+      ],
+      "short": "相邻两行之间的距离；正文里行间的白通常要比字间的白更宽。",
+      "related": [
+        "tracking",
+        "baseline"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "leading-lines",
+      "zh": "引导线",
+      "en": "leading lines",
+      "aliases": [],
+      "short": "画面里把眼睛一路带向某处的线条，如路、河岸、栏杆。",
+      "related": [
+        "implied-line",
+        "composition"
+      ],
+      "chapters": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "leg-of-mutton-sleeve",
+      "zh": "羊腿袖",
+      "en": "leg-of-mutton sleeve",
+      "aliases": [
+        "gigot sleeve",
+        "泡袖"
+      ],
+      "short": "上臂鼓成大泡、肘下收紧的袖子，形状像一条羊腿，1890 年代最盛。",
+      "related": [],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "limited-palette",
+      "zh": "限制用色",
+      "en": "limited palette",
+      "aliases": [],
+      "short": "主动只用很少几种颜色完成一整幅画面。",
+      "related": [
+        "monochromatic"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "linear-perspective",
+      "zh": "线性透视",
+      "en": "linear perspective",
+      "aliases": [],
+      "short": "让远处平行线收向一点、远物变小，在平面上造出纵深的画法。",
+      "related": [
+        "vanishing-point",
+        "aerial-perspective"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2",
+        "3.1"
+      ]
+    },
+    {
+      "id": "literati-painting",
+      "zh": "文人画",
+      "en": "literati painting",
+      "aliases": [
+        "士人画",
+        "士夫画"
+      ],
+      "short": "由非职业的读书人所作、重笔墨情趣而轻形似的绘画传统。",
+      "related": [
+        "xie-yi",
+        "shi-shu-hua-yin"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "long-exposure",
+      "zh": "长曝光",
+      "en": "long exposure",
+      "aliases": [],
+      "short": "快门开得很久，运动的东西在照片上拖成模糊或消失。",
+      "related": [
+        "decisive-moment",
+        "chronophotography"
+      ],
+      "chapters": [
+        "2.8",
+        "3.3"
+      ]
+    },
+    {
+      "id": "long-take",
+      "zh": "长镜头",
+      "en": "long take",
+      "aliases": [],
+      "short": "一个镜头持续很久不剪断。",
+      "related": [
+        "camera-movement",
+        "editing-rhythm"
+      ],
+      "chapters": [
+        "2.8",
+        "3.5",
+        "4.4"
+      ]
+    },
+    {
+      "id": "low-key",
+      "zh": "低调",
+      "en": "low key",
+      "aliases": [
+        "低调布光"
+      ],
+      "short": "画面以大面积的暗为主，只有少量亮处的布光方式。",
+      "related": [
+        "high-key",
+        "tenebrism"
+      ],
+      "chapters": [
+        "2.2",
+        "1.2",
+        "4.4"
+      ]
+    },
+    {
+      "id": "massing",
+      "zh": "体量",
+      "en": "massing",
+      "aliases": [
+        "形体",
+        "体块"
+      ],
+      "short": "从远处看，建筑作为一整块实体的大小、高低和几块形体怎样组合。",
+      "related": [
+        "scale",
+        "circulation"
+      ],
+      "chapters": [
+        "4.5",
+        "5.3"
+      ]
+    },
+    {
+      "id": "minimalism",
+      "zh": "极简主义",
+      "en": "Minimalism",
+      "aliases": [
+        "极少主义"
+      ],
+      "short": "1960 年代起：去掉手迹和表达，只剩简单的形、物体本身和它所占的空间。",
+      "related": [
+        "pop-art"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "mise-en-scene",
+      "zh": "场面调度",
+      "en": "mise-en-scène",
+      "aliases": [
+        "调度"
+      ],
+      "short": "画框之内的一切安排：人站在哪里、怎么走，布景、道具和光怎么摆。",
+      "related": [
+        "shot-scale",
+        "frame-within-frame"
+      ],
+      "chapters": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "mo-fen-wu-se",
+      "zh": "墨分五色",
+      "en": null,
+      "aliases": [],
+      "short": "用焦、浓、重、淡、清概括一管墨能画出的深浅层次。",
+      "related": [
+        "value",
+        "zhang-mo"
+      ],
+      "chapters": [
+        "2.3",
+        "1.3"
+      ]
+    },
+    {
+      "id": "monochromatic",
+      "zh": "同类色",
+      "en": "monochromatic",
+      "aliases": [],
+      "short": "同一色相只变深浅与鲜灰的一组颜色。",
+      "related": [
+        "analogous-colors",
+        "limited-palette"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "montage",
+      "zh": "蒙太奇",
+      "en": "montage",
+      "aliases": [
+        "苏联蒙太奇"
+      ],
+      "short": "把不同镜头剪接在一起，产生单个镜头没有的意义或节奏。",
+      "related": [
+        "editing-rhythm",
+        "jump-cut"
+      ],
+      "chapters": [
+        "3.5",
+        "4.4"
+      ]
+    },
+    {
+      "id": "movement",
+      "zh": "动势",
+      "en": "movement",
+      "aliases": [],
+      "short": "静止画面里让人感到正在运动或将要运动的方向感。",
+      "related": [
+        "rhythm"
+      ],
+      "chapters": [
+        "2.5",
+        "3.1"
+      ]
+    },
+    {
+      "id": "moving-viewpoint",
+      "zh": "散点透视",
+      "en": "moving viewpoint",
+      "aliases": [
+        "移动视点"
+      ],
+      "short": "不站在一个固定点，而把边走边看的景象组织进同一画面。",
+      "related": [
+        "san-yuan",
+        "handscroll"
+      ],
+      "chapters": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "nan-bei-zong",
+      "zh": "南北宗",
+      "en": "Southern and Northern Schools",
+      "aliases": [
+        "南北宗论"
+      ],
+      "short": "明末董其昌等人把山水画史分为两派、推崇文人一派的说法。",
+      "related": [
+        "literati-painting"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "negative-space",
+      "zh": "负形",
+      "en": "negative space",
+      "aliases": [
+        "负空间"
+      ],
+      "short": "东西周围与之间的空白所构成的形。",
+      "related": [
+        "positive-shape",
+        "empty-space"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2",
+        "1.3"
+      ]
+    },
+    {
+      "id": "neoclassicism",
+      "zh": "新古典主义",
+      "en": "Neoclassicism",
+      "aliases": [
+        "新古典"
+      ],
+      "short": "18 世纪后期起的风格：仿古典雕塑，轮廓清晰、表面光滑、空间浅而规整。",
+      "related": [
+        "romanticism",
+        "contour-line"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "neorealism",
+      "zh": "新现实主义",
+      "en": "Neorealism",
+      "aliases": [
+        "意大利新现实主义"
+      ],
+      "short": "二战后意大利用实景、非职业演员拍普通人生活的电影潮流。",
+      "related": [
+        "new-wave"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "new-look",
+      "zh": "新风貌",
+      "en": "New Look",
+      "aliases": [
+        "新造型"
+      ],
+      "short": "迪奥 1947 年推出的轮廓：圆肩、细腰、垫起的胯和张开到小腿的长裙。",
+      "related": [
+        "silhouette"
+      ],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "new-wave",
+      "zh": "新浪潮",
+      "en": "French New Wave",
+      "aliases": [
+        "法国新浪潮",
+        "Nouvelle Vague"
+      ],
+      "short": "1950 年代末法国青年导演打破成规的拍摄与剪辑潮流。",
+      "related": [
+        "jump-cut",
+        "neorealism"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "organic-shape",
+      "zh": "有机形",
+      "en": "organic shape",
+      "aliases": [],
+      "short": "边缘弯曲、不规则、说不出确切名字的形，如树叶、云。",
+      "related": [
+        "geometric-shape"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2"
+      ]
+    },
+    {
+      "id": "pannier",
+      "zh": "侧裙撑",
+      "en": "pannier",
+      "aliases": [
+        "裙撑架",
+        "帕尼耶"
+      ],
+      "short": "18 世纪系在腰两侧的撑架，把裙子向左右撑宽，侧面看却很薄。",
+      "related": [
+        "bustle"
+      ],
+      "chapters": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "pentimento",
+      "zh": "改笔痕迹",
+      "en": "pentimento",
+      "aliases": [
+        "悔笔"
+      ],
+      "short": "画家改动过的地方，旧的形状或线条从上层颜料里隐约透出来。",
+      "related": [
+        "underdrawing"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "photobook",
+      "zh": "摄影书",
+      "en": "photobook",
+      "aliases": [
+        "摄影集"
+      ],
+      "short": "把一组照片按顺序编排成书，照片之间的前后关系也是作品的一部分。",
+      "related": [],
+      "chapters": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "photogravure",
+      "zh": "照相凹版",
+      "en": "photogravure",
+      "aliases": [
+        "凹版照相"
+      ],
+      "short": "把照片蚀刻到铜版上再用油墨印出的方法，灰调细腻柔和。",
+      "related": [
+        "pictorialism"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "pictorialism",
+      "zh": "画意摄影",
+      "en": "pictorialism",
+      "aliases": [],
+      "short": "让照片模仿绘画的柔焦、构图与手工效果，以争取艺术地位的潮流。",
+      "related": [
+        "straight-photography",
+        "photogravure"
+      ],
+      "chapters": [
+        "3.3",
+        "1.4"
+      ]
+    },
+    {
+      "id": "pillow-shot",
+      "zh": "空镜",
+      "en": "pillow shot",
+      "aliases": [
+        "空镜头"
+      ],
+      "short": "场景之间插入的没有人物的景物镜头，让节奏停一下。",
+      "related": [
+        "long-take"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "plein-air",
+      "zh": "外光写生",
+      "en": "plein air",
+      "aliases": [
+        "户外写生"
+      ],
+      "short": "把画具带到户外，对着真实的光线和天气直接作画。",
+      "related": [
+        "impressionism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "pointed-arch",
+      "zh": "尖拱",
+      "en": "pointed arch",
+      "aliases": [],
+      "short": "两段圆弧在顶上相交成尖的拱，推力比半圆拱更向下，可以造得更高。",
+      "related": [
+        "flying-buttress",
+        "rib-vault"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "pop-art",
+      "zh": "波普艺术",
+      "en": "Pop Art",
+      "aliases": [
+        "波普"
+      ],
+      "short": "1950–60 年代兴起：借用广告、商品和大众图像，常用重复和机械式的画法。",
+      "related": [
+        "abstract-expressionism",
+        "repetition"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "portrait-miniature",
+      "zh": "肖像微型画",
+      "en": "portrait miniature",
+      "aliases": [
+        "微型肖像"
+      ],
+      "short": "只有几厘米大、可以戴在身上或握在手里的肖像画。",
+      "related": [],
+      "chapters": [
+        "4.2",
+        "5.1"
+      ]
+    },
+    {
+      "id": "positive-shape",
+      "zh": "正形",
+      "en": "positive shape",
+      "aliases": [],
+      "short": "画面里被看作\"东西\"的那部分形。",
+      "related": [
+        "negative-space",
+        "figure-ground"
+      ],
+      "chapters": [
+        "2.4",
+        "1.2"
+      ]
+    },
+    {
+      "id": "post-impressionism",
+      "zh": "后印象派",
+      "en": "Post-Impressionism",
+      "aliases": [
+        "后期印象派"
+      ],
+      "short": "印象派之后分头走的几条路：在光之外寻找结构、情感与象征。",
+      "related": [
+        "impressionism",
+        "expressionism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "postmodernism",
+      "zh": "后现代设计",
+      "en": "Postmodernism",
+      "aliases": [
+        "后现代"
+      ],
+      "short": "1970–80 年代反对国际主义冷静统一的设计潮流，爱用拼贴、撞色、反讽和打破网格。",
+      "related": [
+        "international-typographic-style"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "qing-lv-shan-shui",
+      "zh": "青绿山水",
+      "en": "blue-and-green landscape",
+      "aliases": [],
+      "short": "以石青、石绿等矿物颜料为主色的山水画法。",
+      "related": [
+        "mo-fen-wu-se"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "raking-light",
+      "zh": "掠射光",
+      "en": "raking light",
+      "aliases": [
+        "侧光"
+      ],
+      "short": "几乎贴着表面斜照的光，凸处亮、凹处暗，最能显出表面起伏。",
+      "related": [
+        "actual-texture"
+      ],
+      "chapters": [
+        "2.6",
+        "4.2",
+        "5.3"
+      ]
+    },
+    {
+      "id": "regular-script",
+      "zh": "楷书",
+      "en": "regular script",
+      "aliases": [
+        "真书",
+        "正书"
+      ],
+      "short": "笔画独立、起笔收笔交代清楚、结构严谨的规范书体。",
+      "related": [
+        "clerical-script",
+        "running-script"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "renaissance",
+      "zh": "文艺复兴",
+      "en": "Renaissance",
+      "aliases": [],
+      "short": "约 15–16 世纪的欧洲艺术：用透视和明暗把画面画成一扇可信的窗。",
+      "related": [
+        "linear-perspective",
+        "chiaroscuro"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "repetition",
+      "zh": "重复",
+      "en": "repetition",
+      "aliases": [],
+      "short": "同一个形或颜色在画面里多次出现。",
+      "related": [
+        "rhythm",
+        "interval"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2",
+        "3.1",
+        "3.4"
+      ]
+    },
+    {
+      "id": "rhythm",
+      "zh": "节奏",
+      "en": "rhythm",
+      "aliases": [],
+      "short": "形、线、色按一定间隔反复出现，形成有快慢起伏的拍子。",
+      "related": [
+        "repetition",
+        "interval",
+        "variation"
+      ],
+      "chapters": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "rib-vault",
+      "zh": "肋拱顶",
+      "en": "rib vault",
+      "aliases": [
+        "肋架拱顶"
+      ],
+      "short": "屋顶由交叉的石肋先搭成骨架，再填薄板，把重量集中到几个支点上。",
+      "related": [
+        "pointed-arch"
+      ],
+      "chapters": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "rim-light",
+      "zh": "轮廓光",
+      "en": "rim light",
+      "aliases": [
+        "背光灯",
+        "发光"
+      ],
+      "short": "从人物背后打来的灯，在头发和肩膀边上勾出一圈亮边，把人和背景分开。",
+      "related": [
+        "key-light",
+        "backlight"
+      ],
+      "chapters": [
+        "2.2",
+        "3.5"
+      ]
+    },
+    {
+      "id": "romanticism",
+      "zh": "浪漫主义",
+      "en": "Romanticism",
+      "aliases": [],
+      "short": "约 1800–1850 年：重情感与自然的力量，光、色和大气常常溶掉轮廓。",
+      "related": [
+        "neoclassicism"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "rule-of-thirds",
+      "zh": "三分法",
+      "en": "rule of thirds",
+      "aliases": [],
+      "short": "横竖各两条线把画面分成九格，把重要的东西放在线上或交点附近。",
+      "related": [
+        "golden-ratio",
+        "composition"
+      ],
+      "chapters": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "running-script",
+      "zh": "行书",
+      "en": "running script",
+      "aliases": [
+        "行楷",
+        "行草"
+      ],
+      "short": "在楷书骨架上加入连带和省略、书写较快的书体。",
+      "related": [
+        "regular-script",
+        "cursive-script"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "san-yuan",
+      "zh": "三远",
+      "en": "three distances",
+      "aliases": [
+        "高远、深远、平远"
+      ],
+      "short": "郭熙归纳的三种看山方式：仰望、探看、平眺。",
+      "related": [
+        "moving-viewpoint"
+      ],
+      "chapters": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "sans-serif",
+      "zh": "无衬线体",
+      "en": "sans-serif",
+      "aliases": [
+        "黑体",
+        "等线体"
+      ],
+      "short": "笔画末端没有小横脚、粗细大致一致的字体，汉字里的黑体属于这一类。",
+      "related": [
+        "serif"
+      ],
+      "chapters": [
+        "2.7",
+        "3.4"
+      ]
+    },
+    {
+      "id": "saturation",
+      "zh": "饱和度",
+      "en": "saturation",
+      "aliases": [
+        "彩度"
+      ],
+      "short": "颜色有多纯多鲜，越接近灰越低。",
+      "related": [
+        "hue",
+        "value"
+      ],
+      "chapters": [
+        "2.3",
+        "1.2"
+      ]
+    },
+    {
+      "id": "scale",
+      "zh": "尺度",
+      "en": "scale",
+      "aliases": [
+        "人体尺度"
+      ],
+      "short": "建筑和它的各部分与人的身体相比有多大，以及由此带来的感受。",
+      "related": [
+        "massing",
+        "circulation"
+      ],
+      "chapters": [
+        "4.5",
+        "5.3"
+      ]
+    },
+    {
+      "id": "seal-script",
+      "zh": "篆书",
+      "en": "seal script",
+      "aliases": [
+        "大篆",
+        "小篆"
+      ],
+      "short": "线条粗细均匀、转折圆转、字形偏长而对称的古老书体。",
+      "related": [
+        "clerical-script"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "serif",
+      "zh": "衬线",
+      "en": "serif",
+      "aliases": [
+        "衬线体",
+        "字脚"
+      ],
+      "short": "笔画末端的小横脚或三角形收尾；带它的字体叫衬线体，宋体的三角字脚与之相近。",
+      "related": [
+        "sans-serif"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "shi-shu-hua-yin",
+      "zh": "诗书画印",
+      "en": "poetry, calligraphy, painting and seal",
+      "aliases": [
+        "诗书画印合一"
+      ],
+      "short": "在同一画面上把题诗、书法、绘画和印章组合在一起的做法。",
+      "related": [
+        "literati-painting"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "shot-scale",
+      "zh": "景别",
+      "en": "shot scale",
+      "aliases": [
+        "镜头大小"
+      ],
+      "short": "人或景物在画框里显得多大：大远景、全景、中景、近景、特写。",
+      "related": [
+        "mise-en-scene"
+      ],
+      "chapters": [
+        "4.4",
+        "5.2"
+      ]
+    },
+    {
+      "id": "silhouette",
+      "zh": "廓形",
+      "en": "silhouette",
+      "aliases": [
+        "剪影轮廓"
+      ],
+      "short": "一件衣服或一个物体的外轮廓整体形状。",
+      "related": [
+        "contour-line"
+      ],
+      "chapters": [
+        "2.4",
+        "3.7",
+        "4.3",
+        "4.6"
+      ]
+    },
+    {
+      "id": "simultaneous-contrast",
+      "zh": "同时对比",
+      "en": "simultaneous contrast",
+      "aliases": [
+        "色彩的相互作用"
+      ],
+      "short": "同一块颜色放在不同底色上，看起来会不一样。",
+      "related": [
+        "complementary-colors"
+      ],
+      "chapters": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "soft-light",
+      "zh": "软光",
+      "en": "soft light",
+      "aliases": [
+        "柔光"
+      ],
+      "short": "来自大而近的光源，如整扇窗，影子边缘发虚，亮暗之间慢慢过渡。",
+      "related": [
+        "hard-light",
+        "diffuse-light"
+      ],
+      "chapters": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "staged-photography",
+      "zh": "编排摄影",
+      "en": "staged photography",
+      "aliases": [
+        "导演式摄影"
+      ],
+      "short": "摄影师事先布置场景、人物与动作，再拍下来的照片。",
+      "related": [],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "straight-photography",
+      "zh": "直接摄影",
+      "en": "straight photography",
+      "aliases": [
+        "纯粹摄影"
+      ],
+      "short": "不做手工修饰，发挥镜头清晰与真实特性的摄影主张。",
+      "related": [
+        "pictorialism"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "street-photography",
+      "zh": "街头摄影",
+      "en": "street photography",
+      "aliases": [],
+      "short": "在公共街道上抓拍陌生人和偶然情景的摄影。",
+      "related": [
+        "documentary-photography",
+        "decisive-moment"
+      ],
+      "chapters": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "suprematism",
+      "zh": "至上主义",
+      "en": "Suprematism",
+      "aliases": [],
+      "short": "1915 年前后出现于俄国：只用最简单的几何形和纯色作画，完全不画物体。",
+      "related": [
+        "de-stijl",
+        "flatness"
+      ],
+      "chapters": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "telephoto-compression",
+      "zh": "长焦压缩",
+      "en": "telephoto compression",
+      "aliases": [
+        "空间压缩"
+      ],
+      "short": "站远用长焦拍时，远处的东西显得和近处差不多大，像被贴在主体身后。",
+      "related": [
+        "focal-length"
+      ],
+      "chapters": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "tempera",
+      "zh": "蛋彩",
+      "en": "tempera",
+      "aliases": [
+        "蛋彩画",
+        "蛋黄颜料"
+      ],
+      "short": "用蛋黄调和色粉的颜料，干得快，只能一笔笔细细排叠，颜色明亮而平。",
+      "related": [
+        "fresco",
+        "glazing"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "tenebrism",
+      "zh": "暗色调主义",
+      "en": "tenebrism",
+      "aliases": [
+        "暗调主义"
+      ],
+      "short": "让画面大部分沉在黑暗里，只用强光挑出少数人和物，像舞台聚光。",
+      "related": [
+        "chiaroscuro",
+        "low-key"
+      ],
+      "chapters": [
+        "2.2",
+        "3.1"
+      ]
+    },
+    {
+      "id": "three-point-lighting",
+      "zh": "三点布光",
+      "en": "three-point lighting",
+      "aliases": [],
+      "short": "用一盏主灯、一盏较弱的补灯、一盏背后的灯，把人照清楚并和背景分开。",
+      "related": [
+        "key-light",
+        "fill-light",
+        "rim-light"
+      ],
+      "chapters": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "ti-an",
+      "zh": "提按",
+      "en": null,
+      "aliases": [],
+      "short": "书写时笔锋上提与下按，使线条变细变粗。",
+      "related": [
+        "zhong-feng"
+      ],
+      "chapters": [
+        "2.5",
+        "1.3",
+        "4.7"
+      ]
+    },
+    {
+      "id": "tinting",
+      "zh": "染色",
+      "en": "tinting",
+      "aliases": [
+        "胶片染色"
+      ],
+      "short": "默片时代把整段黑白胶片染成一种颜色，给一段戏定下调子。",
+      "related": [],
+      "chapters": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "tracking",
+      "zh": "字距",
+      "en": "tracking",
+      "aliases": [
+        "字间距"
+      ],
+      "short": "一行里字与字之间的空隙；整段统一加大或缩小，会改变字块的松紧。",
+      "related": [
+        "leading"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "truth-to-materials",
+      "zh": "材料诚实",
+      "en": "truth to materials",
+      "aliases": [],
+      "short": "不掩饰材料本来的样子，让石头像石头、木头像木头。",
+      "related": [],
+      "chapters": [
+        "2.6",
+        "3.4",
+        "3.6"
+      ]
+    },
+    {
+      "id": "tuo-wei",
+      "zh": "拖尾",
+      "en": null,
+      "aliases": [
+        "尾纸"
+      ],
+      "short": "手卷中画心之后接出的长纸，供后人写题跋。",
+      "related": [
+        "colophon"
+      ],
+      "chapters": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "type-area",
+      "zh": "版心",
+      "en": "type area",
+      "aliases": [
+        "文字区"
+      ],
+      "short": "书页上排字的那一块区域；它四周的空白就是页边。",
+      "related": [],
+      "chapters": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "underdrawing",
+      "zh": "底稿",
+      "en": "underdrawing",
+      "aliases": [
+        "画稿"
+      ],
+      "short": "上色之前直接画在画面上的线描，完成后通常被颜料盖住。",
+      "related": [
+        "pentimento",
+        "hatching"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "unity-with-variety",
+      "zh": "变化中的统一",
+      "en": "unity with variety",
+      "aliases": [],
+      "short": "大处一致、小处各不相同，既不乱也不呆板。",
+      "related": [
+        "repetition",
+        "variation"
+      ],
+      "chapters": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "value",
+      "zh": "明度",
+      "en": "value",
+      "aliases": [
+        "亮度"
+      ],
+      "short": "颜色或灰度有多亮多暗。",
+      "related": [
+        "contrast",
+        "value-structure"
+      ],
+      "chapters": [
+        "2.2",
+        "1.2",
+        "1.3",
+        "4.1"
+      ]
+    },
+    {
+      "id": "value-structure",
+      "zh": "明度结构",
+      "en": "value structure",
+      "aliases": [
+        "明暗结构"
+      ],
+      "short": "把画面眯眼简化成三到五级灰之后，亮、中、暗各块的大小和排布。",
+      "related": [
+        "high-contrast",
+        "chiaroscuro"
+      ],
+      "chapters": [
+        "2.2",
+        "4.2"
+      ]
+    },
+    {
+      "id": "vanishing-point",
+      "zh": "消失点",
+      "en": "vanishing point",
+      "aliases": [],
+      "short": "画面里往远处伸的平行线收拢汇聚的那一点。",
+      "related": [
+        "linear-perspective"
+      ],
+      "chapters": [
+        "2.4",
+        "3.1"
+      ]
+    },
+    {
+      "id": "variation",
+      "zh": "变化",
+      "en": "variation",
+      "aliases": [],
+      "short": "重复的单元在大小、方向或颜色上逐个改变。",
+      "related": [
+        "repetition",
+        "unity-with-variety"
+      ],
+      "chapters": [
+        "2.5",
+        "1.2"
+      ]
+    },
+    {
+      "id": "varnish",
+      "zh": "上光层",
+      "en": "varnish",
+      "aliases": [
+        "光油层"
+      ],
+      "short": "罩在油画最外面的透明保护层，会随时间发黄变暗。",
+      "related": [
+        "craquelure"
+      ],
+      "chapters": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "vienna-secession",
+      "zh": "维也纳分离派",
+      "en": "Vienna Secession",
+      "aliases": [
+        "分离派"
+      ],
+      "short": "1897 年维也纳艺术家脱离学院组成的团体，设计上从新艺术曲线转向分区与几何。",
+      "related": [
+        "art-nouveau"
+      ],
+      "chapters": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "visual-encoding",
+      "zh": "视觉编码",
+      "en": "visual encoding",
+      "aliases": [
+        "编码"
+      ],
+      "short": "规定哪一种看得见的差别（长短、大小、颜色、位置）代表哪一种数据。",
+      "related": [
+        "infographic"
+      ],
+      "chapters": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "visual-texture",
+      "zh": "视觉质感",
+      "en": "visual texture",
+      "aliases": [
+        "视觉肌理"
+      ],
+      "short": "表面本身平滑，却被画出来或拍出来让人觉得摸得到的质感。",
+      "related": [
+        "actual-texture"
+      ],
+      "chapters": [
+        "2.6",
+        "1.2"
+      ]
+    },
+    {
+      "id": "visual-weight",
+      "zh": "视觉重量",
+      "en": "visual weight",
+      "aliases": [],
+      "short": "画面某处吸引眼睛、让人觉得\"重\"的程度，大、暗、鲜艳的地方通常更重。",
+      "related": [
+        "balance",
+        "composition"
+      ],
+      "chapters": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "x-height",
+      "zh": "x 高度",
+      "en": "x-height",
+      "aliases": [
+        "小写字母高度"
+      ],
+      "short": "小写 x 的高度，即不带上伸下伸部分的小写字母有多高。",
+      "related": [
+        "baseline"
+      ],
+      "chapters": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "xie-yi",
+      "zh": "写意",
+      "en": "sketching the idea",
+      "aliases": [
+        "大写意",
+        "小写意"
+      ],
+      "short": "用简省的笔墨概括形象、重在表达心境的画法。",
+      "related": [
+        "gong-bi",
+        "literati-painting"
+      ],
+      "chapters": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "xing-qi",
+      "zh": "行气",
+      "en": null,
+      "aliases": [],
+      "short": "一行字上下贯通的气势与连贯感。",
+      "related": [
+        "zhang-fa",
+        "bi-duan-yi-lian"
+      ],
+      "chapters": [
+        "2.5",
+        "4.6",
+        "4.7"
+      ]
+    },
+    {
+      "id": "yin-shou",
+      "zh": "引首",
+      "en": null,
+      "aliases": [],
+      "short": "手卷中画心之前的一段纸绢，多写卷名大字，展开时最先看到。",
+      "related": [
+        "ge-shui"
+      ],
+      "chapters": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "zhang-fa",
+      "zh": "章法",
+      "en": null,
+      "aliases": [],
+      "short": "一整幅字里行与行、字与字的整体安排。",
+      "related": [
+        "bu-bai",
+        "xing-qi"
+      ],
+      "chapters": [
+        "2.1",
+        "1.3",
+        "4.3"
+      ]
+    },
+    {
+      "id": "zhang-mo",
+      "zh": "涨墨",
+      "en": "swelling ink",
+      "aliases": [],
+      "short": "笔里墨水过饱，落纸后向笔画外洇开，形成浓重模糊的墨团。",
+      "related": [
+        "mo-fen-wu-se"
+      ],
+      "chapters": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "zhong-feng",
+      "zh": "中锋",
+      "en": null,
+      "aliases": [],
+      "short": "笔尖始终走在线条中间，线条圆实饱满。",
+      "related": [
+        "ti-an"
+      ],
+      "chapters": [
+        "2.5",
+        "4.7"
+      ]
+    }
+  ]
+}

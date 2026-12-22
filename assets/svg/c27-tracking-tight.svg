@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img">
+  <title>同一段横排中文，字与字紧挨着排，每行字数多，分三行</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="8" y="8" width="344" height="204" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+    <text font-size="16" x="20.0" y="44.0">看</text>
+    <text font-size="16" x="36.0" y="44.0">一</text>
+    <text font-size="16" x="52.0" y="44.0">页</text>
+    <text font-size="16" x="68.0" y="44.0">字</text>
+    <text font-size="16" x="84.0" y="44.0">，</text>
+    <text font-size="16" x="100.0" y="44.0">先</text>
+    <text font-size="16" x="116.0" y="44.0">别</text>
+    <text font-size="16" x="132.0" y="44.0">急</text>
+    <text font-size="16" x="148.0" y="44.0">着</text>
+    <text font-size="16" x="164.0" y="44.0">读</text>
+    <text font-size="16" x="180.0" y="44.0">，</text>
+    <text font-size="16" x="196.0" y="44.0">眯</text>
+    <text font-size="16" x="212.0" y="44.0">起</text>
+    <text font-size="16" x="228.0" y="44.0">眼</text>
+    <text font-size="16" x="244.0" y="44.0">睛</text>
+    <text font-size="16" x="260.0" y="44.0">看</text>
+    <text font-size="16" x="276.0" y="44.0">它</text>
+    <text font-size="16" x="292.0" y="44.0">的</text>
+    <text font-size="16" x="308.0" y="44.0">灰</text>
+    <text font-size="16" x="324.0" y="44.0">度</text>
+    <text font-size="16" x="340.0" y="44.0">。</text>
+    <text font-size="16" x="20.0" y="74.0">字</text>
+    <text font-size="16" x="36.0" y="74.0">距</text>
+    <text font-size="16" x="52.0" y="74.0">合</text>
+    <text font-size="16" x="68.0" y="74.0">适</text>
+    <text font-size="16" x="84.0" y="74.0">时</text>
+    <text font-size="16" x="100.0" y="74.0">，</text>
+    <text font-size="16" x="116.0" y="74.0">字</text>
+    <text font-size="16" x="132.0" y="74.0">连</text>
+    <text font-size="16" x="148.0" y="74.0">成</text>
+    <text font-size="16" x="164.0" y="74.0">词</text>
+    <text font-size="16" x="180.0" y="74.0">，</text>
+    <text font-size="16" x="196.0" y="74.0">词</text>
+    <text font-size="16" x="212.0" y="74.0">连</text>
+    <text font-size="16" x="228.0" y="74.0">成</text>
+    <text font-size="16" x="244.0" y="74.0">句</text>
+    <text font-size="16" x="260.0" y="74.0">，</text>
+    <text font-size="16" x="276.0" y="74.0">整</text>
+    <text font-size="16" x="292.0" y="74.0">段</text>
+    <text font-size="16" x="308.0" y="74.0">是</text>
+    <text font-size="16" x="324.0" y="74.0">一</text>
+    <text font-size="16" x="20.0" y="104.0">块</text>
+    <text font-size="16" x="36.0" y="104.0">均</text>
+    <text font-size="16" x="52.0" y="104.0">匀</text>
+    <text font-size="16" x="68.0" y="104.0">的</text>
+    <text font-size="16" x="84.0" y="104.0">灰</text>
+    <text font-size="16" x="100.0" y="104.0">；</text>
+    <text font-size="16" x="116.0" y="104.0">字</text>
+    <text font-size="16" x="132.0" y="104.0">距</text>
+    <text font-size="16" x="148.0" y="104.0">太</text>
+    <text font-size="16" x="164.0" y="104.0">大</text>
+    <text font-size="16" x="180.0" y="104.0">，</text>
+    <text font-size="16" x="196.0" y="104.0">句</text>
+    <text font-size="16" x="212.0" y="104.0">子</text>
+    <text font-size="16" x="228.0" y="104.0">就</text>
+    <text font-size="16" x="244.0" y="104.0">散</text>
+    <text font-size="16" x="260.0" y="104.0">成</text>
+    <text font-size="16" x="276.0" y="104.0">一</text>
+    <text font-size="16" x="292.0" y="104.0">粒</text>
+    <text font-size="16" x="308.0" y="104.0">一</text>
+    <text font-size="16" x="324.0" y="104.0">粒</text>
+    <text font-size="16" x="20.0" y="134.0">的</text>
+    <text font-size="16" x="36.0" y="134.0">豆</text>
+    <text font-size="16" x="52.0" y="134.0">子</text>
+    <text font-size="16" x="68.0" y="134.0">。</text>
+  </g>
+</svg>

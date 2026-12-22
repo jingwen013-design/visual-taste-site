@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-2-01",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "哪边的明暗交界更利",
+      "question": "看两张画里人脸和衣服上亮面转到暗面的地方：哪一张转得更快、更“利”？你是看哪一处判断的？",
+      "options": [
+        {
+          "key": "A",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的光源是几支小蜡烛。看左下角拿蜡烛的女孩：朝火的半边脸亮，转过鼻梁就暗了，过渡只有窄窄一条；桌边俯身的孩子也一样。B 的光源是左边一整扇窗，看白头巾：从朝窗的亮白到背光的蓝灰，中间有一大段渐变，墙面从左上到右边也是慢慢暗下去的。光源越小越硬，越大越软。也有人选 B，因为白头巾的外缘压在深蓝衣服上，边界很清楚——但那是两种颜色、两种材料的边，不是光和影的边。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-02",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 2,
+      "title": "去掉颜色以后",
+      "question": "两张图只差颜色。哪一张让你更快数出画面里最亮的三处？光的方向在哪一张里更清楚？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-aristotle-homer-1653",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "rembrandt-aristotle-homer-1653",
+          "svg": null,
+          "label": "黑白",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "去色以后，光的方向一点没少：最亮的仍是左边那只宽袖子、胸前的金链、右边的另一只袖子，三处连成一条从左上到右下的斜线，暗部照样吞掉了大半个画面。B 里没有暖褐色的干扰，亮和暗更好数。这说明这张画的骨架是明暗，不是颜色。也有人选 A，因为金链在彩色里是一道暖金色，更容易被认出来——颜色确实帮了金链，但帮不了整体的明暗布局。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-03",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 3,
+      "title": "哪张更像迎着光",
+      "question": "哪一张更像你站在岸边、迎着云后的亮光看海？",
+      "options": [
+        {
+          "key": "A",
+          "work": "legray-great-wave-sete-1857",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "legray-great-wave-sete-1857",
+          "svg": null,
+          "label": "提亮",
+          "view": {
+            "crop": null,
+            "filter": {
+              "brightness": 150
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里最亮的是乌云中间透出的天空和近处的白浪沫，最下面一排礁石几乎全黑——光从对面来，朝着你的一面都照不到，这正是逆光的样子。B 整体提亮以后，礁石变成灰褐，天空和浪沫先“白掉”、失去层次，最亮和最暗之间的距离缩短，光就没了方向。也有人选 B，因为提亮后礁石的形状看得更清楚；但看得清不等于迎着光，逆光的代价就是暗面看不清。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-04",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 4,
+      "title": "哪张找不到影子",
+      "question": "两张图里，哪一张你几乎找不到一块清楚的影子？说出你检查了哪几个地方。",
+      "options": [
+        {
+          "key": "A",
+          "work": "emerson-schoof-stuff-1886",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "caravaggio-denial-peter-1610",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 是阴天的漫射光：小船底下、人背后、芦苇堆旁都没有投影，天空和水面一样亮，人和船只是一团深灰的剪影，没有亮面暗面的分界。B 的光从画外左侧斜来，右边老人的眼窝、鼻子下面、按在胸前的手指之间都有清楚的暗影，左边士兵的红袖上亮折和暗槽交替。也有人选 B，因为它大片都是黑的、“看不出影子在哪”——但那片黑是没被照到的地方，不是投影；判断影子要看被照亮的东西旁边。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-05",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 5,
+      "title": "光源在画里还是画外",
+      "question": "哪一张的光源你能在画里直接指出来？另一张的光是从哪里来的，你凭什么判断？",
+      "options": [
+        {
+          "key": "A",
+          "work": "caravaggio-denial-peter-1610",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 里看得见光源：桌上的蜡烛、女孩手里的蜡烛、地上的灯笼，每一处火光周围都有一小圈被照亮的脸和桌面。A 里找不到任何火或窗，可三个人都是左边亮、右边暗，女子的左颊、老人的额头左侧最亮——光来自画外左边。判断画外光源的办法就是看所有亮面朝向哪一边。也有人觉得 A 的光源“就在”女子脸上，因为她的脸太亮了；但亮的是被照到的面，不是发光的东西。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-06",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 6,
+      "title": "没有光源也有明暗",
+      "question": "一张有统一的光源，一张没有。没有光源的那张，靠什么让你分出亮处、暗处和远近？",
+      "options": [
+        {
+          "key": "A",
+          "work": "gongxian-landscapes-poems-1688",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "B 的一切明暗都能追溯到几支蜡烛：离火近的脸亮，离火远的角落黑。A 没有光源，也没有一块投影，但中间峡谷两侧的树丛最黑，紧挨着的溪谷几乎没着墨，左边大石头顶部浅、往下渐重——画家直接用墨的浓淡安排了亮和暗，你会觉得石头顶上“有光”。两张都在用明度说话：一张模拟真实的光，一张不模拟，只排布浓淡。哪种更打动你，没有对错。",
+      "elements": [
+        "light",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-2-07",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 7,
+      "title": "哪张更像缎子",
+      "question": "两张图只差对比度。哪一张的黑裙子更像丝缎？你看的是裙子的哪一部分？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wildermann-black-wedding-dress-1885",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "wildermann-black-wedding-dress-1885",
+          "svg": null,
+          "label": "降低对比",
+          "view": {
+            "crop": null,
+            "filter": {
+              "contrast": 60
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "丝缎的样子靠的是“窄而亮的反光紧挨着深暗”。看 A 的下半截裙身：一道道细亮的折痕旁边就是近黑的凹处。B 降低对比以后，黑变成灰，亮折痕和凹处的差距缩小，裙身像一块普通的灰布，袖口珠饰的小亮点也不跳了。也有人选 B，因为降低对比后罩裙的褶子轮廓更容易看清；但看清褶子和看出材料是两回事。",
+      "elements": [
+        "light",
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-2-08",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 8,
+      "title": "亮处聚还是散",
+      "question": "两张都是很多人的场面。眯起眼睛：哪一张的亮处横着散开，哪一张缩在一角？它们让你的眼睛怎么走？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-night-watch-1642",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "A 的亮处沿画面中间一带横着铺开：左边金衣小女孩、中间队长的白领和红腰带、浅黄的副官、右边缘的鼓，眼睛在几个亮点之间左右跳，画面热闹。B 的亮处缩在左下方的桌边和地上的灯笼，上半幅几乎全黑，眼睛绕着几支烛火打转，画面安静、私密。前者像舞台上几盏追光，后者像围着炉火。两种安排都成立，看你想要哪种气氛。",
+      "elements": [
+        "light",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-2-01",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "压暗看亮处有多稀少",
+      "question": "先把明度往下拉，看哪几处最后才消失；再往上推，看哪里最先变平。最后停在你觉得最好的位置。",
+      "work": "rembrandt-aristotle-homer-1653",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 40,
+          "max": 160,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "往下压到 50% 左右，大半个画面变成一片黑，只剩左边宽袖子朝左上的一面、胸前金链的几段和脸的左上角还亮着——画里真正的亮只有这么几处。往上推到 140% 以上，帽檐下的眼睛、胸像的轮廓都露出来了，可暗部变成褐灰，人物不再像在暗中沉思，画面变平。解析停在原图：明暗对照靠的是“亮是稀缺的”。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-2-02",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 2,
+      "title": "黑白里的窗光",
+      "question": "先切到黑白，看窗光从左到右怎样变化；再拉明度，找出画面开始“白掉”或“发闷”的位置。",
+      "work": "vermeer-water-pitcher-1662",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 0,
+          "unit": null
+        },
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 60,
+          "max": 140,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "切到黑白，左上靠窗的墙最亮，往右慢慢变灰，白头巾从朝窗的一面到背光面也是渐变的，全画找不到一条硬的明暗分界线——这就是软光的样子。再拉明度：提到 120% 左右，墙面和头巾先白成一片，细微的渐变没了；压到 80% 左右，整幅画发闷，桌毯和深蓝衣服糊在一起。这张画的明度范围很窄，却分得很细，动一点就破坏它。",
+      "elements": [
+        "light",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-2-03",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 3,
+      "title": "把夜晚提亮",
+      "question": "这张画在屏幕上暗得几乎看不清。把明度往上推，直到你“看清”了整间屋子。看清以后，画面多了什么、少了什么？",
+      "work": "dou-night-school-1665",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 50,
+          "max": 200,
+          "step": 10,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 180% 以上，上半幅的布幔、右边深处的人、地上的东西都出来了，屋子“看清”了；可蜡烛和灯笼周围那几小圈暖光不再突出，整幅画变成一间普通的灰褐色房间，夜晚没了。低调画面里，黑暗本身就是内容：夜、安静、围着火光的一小群人。解析停在原图——不是越清楚越好。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "ana-2-2",
+      "type": "analysis",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "两处火光",
+      "question": "用三到五句话分析这张画的光：光源在哪、各照亮了谁、从哪个方向照，阴影是软是硬，亮暗大致怎样分布，给你什么感觉。",
+      "work": "schalcken-fire-and-light-1690",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画里有两处光源，都在画面里：左边少女手里点着的蜡烛，和右边少年手里捧着的小炭盆。烛火在少女胸前偏右下，光从下方斜着往上照，她的下巴、脸颊、胸口和拿灯笼的手最亮；少年低头对着炭盆，炭火从正下方照他的脸，眼窝和眉骨下面被照亮，这是平时很少见的底光，让他的脸显得有点奇特。两处火都很小，照亮的范围只有一小圈，脸的轮廓转过去就暗，阴影边缘偏硬。整幅画可以概括成三级：两张被照亮的脸和手最亮，衣服、灯笼和桌上器物的边缘是中间调，其余大面积是暗褐色的背景。亮的面积很小，所以格外抓眼；两个人各自守着自己的火，光就成了画里的情节。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我找出了画面里所有的光源（不止一个）"
+        },
+        {
+          "id": "c2",
+          "text": "我说出了每个光源照亮了谁、从哪个方向照"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了阴影边缘是软还是硬，并说出依据"
+        },
+        {
+          "id": "c4",
+          "text": "我用亮、中、暗几级概括了画面的明暗分布"
+        },
+        {
+          "id": "c5",
+          "text": "我把光的安排和画面给我的感受连了起来"
+        }
+      ],
+      "explanation": "先数光源，再给每个光源画一条箭头：它在谁的哪一边？然后看被照亮的脸转到暗面时快不快。最后眯起眼，把画面分成亮、中、暗三块，问自己亮的那块有多大。",
+      "elements": [
+        "light"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210">
+  <title>五种书体的笔画特征示意：篆是粗细不变的圆转线，隶是扁平横画加一个上挑的波尾，楷是起笔收笔都有顿挫的独立笔画，行是两笔之间连着一根细丝，草是一笔连写到底、粗细起伏的回环线</title>
+  <g fill="currentColor" font-size="11" text-anchor="middle">
+    <!-- 篆：等线圆转 -->
+    <path d="M22 50 V104 A14 14 0 0 0 50 104 V50" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    <!-- 隶：扁、蚕头燕尾 -->
+    <path d="M78 88 C75 80 84 76 90 80 C102 85 116 86 128 83 C133 80 136 74 142 70 C140 80 135 88 126 92 C112 95 98 94 88 93 C82 92 79 91 78 88 Z"/>
+    <!-- 楷：起收顿挫，笔笔独立 -->
+    <path d="M156 74 L164 68 L170 74 C180 75 190 75 198 72 L204 68 L210 76 L202 82 C192 80 180 80 170 82 L162 84 Z"/>
+    <path d="M176 98 L184 93 L188 100 L186 132 L182 138 L178 132 Z"/>
+    <!-- 行：两笔之间一根细丝 -->
+    <path d="M232 70 C242 64 256 64 266 68 C260 72 248 74 236 76 Z"/>
+    <path d="M266 68 C262 80 252 88 248 96" fill="none" stroke="currentColor" stroke-width="1"/>
+    <path d="M248 96 C256 94 260 104 258 116 C256 126 252 132 246 134 C248 122 248 108 248 96 Z"/>
+    <!-- 草：一笔连写，粗细起伏 -->
+    <path d="M298 52 C336 48 340 78 314 84 C292 90 300 110 328 106 C350 103 344 130 312 136" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M298 52 C312 50 326 52 334 60" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    <path d="M304 100 C310 106 318 107 328 106" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    <g font-size="14">
+      <text x="36" y="164">篆</text>
+      <text x="108" y="164">隶</text>
+      <text x="182" y="164">楷</text>
+      <text x="252" y="164">行</text>
+      <text x="322" y="164">草</text>
+    </g>
+    <text x="36" y="184">等粗</text><text x="36" y="200">圆转</text>
+    <text x="108" y="184">字扁</text><text x="108" y="200">波尾上挑</text>
+    <text x="182" y="184">起收顿挫</text><text x="182" y="200">笔笔独立</text>
+    <text x="252" y="184">有牵丝</text><text x="252" y="200">笔断意连</text>
+    <text x="322" y="184">一笔连写</text><text x="322" y="200">粗细起伏</text>
+  </g>
+</svg>

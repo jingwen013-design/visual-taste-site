@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "guoxi-old-trees-start-1080",
+      "group": "guoxi-old-trees",
+      "owner": "4.7",
+      "used_by": [],
+      "title_zh": "古木平远图",
+      "creator_zh": "郭熙",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：画心开端与隔水",
+      "uses": {
+        "4.7": [
+          "representative"
+        ]
+      },
+      "source_hint": "Met 39668（1981.276），附图 DP167811",
+      "note": "读手卷用：同一手卷取卷首一段，与 guoxi-old-trees-1080 同 group"
+    },
+    {
+      "id": "hangan-night-shining-white-colophons-750",
+      "group": "hangan-night-shining-white",
+      "owner": "4.7",
+      "used_by": [],
+      "title_zh": "照夜白图",
+      "creator_zh": "韩幹",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：画心与右侧题字",
+      "uses": {
+        "4.7": [
+          "identify"
+        ]
+      },
+      "source_hint": "Met 39901（1977.78），附图 DP153679",
+      "note": "题跋判读练习用，与 hangan-night-shining-white-750 同 group"
+    }
+  ]
+}

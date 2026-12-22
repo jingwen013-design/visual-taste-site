@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-3-01",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 1,
+      "title": "这张照片属于哪个阶段",
+      "question": "这张照片最可能属于摄影史上的哪个阶段？写下你在画面上看到的两条依据。",
+      "work": "white-at-the-window-1896",
+      "options": [
+        {
+          "key": "A",
+          "label": "早期摄影（银版、纸底片时代）",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "画意摄影",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "直接摄影",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "政府组织的纪实摄影",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。一是边缘：女子的白裙、窗格和墙面之间没有一条锐利的线，整张照片罩着一层柔和的灰褐色雾气，明暗过渡很缓。二是手工痕迹：左下角椅子旁有几道明显的蓝色笔触和手写字迹，是在照片上直接用水彩加上去的。题材也是安静的室内女子、窗光，像一幅象征主义的画。让照片看起来像画、在照片上动手加工，正是画意摄影的做法；直接摄影会把每处都拍清楚、不加修饰，纪实摄影则要交代人物的处境。",
+      "elements": [
+        "light",
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-3-02",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 2,
+      "title": "哪一张是直接摄影",
+      "question": "两张照片拍于二十世纪前后。哪一张更符合「直接摄影」的主张？说出画面上的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "white-old-canal-1896",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "stieglitz-steerage-1907",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 从前景的人群到上方的栏杆、铁链都清清楚楚，画面靠一条白色斜梯、一根竖柱和一架斜梯这些几何形撑起来，没有雾气，也没有手工修饰。A 正好相反：烟囱、房屋和树都化在灰雾里，水面的倒影和远处的房子之间几乎没有清楚的边界，整体像一幅淡墨画。追求朦胧和「像画」是画意摄影；把照片本身的清晰和几何关系当作长处，是直接摄影。",
+      "elements": [
+        "composition",
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-3-03",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 3,
+      "title": "这是哪种早期工艺",
+      "question": "这张照片用的是哪一种早期工艺？最主要的画面线索是什么？",
+      "work": "talbot-articles-of-glass-1844",
+      "options": [
+        {
+          "key": "A",
+          "label": "达盖尔银版",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "卡罗法纸底片的盐纸印相",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "三色分色合成彩色",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代数码照片",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条线索。第一是质地：玻璃器的轮廓发亮，却没有金属般锐利的边，杯口和瓶身的刻花都带着一点毛茸茸的模糊，深色背景里还看得到细细的颗粒和斑点，像印在纸上。第二是色调：整张是暖褐色，四周一圈颜色更深的边，是纸张印相常见的样子。银版会锐利得像镜子；彩色合成会有颜色；数码照片不会有这种纸的颗粒。题材是不会动的静物，也符合早期长曝光的限制。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-3-04",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 4,
+      "title": "这张照片用来做什么",
+      "question": "这张照片最主要的用途更接近哪一种？说出画面上的依据。",
+      "work": "hine-sadie-pfeiffer-1908",
+      "options": [
+        {
+          "key": "A",
+          "label": "画意摄影的沙龙作品",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "社会调查的纪实证据",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "商品广告",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "观念摄影的编排场景",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看画面交代了什么。其一，人和机器的比例：小女孩站在纺纱机旁，身高只到纱架中部，机器从左前方一直伸到车间深处，看不到头——一眼就能看出这是个孩子在做大人的工作。其二，环境交代得很完整：过道、窗户、远处另一个孩子都清楚可辨，没有柔焦也没有美化。照片在回答「这里有童工吗、在做什么」，这是证据。画意作品会追求朦胧的美感，广告会突出商品，编排摄影会让场景显得像戏。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-3-05",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 5,
+      "title": "这张彩色照片的年代",
+      "question": "这张彩色影像大约拍于什么年代？说出画面上的依据。",
+      "work": "prokudingorsky-alim-khan-1911",
+      "options": [
+        {
+          "key": "A",
+          "label": "1850 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1910 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1970 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "2000 年代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "颜色很鲜艳，容易让人猜得太晚。线索有两条。一是姿态：人物端端正正坐着，手扶佩刀，一动不动，像在等很长的曝光——三张分色底片要依次拍下，人必须保持静止。二是边缘：画面右边缘有一窄条泛着品红，是几张底片没完全对齐留下的色边，1970 年代以后的彩色胶片和数码照片不会这样。1850 年代则还没有能拍出这种颜色的方法。人物的服饰、雕花木门也指向二十世纪初的中亚宫廷。",
+      "elements": [
+        "color"
+      ]
+    }
+  ]
+}

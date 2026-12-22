@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <title>俯视示意两种拍法：上排相机离人很近、视角宽，视角锥在远处罩住一长排房子；下排相机退到远处、视角窄，人在画面里一样大，远处只罩住两三座房子</title>
+  <g fill="currentColor" font-size="13">
+    <text x="8" y="16">广角，站得近</text>
+    <text x="8" y="146">长焦，退得远</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 3">
+    <line x1="24" y1="65" x2="300" y2="9"/>
+    <line x1="24" y1="65" x2="300" y2="121"/>
+    <line x1="24" y1="195" x2="300" y2="176"/>
+    <line x1="24" y1="195" x2="300" y2="214"/>
+  </g>
+  <g fill="currentColor">
+    <path d="M10,57 L24,65 L10,73 Z"/>
+    <path d="M10,187 L24,195 L10,203 Z"/>
+  </g>
+  <g fill="#4A7FB5">
+    <circle cx="82" cy="65" r="8"/>
+    <circle cx="200" cy="195" r="8"/>
+  </g>
+  <g>
+    <rect x="302" y="6" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="20" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="34" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="48" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="62" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="76" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="90" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="104" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="118" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="136" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="150" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="164" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="178" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="192" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="206" width="10" height="10" fill="#D9822B" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="220" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="234" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="302" y="248" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="76" y="94">人</text>
+    <text x="194" y="224">人</text>
+    <text x="130" y="30">罩住很多房子</text>
+    <text x="210" y="166">只罩住两三座</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <title>左：一幅立轴的结构，自上而下为天杆、天头、诗塘、画心、地头、轴头，画心里是抽象的山形，一条虚线从底部溪口折返向上经过中景直到主峰；右：一个人先站在远处看整幅，再走近只看画心下半部</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <line x1="60" y1="20" x2="260" y2="20" stroke-width="3"/>
+    <rect x="80" y="20" width="160" height="380"/>
+    <rect x="96" y="64" width="128" height="44"/>
+    <rect x="96" y="116" width="128" height="236"/>
+    <line x1="60" y1="400" x2="260" y2="400" stroke-width="5"/>
+  </g>
+  <rect x="96" y="116" width="128" height="236" fill="#D9822B" opacity="0.15"/>
+  <rect x="96" y="64" width="128" height="44" fill="#2B7BB9" opacity="0.18"/>
+  <path d="M110 300 L140 196 L160 150 L178 128 L196 160 L214 230 L214 300 Z" fill="currentColor" opacity="0.12"/>
+  <path d="M110 300 L140 196 L160 150 L178 128 L196 160 L214 230" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M100 340 Q140 322 170 336 T222 330" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+  <polyline points="120,342 182,312 130,276 176,244 150,210 172,170 178,134" fill="none" stroke="#2B7BB9" stroke-width="2" stroke-dasharray="6 4"/>
+  <polyline points="172,141 178,134 180,143" fill="none" stroke="#2B7BB9" stroke-width="2"/>
+  <g fill="currentColor" font-size="13">
+    <text x="270" y="24">天杆</text>
+    <text x="270" y="48">天头</text>
+    <text x="270" y="90">诗塘（后人题诗）</text>
+    <text x="270" y="236">画心</text>
+    <text x="270" y="378">地头</text>
+    <text x="270" y="404">轴头</text>
+    <text x="124" y="362" font-size="13">① 溪口</text>
+  </g>
+  <g fill="#2B7BB9" font-size="13">
+    <text x="186" y="316">②</text><text x="182" y="248">③</text><text x="186" y="130">④</text>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="560" cy="120" r="10"/><line x1="560" y1="130" x2="560" y2="175"/><line x1="560" y1="175" x2="548" y2="205"/><line x1="560" y1="175" x2="572" y2="205"/>
+    <circle cx="420" cy="290" r="10"/><line x1="420" y1="300" x2="420" y2="345"/><line x1="420" y1="345" x2="408" y2="375"/><line x1="420" y1="345" x2="432" y2="375"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" opacity="0.7">
+    <line x1="550" y1="118" x2="240" y2="40"/><line x1="550" y1="122" x2="240" y2="380"/>
+    <line x1="410" y1="288" x2="240" y2="250"/><line x1="410" y1="292" x2="240" y2="350"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="560" y="228">先退远：看整幅的势</text>
+    <text x="440" y="398">再走近：从下往上游</text>
+  </g>
+</svg>

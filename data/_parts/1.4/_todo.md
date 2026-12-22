@@ -1,0 +1,5 @@
+- [替换] castiglione-hundred-horses-1728（百骏图，owner 1.4）：台北故宫 IIIF 在本地缓存中为 pending，本次不可用；未写记录。示范对照 B 改用新增 castiglione-qianlong-consorts-1736（CMA 1969.31，卷首乾隆帝像）。登记表中原条目可退役。
+- [替换] nizan-rongxi-1372（容膝斋图，owner 4.7）：台北故宫不可用且 owner 未入库；本章不再引用。改用新增 zhashibiao-after-nizan-1684（CMA 1955.37.1，查士标仿倪瓒山水，题字正好讲「只学枯淡便学丢了」）。登记表可去掉 1.4 的 used_by。
+- [替换] white-edge-of-wood-1900、atget-montagne-ste-genevieve-1898（owner 3.3，planned）：owner 未入库，本章不引用；改用新增 white-old-canal-1896（CMA 1980.128）、atget-rue-du-regard-1899（CMA 1980.35）。登记表可去掉 1.4 的 used_by。
+- [新增] 以上四件已在本章 works.json 建完整记录，见 _registry-additions.json。
+- [备注] castiglione-qianlong-consorts-1736 的 date 取 CMA 页的全卷年代 1736–1770 年代（range 1736–1779）；卷首乾隆像题「乾隆元年八月」即 1736 年，正文已说明。

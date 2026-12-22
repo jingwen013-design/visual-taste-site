@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 164">
+  <title>同一种红在明度不变的情况下由鲜到灰排成五格，最后一格是中灰</title>
+  <rect x="20" y="40" width="58" height="70" fill="#ED361D"/>
+  <rect x="86" y="40" width="58" height="70" fill="#D04B39"/>
+  <rect x="152" y="40" width="58" height="70" fill="#B65F54"/>
+  <rect x="218" y="40" width="58" height="70" fill="#9D726C"/>
+  <rect x="284" y="40" width="58" height="70" fill="#858585"/>
+  <text x="20" y="30" font-size="13" fill="currentColor">鲜</text>
+  <text x="340" y="30" font-size="13" text-anchor="end" fill="currentColor">灰</text>
+  <line x1="20" y1="126" x2="336" y2="126" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M336 126 l-8 -4 v8 z" fill="currentColor"/>
+  <text x="20" y="150" font-size="13" fill="currentColor">色相、明度不变，只把饱和度往下降</text>
+</svg>

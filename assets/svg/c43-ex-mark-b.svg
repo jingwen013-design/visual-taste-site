@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" role="img">
+  <title>一个实心方块右上叠一个红色实心圆的标志，从左到右依次画成原大、缩小、很小三种尺寸</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="20.00" y="20.00" width="100.00" height="100.00" fill="currentColor"/><circle cx="80.00" cy="60.00" r="26.00" fill="#d9482b"/><rect x="185.00" y="55.00" width="30.00" height="30.00" fill="currentColor"/><circle cx="203.00" cy="67.00" r="7.80" fill="#d9482b"/><rect x="282.50" y="62.50" width="15.00" height="15.00" fill="currentColor"/><circle cx="291.50" cy="68.50" r="3.90" fill="#d9482b"/>
+    <text x="70" y="148" font-size="13" text-anchor="middle">原大</text>
+    <text x="200" y="148" font-size="13" text-anchor="middle">缩小</text>
+    <text x="290" y="148" font-size="13" text-anchor="middle">很小</text>
+  </g>
+</svg>

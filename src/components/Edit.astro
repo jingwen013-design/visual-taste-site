@@ -1,0 +1,74 @@
+---
+// C-Edit 改一处：滑块 / 两态开关 / 取景框。纯 CSS 实时处理，不读像素。
+import Credit from './Credit.astro';
+import { workById } from '../lib/data';
+import { renderMd } from '../lib/chapter';
+import { filterCss, frameGeom } from '../lib/edit';
+
+interface Props { e: any }
+const { e } = Astro.props;
+const w = workById.get(e.work);
+const params = e.params || [];
+const frame = params.find((p: any) => p.control === 'frame');
+const im = w?.image;
+const aspect = im?.aspect || 1;
+const src = frame && frame.frame.size < 0.5 ? im?.large : im?.display;
+const init: Record<string, number> = {};
+for (const p of params) if (p.control !== 'frame') init[p.param] = p.initial;
+const g = frame ? frameGeom(aspect, frame.frame, frame.initial) : null;
+const stageAspect = frame ? frame.frame.aspect : aspect;
+const cfg = { id: e.id, aspect, params: params.map((p: any) => ({ param: p.param, control: p.control, label: p.label, min: p.min, max: p.max, step: p.step, values: p.values, frame: p.frame, initial: p.initial, target: p.target, tolerance: p.tolerance, unit: p.unit })) };
+const neutral = (param: string) => (param === 'temperature' ? 0 : 100);
+const toggleLabel = (p: any, v: number) => (v === neutral(p.param) ? '原图' : p.param === 'saturation' && v === 0 ? '黑白' : `${v}${p.unit || ''}`);
+const fmt = (p: any, v: number) => (p.param === 'temperature' ? (v > 0 ? `暖 ${v}` : v < 0 ? `冷 ${-v}` : '0') : `${v}${p.unit || ''}`);
+---
+<div class="ex ex-edit" id={e.id} data-ex={e.id} data-type="edit" data-chapter={e.chapter}>
+  <p class="ex-title">改一处 {e.order} · {e.title}</p>
+  <div class="q prose" set:html={renderMd(e.question, e.chapter)} />
+  <script type="application/json" data-edit-config set:html={JSON.stringify(cfg).replace(/</g, '\\u003c')}></script>
+  {w && im ? (
+    <>
+      <div class="bleed">
+        <div class="edit-band">
+          <div class:list={['vt-edit-stage', { framed: !!frame }]} data-edit-stage style={`--a:${stageAspect}`}>
+            <img src={src} alt={w.alt || ''} loading="lazy" decoding="async" draggable="false"
+              style={g ? `width:${g.width}%;left:${g.left}%;top:${g.top}%;filter:${filterCss(init)}` : `filter:${filterCss(init)}`} />
+            <div class="vt-temp" data-temp></div>
+            <div class="fallback" data-pagefind-ignore><strong>图片暂时无法加载</strong><div class="row"><button class="btn small" type="button" data-retry>重试</button><a class="btn small" href={w.source_url} target="_blank" rel="noopener">到来源页看 ↗</a></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="tools" data-pagefind-ignore><button class="btn small hold" type="button" data-hold>按住看原图</button></div>
+      <div class="edit-ctls">
+        {params.map((p: any) => p.control === 'slider' ? (
+          <div class="ctl"><label for={`${e.id}-${p.param}`}>{p.label}</label><input type="range" id={`${e.id}-${p.param}`} data-param={p.param} min={p.min} max={p.max} step={p.step} value={p.initial} /><output data-out={p.param}>{fmt(p, p.initial)}</output></div>
+        ) : p.control === 'toggle' ? (
+          <div class="ctl toggle"><span class="lb">{p.label}</span><div class="seg-btns" role="group" aria-label={p.label}>{(p.values || []).map((v: number) => <button type="button" data-param={p.param} data-val={v} aria-pressed={String(v === p.initial)}>{toggleLabel(p, v)}</button>)}</div></div>
+        ) : (
+          <div>
+            <p class="hint" data-pagefind-ignore style="margin:8px 0 0">{p.label}：在小图上任意位置按下或拖动，取景框就跟到那里</p>
+            <div class="minimap-row">
+              <div class="minimap" data-minimap style={`--a:${aspect}`} aria-label={`${p.label}：小地图`}><img src={im.thumb} alt="" draggable="false" loading="lazy" /><div class="box" data-box></div></div>
+              <div class="nudge" role="group" aria-label="微调取景框">
+                <button class="btn up" type="button" data-nudge="0,-1" aria-label="上移">↑</button>
+                <button class="btn lf" type="button" data-nudge="-1,0" aria-label="左移">←</button>
+                <button class="btn dn" type="button" data-nudge="0,1" aria-label="下移">↓</button>
+                <button class="btn rt" type="button" data-nudge="1,0" aria-label="右移">→</button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="submit-row" data-pagefind-ignore><button class="btn" type="button" data-reset>重置</button><button class="btn primary" type="button" data-submit>我调好了，看解析</button></div>
+      <details class="reveal-wrap" data-reveal-wrap>
+        <summary class="nojs-reveal">看解析</summary>
+        <div class="reveal">
+          <ul class="edit-result" data-result></ul>
+          <div class="tools" data-pagefind-ignore><button class="btn small" type="button" data-target>看解析建议的效果</button></div>
+          <div class="prose" set:html={renderMd(e.explanation, e.chapter)} />
+        </div>
+      </details>
+      <Credit w={w} collapsed />
+    </>
+  ) : <p class="vt-missing">［改一处所用作品 {e.work} 缺失］</p>}
+</div>

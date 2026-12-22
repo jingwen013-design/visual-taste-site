@@ -1,0 +1,24 @@
+---
+// T-ME 外壳：收藏 · 练习 · 任务 · 数据 四个标签页，附客户端渲染所需的目录数据
+import Base from '../layouts/Base.astro';
+import { works, exercises, tasks, chapters, creatorLine } from '../lib/data';
+import { url, chapterUrl } from '../lib/url';
+interface Props { tab: 'fav' | 'ex' | 'tasks' | 'data'; title: string; catalog?: ('works' | 'ex' | 'tasks')[] }
+const { tab, title, catalog = [] } = Astro.props;
+const cat: any = { chapters: chapters.filter((c) => c.available).map((c) => ({ id: c.id, t: c.title, u: chapterUrl(c) })) };
+if (catalog.includes('works')) cat.works = Object.fromEntries(works.map((w) => [w.id, { t: w.title.zh + (w.part_label ? ` · ${w.part_label}` : ''), by: creatorLine(w), d: w.date?.display, th: w.image?.thumb || null, a: w.image?.aspect || 1, alt: w.alt || '', u: url(`works/${w.id}/`) }]));
+if (catalog.includes('ex')) cat.ex = exercises.map((e) => ({ id: e.id, c: e.chapter, ty: e.type, t: e.title, o: e.order }));
+if (catalog.includes('tasks')) cat.tasks = tasks.map((t) => ({ id: t.id, c: t.chapter, t: t.title, o: t.order, n: (t.checklist || []).length }));
+const tabs = [['fav', '收藏', 'me/'], ['ex', '练习', 'me/exercises/'], ['tasks', '任务', 'me/tasks/'], ['data', '数据', 'me/data/']];
+---
+<Base title={title} part={null} navKey="me">
+  <div class="wrap" data-me={tab} data-pagefind-ignore>
+    <header class="page-head" style="padding-bottom:0">
+      <div class="crumb">第 6 部分</div>
+      <h1>我的品味库</h1>
+    </header>
+    <nav class="tabs" aria-label="品味库">{tabs.map(([k, n, p]) => <a href={url(p)} class={tab === k ? 'cur' : ''} aria-current={tab === k ? 'page' : undefined}>{n}</a>)}</nav>
+    <script type="application/json" data-me-catalog set:html={JSON.stringify(cat).replace(/</g, '\\u003c')}></script>
+    <slot />
+  </div>
+</Base>

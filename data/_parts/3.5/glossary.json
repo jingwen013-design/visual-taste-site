@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "montage",
+      "zh": "蒙太奇",
+      "en": "montage",
+      "aliases": [
+        "苏联蒙太奇"
+      ],
+      "short": "把不同镜头剪接在一起，产生单个镜头没有的意义或节奏。",
+      "related": [
+        "editing-rhythm",
+        "jump-cut"
+      ]
+    },
+    {
+      "id": "neorealism",
+      "zh": "新现实主义",
+      "en": "Neorealism",
+      "aliases": [
+        "意大利新现实主义"
+      ],
+      "short": "二战后意大利用实景、非职业演员拍普通人生活的电影潮流。",
+      "related": [
+        "new-wave"
+      ]
+    },
+    {
+      "id": "new-wave",
+      "zh": "新浪潮",
+      "en": "French New Wave",
+      "aliases": [
+        "法国新浪潮",
+        "Nouvelle Vague"
+      ],
+      "short": "1950 年代末法国青年导演打破成规的拍摄与剪辑潮流。",
+      "related": [
+        "jump-cut",
+        "neorealism"
+      ]
+    },
+    {
+      "id": "jump-cut",
+      "zh": "跳切",
+      "en": "jump cut",
+      "aliases": [],
+      "short": "同一机位、同样景别的镜头中间剪掉一段，人和物的位置突然跳一下。",
+      "related": [
+        "continuity-editing",
+        "new-wave"
+      ]
+    },
+    {
+      "id": "continuity-editing",
+      "zh": "连续性剪辑",
+      "en": "continuity editing",
+      "aliases": [
+        "隐形剪辑",
+        "零度剪辑"
+      ],
+      "short": "让镜头之间的方向、视线、动作都接得上，观众察觉不到剪辑的做法。",
+      "related": [
+        "jump-cut",
+        "montage"
+      ]
+    },
+    {
+      "id": "three-point-lighting",
+      "zh": "三点布光",
+      "en": "three-point lighting",
+      "aliases": [],
+      "short": "用一盏主灯、一盏较弱的补灯、一盏背后的灯，把人照清楚并和背景分开。",
+      "related": [
+        "key-light",
+        "fill-light",
+        "rim-light"
+      ]
+    },
+    {
+      "id": "intertitle",
+      "zh": "字幕卡",
+      "en": "intertitle",
+      "aliases": [
+        "插卡字幕"
+      ],
+      "short": "默片里插在镜头之间、写着对白或说明文字的整屏画面。",
+      "related": []
+    },
+    {
+      "id": "pillow-shot",
+      "zh": "空镜",
+      "en": "pillow shot",
+      "aliases": [
+        "空镜头"
+      ],
+      "short": "场景之间插入的没有人物的景物镜头，让节奏停一下。",
+      "related": [
+        "long-take"
+      ]
+    }
+  ]
+}

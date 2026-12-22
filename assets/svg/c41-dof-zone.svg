@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>侧视示意两种景深：上排相机前近、中、远三根立柱，只有中间一根落在窄窄的清晰带里；下排清晰带很宽，三根立柱都在带内</title>
+  <g fill="currentColor" font-size="13">
+    <text x="8" y="16">浅景深：只有一处清楚</text>
+    <text x="8" y="120">深景深：从近到远都清楚</text>
+  </g>
+  <g fill="#4A7FB5" fill-opacity="0.25">
+    <rect x="176" y="26" width="48" height="70"/>
+    <rect x="70" y="130" width="280" height="70"/>
+  </g>
+  <g fill="currentColor">
+    <path d="M10,52 L26,60 L10,68 Z"/>
+    <path d="M10,156 L26,164 L10,172 Z"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="96" y="40" width="10" height="50" fill-opacity="0.35"/>
+    <rect x="195" y="40" width="10" height="50"/>
+    <rect x="300" y="40" width="10" height="50" fill-opacity="0.35"/>
+    <rect x="96" y="144" width="10" height="50"/>
+    <rect x="195" y="144" width="10" height="50"/>
+    <rect x="300" y="144" width="10" height="50"/>
+  </g>
+  <g stroke="#D9822B" stroke-width="2" stroke-dasharray="4 3">
+    <line x1="200" y1="26" x2="200" y2="96"/>
+    <line x1="200" y1="130" x2="200" y2="200"/>
+  </g>
+  <g fill="currentColor" font-size="12">
+    <text x="166" y="108">对焦处与清晰带</text>
+    <text x="84" y="214">近</text>
+    <text x="194" y="214">中</text>
+    <text x="298" y="214">远</text>
+  </g>
+</svg>

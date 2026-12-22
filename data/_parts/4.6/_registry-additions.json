@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "vankerm-evening-gown-1894",
+      "group": null,
+      "owner": "4.6",
+      "used_by": [],
+      "title_zh": "晚礼服",
+      "creator_zh": "范克姆夫人时装屋",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.6": [
+          "representative",
+          "identify"
+        ]
+      },
+      "source_hint": "荷兰国立博物馆 BK-1973-342；rijksid:200115576, rijksiiif:DcwAc",
+      "note": "替代 worth-evening-dress-1892（Met web-large 宽 388 < 500），承担 X 廓形辨认与“正面照的局限”"
+    },
+    {
+      "id": "anon-noh-costume-1675",
+      "group": null,
+      "owner": "4.6",
+      "used_by": [],
+      "title_zh": "能剧戏服（縫箔）：垂樱与花卉",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.6": [
+          "representative",
+          "identify"
+        ]
+      },
+      "source_hint": "克利夫兰艺术博物馆 1974.36；cma:1974.36",
+      "note": "替代 anon-kimono-plum-1850（Met web-large 宽 468 < 500），承担平面裁剪与纹样跨缝"
+    },
+    {
+      "id": "breitner-girl-white-kimono-1894",
+      "group": null,
+      "owner": "4.6",
+      "used_by": [],
+      "title_zh": "穿白色和服的女孩",
+      "creator_zh": "乔治·亨德里克·布赖特纳",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.6": [
+          "representative",
+          "identify"
+        ]
+      },
+      "source_hint": "荷兰国立博物馆 SK-A-3584；rijksid:200108304, rijksiiif:cQMKz",
+      "note": "替代 sargent-madame-x-1883（Met web-large 宽 365 < 500），承担“穿着与平铺/人台的差别”"
+    },
+    {
+      "id": "anon-uncut-robe-1890",
+      "group": null,
+      "owner": "4.6",
+      "used_by": [],
+      "title_zh": "未裁剪的袍料",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.6": [
+          "representative",
+          "identify"
+        ]
+      },
+      "source_hint": "克利夫兰艺术博物馆 1976.1088；cma:1976.1088",
+      "note": "新增：与 anon-habit-a-la-disposition-1780 成对讲“裁剪前按衣片位置刺绣”"
+    }
+  ]
+}

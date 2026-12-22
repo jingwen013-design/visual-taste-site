@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <title>同一条长裙的两个轮廓：左边正面看是左右对称、略向下放宽的钟形；右边侧面看，腰后鼓出一个圆台，再顺着斜坡拖到地面</title>
+  <g fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <!-- 正面 -->
+    <path d="M78 30 C70 30 66 36 66 44 L70 96 L58 210 L132 210 L120 96 L124 44 C124 36 120 30 112 30 Z"/>
+    <!-- 侧面 -->
+    <path d="M236 30 C230 30 226 36 228 44 L232 96 L222 210 L342 214 C326 190 312 160 306 132 C316 118 312 100 294 96 L258 92 L256 44 C256 36 250 30 244 30 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M60 96 L130 96" stroke-dasharray="4 3" stroke-width="1"/>
+    <path d="M220 94 L250 94" stroke-dasharray="4 3" stroke-width="1"/>
+    <path d="M304 68 L304 90" stroke="#D9822B" stroke-width="2"/>
+    <path d="M299 84 L304 92 L309 84" stroke="#D9822B" stroke-width="2"/>
+  </g>
+  <g fill="currentColor" font-size="14">
+    <text x="95" y="236" text-anchor="middle"><tspan>正面：几乎对称</tspan></text>
+    <text x="280" y="236" text-anchor="middle"><tspan>侧面：腰后鼓出一块</tspan></text>
+    <text x="266" y="60" font-size="13"><tspan>正面照里看不见</tspan></text>
+    <text x="140" y="100" font-size="13"><tspan>腰</tspan></text>
+  </g>
+</svg>

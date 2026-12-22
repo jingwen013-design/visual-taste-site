@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { works } from '../../lib/data';
+import { url } from '../../lib/url';
+import { licenseLabel } from '../../lib/credit';
+const hosts = new Map<string, number>();
+for (const w of works) if (w.image) { const h = new URL(w.image.display).hostname; hosts.set(h, (hosts.get(h) || 0) + 1); }
+const lic = new Map<string, number>();
+for (const w of works) { const k = licenseLabel({ ...w.license, version: null }); lic.set(k, (lic.get(k) || 0) + 1); }
+const HOSTN: Record<string, string> = { 'upload.wikimedia.org': 'Wikimedia Commons', 'images.metmuseum.org': '大都会艺术博物馆 Open Access', 'openaccess-cdn.clevelandart.org': '克利夫兰艺术博物馆 Open Access', 'iiif.micr.io': '荷兰国立博物馆（IIIF）', 'iiifod.npm.gov.tw': '台北故宫 开放资料（IIIF）', 'api.nga.gov': '美国国家美术馆（IIIF）', 'ids.si.edu': '史密森尼学会', 'images.unsplash.com': 'Unsplash' };
+---
+<Base title="关于本站" navKey="about">
+  <div class="wrap prose">
+    <header class="page-head"><h1>关于本站</h1><p class="lead">一个训练眼睛的练习站：大量地看、比较、说出理由、动手拍，目标是欣赏力。</p></header>
+    <h2 class="block-title">图片从哪里来</h2>
+    <p>本站不在仓库里存作品图片，全部远程引用允许外部引用的开放资源。每张图下方都写着作者、作品名、年代、收藏机构、许可和来源链接；图片加载失败时显示作品信息与来源链接，不留破图。</p>
+    <ul>{[...hosts.entries()].sort((a, b) => b[1] - a[1]).map(([h, n]) => <li>{HOSTN[h] || h} · {n} 张</li>)}</ul>
+    <p>许可只接受公有领域、CC0、CC BY、CC BY-SA 与明确允许嵌入的免费许可。本站现有作品按许可分：{[...lic.entries()].map(([k, n]) => `${k} ${n} 件`).join('；')}。仍在版权期内的作品不嵌入图片，只给官方页面链接和本站自绘的结构示意图；另有少数公有领域作品（如过长的手卷全卷）因本站暂时没有合用的图片，也只给链接。</p>
+    <p>“改一处”的实时调整只用公有领域和 CC0 图片，在你的浏览器里用 CSS 完成，不生成新文件、不读取图片像素。</p>
+    <h2 class="block-title">自绘示意图</h2>
+    <p>示意图只画抽象几何结构（构图线、明度分区、色块关系），不描摹原作。字体类别本身是考点时，字形只取自开放字体许可的字体：思源宋体、思源黑体、霞鹜文楷、Source Serif、Source Sans。</p>
+    <h2 class="block-title">视频</h2>
+    <p>视频用 youtube-nocookie.com 嵌入，点击后才加载；每条同时给出 YouTube 链接，以及一个“在 B 站搜索”的链接。本站没有逐条核实 B 站上是否有官方或作者本人上传，搜索结果可能含搬运视频，请自行辨别。</p>
+    <h2 class="block-title">你的数据</h2>
+    <p>本站不收集任何数据：没有统计、没有追踪、没有第三方字体。收藏、作答、任务记录只存在你这台设备的浏览器本地存储里。换设备或清理浏览器前，请到 <a href={url('me/data/')}>数据</a> 页导出备份。</p>
+    <h2 class="block-title">版权</h2>
+    <p>本站文字内容保留所有权利。作品图片的版权与许可归各自权利人，按每张图下标注的许可使用。</p>
+  </div>
+</Base>

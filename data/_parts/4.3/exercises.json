@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-3-01",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 1,
+      "title": "哪件是给远处看的",
+      "question": "下面三件，哪一件是为了让人在几米之外、几秒之内读懂而设计的？说出你在版面上看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "morris-well-worlds-end-1896",
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": "minard-carte-figurative-1869",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看三处。A：中部一条黑色剪影带、前面一团白裙、左边一块亮黄、最下几行最大的红字——缩到指甲盖大也分得清，颜色只有五六种，边界都很硬。B：两页布满黑白藤蔓花边，正文字小行密，远看只剩一片灰，要捧在手里读。C：两条带子之外全是细小的手写法文、地名和数字，要对着说明慢慢读才懂。只有 A 的第一层信息在远处成立。",
+      "elements": [
+        "composition",
+        "typography"
+      ]
+    },
+    {
+      "id": "id-4-3-02",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 2,
+      "title": "哪一版先看到名称",
+      "question": "同一份活动信息排了三版。站远看，哪一版最先被看到的是活动名称？说出版面上的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-b.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 里活动名称分两行排，是全版最大最粗的字，放在蓝圆下方的空白里，周围没有东西和它抢；时间降一级，地点再降一级。A 里最大最粗的是「周六」两个字，活动名称只是中部一行小字，远看第一眼读到的是日期。C 里蓝底和红圆占去三分之二，四行字一样大，名称没有被拉开，远看只剩一块蓝和一个红圆。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-03",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 3,
+      "title": "层级第一位",
+      "question": "站远看这张海报，层级第一位是什么？",
+      "work": "lissitzky-red-wedge-1919",
+      "options": [
+        {
+          "key": "A",
+          "label": "刺入白圆的红色三角形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "几组西里尔字母",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "四周散落的小方块和细条",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "红三角是全幅面积最大的单一色块，也是唯一一大块饱和的红；它从左上斜着伸向画面中央，尖端正顶着白圆，方向感最强。字母都比它小得多，黑字或小块红字散在三角形和圆的边上，要走近才读得出；小方块和细条更小，只给大形添节奏。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-04",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 4,
+      "title": "带子的宽度",
+      "question": "看这张图的下半部分：浅红和黑色带子的宽度代表什么？",
+      "work": "minard-carte-figurative-1869",
+      "options": [
+        {
+          "key": "A",
+          "label": "当时的气温",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "军队的人数",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "行军的天数",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "依据都在图上：下半标题下第一段法文说明写着带宽按一毫米代表一万人，红色表示进入俄国的人，黑色表示撤出的人；带子旁边竖写着数字，左边起点写 422,000，右上角莫斯科写 100,000，黑带回到左边时写 10,000。气温另有一条折线画在最下方的表格里，日期标在折线上，都不靠带宽表示。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-05",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 5,
+      "title": "一根红条是什么",
+      "question": "这张图里，每一根红色横条代表什么？",
+      "work": "dubois-acres-of-land-1900",
+      "options": [
+        {
+          "key": "A",
+          "label": "一个县",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "一年",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "一户人家",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "左边一列手写数字是年份，从 1874 排到 1899，每个年份右侧正好对着一根红条（1880 之后直接跳到 1882，那一年就没有条）。第一根红条里写着 338,769，最后一根写着 1,062,223，顶部标题写的是土地英亩数：条长是当年的英亩数，一根条就是一年。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-06",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 6,
+      "title": "缩小后还认得出",
+      "question": "下面三个标志，每个都从左到右画成原大、缩小、很小三种尺寸。哪一个缩到很小时还认得出原来的样子？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-b.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 是一个实心方块叠一个红色实心圆：形少、边界硬，两种颜色明暗差得远，缩到最小仍是「方块里一个红点」。A 由九圈细线和十六条放射细线组成，原大时精致，缩小后细线挤成一团灰点，圈和线都分不出。C 的浅蓝灰圆和浅灰绿弧线深浅几乎一样，原大时靠颜色勉强分开，缩小后弧线消失，只剩一个淡色圆点；印成黑白时连原大都难分。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    }
+  ]
+}

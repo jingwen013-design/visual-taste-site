@@ -1,0 +1,1021 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "melies-trip-to-the-moon-1902",
+      "group": null,
+      "part_label": "剧照",
+      "title": {
+        "zh": "月球旅行记",
+        "en": "A Trip to the Moon",
+        "original": "Le Voyage dans la Lune"
+      },
+      "creators": [
+        {
+          "zh": "乔治·梅里爱",
+          "en": "Georges Méliès",
+          "role": "导演",
+          "life": "1861–1938"
+        }
+      ],
+      "date": {
+        "display": "1902 年",
+        "start": 1902,
+        "end": 1902,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg/500px-A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg/960px-A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/d/db/A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg",
+        "display_w": 960,
+        "large_w": 1181,
+        "aspect": 1.292,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑底上一个画出来的圆形月亮占满画面中央，月面是一张人脸，一枚炮弹扎进它的一只眼睛，右侧和左下有翻卷的白云。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Trip_to_the_Moon_(Le_Voyage_dans_la_Lune).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-70-expired（本章清单 2026-11-25 核实）；为影片正片画面，不是修复版字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "月亮是画出来的脸，奇观来自布景与特技，而不是机位。",
+      "today_question": "这张脸是拍出来的还是画出来的？从哪里看得出？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《月球旅行记》（A Trip to the Moon / Le Voyage dans la Lune，1902）的导演乔治·梅里爱（Georges Méliès）原本是魔术师。这一格里，月亮是一张画出来的脸，几乎正对镜头、占满画面中央；炮弹扎进它的一只眼，脸上的颜料和褶皱都看得出是布景。两侧翻卷的云也是平面道具。摄影机不动、不靠近，像坐在剧院第一排看舞台：所有奇观都来自布景和停机再拍、叠化这些特技，而不是来自机位。看早期电影先问一句：摄影机动过吗？如果它一直不动、人物从侧面进出，你看的其实是一个被拍下来的舞台。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.104,
+                0.06,
+                0.625,
+                0.81
+              ],
+              "label": "画出来的月亮脸正对镜头，占满画面中央。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.25,
+                0.33,
+                0.3
+              ],
+              "label": "炮弹扎进一只眼：特技，不靠镜头运动。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.78,
+                0.0,
+                0.22,
+                1.0
+              ],
+              "label": "右侧翻卷的云也是平面布景。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wiene-caligari-cesare-1920",
+      "group": "wiene-caligari",
+      "part_label": "剧照",
+      "title": {
+        "zh": "卡里加里博士的小屋",
+        "en": "The Cabinet of Dr. Caligari",
+        "original": "Das Cabinet des Dr. Caligari"
+      },
+      "creators": [
+        {
+          "zh": "罗伯特·维内",
+          "en": "Robert Wiene",
+          "role": "导演",
+          "life": "1873–1938"
+        }
+      ],
+      "date": {
+        "display": "1920 年",
+        "start": 1920,
+        "end": 1920,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cabinet_caligari_1920.jpg/500px-Cabinet_caligari_1920.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cabinet_caligari_1920.jpg/960px-Cabinet_caligari_1920.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cabinet_caligari_1920.jpg",
+        "display_w": 960,
+        "large_w": 1200,
+        "aspect": 1.294,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑暗的布景里，一个穿黑色紧身衣的男人贴着左边的墙侧身走，肩上扛着一个穿白衣的女子；地上有一块边缘呈锯齿状的亮区，右上方是一个白色的尖角形，四周是黑色的叶片状图案。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cabinet_caligari_1920.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-70-expired（本章清单 2026-11-25 核实）；为影片剧照，不是修复版字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "form_space"
+      ],
+      "summary": "光和影直接画在布景上，空间本身是歪的。",
+      "today_question": "地上那块亮区是灯照出来的，还是画上去的？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《卡里加里博士的小屋》（The Cabinet of Dr. Caligari / Das Cabinet des Dr. Caligari，1920），罗伯特·维内（Robert Wiene）导演，是德国{{term expressionism|表现主义}}电影最常被引用的一部。这张剧照里，梦游者凯撒扛着女子贴墙走过：地上那块边缘呈锯齿的亮区，不是灯照出来的，而是涂在地面上的白；右上角白色的尖角、左墙上的乱线也一样。光和影被画进布景，空间本身就是歪的、尖的，像人物的精神状态变成了房子。凯撒的身体也僵直倾斜，和布景同一个调子。默片的对白只能靠{{term intertitle|字幕卡}}，心理就只能交给画面——这就是表现主义的答案。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.31,
+                0.52,
+                0.44,
+                0.27
+              ],
+              "label": "锯齿边的亮区是画在地上的，不是真光。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.47,
+                0.0,
+                0.34,
+                0.25
+              ],
+              "label": "右上的白色尖角：同样是画出来的光。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0.24,
+                0.29,
+                0.52
+              ],
+              "label": "人物僵直倾斜，和布景是同一种变形。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "stahlarpke-caligari-poster-1920",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《卡里加里博士的小屋》海报",
+        "en": "The Cabinet of Dr. Caligari (poster)",
+        "original": "Das Cabinet des Dr. Caligari"
+      },
+      "creators": [
+        {
+          "zh": "埃里希·路德维希·施塔尔",
+          "en": "Erich Ludwig Stahl",
+          "role": "设计",
+          "life": null
+        },
+        {
+          "zh": "奥托·阿尔普克",
+          "en": "Otto Arpke",
+          "role": "设计",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1920 年",
+        "start": 1920,
+        "end": 1920,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "电影海报",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg/500px-1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg/500px-1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg/500px-1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22%2C_DECLA.jpg",
+        "display_w": 500,
+        "large_w": 500,
+        "aspect": 0.727,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长画面：上方是尖角、歪斜的手写字母；下面是一个空房间，墙像撕开的帘子，中间一扇歪斜的小窗，左边桌上点着一支蜡烛，右边一把细高的椅子，地面是一大片橙红色。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1920_Erich_Ludwig_Stahl_und_Otto_Arpke_Plakat-Variante_zum_Horrorfilm_%22Das_Cabinet_des_Dr._Caligari%22,_DECLA.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（1920 年海报；本章清单 2026-11-25 核实）；原图宽约 509 px，三档均用 500px 标准缩略图"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "color",
+        "typography"
+      ],
+      "summary": "海报里没有演员，只有一个歪斜的空房间。",
+      "today_question": "眼睛被橙红的地面推向了哪里？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "同一部片的发行海报，由埃里希·路德维希·施塔尔（Erich Ludwig Stahl）和奥托·阿尔普克（Otto Arpke）设计。它没有画演员，只画一个空房间：墙像撕开的帘子一样尖，正中一扇小窗歪斜着，右边一把椅子被拉得又细又高，左边桌上一支蜡烛。地面是一大片橙红，从下边缘一路铺到窗下，把眼睛推向那扇窗。连片名的字母都带尖角、东倒西歪。海报和影片说的是同一种视觉语言：变形的空间就是故事的情绪，人物不必出场。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.43,
+                0.3,
+                0.15,
+                0.23
+              ],
+              "label": "正中歪斜的小窗，是全图眼睛的落点。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.5,
+                0.82
+              ],
+              "hex": "#E0662A",
+              "label": "大片橙红地面把视线推向窗口。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.62,
+                0.58,
+                0.17,
+                0.32
+              ],
+              "label": "椅子被拉得又细又高，比例失常。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.0,
+                0.85,
+                0.2
+              ],
+              "label": "片名字母也是尖角、歪斜的。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "eisenstein-potemkin-steps-high-1925",
+      "group": "eisenstein-potemkin",
+      "part_label": "影片 52:30 处一帧",
+      "title": {
+        "zh": "战舰波将金号",
+        "en": "Battleship Potemkin",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "谢尔盖·爱森斯坦",
+          "en": "Sergei Eisenstein",
+          "role": "导演",
+          "life": "1898–1948"
+        }
+      ],
+      "date": {
+        "display": "1925 年",
+        "start": 1925,
+        "end": 1925,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/500px-seek%3D3150-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3150-Battleship_Potemkin_%281925%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Battleship_Potemkin_%281925%29.webm/960px-seek%3D3150-Battleship_Potemkin_%281925%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.266,
+        "region": null,
+        "seek": 3150,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从高处俯拍的石阶：左边一道黑色的墙沿斜切到底部，台阶上横七竖八倒着许多人，中间一位裹头巾的老妇站着张开双手，右边立着一根铁灯柱。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Russia-expired 等公有领域模板（本章清单 2026-11-25 核实）；所取为正片画面（敖德萨阶梯段落），不是字卡或修复方标识"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "time_motion"
+      ],
+      "summary": "俯拍石阶上的斜线、倒下的人和直立的灯柱，一帧里已在冲突。",
+      "today_question": "画面里哪一条线是直的？其他的线往哪边倒？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《战舰波将金号》（Battleship Potemkin，1925），谢尔盖·爱森斯坦（Sergei Eisenstein）导演。这一帧出自敖德萨阶梯段落：摄影机从高处往下拍，左边黑色的墙沿从左上斜切到底部，台阶上横七竖八倒着人，只有中间一位裹头巾的老妇站着、张开双手，右边一根铁灯柱是画面里唯一笔直的竖线。斜线、倒下的人、站着的人、竖直的柱子，一帧之内已经在互相冲突。苏联导演认为单个镜头的意义有限，要靠{{term montage|蒙太奇}}（montage）把这样的镜头和方向相反、大小悬殊的下一个镜头对撞，才产生新的意义。剪辑原理见 {{ch 2.8}}，这里先看单帧的斜构图。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.04,
+                  0.18
+                ],
+                [
+                  0.42,
+                  0.98
+                ]
+              ],
+              "closed": false,
+              "label": "墙沿从左上斜切到底部，整个画面是斜的。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.13,
+                0.23,
+                0.5
+              ],
+              "label": "满地倒下的人里，只有她站着。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.67,
+                0.0,
+                0.12,
+                0.95
+              ],
+              "label": "铁灯柱是唯一笔直的竖线，和斜线对抗。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "keaton-general-cannon-1926",
+      "group": null,
+      "part_label": "剧照",
+      "title": {
+        "zh": "将军号",
+        "en": "The General",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "巴斯特·基顿",
+          "en": "Buster Keaton",
+          "role": "导演",
+          "life": null
+        },
+        {
+          "zh": "克莱德·布鲁克曼",
+          "en": "Clyde Bruckman",
+          "role": "导演",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1926 年",
+        "start": 1926,
+        "end": 1926,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Buster_Keaton_with_a_cannon_in_The_General.jpg/500px-Buster_Keaton_with_a_cannon_in_The_General.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Buster_Keaton_with_a_cannon_in_The_General.jpg/960px-Buster_Keaton_with_a_cannon_in_The_General.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Buster_Keaton_with_a_cannon_in_The_General.jpg",
+        "display_w": 960,
+        "large_w": 1614,
+        "aspect": 1.268,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "户外铁路平板车上架着一门粗大的臼炮，一个男人站在炮旁探身往炮口里看；背景是草地、木栅栏、树林和远处的小屋。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buster_Keaton_with_a_cannon_in_The_General.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Scan（本章清单 2026-11-25 核实）；为影片宣传剧照，不是修复版新增画面"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "time_motion"
+      ],
+      "summary": "人从头到脚都在画里，危险和人的关系一眼看清。",
+      "today_question": "人和炮口之间隔了多远？你怎么一眼就看出来？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《将军号》（The General，1926），巴斯特·基顿（Buster Keaton）与克莱德·布鲁克曼（Clyde Bruckman）导演。这张剧照里，基顿站在铁路平板车上，探身往一门巨大的臼炮炮口里看。他从头到脚都在画里，炮身和他之间的关系一眼看清：危险就在脸前。背景是真实的田野、树林和木栅栏，不是画的布景。默片喜剧的笑点是动作本身，所以摄影机常退到能装下完整动作和空间关系的位置，少切、少用特写——观众要相信一切真的发生在一个连续的空间里。它和梅里爱一样机位朴素，拍的却是真实世界。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.28,
+                0.23,
+                0.17,
+                0.52
+              ],
+              "label": "人物从头到脚完整入画，动作看得清。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.46,
+                  0.3
+                ],
+                [
+                  0.77,
+                  0.44
+                ]
+              ],
+              "closed": false,
+              "label": "炮身的轴线正对着他的脸。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                1.0,
+                0.3
+              ],
+              "label": "背景是真实的田野和树林，不是布景。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "bilinsky-metropolis-poster-1927",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《大都会》海报",
+        "en": "Metropolis (poster)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "鲍里斯·比林斯基",
+          "en": "Boris Bilinsky",
+          "role": null,
+          "life": "1900–1948"
+        }
+      ],
+      "date": {
+        "display": "1927 年",
+        "start": 1927,
+        "end": 1927,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "电影海报",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg/500px-Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg/960px-Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg",
+        "display_w": 960,
+        "large_w": 1008,
+        "aspect": 0.759,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长画面几乎被密集的摩天楼填满，楼群从左下向右上越堆越高；左边留出一长条空白，左上角是方块字母的标题，底部有拱门、阶梯和一层细小的人群。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boris_Bilinski_(1900-1948)_Plakat_f%C3%BCr_den_Film_Metropolis_(1).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Art（本章清单 2026-11-25 核实）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "没有角色，只有越堆越高的城市：城市就是主角。",
+      "today_question": "楼群往哪个方向越堆越高？左边那条空白起什么作用？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《大都会》（Metropolis，1927）的一张海报，鲍里斯·比林斯基（Boris Bilinsky）设计。画面几乎被摩天楼塞满：楼群从左下往右上越堆越高，像一座用窗格砌成的山；左边留出一长条空白，把楼的高度衬出来。底部的人小得只剩一层颗粒，拱门和阶梯像要把他们吸进城市。左上的片名用方块字母，和楼的方格窗同一个节奏。没有画任何一个角色，城市本身就是主角——1920 年代电影里巨大的片厂布景和城市幻想，被压缩成一张图。设计史的脉络见 {{ch 3.4}}。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.14,
+                  0.98
+                ],
+                [
+                  0.94,
+                  0.03
+                ]
+              ],
+              "closed": false,
+              "label": "楼群沿对角线从左下往右上越堆越高。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.13,
+                0.18,
+                0.55
+              ],
+              "label": "左边留白，把楼的高度衬出来。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.92,
+                0.3,
+                0.07
+              ],
+              "label": "底部的人群小得像一层颗粒。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.02,
+                0.25,
+                0.1
+              ],
+              "label": "方块字母和方格窗是同一个节奏。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "desica-bicycle-thieves-1948",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "偷自行车的人",
+        "en": "Bicycle Thieves",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "维托里奥·德西卡",
+          "en": "Vittorio De Sica",
+          "role": "导演",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1948 年",
+        "start": 1948,
+        "end": 1948,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.janusfilms.com/films/1026",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接美国发行方 Janus Films 片页（导演、年份据该页）"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-desica-bicycle-thieves-1948.svg",
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "主角在真实街道的人群里只占一小块，摄影机不把他挑出来。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《偷自行车的人》（Bicycle Thieves，1948），维托里奥·德西卡（Vittorio De Sica）导演，是意大利{{term neorealism|新现实主义}}（Neorealism）的代表。战后的罗马，一个父亲带着儿子满城找被偷的自行车。示意图只画人在画面里占多大：两侧真实的楼房向远处收拢，街上散着许多路人，父子俩是中景里一高一矮两个小形，并不比别人显眼。摄影机不把主角放大，也不打{{term rim-light|轮廓光}}把他们从背景里挑出来——他们就是人群里的两个人。看这类电影，留意背景是不是真街道、光是不是只有天光，以及主角在画面里有多小。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.47,
+                0.72,
+                0.06,
+                0.11
+              ],
+              "label": "父子两个小人形，并不比路人显眼。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.011,
+                  0.983
+                ],
+                [
+                  0.417,
+                  0.625
+                ]
+              ],
+              "closed": false,
+              "label": "真实街道的透视线把人群带向远处。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.65,
+                0.8,
+                0.3
+              ],
+              "label": "满街路人，主角混在其中。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "godard-breathless-1960",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "筋疲力尽",
+        "en": "Breathless",
+        "original": "À bout de souffle"
+      },
+      "creators": [
+        {
+          "zh": "让-吕克·戈达尔",
+          "en": "Jean-Luc Godard",
+          "role": "导演",
+          "life": null
+        },
+        {
+          "zh": "拉乌尔·库塔尔",
+          "en": "Raoul Coutard",
+          "role": "摄影指导",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1960 年",
+        "start": 1960,
+        "end": 1960,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150066265",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接 BFI 馆藏检索单片页（片名、导演、1960-03-16 上映据该页；摄影指导据 BFI 专题页 10 great French New Wave films）"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-godard-breathless-1960.svg",
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "跳切让人物位置突然跳一下：故意让你看见剪刀。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《筋疲力尽》（Breathless / À bout de souffle，1960），让-吕克·戈达尔（Jean-Luc Godard）导演，拉乌尔·库塔尔（Raoul Coutard）摄影，是法国{{term new-wave|新浪潮}}（French New Wave）的旗帜。摄影机多是手持，跟着演员在巴黎街头走；最出名的是{{term jump-cut|跳切}}（jump cut）：在一个镜头里剪掉一段，人物位置突然跳一下，背景也错开。示意图左右两框景别、背景几乎一样，只有人头的位置跳开一截，红虚线就是这一跳。古典好莱坞会尽量把这种不连贯藏起来，新浪潮偏要你看见剪刀，意识到自己在看电影。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.175,
+                0.345,
+                0.094,
+                0.17
+              ],
+              "label": "镜头 1：人头在左框中间偏左。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.786,
+                0.325,
+                0.094,
+                0.17
+              ],
+              "label": "镜头 2：同一个人突然跳到偏右。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.222,
+                  0.43
+                ],
+                [
+                  0.833,
+                  0.41
+                ]
+              ],
+              "closed": false,
+              "label": "这一跳就是跳切：连续性被故意打断。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kurosawa-seven-samurai-1954",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "七武士",
+        "en": "Seven Samurai",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "黑泽明",
+          "en": "Akira Kurosawa",
+          "role": "导演",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1954 年",
+        "start": 1954,
+        "end": 1954,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.janusfilms.com/films/1015",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接美国发行方 Janus Films 片页（导演、年份据该页）"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-kurosawa-seven-samurai-1954.svg",
+      "alternatives": [
+        "eisenstein-potemkin-steps-high-1925"
+      ],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "天气、人群、个人与镜头好几层同时在动，却井然有序。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《七武士》（Seven Samurai，1954），黑泽明（Akira Kurosawa）导演。和小津正相反，黑泽明的画面里总有好几层东西同时在动：天气（雨、风、尘土）、人群、单个人物，还有摄影机本身。示意图只画结构：斜向的雨线贯穿整个画框；左前景一个很大的人形，中景一组人，远处斜坡上一排很小的人，三层各有动作；一根斜的长杆把前景和远处连起来。人多、动作大却不乱，因为每一层都有自己的位置和方向。看他的片，先数一数画面里有几层在动。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.528,
+                  0.023
+                ],
+                [
+                  0.278,
+                  0.885
+                ]
+              ],
+              "closed": false,
+              "label": "斜雨线贯穿全画，静止的构图也在动。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.061,
+                0.31,
+                0.17,
+                0.69
+              ],
+              "label": "前景：一个很大的人形压住左边。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.417,
+                0.48,
+                0.22,
+                0.18
+              ],
+              "label": "中景：一组人，自成一层。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.63,
+                0.29,
+                0.2,
+                0.08
+              ],
+              "label": "远景：斜坡上一排很小的人。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

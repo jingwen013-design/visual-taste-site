@@ -1,0 +1,6563 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ana-1-1-01",
+      "type": "analysis",
+      "chapter": "1.1",
+      "order": 1,
+      "title": "只做前两步",
+      "question": "先看 10 秒，写下第一眼的一个词。然后只用“看见了什么”的句子描述这幅画，至少 3 句：说大块，也说小块；说位置和方向。不许出现“孤独”“紧张”“凄凉”这类解释词。",
+      "work": "hiroshige-sudden-shower-1857",
+      "min_sentences": 3,
+      "max_sentences": 6,
+      "reference": "第一眼：湿、急。描述：画幅是竖长的。最上面是一条黑灰色的云带，往下渐渐变淡。一座木桥从左边缘斜着向右上方伸出画外，桥面是浅褐色，桥下是一排排密集的木桩和斜撑。桥上有六个人，戴斗笠或披着草席，弯着腰，左边两人挤在一起，中间一人，右边三人。雨是一根根细长的黑线，从顶部一直落到画面底部，几乎是竖直的，略有倾斜。桥后是一大片浅蓝绿的河面，中间偏左有一个人站在一条细长的木筏上撑篙。对岸是一排灰绿色的树影，被雨遮得模糊。右上角有一块红色的竖条和一个彩色小方块，里面写着字。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我写的每一句，都能在画上用手指指出来"
+        },
+        {
+          "id": "c2",
+          "text": "我说了大块（天、桥、水），也说了小块（人、木筏）"
+        },
+        {
+          "id": "c3",
+          "text": "我没有用情绪词或猜测人物的心情"
+        },
+        {
+          "id": "c4",
+          "text": "我说出了至少一个方向（斜、竖、从左到右）"
+        }
+      ],
+      "explanation": "按“从大到小、从上到下”来：先说画幅是横是竖，再从上往下数有几大块（天、对岸、河、桥），最后才说人和小东西。每写一句，问自己：手指能指到吗？指不到的，删掉，留到第三步。",
+      "elements": []
+    },
+    {
+      "id": "ana-1-4-01",
+      "type": "analysis",
+      "chapter": "1.4",
+      "order": 1,
+      "title": "不讨喜，但好在哪",
+      "question": "这是一件常被认为很重要的画，但不少人第一次看会觉得「普通」「颜色闷」「树画得不像」。请分开写两件事：① 我喜不喜欢它，一两句，诚实即可；② 不管喜不喜欢，它好在哪——至少说出一处你能在画上指出的地方。",
+      "work": "cezanne-pigeon-tower-1890",
+      "min_sentences": 2,
+      "max_sentences": 6,
+      "reference": "喜不喜欢都可以，觉得它闷、不如照片好看，也是诚实的第一感觉。至于它好在哪，可以从结构说起：画面从上到下分成三条横带——蓝色的天、中间浅色的塔楼和绿树、下面一大片橙黄的田地。塔楼和右边的柏树是竖的，田地是横的，竖与横互相卡住，整幅画很稳。再凑近看树：不是一片片叶子，而是一块块方向相近的短笔触，像用色块砌墙；塔楼的圆柱也是几块明暗不同的浅色拼起来的。画家没有去追光在叶子上一闪一闪的效果，而是在找「东西怎么站在那里」。你不必喜欢这种做法，但能看出它想做什么、做到了，就已经把「喜欢」和「好」分开了。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我把「喜不喜欢」和「好在哪」分成两段写了"
+        },
+        {
+          "id": "c2",
+          "text": "我说的优点能在画上指出位置"
+        },
+        {
+          "id": "c3",
+          "text": "我没有用「大师」「有名」当理由"
+        },
+        {
+          "id": "c4",
+          "text": "我写下了一处我还没看懂的地方"
+        }
+      ],
+      "explanation": "先把第一感觉写下来，不要修饰。再眯起眼，看画面分成几块颜色、哪些是横的哪些是竖的；最后凑近一棵树，看它是用什么样的笔触画出来的。",
+      "elements": [
+        "composition",
+        "color"
+      ]
+    },
+    {
+      "id": "ana-2-1",
+      "type": "analysis",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "一页没讲过的册页",
+      "question": "用三到五句话分析这页画的构图：画面大致分成几层？重量在哪里，什么在平衡它？你的眼睛按什么顺序走过它？",
+      "work": "lianzhong-misty-grove-1117",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "这页画大致分成三层横带：上部是空的天色，中部是一片茂密的树林和林中的小屋，下部是几道横向的水岸和淡雾。重量偏在左边——树林占去左半宽，墨色最重、最密，小屋就藏在树干之间。平衡它的是右下那棵孤零零的弯树：它很瘦、墨色也淡，但离中心远、四周全是空，所以一棵树就能抵住左边一整片林子，就像跷跷板上远端的小重物。眼睛通常先落在左边树林最暗的地方，找到小屋，再顺着中间那几道横向的水岸往右滑，停在孤树上；上方的空天和下方的雾让这条横向的路更清楚。整幅几乎没有竖直向上的东西，横带一层层铺开，所以感觉安静、开阔，和竖幅山水「抬头看」的气势正好相反。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我描述了画面大致分成几层，以及每层里有什么"
+        },
+        {
+          "id": "c2",
+          "text": "我指出了重量在哪里，以及什么在平衡它（包括空白或那棵孤树）"
+        },
+        {
+          "id": "c3",
+          "text": "我说出了眼睛在画面上走的顺序"
+        },
+        {
+          "id": "c4",
+          "text": "我至少把一处观察和一种感受连起来（因为……所以觉得……）"
+        },
+        {
+          "id": "c5",
+          "text": "我没有只用「意境」「空灵」这类词，而是说出了画面上具体的东西"
+        }
+      ],
+      "explanation": "先眯起眼睛，只看深浅：最深的一块在哪里？再找最孤立的一样东西。然后横着从左到右扫一遍，看看哪些线是横的、哪些是竖的。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "ana-2-2",
+      "type": "analysis",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "两处火光",
+      "question": "用三到五句话分析这张画的光：光源在哪、各照亮了谁、从哪个方向照，阴影是软是硬，亮暗大致怎样分布，给你什么感觉。",
+      "work": "schalcken-fire-and-light-1690",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画里有两处光源，都在画面里：左边少女手里点着的蜡烛，和右边少年手里捧着的小炭盆。烛火在少女胸前偏右下，光从下方斜着往上照，她的下巴、脸颊、胸口和拿灯笼的手最亮；少年低头对着炭盆，炭火从正下方照他的脸，眼窝和眉骨下面被照亮，这是平时很少见的底光，让他的脸显得有点奇特。两处火都很小，照亮的范围只有一小圈，脸的轮廓转过去就暗，阴影边缘偏硬。整幅画可以概括成三级：两张被照亮的脸和手最亮，衣服、灯笼和桌上器物的边缘是中间调，其余大面积是暗褐色的背景。亮的面积很小，所以格外抓眼；两个人各自守着自己的火，光就成了画里的情节。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我找出了画面里所有的光源（不止一个）"
+        },
+        {
+          "id": "c2",
+          "text": "我说出了每个光源照亮了谁、从哪个方向照"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了阴影边缘是软还是硬，并说出依据"
+        },
+        {
+          "id": "c4",
+          "text": "我用亮、中、暗几级概括了画面的明暗分布"
+        },
+        {
+          "id": "c5",
+          "text": "我把光的安排和画面给我的感受连了起来"
+        }
+      ],
+      "explanation": "先数光源，再给每个光源画一条箭头：它在谁的哪一边？然后看被照亮的脸转到暗面时快不快。最后眯起眼，把画面分成亮、中、暗三块，问自己亮的那块有多大。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "ana-2-3",
+      "type": "analysis",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "一个空房间的颜色",
+      "question": "用三到五句话分析这张画的颜色：它用了哪些颜色？颜色之间是什么关系？这种用色让你感到什么？请指出画面上的具体位置。",
+      "work": "hammershoi-moonlight-strandgade-1900",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "整张画几乎只有一个色相族：墙板、门和地板都是带褐的灰，窗格和门框偏一点灰紫，饱和度低到接近无色，这是同类色加限制用色。冷暖差非常小：墙面是偏暖的灰，地板上那几块窗格形状的光斑是偏冷的灰白，要眯起眼才分得出来，而正是这一点冷，让人相信那是月光而不是灯光。画里最亮的是窗格和地上的光斑，它们是唯一的强调，靠的是明度，而不是色相。低饱和让房间显得空、静、时间像停住了；如果把右边那扇门换成饱和的蓝或红，画面会立刻变成「有事要发生」。它没有任何暖色点，连一点暖都不给，所以比一般的夜景更冷清。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了画面大致有几种颜色，以及它们是否属于同一色相族"
+        },
+        {
+          "id": "c2",
+          "text": "我提到了饱和度（鲜还是灰）"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了冷暖，并指出冷暖各在哪里"
+        },
+        {
+          "id": "c4",
+          "text": "我把颜色和感受联系起来，并给出画面上的依据"
+        },
+        {
+          "id": "c5",
+          "text": "我想象了「如果改掉某一块颜色会怎样」"
+        }
+      ],
+      "explanation": "先眯起眼数颜色，再找最亮的地方，问自己它亮是因为颜色还是因为深浅；最后比较墙和地上光斑的冷暖。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    },
+    {
+      "id": "ana-2-4",
+      "type": "analysis",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "一座没讲过的教堂",
+      "question": "用三到五句话分析这张画里的空间：你站在哪里？深度从哪里来？画里的形状给你什么感觉？",
+      "work": "saenredam-assendelft-1649",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "视点很低，几乎就在长椅顶的高度，而且站在中轴线上：地面石板的接缝、两侧长椅的边线都向中央通道尽头那扇门收拢，这是一张清楚的一点透视。深度还来自重复：一排排圆柱和拱券越往里越小、越密，像尺子上的刻度；中间跪着的小人和尽头的门又给出尺度。前景左边的木长椅和右边的灰色石台像两扇门板，把你「钉」在近处，后面的空间因此更深。画里几乎全是几何形——圆柱、半圆拱、矩形长椅、方格屋梁，没有一个有机形；白墙和拱顶几乎没有阴影，形体靠轮廓和细微的明度差立住，整个空间显得空、亮、安静，甚至有点冷。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了自己站的位置（高低、居中还是偏一侧）"
+        },
+        {
+          "id": "c2",
+          "text": "我找到了制造纵深的具体线索（收拢的线、重复变小、前景）"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了形状是几何形还是有机形，并说了它带来的感觉"
+        },
+        {
+          "id": "c4",
+          "text": "我提到了前景、中景、远景中的至少两层"
+        },
+        {
+          "id": "c5",
+          "text": "我的每个判断都指向了画面上的具体位置"
+        }
+      ],
+      "explanation": "先找地面上的线往哪里收，再找最近的东西是什么、它在画面的哪个角；然后数一数画里有没有一条曲线不是圆弧。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "ana-2-5",
+      "type": "analysis",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "一张没讲过的速写",
+      "question": "用三到五句话说说这幅小画里的线：有几种不同的线？它们分别在做什么？哪里快、哪里慢？",
+      "work": "rembrandt-cottage-among-trees-1645",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画里至少有三种线。小屋的屋檐和墙用较直、较稳的线画出，下笔慢，房子因此「站住」了；左右两丛树冠是短促、打着圈的曲线和小点，笔尖压下又迅速提起，线时粗时细、断断续续，树叶像在风里动；画面下方的小路和栅栏用几根拖长的横线和斜线一带而过，最快也最省。线的粗细有明显的提按：屋顶下方和树干根部墨色最深，树冠外缘的线细而断，能看出手的快慢，和毛笔行笔很接近。另外，线几乎全集中在中间一条横带上，上方大片纸面空着，这块留白让树梢的节奏更清楚，也给了画面空气。整幅画不追求把形体描尽，而是用不同性格的线分别概括屋子、树和空气。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我区分出了至少两种性格不同的线，并说出它们各画了什么"
+        },
+        {
+          "id": "c2",
+          "text": "我提到了线的方向（横、竖、斜、曲）和它带来的静或动"
+        },
+        {
+          "id": "c3",
+          "text": "我从线的粗细或断续判断了下笔的快慢"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到了没有线的地方（留白）对节奏的作用"
+        },
+        {
+          "id": "c5",
+          "text": "我的每个判断都能在画面上指出位置"
+        }
+      ],
+      "explanation": "先找最直的线和最弯的线，它们各在哪一块；再看同一根线里有没有粗细变化；最后看纸上哪里空着。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "ana-2-6",
+      "type": "analysis",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "一幅没讲过的雪景山水",
+      "question": "用三到五句话说说这幅画的质感：山、树、雪分别摸起来像什么？画家用什么办法让你有这种感觉？",
+      "work": "gongxian-wintry-mountains-1679",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "山石不是靠轮廓线立起来的，而是一层层叠加的墨点和短笔，越往暗处叠得越密，像一层厚绒或湿土，摸上去应该是沉而软的。石头之间和屋顶上的白不是画出来的，是周围的墨压出来的纸白，于是成了雪：亮处的质感靠暗处成全。中下部那片高树用较干、较细的线，枝条光秃、分叉清楚，和浑厚的山石形成硬与软、瘦与厚的对照。墨色层次很多，但边缘很少晕开，整幅画显得沉、冷、干，正好是寒山的气质。如果你写过字，会认出那种反复积墨的感觉，只是这里的目的不是补笔，而是做出厚度。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我至少说出了两种不同的质感（如山与树、雪与石）"
+        },
+        {
+          "id": "c2",
+          "text": "我指出了质感是用什么手段做出来的（点、干笔、留白、叠加）"
+        },
+        {
+          "id": "c3",
+          "text": "我注意到了纸白在画面里的作用"
+        },
+        {
+          "id": "c4",
+          "text": "我把质感和整幅画的气质联系了起来"
+        },
+        {
+          "id": "c5",
+          "text": "我的判断能在画面上指出具体位置"
+        }
+      ],
+      "explanation": "先找画里最暗和最白的两处，再看它们之间是怎么过渡的：是一条线、一层晕，还是一片点？然后看树和石头的笔是不是同一种。最后用一个词概括整幅画给你的温度。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "ana-2-7",
+      "type": "analysis",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "一块店铺招牌",
+      "question": "用三到五句话说说这块招牌上的字：字是怎么排的？哪里看得出排字的人在跟空间较劲？字和画怎么分工？",
+      "work": "griekschea-shop-sign-1778",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "第一眼先落在中间那艘大帆船上，字要第二眼才读到：画占了上方六成，字压在下方四成。五行字全是同样高的大写字母、同一种蓝，没有用大小分级，只靠位置排先后，最后一行是店主的名字。最有意思的是排字的人在跟宽度较劲：第一行「VEEL:DER:HANDE:SOORTEN:VAN」太长，越往右字母越窄、越挤；第二行开头孤零零一个逗号，本该跟在上一行末尾，挤不下就被推了下来。往下几行越来越短，第四行「TE: KOOP. BY」最短、居中；最后一行店名又变长，两端几乎碰到角上凸起的小花。词与词之间用冒号或圆点隔开，像罗马碑文用圆点断词。字和画用同一种钴蓝，四周一圈花边把两者框成一块，所以虽然一上一下，看起来仍是一体。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我说出了第一眼落在哪里，是画还是字"
+        },
+        {
+          "id": "c2",
+          "text": "我描述了几行字的长短变化"
+        },
+        {
+          "id": "c3",
+          "text": "我找到至少一处「挤不下」的痕迹：字变窄、标点被推到下一行"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到字没有大小分级，只靠上下位置排先后"
+        },
+        {
+          "id": "c5",
+          "text": "我说了字和画在颜色和位置上怎么分工"
+        }
+      ],
+      "explanation": "先找第一眼的落点，再一行一行比较长短：哪一行最挤，哪一行最空。看每行的两端和下一行的开头，排字时的难处往往留在那里。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "ana-2-8",
+      "type": "analysis",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "一卷没讲过的马术图",
+      "question": "这是一卷手卷里的一段。用三到五句话说说：画里哪些在动、哪些不动，画面上的什么让你感到「这一刻」和「前后」？",
+      "work": "nardunbu-horsemanship-shunzhi-1662",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "画面左边一匹马四条腿前后张开、腾空向左冲，马背上一个人直立着，双臂平举一件长物向左瞄——这是\"最快\"和\"最险\"叠在同一刻：马在飞奔，人还站在鞍上。马头向左，马尾和鞍下的饰物向右飘，两个方向相反的形让静止的马有了速度。右边和上下两排的人几乎全都静静站着，手里的彩旗整齐地斜指同一方向，他们是这一刻的观众，把唯一在动的马衬得更突出。上下两排人物像两条横线，把马夹在中间的一条\"跑道\"上；右边那张黄色签条像段落的标题，提示这只是长卷里的一段——往左展开，大概还有下一位骑手。动静对比、相反的方向和手卷一段接一段的形制，让一张没有景深的画也有了时间。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我指出了画面里在动的部分和静止的部分"
+        },
+        {
+          "id": "c2",
+          "text": "我说出了让马显得在动的具体画面证据（姿势、飘动的形、方向）"
+        },
+        {
+          "id": "c3",
+          "text": "我联想到本章的另一件作品并说出异同"
+        },
+        {
+          "id": "c4",
+          "text": "我注意到这是手卷的一段，推测了前后可能是什么"
+        },
+        {
+          "id": "c5",
+          "text": "我的判断都落在画面上的具体位置，而不只是说「很生动」"
+        }
+      ],
+      "explanation": "先找画面里唯一在动的东西，再看它周围的东西是在帮它还是在挡它。别忘了这是手卷：想一想往右卷回去、往左展开会看到什么。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "cmp-1-2-01",
+      "type": "compare",
+      "chapter": "1.2",
+      "order": 1,
+      "title": "哪一张更高调",
+      "question": "不看画的是什么，只看整张画的明暗：哪一张更接近“高调”？用一句话说出你的依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "整张画的明暗大多落在哪一段？",
+      "preferred": "B",
+      "explanation": "B 更接近高调：上半幅的天空是浅蓝，下半幅的海面也是浅蓝和淡紫，右边受光的崖壁最亮，全画找不到一块真正的黑。A 大面积接近黑，屋子的上半部和右边几乎看不清，是低调。也有人犹豫选 A，因为它有几处很亮的烛光，比 B 的任何地方都亮。但高调、低调说的是**整体明度落在哪一段**，不是有没有最亮的点：A 的亮点只有几小块，B 的浅色铺满了整张画。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-1-3-01",
+      "type": "compare",
+      "chapter": "1.3",
+      "order": 1,
+      "title": "哪一件在用空白",
+      "question": "书法讲「计白当黑」：白和黑一样要被安排。下面两件都不是书法。哪一件更接近这个做法？写一句依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "whistler-nocturne-1878",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "用一句话说出：空白在哪里、它在做什么",
+      "preferred": "A",
+      "explanation": "A 把下面大半张纸留给雾和水，只在中下方偏左放一条小船；上方远岸压成一条深灰带子。这片空不是没画完：它的面积和灰度让那一小块黑格外醒目，空白本身就是构图的主体。B 几乎没有空白：两个人物背后铺满一圈圈波浪线，左上角的方框里也排满图案，连裙子上都印满花，力量来自「满」。也有人选 B，因为 B 线与线之间的浅底在均匀地透气，像字里的匀称布白；但那是「匀」，不是「计白当黑」——A 才把空白当成一块有形状、有分量的东西来用。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-1-4-01",
+      "type": "compare",
+      "chapter": "1.4",
+      "order": 1,
+      "title": "喜欢一件，夸另一件",
+      "question": "先凭直觉选你**更喜欢**的一件。然后在理由框里，写下**另一件**的一个具体优点——要能在画面上指出位置。",
+      "options": [
+        {
+          "key": "A",
+          "work": "bouguereau-rest-1879",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "manet-morisot-muff-1871",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "我更喜欢……；另一件的优点是：画面上的……",
+      "preferred": null,
+      "explanation": "两者都成立，这道题没有倾向。选 A 的人常说：小孩的脸和腿光滑、有体温，三个人排成的三角很安稳，右边远处的圆顶退得恰到好处——这些都是真实的技术成就。选 B 的人常说：左下角手笼那几道宽笔触又快又准，帽子上的羽毛几下就有了蓬松感，脸却收得很紧，整幅画像一眼瞥见。这道题练的是后半句：不喜欢的那一件，你也能指出它做成了什么。写不出来也没关系，回到图上找最亮的一块、最快的一笔，从那里开始说。",
+      "elements": [
+        "texture",
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-1-01",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "竖幅还是横幅",
+      "question": "同一张版画，一张是原来的竖幅，一张只截了中间一条横幅。哪一张里的雨下得更重？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": "竖幅",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": "横幅",
+          "view": {
+            "crop": [
+              0,
+              0.38,
+              1,
+              0.46
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的雨线从顶上那条黑云一直落到最下面的河面，竖幅给了雨最长的距离；桥被顶部的云和底部的深水上下夹住，行人显得更小、更急。B 截掉了黑云和桥下的木桩，雨线变短，只剩桥面和行人，雨从「压下来的东西」退成了一层背景纹理，画面的重点转成了桥上奔跑的人。也有人选 B：横幅里桥的斜线更突出，行人的动作看得更清楚，觉得「急」更强——那是在说人急，不是雨重。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-02",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 2,
+      "title": "去掉一半还成立吗",
+      "question": "一张是整幅街景，一张只留下右边那栋房子。哪一张让你愿意看得更久？",
+      "options": [
+        {
+          "key": "A",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": "整幅",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": "只留右半",
+          "view": {
+            "crop": [
+              0.47,
+              0,
+              0.53,
+              1
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里右边房子的墙角把画面竖着分成两块：左上是天空和矮屋，左下是巷子门洞里弯腰的女人，右边是满墙的窗和门口做针线的女人。眼睛可以在左右两块之间来回，从巷口走到门口。B 只剩一面墙，窗格横平竖直、满满当当，没有天空可以喘气，也少了巷子这个「出口」，看起来更像一张建筑立面图。也有人选 B：一面墙的格子本身很整齐，门口那个女人在 B 里更大、更像主角。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-03",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 3,
+      "title": "哪一张在动",
+      "question": "这两张图里都没有人在跑。哪一张让你觉得画面本身「在动」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "mayuan-watching-deer-nansong",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-taj-mahal-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的重量全压在右边：松树从右上斜着伸进来，长枝一路向左下垂，坐着的人也朝左下看，所有方向都指向左下角那只小鹿，左上留着一大片空——不平衡加上一致的方向，画面像在往左下倾。B 的白色圆顶沿一根竖直的中轴左右对称，两侧的树把它围住，前景小路也顺着中线退进去，一切都在「停住」。也有人选 B：两侧树木形状不同，左边一团、右边瘦高，看久了会觉得树在晃。但那是局部的动，整体仍是稳的。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-04",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 4,
+      "title": "同一句诗的两种空",
+      "question": "同一句诗，一张画成画，一张写成字，都在圆形扇面上。哪一张里的空白更像在「说话」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "malin-scholar-clouds-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种都成立，区别在空白的位置和形状。A 把山石和斜倚的人全挤在扇面左下角，大半个圆只剩几缕淡云，人的朝向指着右上那片空——空白是画的主角，是人正在「看」的东西。B 的十个字分成两行，两行之间留出一条比字还宽的竖向空带，四周又被圆圈住；空白在这里是节奏，让两行字一呼一应。说理由时，试着指出空白在哪一块、是什么形状、旁边是什么东西在「指」向它。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-05",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 5,
+      "title": "谁是主角",
+      "question": "同一座建筑的两张老照片。哪一张里，这座建筑更像画面的主角？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-taj-mahal-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-taj-mahal-river-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里白色圆顶只占画面中上方一小块，但左边的大树和右边的高柏像两扇门把它框住，前景小路顺着中线把眼睛送过去，路尽头的两个小人又给出它的尺度——框、中轴、指向，三件事都在为它服务。B 里最大、最重的是左半和前景坍塌的砖石废墟，白色建筑退到中部偏右的远处，被河和废墟挤成一小块。也有人选 B：正因为四周是废墟，远处那块白色干净得格外显眼，反差让它更像主角。这正说明主次不只看大小，还看对比。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-06",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 6,
+      "title": "同一个形状放哪里",
+      "question": "同一个朝右的形状，一张放在正中，一张推到左边。哪一张更有张力？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-center.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-offcenter.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的形状四周留白一样多，上下左右都平衡，看一眼就「看完了」。B 把形状推到左边三分之一处，箭头尖指向右边一大片空，空白变成了它要去的地方，眼睛会顺着尖角往右走，再回来——这就是视线引导加上留白。也有人选 A：正中的形状更稳、更正式，适合需要庄重的场合。张力不等于好，只是两种效果。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-07",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 7,
+      "title": "撞见还是摆好",
+      "question": "两张画里都有不少人。哪一张更像你推门进去「撞见」的一瞬？",
+      "options": [
+        {
+          "key": "A",
+          "work": "degas-dance-class-1874",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的人挤在左半边、斜着退向远处墙角，右下空出一大块地板；左边缘还直接切掉了大提琴和一个舞者的半边身子——画框没有「照顾」任何人，像随手按下的快门。B 的房子正对着我们，窗、门、墙角都是横平竖直的格子，几个小人各自安放在门洞和街边，一切都在框里待好了。也有人选 B：因为 B 里的人都在低头干活，没注意到有人在看，像是偷看到的日常。那是从「人」说的；从构图说，A 的偏心和切边更像偶然。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-08",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 8,
+      "title": "五个点怎么走",
+      "question": "同样五个圆点，两种排法。哪一张你的眼睛走得更顺？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-path-scatter.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-path-diagonal.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的五个点散在四角和中间，大小差不多，眼睛不知道先看哪个，会来回跳。B 的五个点从左下到右上排成一条斜线，而且由小到大，旁边还有一条细线陪着，眼睛自然从最小的点出发、一路爬到右上最大的点停下。方向、大小渐变和引导线三件事把路铺好了。也有人选 A：散点更自由，像星空，适合想让人慢慢逛的画面。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-09",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 9,
+      "title": "先看到形状",
+      "question": "两张图里都有人。哪一张你第一眼看到的是「形状」，而不是人？",
+      "options": [
+        {
+          "key": "A",
+          "work": "bonnard-revue-blanche-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "stieglitz-steerage-1907",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种都成立。A 的左上是一整块没有衣褶的暗色，下半是一排细高的大字，你很可能先看到「一大块暗」和「一排竖条」，然后才在暗块里认出一张脸。B 的白色舷梯是一条斜穿画面的亮带，左边粗大的烟囱是一根暗柱，你也许先看到这条斜线，再看到两层人群。说理由时指出：哪一块形状最先跳出来？它是靠明暗、面积还是方向赢的？",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-2-01",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "哪边的明暗交界更利",
+      "question": "看两张画里人脸和衣服上亮面转到暗面的地方：哪一张转得更快、更“利”？你是看哪一处判断的？",
+      "options": [
+        {
+          "key": "A",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的光源是几支小蜡烛。看左下角拿蜡烛的女孩：朝火的半边脸亮，转过鼻梁就暗了，过渡只有窄窄一条；桌边俯身的孩子也一样。B 的光源是左边一整扇窗，看白头巾：从朝窗的亮白到背光的蓝灰，中间有一大段渐变，墙面从左上到右边也是慢慢暗下去的。光源越小越硬，越大越软。也有人选 B，因为白头巾的外缘压在深蓝衣服上，边界很清楚——但那是两种颜色、两种材料的边，不是光和影的边。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-02",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 2,
+      "title": "去掉颜色以后",
+      "question": "两张图只差颜色。哪一张让你更快数出画面里最亮的三处？光的方向在哪一张里更清楚？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-aristotle-homer-1653",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "rembrandt-aristotle-homer-1653",
+          "svg": null,
+          "label": "黑白",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "去色以后，光的方向一点没少：最亮的仍是左边那只宽袖子、胸前的金链、右边的另一只袖子，三处连成一条从左上到右下的斜线，暗部照样吞掉了大半个画面。B 里没有暖褐色的干扰，亮和暗更好数。这说明这张画的骨架是明暗，不是颜色。也有人选 A，因为金链在彩色里是一道暖金色，更容易被认出来——颜色确实帮了金链，但帮不了整体的明暗布局。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-03",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 3,
+      "title": "哪张更像迎着光",
+      "question": "哪一张更像你站在岸边、迎着云后的亮光看海？",
+      "options": [
+        {
+          "key": "A",
+          "work": "legray-great-wave-sete-1857",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "legray-great-wave-sete-1857",
+          "svg": null,
+          "label": "提亮",
+          "view": {
+            "crop": null,
+            "filter": {
+              "brightness": 150
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里最亮的是乌云中间透出的天空和近处的白浪沫，最下面一排礁石几乎全黑——光从对面来，朝着你的一面都照不到，这正是逆光的样子。B 整体提亮以后，礁石变成灰褐，天空和浪沫先“白掉”、失去层次，最亮和最暗之间的距离缩短，光就没了方向。也有人选 B，因为提亮后礁石的形状看得更清楚；但看得清不等于迎着光，逆光的代价就是暗面看不清。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-04",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 4,
+      "title": "哪张找不到影子",
+      "question": "两张图里，哪一张你几乎找不到一块清楚的影子？说出你检查了哪几个地方。",
+      "options": [
+        {
+          "key": "A",
+          "work": "emerson-schoof-stuff-1886",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "caravaggio-denial-peter-1610",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 是阴天的漫射光：小船底下、人背后、芦苇堆旁都没有投影，天空和水面一样亮，人和船只是一团深灰的剪影，没有亮面暗面的分界。B 的光从画外左侧斜来，右边老人的眼窝、鼻子下面、按在胸前的手指之间都有清楚的暗影，左边士兵的红袖上亮折和暗槽交替。也有人选 B，因为它大片都是黑的、“看不出影子在哪”——但那片黑是没被照到的地方，不是投影；判断影子要看被照亮的东西旁边。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-05",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 5,
+      "title": "光源在画里还是画外",
+      "question": "哪一张的光源你能在画里直接指出来？另一张的光是从哪里来的，你凭什么判断？",
+      "options": [
+        {
+          "key": "A",
+          "work": "caravaggio-denial-peter-1610",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 里看得见光源：桌上的蜡烛、女孩手里的蜡烛、地上的灯笼，每一处火光周围都有一小圈被照亮的脸和桌面。A 里找不到任何火或窗，可三个人都是左边亮、右边暗，女子的左颊、老人的额头左侧最亮——光来自画外左边。判断画外光源的办法就是看所有亮面朝向哪一边。也有人觉得 A 的光源“就在”女子脸上，因为她的脸太亮了；但亮的是被照到的面，不是发光的东西。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-2-06",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 6,
+      "title": "没有光源也有明暗",
+      "question": "一张有统一的光源，一张没有。没有光源的那张，靠什么让你分出亮处、暗处和远近？",
+      "options": [
+        {
+          "key": "A",
+          "work": "gongxian-landscapes-poems-1688",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "B 的一切明暗都能追溯到几支蜡烛：离火近的脸亮，离火远的角落黑。A 没有光源，也没有一块投影，但中间峡谷两侧的树丛最黑，紧挨着的溪谷几乎没着墨，左边大石头顶部浅、往下渐重——画家直接用墨的浓淡安排了亮和暗，你会觉得石头顶上“有光”。两张都在用明度说话：一张模拟真实的光，一张不模拟，只排布浓淡。哪种更打动你，没有对错。",
+      "elements": [
+        "light",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-2-07",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 7,
+      "title": "哪张更像缎子",
+      "question": "两张图只差对比度。哪一张的黑裙子更像丝缎？你看的是裙子的哪一部分？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wildermann-black-wedding-dress-1885",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "wildermann-black-wedding-dress-1885",
+          "svg": null,
+          "label": "降低对比",
+          "view": {
+            "crop": null,
+            "filter": {
+              "contrast": 60
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "丝缎的样子靠的是“窄而亮的反光紧挨着深暗”。看 A 的下半截裙身：一道道细亮的折痕旁边就是近黑的凹处。B 降低对比以后，黑变成灰，亮折痕和凹处的差距缩小，裙身像一块普通的灰布，袖口珠饰的小亮点也不跳了。也有人选 B，因为降低对比后罩裙的褶子轮廓更容易看清；但看清褶子和看出材料是两回事。",
+      "elements": [
+        "light",
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-2-08",
+      "type": "compare",
+      "chapter": "2.2",
+      "order": 8,
+      "title": "亮处聚还是散",
+      "question": "两张都是很多人的场面。眯起眼睛：哪一张的亮处横着散开，哪一张缩在一角？它们让你的眼睛怎么走？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-night-watch-1642",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "A 的亮处沿画面中间一带横着铺开：左边金衣小女孩、中间队长的白领和红腰带、浅黄的副官、右边缘的鼓，眼睛在几个亮点之间左右跳，画面热闹。B 的亮处缩在左下方的桌边和地上的灯笼，上半幅几乎全黑，眼睛绕着几支烛火打转，画面安静、私密。前者像舞台上几盏追光，后者像围着炉火。两种安排都成立，看你想要哪种气氛。",
+      "elements": [
+        "light",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-3-01",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "哪一张更冷",
+      "question": "同一个人、同一类海边风景。哪一张整体让你觉得**更冷**？请说出让你觉得冷的不是「哪一块是蓝的」，而是哪里的颜色关系。",
+      "options": [
+        {
+          "key": "A",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-gardeners-house-antibes-1888",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "例如：哪种颜色占的面积最大",
+      "preferred": "A",
+      "explanation": "A 的天空和海水都是蓝，占去八成以上的面积，暖色只剩右边一段浅米色崖壁和它在水里的倒影；B 虽然天空、远海和屋檐下的阴影也是蓝，但画面中间横着一大条橙粉色的屋顶和泛粉的墙，暖色面积和冷色差不多。所以冷暖是**整体比例**，不是某一块颜色。也有人选 B，因为 B 的蓝更「纯」、阴影里的蓝紫很显眼——这说明单块冷色越鲜越会被注意到，但整张画的温度仍由面积决定。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-02",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 2,
+      "title": "印章还压得住吗",
+      "question": "两个版本里，左边那两方印哪一个更显眼？去掉颜色以后，它们还压得住整幅字吗？",
+      "options": [
+        {
+          "key": "A",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里左缘那两方朱印是全幅唯一的高饱和色，第一眼就被看到；B 去色后，印泥的红变成和绢地差不多深的浅灰，几乎退进底色里，反倒是右边两行浓墨成了最显眼的东西。印章的分量来自**饱和度**，不是深浅。也有人觉得 B 里印章还能看出来——它们确实比绢地略深一点，但已经不再「抢」，只是一个灰块。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-03",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 3,
+      "title": "清晨还是傍晚",
+      "question": "哪一张更像清晨从北窗透进来的光？",
+      "options": [
+        {
+          "key": "A",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-water-pitcher-1662",
+          "svg": null,
+          "label": "调暖",
+          "view": {
+            "crop": null,
+            "filter": {
+              "temperature": 60
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里白头巾受光处带一点蓝灰，墙面是偏冷的浅灰，光清而冷，像清早；B 整体泛黄后，头巾的白变成奶黄，墙也暖了，更像傍晚或室内灯光，左边窗户反而不像光的来源了。色温决定时刻感。选 B 的人常说它「更温馨」——这没有错，只是温馨的代价是失去了那种清醒、安静的早晨感。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-3-04",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 4,
+      "title": "先立明度",
+      "question": "把颜色去掉以后，哪一个版本里人物和背景分得更开？还是差不多？说出你看到的依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-may-milton-1895",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-may-milton-1895",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种看法都成立。B 里米白的长裙在近黑的底上依然一刀切开，人形完整清楚——这张海报的骨架本来就是**明度**，颜色是加在上面的第二层。但 A 里金黄的头发和左边一角珊瑚红，让脸和裙摆成了两个落点，眼睛有了先后顺序；B 去色后头发变成浅灰，和裙子几乎一样亮，这个顺序就没了。好的海报先靠明度立住，再用色彩分层。",
+      "elements": [
+        "color",
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-3-05",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 5,
+      "title": "去色谁损失大",
+      "question": "如果把两张都变成黑白，哪一张损失更大？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhaomengfu-river-village-1302",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "malin-scholar-clouds-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的远山和右下角坡石用的是石青石绿，地面和水是赭黄的绢地，这两组颜色本来靠**色相**分出冷暖、远近，去色后只剩深灰和浅灰，青绿山水最有味道的那层冷暖对照就没了。B 本来就是一张墨画：左下浓墨的崖石、中间淡墨的人、右上几乎看不见的远山，全靠明度排开，去色几乎不损失什么，只少了裱边那两方印的红。先判断一张画是「靠色」还是「靠墨」。也有人选 B，觉得绢地的黄褐去掉后会变冷——这是色调的损失，比 A 的小。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-06",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 6,
+      "title": "哪一张更像旧照片",
+      "question": "哪一个版本更像「一百多年前」的照片？为什么？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-workman-red-shirt-1855",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-workman-red-shirt-1855",
+          "svg": null,
+          "label": "去掉颜色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种看法都成立。B 符合我们对老照片的预期：只有银灰的深浅，人显得遥远。A 里衬衫上那层砖红让人一下子近了——你会想到布料的质地、这个人当天穿了什么。可这层红本来就是一百多年前有人手工涂上去的：当时的人同样想让照片「更像真的」。黑白不等于更真实，只是一种我们看惯了的语言（摄影史见 {{ch 3.3}}）。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-3-07",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 7,
+      "title": "冷底上的暖点",
+      "question": "两张都是冷色为主、只有一点暖色。哪一张的暖色**更能抓住你的眼睛**？",
+      "options": [
+        {
+          "key": "A",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-water-lilies-agapanthus-1915",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的暖色是右边受光的崖壁，又在水面上拖出一条暖黄的倒影，等于出现了两次，还比四周的蓝亮得多；B 的暖色是右下角几点橙色的花，面积极小，又挤在角落里，眼睛要找一会儿才看到。同样是「冷底加暖点」，暖点的面积、明度和重复次数决定它的分量。选 B 的人往往是先被那几点橙吸引——它们饱和度更高，单看一点确实更「纯」，只是太小、太偏，撑不起整张画的焦点。",
+      "elements": [
+        "color",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-3-08",
+      "type": "compare",
+      "chapter": "2.3",
+      "order": 8,
+      "title": "冷色用得省",
+      "question": "两件都被暖色铺满。哪一件里的冷色用得**更省，却更醒目**？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-festival-robe-qing-1750",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "adam-croome-tapestry-room-1763",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的冷色只有壁炉上方那一小块深蓝，四周是大片玫瑰红和白色壁炉框，它是整面墙上唯一成块的冷色，所以一眼就落上去。A 的冷色其实不少：云纹里散着蓝和绿的小块，下摆的海水纹里蓝一层层堆起来，但它们被分散成图案的一部分，读起来是「花纹」而不是「焦点」。也有人选 A，因为下摆那一圈蓝最密、最热闹——这是用量换来的醒目，和 B 用稀少换来的醒目是两种办法。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-4-01",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "去掉地面还深吗",
+      "question": "哪一个版本让你觉得画面更「深」，眼睛能走得更远？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": "裁掉下部",
+          "view": {
+            "crop": [
+              0,
+              0,
+              1,
+              0.62
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的纵深几乎都在下面四分之一：路面两侧的车辙和树脚从底边两角斜着收向画面中央地平线上的一点，眼睛顺着这两条线一路被拉进去，经过路中间带狗的行人，停在路的尽头。B 把地平线以下全部裁掉，只剩树干和云：树干一根根竖着，没有一条线带你往里走，画面变成一排竖线贴在天上。也有人选 B，因为中间几棵树明显比两边的矮，仍有一点远近——但「越远越小」只是弱线索，「收拢的线」才是这张画纵深的骨架。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-02",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 2,
+      "title": "站着看还是走着看",
+      "question": "两张都是横长的画。哪一张让你觉得自己是站在一个地方看出去的？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhaomengfu-autumn-colors-1295",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "qingcourt-qingming-hongqiao-1736",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的两座山（右边尖三角、左边圆顶）都落在画面中段同一条水平线上，前面的沙洲和水岸一层层水平铺开，越远越往上摆，像站在一处高地上平平望出去，视点是一个。B 的桥、屋顶、街道都从斜上方俯看，左下桥头的人和右上角路上的人只差一点大小，画得一样清楚，没有一个点让视线收住，你只能沿着人流一段一段看过去——这是边走边看。也有人选 B：这一段被单独截出来，像一个固定的窗口；但想象它向左右接下去，每一段的俯看角度都一样，你始终在移动。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-03",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 3,
+      "title": "有没有尽头",
+      "question": "哪一张你能「一直往旁边走下去」，而不会走到尽头？",
+      "options": [
+        {
+          "key": "A",
+          "work": "qingcourt-qingming-hongqiao-1736",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里屋檐、桥栏、街道的边线大致彼此平行，向左上斜去却不汇聚到任何一点；画面左右两边被切断的屋顶和人群，看起来都还会接着往外延伸。B 的路沿和两排树全部收向中央地平线上那一点，那一点就是「终点」，视线走到那里就停了。也有人选 B：路的尽头之外还有天空和远方，好像还能继续走；但在画面里，所有的线都在那一点结束。消失点给你一个终点，平行的斜线给你一条路。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-04",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 4,
+      "title": "远山贴在哪一层",
+      "question": "哪一张里，远处的山（或海）更像「贴」在画面上，而不是退到远处？",
+      "options": [
+        {
+          "key": "A",
+          "work": "bruegel-harvesters-1565",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "cezanne-sainte-victoire-1902",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的山在上方偏左，轮廓被一道深色线描出来；右上角天空的蓝绿色块和山体的色块一样大、一样浓；山脚下远处田里的土黄，和画面底部近处的土黄几乎是同一个颜色。远处没有变淡，于是它和近处站在同一层表面上。A 左上的海湾和村庄变成发蓝的浅灰、房子没有细节，和右下饱和的金黄麦田差别很大，一层层往后退。也有人选 A：左上那片远景颜色接近天空，像一块平涂的布景——空气透视做到极致，远景也会显得平，但它是向后平，而不是向前贴。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-4-05",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 5,
+      "title": "前景是一把尺子",
+      "question": "哪个版本里，雪中的寺门显得更远？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-kinryuzan-1856",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hiroshige-kinryuzan-1856",
+          "svg": null,
+          "label": "去掉灯笼和红柱",
+          "view": {
+            "crop": [
+              0.24,
+              0.37,
+              0.7,
+              0.58
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 顶部的大灯笼被画框切掉上缘，左边的红柱上下都被切断，它们大得像贴在眼前；对比之下，中间的红色寺门只有灯笼的几分之一，距离一下子被拉开。B 裁掉了灯笼和红柱，寺门成了画面里最大的东西之一，雪景变成一张普通的远景，深度只剩撑伞行人的大小差。也有人选 B：没有前景挡着，寺门四周的空间更开阔、更像「远处」——但「远」需要一个近处来对照，前景就是那把尺子。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-4-06",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 6,
+      "title": "空白有没有形状",
+      "question": "只看方框里的白色部分：哪一张里，空白也像一个有形状的东西？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c24-fg-plain.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c24-fg-reversible.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 中央一块深色，四周的白是一片均匀的空，离四条边各不相等，眼睛不会去看它的形状——白只是底。B 的锯齿线把方框分成两半，右边白色的每个齿都伸进左边的黑里，左边黑色的齿也伸进白里；你会在「黑的是形」和「白的是形」之间来回切换，这就是图与底可以互换。写字时，「口」「日」框内的空白、两个字之间的空隙，好的时候就像 B 的白：有自己的形状。也有人选 A：色块居中、边缘柔和，它和方框之间那一圈白也像一个「环」——这说明只要你去看，任何空白都能被看成形。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-07",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 7,
+      "title": "哪个空间可信",
+      "question": "两张图都有一片往里伸的地面。哪一个空间你更「信」，愿意走进去？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wiene-caligari-asylum-1920",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hobbema-middelharnis-1689",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种选择都成立。B 的路沿和树脚收向同一点，树的高矮随距离均匀变小，地面的明暗也平缓自然，多数人觉得可以走进去。A 地上的明暗条纹从三个拱门下扇形铺开，越往右越斜，彼此的角度和拱门对不上；右边那把真实的扶手椅放进这个画出来的空间，比例显得别扭——这种「不可信」正是影片想要的梦魇感。选 A 的人往往是被这种不安吸引：空间不一定要可信，它也可以故意让你站在门口犹豫。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-4-08",
+      "type": "compare",
+      "chapter": "2.4",
+      "order": 8,
+      "title": "哪个形说得出",
+      "question": "闭上眼回想，哪一个的「形状」更容易用一句话说出来？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-pantheon-oculus-118",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "gaudi-casa-batllo-1904",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 可以说成「一个圆孔，外面一圈光面，再外面一圈圈向中心变小的方格」，圆和方都能命名，你几乎能用圆规和直尺把它画出来。B 中间那栋楼的鳞片屋顶、骨头状的阳台、拉长的底层窗框都不规则，每个洞口形状都不一样，记得住「像活的」这种感觉，却很难说出具体形状。也有人选 B：它右边的邻楼是一整面方格窗，很好描述——但题目问的是中间那栋。几何形给人秩序和可把握感，有机形给人生命感和不确定。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-5-01",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "哪条线写出了手速",
+      "question": "两件都布满弯曲的线。哪一件的线更能让你感觉到手的快慢？",
+      "options": [
+        {
+          "key": "A",
+          "work": "huangtingjian-lianpo-1095",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的线在一笔之内由粗变细：右边几行墨浓、线粗，往左几行墨枯、线发灰并露出白丝，右起第三行上方的大圈还拖出一根极细的游丝——快慢和轻重写在线里。B 的发丝线从左到右粗细几乎一样，边缘光滑，间距均匀，是匀速画出来的。也有人选 B，因为 B 的波浪线更多、看上去更「流动」；但那种流动来自形状的弯曲，不来自手的轻重。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-02",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 2,
+      "title": "哪一张更有分量",
+      "question": "两件都只用黑白的线。哪一件里的东西更有分量、像能摸到？",
+      "options": [
+        {
+          "key": "A",
+          "work": "durer-knight-death-devil-1513",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "ingres-bentinck-1815",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的马臀、马腹铺满顺着肌肉走的平行弧线，骑士身后右上方的树丛是交叉排线压出来的深黑，线叠成了「面」和「体」。B 的脸只有轻轻一圈轮廓，衣服靠右侧一条长轮廓线交代，只在两侧毛皮镶边处有一片短笔触，大面积是白纸。B 轻盈，A 厚重。也有人选 B：它的长轮廓线干净准确，人站得很稳；但「分量」主要取决于线有没有去铺暗部。",
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-5-03",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 3,
+      "title": "哪一张更静",
+      "question": "两件画面里都有大量平行的线。哪一件更静？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "seurat-circus-sideshow-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的栏杆是一道横线，中间的乐手、左边三人、左侧树干都是竖的，画面顶上一排灯饰等距排开，像被钉在墙上。A 的雨线略向左下斜，桥从左下斜向右上，桥上的人弯腰前冲，几组斜线互相交叉。横竖让人站住，斜线让人往前倒。也有人觉得 A 更静，因为雨幕把一切声音都盖住了——那是情绪上的静，不是线的静。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-04",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 4,
+      "title": "排队还是节奏",
+      "question": "两件画面里都是一群相似的身体。哪一件的重复更像音乐里的节奏，而不只是排队？",
+      "options": [
+        {
+          "key": "A",
+          "work": "muybridge-animal-locomotion-horses-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "degas-dance-class-1874",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的格子等大等距，马的姿态只在腿上一点点变，整体像一张表格，秩序很强。B 的舞者有大有小：左下角近处的舞者占了一大块，中间几个中等，右后方站成一排的很小，间距忽密忽疏、高低错落，眼睛会在她们之间跳着走，最后停在右边拄杖老师那根竖线上。选 A 的理由也成立：沿一排读，马腿的变化有清楚的拍子，像节拍器；B 更像一段即兴。",
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-5-05",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 5,
+      "title": "情绪变了吗",
+      "question": "哪一件更像写字的人情绪在中途变了？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zhuyunming-winter-journey-ming",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-jinsushan-sutra-1060",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 右半边的字大而黑，笔画挤在一起，越往左越小越淡，行距也松开，最左几个字轻得像收尾时吐出的一口气；起伏不规则。B 每行字数相同，字一样大，行距相等，从右端到左端像同一个心跳。也有人选 B：细看它每个字的撇捺长短不同，也有微小的变化；但那是稳定之中的细节，不是情绪的转折。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-5-06",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 6,
+      "title": "哪一张想往里走",
+      "question": "哪一张更让你想往里走？",
+      "options": [
+        {
+          "key": "A",
+          "work": "delamotte-upper-gallery-1854",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-cordoba-mezquita-786",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两者都靠「重复 + 透视渐变」。A 的圆环一个套一个、越来越小，中轴上的木板把眼睛直接送到中心，是一条单线的吸力。B 的柱子和双层拱往各个方向排开，深浅交替的拱石一层叠一层，中间一条通道汇到右侧远处的亮点，但两旁还有无数岔路。喜欢目标明确的人会选 A；喜欢被一片节奏包围、有点迷路感的人会选 B。区别在于节奏是一条线，还是一片面。",
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-5-07",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 7,
+      "title": "哪件显得修长",
+      "question": "只看衣服本身，哪一件让穿的人显得更修长？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-robe-printed-cotton-1775",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-robe-brocade-1765",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的细竖条纹从肩一路往下，到裙子上顺着裙撑微微斜开，眼睛跟着条纹上下走。B 的花枝向四面蔓延，深色叶片一簇簇散在左右两大片裙面上，眼睛在花与花之间横向停留；裙撑又把两侧撑得很宽。A 赢在线的方向。补一句：竖条纹不是万能的，粗而宽的竖条或横条纹会有别的效果，关键看线把眼睛往哪里带。也有人选 B，因为 B 前襟中间两道竖向褶边也拉出了一条竖线。",
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ]
+    },
+    {
+      "id": "cmp-2-5-08",
+      "type": "compare",
+      "chapter": "2.5",
+      "order": 8,
+      "title": "哪一排有拍子",
+      "question": "两排木桩，哪一排让你更想跟着打拍子？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c25-cmp-posts-even.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c25-cmp-posts-grouped.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的九根木桩一样高、一样宽、间距相等，看两根就知道全部，眼睛很快就不再往右走。B 的六根木桩分成三组：左边两根、中间一根、右边三根，组内挨得紧，组与组之间留出空，右边那组中间还有一根更高。眼睛会在组与组之间停一下再出发，这就是拍子。也有人选 A，觉得均匀才安心——那是秩序感，不是节奏感。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-6-01",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "哪一件的墨更湿",
+      "question": "只看墨的边缘：哪一件的墨看起来更湿润？",
+      "options": [
+        {
+          "key": "A",
+          "work": "quding-summer-mountains-1050",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "nizan-wind-trees-1363",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 中间那座主峰的石面从浓到淡一层层晕开，山腰的雾带里墨淡到和底色融成一片，几乎找不到一条硬边；B 前景石头的边缘毛毛的，是干笔擦出来的，远山的线也又淡又干，每一笔都分得清。判断的依据是**墨的边缘**：晕开连成一片的湿，毛糙分明的干。补一句：A 画在绢上，B 画在纸上，材料、用墨、用笔三者一起起作用，不能只归给其中一项。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-02",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 2,
+      "title": "厚度还是画出来的",
+      "question": "哪一件的质感主要来自颜料本身的厚度，而不是画出来的样子？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-jewish-bride-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "kalf-silver-jug-1655",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 男子的袖子上颜料堆起、刮过，光落在凸起的棱上发亮、落进凹处发暗，金光有一半是颜料真实的起伏；B 的画面平滑，银壶左缘那条冷白高光、瓷碗上均匀的亮、柠檬皮上的小亮点，都是用高光的形状和边缘软硬画出来的。前者是真实质感，后者是视觉质感。也有人选 B，因为它的质感更逼真——但逼真来自描绘，不来自颜料的厚度。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-03",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 3,
+      "title": "哪张更看得见纸",
+      "question": "哪一张让你更能看见纸？",
+      "options": [
+        {
+          "key": "A",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "ingres-bentinck-1815",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的背景是一片均匀的灰色颗粒，蜡笔只擦到纸纹的凸点，凹处留白，纸纹就是明暗本身；脸和背景之间也没有线，只有颗粒疏密的变化。B 用细铅笔线勾出人像，大片纸面空着，纸只是底子，不参与明暗。依据是：**纸纹有没有参与明暗**。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-04",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 4,
+      "title": "哪张更柔",
+      "question": "哪一张更柔，更像隔着一层布在看？",
+      "options": [
+        {
+          "key": "A",
+          "work": "talbot-fruit-sellers-1845",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "delamotte-upper-gallery-1854",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 右上那片常春藤的暗部连成一团、叶子分不清，左边石墙的棱角也是软的；B 的铸铁圆框边缘利落，脚下木板的接缝一条条看得清。A 用纸做底片，纸的纤维夹进了影像；B 用玻璃底片，影像更锐利。媒材决定了照片的质感，这里知道这一点就够了。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-05",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 5,
+      "title": "哪件面料更厚重",
+      "question": "只看褶子的形状和亮光，哪一件的面料更厚重？",
+      "options": [
+        {
+          "key": "A",
+          "work": "worth-fancy-dress-1870",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-wool-cloak-1825",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的披袖沉沉垂下、下摆的褶宽而圆，主体表面几乎找不到亮点，布料整体往下坠；A 左腿上是一道道镜面般的高光，右小腿的折痕窄而尖，像纸折出来的，面料薄而挺。**褶子的形状和高光**就是读面料的线索：圆钝而哑是厚，尖锐而亮是薄挺。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-06",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 6,
+      "title": "砌的还是浇的",
+      "question": "哪一面墙是一层层砌起来的，哪一面是一次浇出来的？你从哪里看出来？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zumthor-vals-wall-1990",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "kahn-salk-court-1965",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "用一句话说出哪面是砌的，以及你的依据",
+      "preferred": "A",
+      "explanation": "A 的墙面满是细长的横条，每条厚薄略有不同，接缝就是肌理，石层顺着长墙向远处收拢——这是砌的；B 是大块平滑的浅灰墙面，只有规则的分格线和一排排小圆孔，表面连续——这是浇的。说出**接缝与层理**就对了。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-07",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 7,
+      "title": "哪种材料记得住时间",
+      "question": "哪一张里的材料更能记住时间？指出具体的痕迹。",
+      "options": [
+        {
+          "key": "A",
+          "work": "kahn-salk-court-1965",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-foguang-dougong-857",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两边都成立。A 的混凝土墙上有细微的色差和水渍般的深浅，柚木窗板晒成了暖黄褐色，时间是慢慢染上去的；B 的木构件纵向开裂、表面起毛，木纹被冲刷得凸起，彩画只剩构件缝里一点红，时间是一层层剥下去的。好的回答不只说古老，而是指出**哪一块表面、什么痕迹**。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-08",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 8,
+      "title": "放大以后",
+      "question": "哪一张更能让你说出这是用什么画在什么纸上？",
+      "options": [
+        {
+          "key": "A",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": "全图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": "放大一处",
+          "view": {
+            "crop": [
+              0.47,
+              0.26,
+              0.32,
+              0.245
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 远看是一张柔和的侧面像，纸纹被尺寸吞掉了；B 放大到鼻尖和背景的交界，纸面上一颗颗凸点清楚可见，深色只附在凸点上，凹处还是浅的——这是干的蜡笔擦过粗纹纸的证据。质感需要**尺度**：离得远看到的是形，凑近才看到材料。这也是看原作和看屏幕的差别所在。也有人选 A，因为全图更能看出明暗怎样组织成一张脸——那是另一种观看，不是质感。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-09",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 9,
+      "title": "密与疏",
+      "question": "两件都是用一种笔触反复铺满画面。哪一件让你觉得更热闹，哪一件更静？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wangmeng-simple-retreat-1370",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vangogh-wheat-cypresses-1889",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种感受都说得通。A 山顶到山腰挤满短而弯的皴笔，几乎没有空地，墨色压得很暗，有人觉得闷而繁茂、反而静；B 的笔触有明确的方向——云绕圈、柏树向上卷、麦田横倒，颜料又厚，有人觉得满画都在动。解析不给答案，只请你注意：**笔触的密度**和**笔触的方向**是两件事，密不一定动，有方向才动。",
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-7-01",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "哪段能一口气读下去",
+      "question": "两段是同一段话，只有字与字之间的空隙不同。哪一段你能一口气读下去？读的时候眼睛在哪一段停得更多？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-tracking-loose.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-tracking-tight.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 每个字之间都塞了约三分之一个字宽的空，看第一行「看 一 页 字」时，眼睛是一个字一个字跳的，词组被拆开，整段像撒了一把豆子。B 字挨着字，「眯起眼睛」「字连成词」这些词自己抱成团，五行变四行，整段是一块均匀的灰。汉字的字面框里本来就带着一圈空白，所以正文通常「实排」，不再额外加字距。有人会选 A，因为它看起来更「透气」、更像海报标题——字距放开适合几个字的大标题，不适合要连着读的段落。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-02",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 2,
+      "title": "回行时眼睛落在哪",
+      "question": "读完第一行，回头找第二行的开头：哪一张里你的眼睛更容易落对地方？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-leading-tight.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-leading-open.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的行高只有字高的 1.15 倍左右，行与行之间的白比字与字之间的白还窄，第一行末尾「读完一行」读完，回到左边时，第二行和第三行几乎贴在一起，很容易跳行。B 行高约 1.75 倍，每两行之间有一条明显的白路，眼睛顺着它回到下一行开头。经验上正文行距取字高的 1.5–1.8 倍，让「行间的白」大于「字间的白」。A 也不是全错：它更紧凑、像一块整齐的砖，适合很短的说明文字。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-03",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 3,
+      "title": "一臂外先看到什么",
+      "question": "把手机拿到一臂外，只看两秒：哪一张让你先知道「这是什么展、在哪几天」？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-hierarchy-flat.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-hierarchy-clear.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 五行字一样大、一样粗，居中排成五条，等于五个人同时用同样的音量说话，你只能从第一行读起。B 把展名放到左上、加大加粗，第一眼就落在那里；日期用中号数字排在下面，是第二眼；地点、票价、主办缩成小字放到左下，留给走近的人。一张海报通常三级就够。A 的好处是「平静」，有人觉得它更有书卷气，但在街上它会被别的海报盖过去。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-04",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 4,
+      "title": "下一行从哪开始",
+      "question": "读到第 6 行时，哪一张你更容易找到下一行从哪里开始？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-align-center.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-align-left.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 每行都居中，所以每行的起点都在不同位置：第 5 行「周日下午 2:30 举行」起点偏左，第 6 行「主讲人是 Dr. Lin」起点又往右缩，眼睛每次回行都要重新找。B 所有行都从同一条竖线开始，回行时眼睛直接回到那条线上，右边参差也不碍事。居中适合两三行的标题、请柬，不适合十几行的通知。选 A 的人通常喜欢它左右对称的轮廓，那是「看」的好处，不是「读」的好处。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-05",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 5,
+      "title": "哪一列像一行字",
+      "question": "两张图都是把字竖着叠起来。哪一张更像「一行字」，哪一张更像一串散开的珠子？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c27-vertical-hanzi.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c27-vertical-latin.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的七个汉字每个都占一样大的方格，叠起来左右边缘几乎是两条直线，字与字的间距一样，中轴笔直——这就是竖写的「行」。B 的字母宽窄不一：大写 I 只有一根竖，M 却很宽；小写那列 i 和 l 窄、m 宽，a 只有半高，于是轮廓忽宽忽窄，字与字之间的空隙看起来也不一样大。拉丁字母是靠基线横着排齐的，竖叠就丢掉了这条线。所以中文能自由竖排，西文竖排多半只出现在招牌上。",
+      "elements": [
+        "typography"
+      ]
+    },
+    {
+      "id": "cmp-2-7-06",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 6,
+      "title": "哪一件更像排版",
+      "question": "哪一件更接近「排版」——每个字占一样大的格子？说出你在画面上看到的证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-shichen-rubbing-c19",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "yueshandaozong-calligraphy-1660",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 每面三行，每行五六个字，字的大小几乎一样，横着看也能连成行；中缝两边的字块一样高，像被放进了格子。B 右边一个字占满整个纸高，左边四行小字只有它的几分之一，字的大小随笔势起落，行也有长有短，最左还挤着落款与印章。A 的秩序在下笔（下刀）之前就定好了，B 的秩序是写出来的。两者都好看，只是一个靠格子，一个靠呼吸。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-07",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 7,
+      "title": "去掉颜色以后",
+      "question": "两张图只差颜色。只看字：哪一张里，你的眼睛更快读到字？",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": "去色",
+          "view": {
+            "crop": null,
+            "filter": {
+              "saturation": 0
+            }
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里红字压在黄底上，红与黄对比强，底部那两行大红字和顶部的红字最先跳出来，读到它们几乎不费力。B 去色后，红字变成和右前方那个灰色男子差不多的中灰：底部「BAL MASQUÉ」几个字母和他的身体糊成一片，中部红字也贴着白裙变淡；这时最先抓住眼睛的，变成中部那一排黑色人影和顶部的黑字「LA GOULUE」。字的层级一半靠大小，一半靠颜色：颜色一去，原来最响的红字就退到了第二、第三级。",
+      "elements": [
+        "typography",
+        "color"
+      ]
+    },
+    {
+      "id": "cmp-2-7-08",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 8,
+      "title": "字和图怎么相处",
+      "question": "两张海报都有大字和人物。哪一张里字和图分得更开？你更喜欢哪一种，为什么？",
+      "options": [
+        {
+          "key": "A",
+          "work": "mucha-job-1896",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "说说你选的那张里，字和人物的边界在哪",
+      "preferred": null,
+      "explanation": "A 的三个大字母被女子的头发盖住一块，背景里还有字母拼成的花纹，字退到了图的后面，和头发、花边是同一种弯线，整张像一块织锦。B 的字守着自己的地盘：顶部一条、中部左侧一组、底部两行，都填在人物留出的空处，没有一个字被人物挡住，远远就能读。两种都成立：A 好看但读得慢，适合拿在手里细看的纸品；B 读得快，适合贴在街上。你更偏哪一种，正好说明你更看重「看」还是「读」。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-7-09",
+      "type": "compare",
+      "chapter": "2.7",
+      "order": 9,
+      "title": "哪一页的字块更清楚",
+      "question": "只看正文的字块，不看插图：哪一页的字块像一块边界清楚、深浅均匀的灰？",
+      "options": [
+        {
+          "key": "A",
+          "work": "colonna-hypnerotomachia-1499",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "morris-well-worlds-end-1896",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 左页的字是细而轻的罗马体，行距适中，整块是浅灰色，四边齐整，周围留着宽白边，字块的轮廓一眼就看得出来，连下半部收窄的倒三角也看得清。B 右页的字粗、行距紧，整块偏黑，又被同样黑白相间的藤蔓花边紧紧围住，字块和花边的边界要仔细找。B 的浓密是设计者有意为之，它追求的是一页像织物一样满；但若问「边界清楚、深浅均匀」，A 更接近。",
+      "elements": [
+        "typography",
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-8-01",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "哪匹马跑得更快",
+      "question": "只凭感觉：哪一张让你觉得马跑得更快？说出画面上让你这么觉得的一处地方。",
+      "options": [
+        {
+          "key": "A",
+          "work": "toulouselautrec-jockey-1899",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-horse-galloping-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的大棕马从左下角蹬地的后腿一路斜冲到右边的马头，身体朝画面深处扎进去；左边另一匹马被画框切掉半个身子，像刚冲出画外；地面的绿色短笔触都斜向同一边。B 是十二格大小一样、侧面朝左的小马，整整齐齐排在格子里，每一格都\"停\"着，第二排中间两格四条腿收在肚子下面，看上去更像在跳。\n\nB 才是真实的步伐，但速度感来自统一方向的斜线和被切断的边，不来自正确的腿。也有人选 B：顺着格子上的编号从右往左连着读，马就在脑子里跑起来了——那是你的眼睛在替它\"放映\"。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-8-02",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 2,
+      "title": "哪种剪法更合适",
+      "question": "两条色带代表同一场 60 秒的戏，每个色块是一个镜头，色块的长度就是它在银幕上停留的时间。如果这场戏是「一群人在台阶上惊慌奔逃」，你会选哪一种剪法？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c28-rhythm-long.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c28-rhythm-short.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "B 把 60 秒切成二十段，平均三秒一切，色带上两种颜色快速交替——每一次切换都是一次小冲击，观众来不及喘气，混乱和恐慌被\"剪\"了出来。A 只有三个长色块，每个镜头停十几二十秒，观众被迫在一个画面里一直看下去，紧张来自\"逃不掉、躲不开\"。\n\n两种都成立。本章讲的敖德萨阶梯走的是 B 的路；视频里那种不切镜头、让人物和摄影机一起移动的长镜头走的是 A 的路。关键是你要的紧张是\"碎\"的还是\"闷\"的。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "cmp-2-8-03",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 3,
+      "title": "哪个瞬间更紧张",
+      "question": "同一张画，B 裁掉了上面一部分。哪一张的「下一秒」让你更紧张？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hokusai-great-wave-1830",
+          "svg": null,
+          "label": "原图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hokusai-great-wave-1830",
+          "svg": null,
+          "label": "裁掉上部",
+          "view": {
+            "crop": [
+              0,
+              0.4,
+              1,
+              0.6
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 左上角的浪尖已经翻过来，碎成一排爪子似的白沫，悬在画面上方正中、正对着下面的船——浪还没砸下来，你已经替它砸下来了。B 裁掉了上面四成，浪尖和白沫都不见了，只剩起伏的浪身、船和浪谷里的小山：浪还是大，但\"悬着\"的那一刻没了。\n\n凝固一个动作，最有力的往往是顶点或顶点前一点。也有人选 B：画面只剩船和浪身，视点更低、更贴近船上的人，压迫感是另一种。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-8-04",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 4,
+      "title": "哪张更连续",
+      "question": "两张都是把一段动作拍进一张图。哪一张更容易让你感到这是「一个连续不断的动作」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "marey-heron-1883",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-leapfrog-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的十一只鹭都在同一块黑底上，没有边框隔开，鸟影首尾相接排成一条从左向右上扬的带子，眼睛顺着白色一口气滑过去。B 的每个瞬间都装在一个小格里，有格线、有背景网格，眼睛到每条格边都会停一下，像一张张翻卡片。\n\n去掉分格，时间就\"流\"起来；有了分格，时间就\"数\"起来。B 的好处是每一刻都能单独看清，比如上排中间那几格，人撑在背上的姿势一格比一格高。",
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-8-05",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 5,
+      "title": "哪张装着更长的时间",
+      "question": "哪一张画里装着更长的时间？找出画面上的证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "wanghui-kangxi-tour-1698",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 里有一整段路程：右下角山脚还有人马在赶路，中间广场上的人已经聚到牌坊前，再往上是城门、石阶和山顶的殿宇——不同的人处在行程的不同阶段，看完它要\"走\"好几站。A 讲的是几秒到几分钟的一场骤雨：桥上的人正低头赶路，河上的木筏还在漂。\n\n也有人选 A，而且有道理：那些密密的雨线本身就是\"一段时间\"的痕迹，一滴雨只有在落下的过程里才是一条线。B 的时间在空间里排开，A 的时间藏在每一根线里。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "cmp-2-8-06",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 6,
+      "title": "哪张曝光更久",
+      "question": "哪一张照片记录了更长的时间？你在画面里看到了什么证据？",
+      "options": [
+        {
+          "key": "A",
+          "work": "talbot-boulevards-paris-1843",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anschuetz-horse-1884",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 是一条热闹的林荫大道，可路面上一个行人也没有，只剩左边路边一排停着的马车和街心一辆停着的小车——走动的人在长时间的曝光里留不下影子。B 里马的鬃毛一缕缕散开，前蹄下的尘土团停在半空，连牵马人的衣角都清楚，是不到一秒的一瞬。\n\n\"不在\"也是证据：A 的空街说明时间很长，B 的飞尘说明时间很短。",
+      "elements": [
+        "time_motion",
+        "light"
+      ]
+    },
+    {
+      "id": "cmp-2-8-07",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 7,
+      "title": "哪件写得更快",
+      "question": "两件书法，哪一件写得更快？从画面上找出两处证据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "songguangzong-hanyu-couplet-nansong",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "huangtingjian-lianpo-1095",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的字与字连笔不断，有的一笔带下好几个字；字的大小剧烈变化——右边一个字忽然放大到占去大半行，紧挨着的一行却缩成一串小字；行的中轴左右摆动。A 的圆扇上两行各五个字，字字分开，大小相近，两行都笔直，每一笔的起笔和收笔都交代清楚。\n\n写字的速度会留下痕迹：连带、变形、大小的突变。你自己写行草时手一快，字就开始互相\"拉\"，就是这个道理。",
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-2-8-08",
+      "type": "compare",
+      "chapter": "2.8",
+      "order": 8,
+      "title": "动作还是姿势",
+      "question": "哪一张更像「一个动作」，而不是「一串姿势」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "demeny-fencer-1906",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "muybridge-horse-galloping-1887",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "A 把所有时刻叠在同一个人身上：右边最清楚的站姿，往左是几层半透明的弓步身影，剑扫过的位置排成左边一大片扇形细线，前后连成一片，读起来是一整个挥剑的动作。B 的十二格每格都清清楚楚地分开，你看到的是十二个姿势，要自己在脑子里把它们接起来。\n\n但 B 也有 A 给不了的东西：每一刻都看得清。第二排中间那两格四条腿收在肚子下面离开地面，只有把时间切开才看得到。要\"流动\"还是要\"看清\"，两种回答都对。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "edit-2-1-01",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "把竖幅改成横幅",
+      "question": "这张竖幅版画如果只能裁成横幅，你会留下哪一段？上下拖动取景框，找到你觉得最「成立」的位置。",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.5,
+            "size": 1
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.5,
+            0.62
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "横幅只能留下原画不到一半的高度，必须取舍。停在中下部（中心约在画高 62% 处）时，框里有河上的木筏、整段斜桥和桥上的六个行人，桥的斜线从左下穿到右边，画面还有方向。往上推，框里只剩对岸的树影和雨，没有主体；往下推，只剩桥下的木桩和深水。无论停在哪里，顶上那条黑云和贯穿全画的长雨线都被砍断了——这正说明原作选竖幅不是随手的：雨的「重」需要高度。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-1-02",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 2,
+      "title": "在街景里找一张小画",
+      "question": "这幅街景里藏着许多小画面。用这个方形取景框找一块单独拿出来也成立的地方。",
+      "work": "vermeer-little-street-1658",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1,
+            "size": 0.4
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.45,
+            0.78
+          ],
+          "tolerance": 0.12,
+          "unit": null
+        }
+      ],
+      "explanation": "解析建议停在下方偏左（中心约在横 45%、纵 78% 处）：框里有左边的拱形木门、中间巷口门洞里弯腰的女人、右边房子的一角和街边蹲着的孩子。门洞是一个框中框，女人在里面就成了主角；左右两扇门一暗一亮，分量互相抵着。停在左上会只剩天空和屋顶，停在右上只剩砖墙和窗格，都缺一个让眼睛落下的点。你停的位置不同也没关系，检查一下：框里有没有一个主体？有没有一条边把它框住？",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-1-03",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 3,
+      "title": "一角里的一角",
+      "question": "这页册页本身就是「一角」构图。用竖长的取景框再裁一次，你能找到一个仍然有方向感的竖幅吗？",
+      "work": "mayuan-watching-deer-nansong",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.75,
+            "size": 0.45
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.62,
+            0.62
+          ],
+          "tolerance": 0.15,
+          "unit": null
+        }
+      ],
+      "explanation": "解析建议停在右下（中心约在横 62%、纵 62% 处）：框里是老松的主干、向左下垂的长枝、坐在栏边朝左看的人和身后的小童。人的朝向指向框外的左边，长枝也往左垂，于是框的左侧留出的那条空就有了用处——它是人和枝「要去的地方」。如果把框推到左上，只剩水汽，没有任何东西指路；推到左下，能框到小鹿，但看鹿的人不见了，鹿就只是一个小点。练习的是拍照时的动作：先找主体，再看它朝哪边，把空留在它面前。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-2-01",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 1,
+      "title": "压暗看亮处有多稀少",
+      "question": "先把明度往下拉，看哪几处最后才消失；再往上推，看哪里最先变平。最后停在你觉得最好的位置。",
+      "work": "rembrandt-aristotle-homer-1653",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 40,
+          "max": 160,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "往下压到 50% 左右，大半个画面变成一片黑，只剩左边宽袖子朝左上的一面、胸前金链的几段和脸的左上角还亮着——画里真正的亮只有这么几处。往上推到 140% 以上，帽檐下的眼睛、胸像的轮廓都露出来了，可暗部变成褐灰，人物不再像在暗中沉思，画面变平。解析停在原图：明暗对照靠的是“亮是稀缺的”。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-2-02",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 2,
+      "title": "黑白里的窗光",
+      "question": "先切到黑白，看窗光从左到右怎样变化；再拉明度，找出画面开始“白掉”或“发闷”的位置。",
+      "work": "vermeer-water-pitcher-1662",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 0,
+          "unit": null
+        },
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 60,
+          "max": 140,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "切到黑白，左上靠窗的墙最亮，往右慢慢变灰，白头巾从朝窗的一面到背光面也是渐变的，全画找不到一条硬的明暗分界线——这就是软光的样子。再拉明度：提到 120% 左右，墙面和头巾先白成一片，细微的渐变没了；压到 80% 左右，整幅画发闷，桌毯和深蓝衣服糊在一起。这张画的明度范围很窄，却分得很细，动一点就破坏它。",
+      "elements": [
+        "light",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-2-03",
+      "type": "edit",
+      "chapter": "2.2",
+      "order": 3,
+      "title": "把夜晚提亮",
+      "question": "这张画在屏幕上暗得几乎看不清。把明度往上推，直到你“看清”了整间屋子。看清以后，画面多了什么、少了什么？",
+      "work": "dou-night-school-1665",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 50,
+          "max": 200,
+          "step": 10,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 180% 以上，上半幅的布幔、右边深处的人、地上的东西都出来了，屋子“看清”了；可蜡烛和灯笼周围那几小圈暖光不再突出，整幅画变成一间普通的灰褐色房间，夜晚没了。低调画面里，黑暗本身就是内容：夜、安静、围着火光的一小群人。解析停在原图——不是越清楚越好。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-3-01",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 1,
+      "title": "把颜色拉到零",
+      "question": "慢慢把饱和度往下拉。拉到 0 时，画的上半和下半还分得开吗？再往上拉到 200，看看哪里先变「吵」。",
+      "work": "monet-water-lilies-agapanthus-1915",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 时，上半的灰紫和下半的灰绿变成几乎一样的中灰，原来那条软软的分界消失了，只剩上方浅黄白的睡莲叶还亮着——它们是靠明度跳出来的，紫和绿却只靠色相区分。这就是等明度：色相不同、明度相同的颜色挨在一起，彩色时显得浮动、迷离，去色后就合成一片。再往上拉到 200，画面并没有变亮，只是右下角那几点橙色和紫色更刺眼了。色相和明度是两回事。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-3-02",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 2,
+      "title": "冷暖往哪边推",
+      "question": "把色温往暖推，再往冷推。哪一个方向先毁掉「阳光照在屋顶上」的感觉？",
+      "work": "monet-gardeners-house-antibes-1888",
+      "params": [
+        {
+          "param": "temperature",
+          "control": "slider",
+          "label": "色温",
+          "min": -100,
+          "max": 100,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 0,
+          "target": 0,
+          "tolerance": 15,
+          "unit": null
+        }
+      ],
+      "explanation": "往暖推，屋檐下的蓝影变成灰褐，天和海也发黄，整张画像蒙了一层旧滤镜，屋顶的橙粉反而不跳了——因为它失去了对面的蓝。往冷推，屋顶的暖退成灰粉，阳光的温度没了，只剩阴天。原图之所以像正午的阳光，正是因为冷暖同框：暖的受光面挨着冷的阴影。停在 0 附近最好；你也可以记下自己能接受的范围，看看它有多窄。",
+      "elements": [
+        "color",
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-3-03",
+      "type": "edit",
+      "chapter": "2.3",
+      "order": 3,
+      "title": "去色看骨架",
+      "question": "打开开关把颜色去掉，再打开。去色时浪的结构还在吗？加回颜色时，你注意到它其实用了几种颜色？",
+      "work": "hokusai-great-wave-1830",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 100,
+          "tolerance": 0,
+          "unit": null
+        }
+      ],
+      "explanation": "去色后，大浪的弧线、浪尖的爪形、远处的富士山和三条船都还在，深蓝变成深灰，纸色变成浅灰，结构一点没丢——这张版画的骨架是一种蓝的**深浅**。加回颜色时数一数：深蓝、浅蓝、纸色的米黄、船身的淡黄、天空的淡灰，差不多就是全部。限制用色往往建立在清楚的明度结构上；颜色少，所以每一种都看得见。解析建议停在原图，因为那几种颜色的分工本身就是这张画的味道。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-4-01",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 1,
+      "title": "框住消失点",
+      "question": "拖动取景框，找到让这张画看起来「最深」的位置。",
+      "work": "hobbema-middelharnis-1689",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1,
+            "size": 0.45
+          },
+          "initial": [
+            0.5,
+            0.32
+          ],
+          "target": [
+            0.48,
+            0.68
+          ],
+          "tolerance": 0.12,
+          "unit": null
+        }
+      ],
+      "explanation": "一开始取景框停在上面，只框住树干和云，画面是平的。往下拖，当框里同时出现底部的路面和中央地平线上路的尽头时，两条车辙忽然收拢，纵深一下子出现。停在中心约 (0.48, 0.68) 处：框的下缘是路面，中间是带狗的行人，上部是树列收拢的地方。纵深来自「收拢的线 + 低地平线」，而不是来自树本身。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "edit-2-4-02",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 2,
+      "title": "去掉颜色还远吗",
+      "question": "把饱和度拉到 0 变成黑白，左上方的海湾还远吗？再推到 200 看看有什么变化。",
+      "work": "bruegel-harvesters-1565",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 时，左上方的海湾和村庄仍然很远：它们的明度接近天空，和周围几乎没有对比；右下前景的麦田、人物衣服和树干明暗反差很强。空气透视的骨架是「越远越浅、对比越弱」，颜色去掉了，骨架还在。推到 200 时，近处的金黄更刺眼，远处的蓝也更蓝，冷暖拉开，距离感略有增加——颜色是加强项，明暗才是骨架。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-4-03",
+      "type": "edit",
+      "chapter": "2.4",
+      "order": 3,
+      "title": "把门框框进来",
+      "question": "拖动取景框：让雪中的寺门显得最远，框要放在哪里？",
+      "work": "hiroshige-kinryuzan-1856",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.7,
+            "size": 0.6
+          },
+          "initial": [
+            0.6,
+            0.66
+          ],
+          "target": [
+            0.5,
+            0.45
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "一开始取景框在右下，只框住雪地、寺门和行人，看起来是一张平淡的雪景。往左上拖，让框的上缘吃进灯笼的下半部、左缘吃进红柱：近处有了又大又被切断的东西，寺门立刻退后。停在中心约 (0.5, 0.45) 处，灯笼的底、红柱、寺门、五重塔都在框里，三层前后关系最清楚。前景是纵深的尺子；这里看的是层次，不是主体放在哪里。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-5-01",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "框住三格看马跑",
+      "question": "取景框现在只框住一匹马和一个空格。把它挪到别处，让马的动作变成一段可以「读」的变化。停在你觉得马最像在跑的位置。",
+      "work": "muybridge-animal-locomotion-horses-1887",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 3.2,
+            "size": 0.36
+          },
+          "initial": [
+            0.78,
+            0.665
+          ],
+          "target": [
+            0.31,
+            0.525
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "停在第三排左边三格时，三匹马的前腿依次从收拢到伸出，变化有了方向，一格格读下去就像看见马在跑。只框住一格，马只是一个姿态；框到第四排的空格或格子外的白纸，节奏就断了。也可以试第二排左边三格：变化更小，像慢动作。重复要连续出现三次左右，变化才读得出来。",
+      "elements": [
+        "line_rhythm",
+        "time_motion"
+      ]
+    },
+    {
+      "id": "edit-2-5-02",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 2,
+      "title": "对比度与交替",
+      "question": "把对比度往两头推。拱上深浅相间的楔石，在哪一头最先消失、在哪一头最跳？",
+      "work": "anon-cordoba-mezquita-786",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 20,
+          "max": 200,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 140,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 50% 左右，拱石的深浅几乎融成一片灰，只剩柱子的竖线，交替的节奏就消失了；推到 140% 左右，正上方和左上方的拱石一深一浅清清楚楚，像黑白琴键，往深处排的每一道拱都在重复同一个拍子。再往上推，暗部糊成一团，远处的拱反而看不清。交替的节奏靠的是两种单元之间的明度差。",
+      "elements": [
+        "line_rhythm",
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-5-03",
+      "type": "edit",
+      "chapter": "2.5",
+      "order": 3,
+      "title": "去掉颜色还在下雨吗",
+      "question": "把颜色关掉。画面里的「动」还在吗？它靠的是什么？",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "toggle",
+          "label": "饱和度",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": [
+            100,
+            0
+          ],
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 0,
+          "unit": null
+        }
+      ],
+      "explanation": "变成黑白后，蓝绿的河水和土黄的桥都褪成灰，但雨还在下：天空里那些细长的斜线、斜向右上的桥面、弯腰前冲的行人都还在，动感几乎没少。这说明这张画的动势主要来自线的方向，而不是颜色。颜色负责的是湿冷的气氛——切回彩色时，你会觉得是温度回来了，而不是动作回来了。",
+      "elements": [
+        "line_rhythm",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-6-01",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "去掉颜色还剩什么",
+      "question": "把饱和度拉到 0。麦田、柏树、云的动和厚，还剩多少？",
+      "work": "vangogh-wheat-cypresses-1889",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 以后，左上白云一道道凸起的笔痕、柏树向上卷的笔触、麦田横倒的短笔几乎全都还在：质感来自笔触的方向和明暗起伏，不是来自颜色。再拉到 200，颜色更艳，但笔痕并没有多出一条。看厚涂的画时，可以先在心里把颜色关掉。",
+      "elements": [
+        "texture",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-6-02",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 2,
+      "title": "走近袖子",
+      "question": "把取景框移到画面上，找到颜料最厚、最不像布的地方。",
+      "work": "rembrandt-jewish-bride-1665",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1,
+            "size": 0.25
+          },
+          "initial": [
+            0.41,
+            0.2
+          ],
+          "target": [
+            0.33,
+            0.44
+          ],
+          "tolerance": 0.08,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在男子袖子中段（画面左侧偏中）。全图里那只是一只金色的袖子；放大后看到的是一层层堆起、被刮过的颜料，一块块像碎掉的灰泥，几乎认不出是布。质感在不同距离下是两件事：远看是织物，近看是颜料。站在原作前往前走一步，就是这个体验（更多见 {{ch 4.2}}）。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "edit-2-6-03",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 3,
+      "title": "对比度与肌理",
+      "question": "先把对比度拉到 50，再推到 160。停在你觉得混凝土墙最摸得到的位置。",
+      "work": "kahn-salk-court-1965",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 30,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 120,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 50 时，右侧塔楼墙面整体变成一块发闷的灰，上半截那些水渍般的深浅和下半截的细微色差糊在一起，只剩一排排小圆孔；推到 160，下半截墙面被冲得发白，色差同样消失，墙又变成一块平板。解析停在 120 左右：中间调略微拉开，水渍、分格接缝、小圆孔都清楚，亮部也没有冲掉。肌理活在中间调里——这也是为什么侧光、不过曝也不欠曝的照片最能拍出质感（见 {{ch 2.2}}）。",
+      "elements": [
+        "texture",
+        "light"
+      ]
+    },
+    {
+      "id": "edit-2-7-01",
+      "type": "edit",
+      "chapter": "2.7",
+      "order": 1,
+      "title": "手机上只露一块",
+      "question": "这张海报在手机上只能露出一块 4:5 的竖长缩略图。拖动取景框：留哪一块，别人一眼就知道「这是哪里、有什么」？",
+      "work": "toulouselautrec-moulin-rouge-1891",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.8,
+            "size": 0.6
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.38,
+            0.27
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "取景框放在中间，能看到扬起的白裙和黑色人影，画面最热闹，可没有一个完整的词，你不知道这是哪儿。往左上推到顶，顶部的红色大字和下面一行黑字进了框，舞者的头也还在，名字和画面同时成立。海报的第一级信息就是那几个最大的词；缩略图只保留一块时，先保住第一级，再看能带上多少图。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-7-02",
+      "type": "edit",
+      "chapter": "2.7",
+      "order": 2,
+      "title": "提亮看版面骨架",
+      "question": "把明度往上推。细线和小字先消失以后，这个跨页还剩下哪几块形状？它们之间的白边一样宽吗？",
+      "work": "colonna-hypnerotomachia-1499",
+      "params": [
+        {
+          "param": "brightness",
+          "control": "slider",
+          "label": "明度",
+          "min": 100,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 170,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "推到 170% 左右，字母的细节和插图里的线条都褪成浅灰，剩下三块形状：左页一块上方下尖的字块，右页一个方形图框，图框下一条窄字块。这就是版面的骨架。再看白边：左页字块几乎贴着中缝，离外侧书边却很远，字块并不在页面正中——这样两页合起来，左右两块像一对，被同一圈外侧宽白边围住。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-8-01",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 1,
+      "title": "在一串鸟里选一刻",
+      "question": "这一串鹭是同一只鸟在不同时刻的样子。移动取景框，只框住一只，挑出你觉得形最完整、最能代表「飞」的那一刻。",
+      "work": "marey-heron-1883",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1,
+            "size": 0.2
+          },
+          "initial": [
+            0.12,
+            0.47
+          ],
+          "target": [
+            0.76,
+            0.42
+          ],
+          "tolerance": 0.07,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在右起第二只（约在画面四分之三处）：翅膀整个举过背脊，和伸直的脖子连成一道舒展的弧，身体也已经比左边那些鸟高了一截——起飞的上升正好走到这里。画面正中那只翅膀高高举起的也成立。\n\n把框停在最左边几只上试试：翅膀半合半张，看起来像在\"过渡\"，单独拿出来不像一只在飞的鸟。决定性瞬间就是这样从连续动作里挑出来的；而一旦只框住一只，前后的时间就被藏到了框外。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-8-02",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 2,
+      "title": "像手卷一样展开",
+      "question": "这是一卷手卷开头的一段。把取景框当成你一次能展开的「一臂宽」，从最右边慢慢往左移，停在你觉得可以「喘一口气」的地方。",
+      "work": "wubin-greeting-spring-1600",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.4,
+            "size": 0.3
+          },
+          "initial": [
+            0.8,
+            0.5
+          ],
+          "target": [
+            0.48,
+            0.5
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在画面中间偏左：这里是一大片空湖，只有一只小船浮在正中。从右边开始，取景框里先是挤满的山石、瀑布、树丛和屋舍，眼睛要在里面钻来钻去；移到这里，框里忽然空了，像音乐里的一个休止；再往左，岸树、楼阁和拱桥又密起来。\n\n手卷就是这样一段一段\"走\"出来的：一次只看得到一段，前面的卷进去，后面的还没展开。画家用疏密安排你走路的快慢，和写长卷时一行紧、一行松是同一回事。",
+      "elements": [
+        "time_motion",
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-8-03",
+      "type": "edit",
+      "chapter": "2.8",
+      "order": 3,
+      "title": "让雨下得更急",
+      "question": "先把对比度往下拉，看雨从哪里最先消失；再往上推，停在你觉得雨下得最急的位置。",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 20,
+          "max": 180,
+          "step": 1,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 130,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "往下拉到一半左右，河面上的细雨线最先融进灰绿的底色，桥上的人看起来只是在走路，画面安静下来——雨线一淡，\"下雨\"这段时间就没了。往上推到 130% 上下，雨线在河面和远处树影前变黑变锐，顶上的乌云更沉，桥上弓背赶路的人也更显眼。\n\n再往上推过 160%，天空压成一片黑、桥面发白刺眼，画面反而变硬、变吵。雨线是\"一段时间\"留下的线，它清不清楚，决定了你能不能听见这场雨。",
+      "elements": [
+        "time_motion",
+        "light"
+      ]
+    },
+    {
+      "id": "id-1-1-01",
+      "type": "identify",
+      "chapter": "1.1",
+      "order": 1,
+      "title": "哪些句子是描述",
+      "question": "下面五句话说的都是这张照片。哪几句是**描述**（只说看见的），而不是解释？可以多选。",
+      "work": "cameron-herschel-1867",
+      "options": [
+        {
+          "key": "A",
+          "label": "白发向四周蓬开，比脸还要宽",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "他刚刚想通了一个难题",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "背景是暗褐色，最亮的是头发和额头",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "这是一个严厉、不好相处的人",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "E",
+          "label": "领口围着一圈白布，下面的深色衣服和背景几乎连成一片",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": true,
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "reason_required": false,
+      "explanation": "A、C、E 都能用手指在照片上找到：头发从额头上方一直蓬到左右两侧，比脸宽出一大截；四周背景是暗褐色，最亮的是头顶的白发和额头；下巴下面一圈白领巾，再往下的深色衣服和背景分不清边界。B 和 D 是对内心和性格的推断，照片上指不出来。解释不是错，但它属于第三、四步，要建立在描述上。",
+      "elements": []
+    },
+    {
+      "id": "id-1-2-01",
+      "type": "identify",
+      "chapter": "1.2",
+      "order": 1,
+      "title": "给这幅画挑词",
+      "question": "从下面的词里，勾出**适合描述这幅画**的。可以多选；每勾一个，先在画上找到它对应的地方。",
+      "work": "hokusai-red-fuji-1830",
+      "options": [
+        {
+          "key": "A",
+          "label": "几何形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "低调",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "冷暖对比",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "前景、中景、远景分明的纵深",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "E",
+          "label": "重复",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "F",
+          "label": "斜线",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": true,
+      "answer": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "reason_required": false,
+      "explanation": "A：山整个是一个大三角形，占了画面右半部。C：红褐色的山体（暖）压在蓝天上（冷），左下角又是一片深蓝的树林。E：天上的白云是一排排形状相近的横向小块，山脚的树林是成片重复的小点。F：山的左右两条坡线都是长长的斜线，左边那条一直拖到画面左下。B 不对：画面大部分是中等偏亮的红褐、浅蓝和白，深色只占左下角和顶边一条。D 不对：几乎没有前景，山体是一大块平涂的颜色，远近只有山和天两层，纵深很浅。",
+      "elements": [
+        "form_space",
+        "color",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-1-3-01",
+      "type": "identify",
+      "chapter": "1.3",
+      "order": 1,
+      "title": "用哪个书法词来看",
+      "question": "这张照片最适合用哪一组书法概念来描述？选一项，并说出画面上的依据。",
+      "work": "cameron-herschel-1867",
+      "options": [
+        {
+          "key": "A",
+          "label": "章法：行气连贯、字组疏密",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布白：字内与行间的空白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "线质：提按与速度",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "墨色：浓淡与明度层次",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "D"
+      ],
+      "reason_required": true,
+      "explanation": "答案 D。两条看得见的依据：第一，背景和肩上的衣服几乎都是深褐，像一大片浓墨，只有脸和一头蓬起的白发是亮的，亮处集中在画面中上部；第二，脸上从额头、颧骨的亮到眼窝、嘴角的暗有好几级过渡，白发边缘也一点点融进暗背景里。画面里没有可以追踪的线，也没有几组元素在排列，它的力量来自明暗的落差和层次——正是「墨色」那把尺子。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-1-01",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 1,
+      "title": "这幅画属于哪个风格",
+      "question": "这幅画最可能属于哪个风格？写下你在画面上看到的两条依据。",
+      "work": "honthorst-samson-delilah-1616",
+      "options": [
+        {
+          "key": "A",
+          "label": "文艺复兴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "巴洛克",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "新古典",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "印象派",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是光：画面中央偏左那支蜡烛是唯一的光源，只照亮三张脸、年轻女子的手和前景男人的背，其余大半个画面沉在黑里——这种强烈的明暗对照（暗色调主义）是巴洛克的标志。二是时刻感：左边老妇把手指竖在唇边示意噤声，年轻女子正低头在熟睡男人的头发上动手，故事停在「正在发生」的一瞬。文艺复兴会把人物照得均匀、排成稳定的三角形；新古典也讲清晰的造型，但不会让暗部吞掉大半画面；印象派则不会有这样平滑的明暗过渡和看不见笔触的表面。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-1-02",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 2,
+      "title": "哪一件更接近新古典",
+      "question": "下面两件作品，哪一件更接近新古典的做法？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "ingres-antiochus-stratonice-1838",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "turner-burning-parliament-1835",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 的依据：左边倚柱站立的女子轮廓清楚，衣褶一条条交代分明；凹槽石柱和回纹地砖都是笔直的线，空间像一层浅而规整的舞台。B 正好相反：中间一团火光没有边，远处的塔楼溶在烟雾里，水面上的倒影是一片暖色笔触。线条优先、秩序优先是新古典；光与大气优先、让形体溶开是浪漫主义。A 右半边的人物颜色较淡、较模糊，但最清楚的左侧女子和建筑线条已经说明了它的取向。",
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-1-03",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 3,
+      "title": "光、结构还是情绪",
+      "question": "这幅画最可能属于哪一种画法？写下你在画面上看到的两条依据。",
+      "work": "monet-gardeners-house-antibes-1888",
+      "options": [
+        {
+          "key": "A",
+          "label": "新古典：清晰轮廓、平滑表面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "印象派：并置短笔触，捕捉光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "后印象派：方向一致的色块，建立结构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "表现主义：颜色脱离物体，表达情绪",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "房子、树和天空都由细碎的短笔触并排组成，粉、紫、蓝、绿互相夹杂，走近看几乎找不到一块平涂；屋顶和墙几乎溶进光里，没有勾边，树枝也只是几道浅色的笔。画的重点是「那一刻的光」，不是房子的结构。若是后印象派那种用色块建立结构的画法，色块会更大、方向更一致，形体更沉；表现主义的颜色会更冲，轮廓常是粗黑线；新古典则不会露出笔触。",
+      "elements": [
+        "color",
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-1-04",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 4,
+      "title": "哪一条出路",
+      "question": "这件作品最可能属于哪一类？写下你在画面上看到的两条依据。",
+      "work": "cezanne-brook-1895",
+      "options": [
+        {
+          "key": "A",
+          "label": "印象派：捕捉瞬间的光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "后印象派：用色块建立结构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "野兽派：颜色脱离物体表达情绪",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "立体主义：多视点拆解物体",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "树叶、河岸和水面都被概括成一块块方向相近的斜向色块，像砌上去的，画面稳、有分量；水面的倒影也是横向的色块，而不是闪烁的碎光。颜色仍贴近自然的绿、蓝、土黄（排除 C）；物体没有被拆成多个角度的碎面（排除 D）；也不追求某一刻的光感（排除 A）。",
+      "elements": [
+        "color",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-1-05",
+      "type": "identify",
+      "chapter": "3.1",
+      "order": 5,
+      "title": "这件版画属于哪个流派",
+      "question": "这件版画最可能属于哪个流派？写下你在画面上看到的两条依据。",
+      "work": "kirchner-on-the-street-1914",
+      "options": [
+        {
+          "key": "A",
+          "label": "印象派",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "新古典",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "表现主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "至上主义",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "人物被拉得又瘦又长，脸是尖的，表情僵硬；刻线急促、交错，像刻得很快，背景的人影挤成一片。街上的人走在一起却互不相看，城市显得紧张疏离——形体服从情绪。它不追求光的捕捉（A），没有古典的清晰与平静（B），也不是只剩几何形的抽象（D）。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-01",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 1,
+      "title": "这是哪种书体",
+      "question": "这几个字最接近哪种书体？写下你在笔画上看到的两条依据。",
+      "work": "yangyisun-lezhi-1871",
+      "options": [
+        {
+          "key": "A",
+          "label": "篆书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "隶书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "楷书",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "行书",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是线：每一笔从起到收几乎一样粗，没有楷书起笔一顿、收笔一按的棱角，也没有隶书横画末端上挑的波尾。二是转折：下排中间那个字右边的大弧、左上那个字外框的四角，都是圆转而不是方折。再加上字形偏长、结构大致左右对称、一格一字排在红色方格里，规整得像铭文——这是篆书。隶书会扁、会有波磔；楷书笔画起收分明；行书会出现牵丝连带，这里都没有。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-02",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 2,
+      "title": "哪个时期的构图",
+      "question": "这幅团扇上的山水，构图最接近哪个时期的做法？说出画面上的两条依据。",
+      "work": "malin-scholar-clouds-1256",
+      "options": [
+        {
+          "key": "A",
+          "label": "北宋：主峰居中的全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "南宋：偏在一角、大片留白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "元代：纸本干笔的文人山水",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "明末：块面堆叠的山体",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "一是重量的位置：坡岸、树和斜倚的人全挤在扇面左下角约四分之一处，看不到居中顶天立地的主峰，所以不是北宋全景。二是空白：圆形扇面大半只有极淡的云气，空白本身就是画的主题——人望出去的方向。笔墨上它是绢本、湿润的淡墨，不是元代纸本上一笔笔干擦的皴法，也没有明末那种块面拼接、故意扭转的山体。偏于一角、把其余交给空白，正是南宋画院的典型做法。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-2-03",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 3,
+      "title": "原本是什么形制",
+      "question": "这件作品原本最可能是哪种形制？说出画面上的依据。",
+      "work": "xiaoyuncong-album-leaf-1668",
+      "options": [
+        {
+          "key": "A",
+          "label": "手卷",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "立轴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "册页",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "团扇",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据。比例：画面略竖，宽高大约 3∶4，不是手卷那种极横长，也不是立轴那种高是宽两三倍以上的窄条。完整性：一景自足，石柱、小屋、远山都收在四边之内，左右没有延续下去的意思，不像手卷的一段。边界：四边方正，四周留着一圈衬纸，不是团扇的圆形或椭圆形。题诗与印章也都收在画心里——右上题诗、右下钤印，像一页书。馆方标注它是一套山水册页里的一开。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-2-04",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 4,
+      "title": "哪一件写得更快",
+      "question": "下面两件书法，哪一件写得更快、字与字之间的连带更多？说出依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "chenjiru-four-poems-1558",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "anon-jintang-xiaokai-c17",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 里许多字的最后一笔直接拖成下一个字的起笔，竖行中间能看到细长的牵丝一路往下，有的竖画拉过小半行；字形省略，大小、轻重起伏明显，整行是倾斜流动的。B 是黑底白字的拓本，左页每个字的笔画都独立，起笔收笔交代清楚，字的大小几乎一样，字与字之间留着清楚的空，没有任何牵连。前者是行草，后者是小楷：速度与连带，是区分这两类书体的第一眼依据。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-05",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 5,
+      "title": "工笔还是写意",
+      "question": "这幅花鸟属于工笔还是写意？说出画面上的两处依据。",
+      "work": "anon-purple-lychees-song",
+      "options": [
+        {
+          "key": "A",
+          "label": "工笔",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "写意",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "一是荔枝：每颗荔枝表面那层鳞片状的小凸起都一粒粒点出，再敷上深浅不同的紫红，颜色是一层层叠上去的。二是叶子和鸟：叶子先用细线勾出轮廓和叶脉，再填进深浅两种绿；鸟背的蓝羽也有细线分出层次。画面上没有一处是墨块直接晕开、几笔带过的写意画法。小小的圆形绢面上一丝不苟，正是宋代宫廷花鸟小品的样子。",
+      "elements": [
+        "color",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-2-06",
+      "type": "identify",
+      "chapter": "3.2",
+      "order": 6,
+      "title": "哪个时期的山水",
+      "question": "这幅山水最可能出自哪个时期？说出画面上的两条依据。",
+      "work": "wangmeng-writing-books-1308",
+      "options": [
+        {
+          "key": "A",
+          "label": "北宋",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "南宋",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "元",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "一是笔墨：山坡、树干、石头被密密的短笔、干笔和墨点一遍遍「写」出来，笔触本身就是看点；它画在纸上，墨色偏干，不是北宋绢本那种层层渲染出的湿润体积。二是题字：右上角空白里画家用带篆意的字题了诗，左侧还有一行署名和一方印，诗、书、画、印放进同一个画面，这是元代文人画确立的做法。再看构图：画面满而密，主体并不缩到一角、也没有大片留白，所以也不是南宋。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-3-01",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 1,
+      "title": "这张照片属于哪个阶段",
+      "question": "这张照片最可能属于摄影史上的哪个阶段？写下你在画面上看到的两条依据。",
+      "work": "white-at-the-window-1896",
+      "options": [
+        {
+          "key": "A",
+          "label": "早期摄影（银版、纸底片时代）",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "画意摄影",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "直接摄影",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "政府组织的纪实摄影",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。一是边缘：女子的白裙、窗格和墙面之间没有一条锐利的线，整张照片罩着一层柔和的灰褐色雾气，明暗过渡很缓。二是手工痕迹：左下角椅子旁有几道明显的蓝色笔触和手写字迹，是在照片上直接用水彩加上去的。题材也是安静的室内女子、窗光，像一幅象征主义的画。让照片看起来像画、在照片上动手加工，正是画意摄影的做法；直接摄影会把每处都拍清楚、不加修饰，纪实摄影则要交代人物的处境。",
+      "elements": [
+        "light",
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-3-02",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 2,
+      "title": "哪一张是直接摄影",
+      "question": "两张照片拍于二十世纪前后。哪一张更符合「直接摄影」的主张？说出画面上的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "white-old-canal-1896",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "stieglitz-steerage-1907",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 从前景的人群到上方的栏杆、铁链都清清楚楚，画面靠一条白色斜梯、一根竖柱和一架斜梯这些几何形撑起来，没有雾气，也没有手工修饰。A 正好相反：烟囱、房屋和树都化在灰雾里，水面的倒影和远处的房子之间几乎没有清楚的边界，整体像一幅淡墨画。追求朦胧和「像画」是画意摄影；把照片本身的清晰和几何关系当作长处，是直接摄影。",
+      "elements": [
+        "composition",
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-3-03",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 3,
+      "title": "这是哪种早期工艺",
+      "question": "这张照片用的是哪一种早期工艺？最主要的画面线索是什么？",
+      "work": "talbot-articles-of-glass-1844",
+      "options": [
+        {
+          "key": "A",
+          "label": "达盖尔银版",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "卡罗法纸底片的盐纸印相",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "三色分色合成彩色",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代数码照片",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条线索。第一是质地：玻璃器的轮廓发亮，却没有金属般锐利的边，杯口和瓶身的刻花都带着一点毛茸茸的模糊，深色背景里还看得到细细的颗粒和斑点，像印在纸上。第二是色调：整张是暖褐色，四周一圈颜色更深的边，是纸张印相常见的样子。银版会锐利得像镜子；彩色合成会有颜色；数码照片不会有这种纸的颗粒。题材是不会动的静物，也符合早期长曝光的限制。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-3-3-04",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 4,
+      "title": "这张照片用来做什么",
+      "question": "这张照片最主要的用途更接近哪一种？说出画面上的依据。",
+      "work": "hine-sadie-pfeiffer-1908",
+      "options": [
+        {
+          "key": "A",
+          "label": "画意摄影的沙龙作品",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "社会调查的纪实证据",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "商品广告",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "观念摄影的编排场景",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看画面交代了什么。其一，人和机器的比例：小女孩站在纺纱机旁，身高只到纱架中部，机器从左前方一直伸到车间深处，看不到头——一眼就能看出这是个孩子在做大人的工作。其二，环境交代得很完整：过道、窗户、远处另一个孩子都清楚可辨，没有柔焦也没有美化。照片在回答「这里有童工吗、在做什么」，这是证据。画意作品会追求朦胧的美感，广告会突出商品，编排摄影会让场景显得像戏。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-3-05",
+      "type": "identify",
+      "chapter": "3.3",
+      "order": 5,
+      "title": "这张彩色照片的年代",
+      "question": "这张彩色影像大约拍于什么年代？说出画面上的依据。",
+      "work": "prokudingorsky-alim-khan-1911",
+      "options": [
+        {
+          "key": "A",
+          "label": "1850 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1910 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1970 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "2000 年代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "颜色很鲜艳，容易让人猜得太晚。线索有两条。一是姿态：人物端端正正坐着，手扶佩刀，一动不动，像在等很长的曝光——三张分色底片要依次拍下，人必须保持静止。二是边缘：画面右边缘有一窄条泛着品红，是几张底片没完全对齐留下的色边，1970 年代以后的彩色胶片和数码照片不会这样。1850 年代则还没有能拍出这种颜色的方法。人物的服饰、雕花木门也指向二十世纪初的中亚宫廷。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "id-3-4-01",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 1,
+      "title": "这块织物属于哪场运动",
+      "question": "这块织物最可能属于哪一场设计运动？写下你在画面上看到的两条依据。",
+      "work": "morris-peacock-dragon-1878",
+      "options": [
+        {
+          "key": "A",
+          "label": "工艺美术运动",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "包豪斯",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "瑞士国际主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "后现代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是题材和处理：成对的鸟、龙形和大朵花叶都取自自然，却被整理成平面，没有投影，也没有透视。二是结构：画面中线两侧几乎镜像对称，上半幅那组粉红鸟、蓝色龙头和红色翅膀，在下半幅原样又出现一次，是一个可以无限往下接的重复单元。包豪斯和瑞士国际主义会把这类装饰整个拿掉，只留几何与网格；后现代的纹样往往撞色、带玩笑意味，不会这样庄重、匀称。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-02",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 2,
+      "title": "这张海报来自哪个年代",
+      "question": "这张海报最可能来自哪个年代？写下你在画面上看到的两条依据。",
+      "work": "grasset-sculptress-1897",
+      "options": [
+        {
+          "key": "A",
+          "label": "1850 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1890 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1920 年代",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "1960 年代",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看三处。人物外缘、袖子和头巾都用粗而流畅的黑线勾出，线条本身有装饰感；背景是橙红和浅橙两块平涂，像剪纸一样一块压一块，没有空间深度；人物撑满整个画面，四周还围了一圈黑色边框。这是 1890 年代石版彩色海报和新艺术常见的面貌。1850 年代还很少有这样的大幅彩色海报；1920 年代的包豪斯会用几何块面和无衬线字；1960 年代的国际主义会用网格和照片，不会画这样的手绘轮廓。",
+      "elements": [
+        "line_rhythm",
+        "color"
+      ]
+    },
+    {
+      "id": "id-3-4-03",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 3,
+      "title": "哪张更像新艺术",
+      "question": "两张都是 1890 年代的海报。哪一张更接近「曲线主导、文字与图像缠在一起」的新艺术做法？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "toorop-delftsche-slaolie-1894",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "vanrysselberghe-lembree-1897",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看线，不看年份。A 的长发化成成束的波浪线，从右上一路铺到左下，填满人物之间的所有空隙；顶上那行大字也被拉长、弯曲，和发丝是同一种线，字与图分不开。B 的画面要规整得多：窗格、画架、书本都是直线，店名老老实实排在底部一个横框里，图和字之间有一条清楚的分界线，只有左边竖排的几行字和下面的小花纹带一点装饰意味。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-04",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 4,
+      "title": "工艺美术还是新艺术",
+      "question": "这张图版更接近工艺美术运动，还是新艺术运动？写下依据。",
+      "work": "mucha-documents-decoratifs-38-1901",
+      "options": [
+        {
+          "key": "A",
+          "label": "工艺美术运动",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "新艺术运动",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是线：下方大格里的花茎被拉成一根根细长的竖线，左上小格里的叶子和背景线条卷成一道道甩开的弧线，自然形被夸张成了「线的表演」。二是组织：图版分成上面两小格、下面一大格，深褐底衬出顶端一排橙红花冠，有前后主次，更像一幅装饰画。工艺美术运动的布料（对照本章的郁金香印花布）是不分主次、满铺、可以无限接下去的重复单元，曲线收敛得多。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-4-05",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 5,
+      "title": "找出网格版面",
+      "question": "下面四个版面骨架都是本站画的。哪一个最接近 1950–60 年代瑞士国际主义的做法？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-b.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-d.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-a.svg"
+        },
+        {
+          "key": "D",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "C 有两条看得见的特征。第一，所有东西都落在同两条竖线上：左边的深色块、大标题、左栏文字共用一条左边线，右边的灰块和右栏文字共用另一条；文字左端对齐、右端参差。第二，层级只靠字的大小和粗细：一行粗黑、一行细浅，没有任何装饰。A 的粗条和标题整体斜放，配红圆和方框，是包豪斯式的不对称几何；B 用缠绕的曲线和左右对称的边框，是新艺术；D 的色块斜放、点阵撞色、字一大一小错开，是后现代故意打破规则。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-4-06",
+      "type": "identify",
+      "chapter": "3.4",
+      "order": 6,
+      "title": "包豪斯还是瑞士风格",
+      "question": "两个版面骨架内容相同，都是本站画的。哪一个更接近 1920 年代包豪斯，而不是 1950 年代瑞士风格？写下依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-f.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c34-id-e.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 更像包豪斯。一是方向：一条粗黑斜线从左下穿到右上，标题竖着排在红色长条里，版面有意不横平竖直，制造动感。二是元素：红色长条、黑圆环、黑三角这些基本几何形本身就是画面的主角。A 则是瑞士风格：浅色虚线画出三栏四行的模块，深色块、红色块、文字都卡在格子里，标题水平排、左对齐，层级只靠大小和粗细，整体冷静、可以照着网格换内容。两者都不用装饰、都用无衬线字，区别在于一个追求动势，一个追求秩序。",
+      "elements": [
+        "composition",
+        "typography"
+      ]
+    },
+    {
+      "id": "id-3-5-01",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 1,
+      "title": "歪斜的布景",
+      "question": "这个画面最可能属于哪一种影像传统？写下你在画面上看到的两条依据。",
+      "work": "wiene-caligari-cesare-1920",
+      "options": [
+        {
+          "key": "A",
+          "label": "早期电影的舞台式特技",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "德国表现主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "意大利新现实主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "古典好莱坞",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是光：画面中下方那块亮区的边缘是一圈锯齿，右上角的白色也是尖角形——真实的灯光不会照出这样的边，它们是直接画在布景上的。二是空间：左边的墙面画满乱线，四周黑色的叶片状图案歪向各处，几乎找不到一个直角，人物也僵直倾斜。把心理状态画进布景，是表现主义的办法；新现实主义用真实街道和天光，古典好莱坞要的是让人察觉不到的正常空间，早期特技片的布景虽然也是画的，但讲究正面、平稳，不会这样处处歪斜。",
+      "elements": [
+        "light",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-5-02",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 2,
+      "title": "一帧里的冲突",
+      "question": "这一帧最能体现哪一种电影观念？写下你在画面上看到的两条依据。",
+      "work": "eisenstein-potemkin-steps-high-1925",
+      "options": [
+        {
+          "key": "A",
+          "label": "舞台式的固定正面画面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "为剪辑对撞服务的强斜线构图",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "长镜头里的自然光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "低机位的静止空镜",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是方向：摄影机从高处俯拍，左边黑色的墙沿从左上角一路斜切到底部，整个画面是倾斜的，不是正面的舞台。二是对抗：台阶上满是倒下的人，中间一位老妇却站着张开手，右边的铁灯柱笔直竖立，斜与直、倒与立在一帧里互相冲突。这样充满张力的单帧，正是用来和下一个方向相反的镜头快速对撞的。画面里有人物、有动作，不是空镜；机位很高，也不是低机位。",
+      "elements": [
+        "composition",
+        "time_motion"
+      ]
+    },
+    {
+      "id": "id-3-5-03",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 3,
+      "title": "拍下来的舞台",
+      "question": "下面两张画面，哪一张更接近早期电影那种「拍下来的舞台」？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "melies-trip-to-the-moon-1902",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "keaton-general-cannon-1926",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 是拍下来的舞台。依据一：A 的主体是一个正对镜头、占满画面中央的圆形月亮，月面上的脸和两侧翻卷的云都是平面的画，像剧场的布景板。依据二：A 的奇观来自布景里的特技（炮弹扎进眼睛），机位就是观众席的正面视角。B 虽然机位也朴素，但背景是真实的田野、树林和木栅栏，人物站在实物臼炮旁，摄影机选的位置是为了把人和炮之间的完整动作关系看清楚——这是在拍真实空间里的动作，而不是拍舞台。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-5-04",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 4,
+      "title": "哪一刀被看见了",
+      "question": "每一组是两个紧挨着的镜头。哪一组更像 1960 年前后法国新浪潮的剪法？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-cut-continuity.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-cut-jump.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 是跳切。依据一：B 的两个框景别相同、背景相同，人却从左框的偏左位置突然出现在右框的偏右位置，中间缺了一段动作。依据二：背景街边的方块也跟着错开了，说明镜头被剪掉了一截，而不是换了角度。A 是古典的正反打：左框里的人朝右看，右框里的人朝左看，各自肩后露出对方的背影，两个镜头的视线方向接得上，剪辑因此几乎察觉不到——这正是新浪潮要打破的规矩。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "id-3-5-05",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 5,
+      "title": "三种取景",
+      "question": "三张取景示意里，哪一张最接近 1950 年代小津安二郎的室内画面？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-painted.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-low.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-handheld.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 最接近。依据一：B 的地面线压在画面底部附近，说明摄影机放得很低；画面完全水平、左右对称，门框和横梁一层层套住深处的那一格。依据二：深处两个坐着的人并排朝同一方向，画面安静、没有倾斜。A 的墙面和门洞都是歪斜的尖角形，地上画着锯齿亮块，那是表现主义的布景；C 的地平线整个歪了，人被裁在边上只露半身，是手持摄影机在街头抓拍的样子，更接近新浪潮。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-3-6-01",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 1,
+      "title": "版画里的神庙",
+      "question": "这件版画里的建筑用的是哪一种建筑语言？写出你在画面上看到的依据。",
+      "work": "piranesi-pantheon-1761",
+      "options": [
+        {
+          "key": "A",
+          "label": "古典（古罗马）：柱式加上圆筒与穹顶",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "哥特：尖拱与飞扶壁",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "巴洛克：起伏扭动的曲面立面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代主义：框架与玻璃",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。第一，正面是一排粗大的圆柱托着三角形山花，柱头上能看到卷曲的叶饰，这是科林斯柱式的门廊。第二，门廊后面接着一个巨大的圆筒形墙体，上面盖着低矮的穹顶：希腊式的柱廊接上罗马人的圆筒与穹顶，正是古罗马的做法。画面里没有一处尖拱，排除哥特；山花和柱廊的轮廓都是直线，立面没有凹凸起伏，排除巴洛克。屋顶两端那两座小钟楼和门廊、穹顶的语言并不一致，像是另一个时代添上去的，不影响判断。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-6-02",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 2,
+      "title": "老照片里的门",
+      "question": "这张 1857 年的老照片拍的是一座教堂的入口。它属于哪种建筑语言？写出依据。",
+      "work": "negre-chartres-portal-1857",
+      "options": [
+        {
+          "key": "A",
+          "label": "古典柱式",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "哥特",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "文艺复兴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代主义",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "先看门洞两侧：人像被拉得又细又长，紧贴着细柱站立，像整根柱子化成了人，竖向的线条压倒一切。再看门洞上方：几圈拱边一层层向里退进，每一圈都排满小雕像，拱顶略微收成尖形，中间半圆区域刻着坐像和两排人物，墙面被雕刻占满。这是哥特教堂门廊的做法。它属于哥特的早期，拱还不太尖，人像也比后来的僵直；但它没有古典柱式那样的柱头、檐部与统一比例，也没有文艺复兴那种安静的圆与方。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-6-03",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 3,
+      "title": "巨柱的长廊",
+      "question": "这幅画画的是一处巨大柱廊的内部。它的空间意图更接近哪一种风格？",
+      "work": "robert-colonnade-st-peters-1769",
+      "options": [
+        {
+          "key": "A",
+          "label": "哥特：把墙变成光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "巴洛克：用超人尺度的柱廊制造戏剧性",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "现代主义：墙不承重，平面自由",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "东亚木构：院落沿中轴展开",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是尺度：右下角歇脚的士兵坐在地上，还够不到柱础上方多少，柱子粗得像塔，好几排巨柱一直推向远方，人被压得很小。二是光与纵深：带方格凹饰的筒形拱顶从近处一路收向远处的亮口，右边一根柱子被光照亮，其余沉在暗里，像舞台布景。这些都是为了让人震撼。它并不想让墙消失（哥特），也不是让墙获得自由（现代主义）；东亚木构也不会用这样的石柱与筒拱。",
+      "elements": [
+        "form_space",
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-6-04",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 4,
+      "title": "哪面墙不承重",
+      "question": "下面两座建筑，哪一座的墙不承担屋顶的重量？写出你看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "miesvanderrohe-barcelona-pavilion-1929",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "baldus-notre-dame-1852",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看 A：屋顶是一块薄板，板下立着几根细细的柱子；绿色石墙、玻璃墙的位置并不和屋顶边缘对齐，左边那道浅色长墙甚至一直伸到屋顶外面去。墙只是隔断，挪走也不会塌。看 B：教堂的高墙之所以敢开大窗，是因为右半边那一排飞扶壁在外面顶着，墙和扶壁一起承担拱顶的重量；左端两座方塔更是实打实的厚石墙。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-6-05",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 5,
+      "title": "崖壁上的楼",
+      "question": "这座贴着崖壁建造的楼属于哪一种建筑传统？写出依据。",
+      "work": "thomson-yuen-fu-monastery-1873",
+      "options": [
+        {
+          "key": "A",
+          "label": "哥特",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "东亚木构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "现代主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "古典柱式",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是承重：挑出的走廊和楼层下面立着一根根细长的木柱，柱与柱之间只有栏杆和轻薄的板壁，看不到厚墙，重量全落在木框架上。二是屋顶：屋檐伸出墙面，两个屋角明显向上翘起，这是东亚木构屋顶的典型轮廓。它也不是现代主义：没有大片玻璃，没有混凝土平板，构件都是一根根木料；更没有古典柱式的柱头、檐部和石材。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-01",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 1,
+      "title": "老照片里的裙子",
+      "question": "这张老照片里，女子们的裙子体量主要堆在哪里？据此判断，照片最可能拍于哪个年代？请写出你在画面上看到的依据。",
+      "work": "anon-bustle-photo-1872",
+      "options": [
+        {
+          "key": "A",
+          "label": "1770 年代：裙子向两侧撑宽",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1810 年代：胸下高腰，裙身直落",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1870–1880 年代：裙子向身后突起",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "1920 年代：直筒低腰，裙长到膝",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "看右边那位侧身的女子：她身后、腰以下的裙子一层层堆起，向后突出一大截，前身却平而贴，这正是裙撑时代把体量推到身后的轮廓。再看左边那位坐着的女子：上衣又长又紧，一直包过胯部，裙下是一层层打褶的荷叶边。三人都是高领、长袖、裙子拖到地面，腰在自然位置。排除法：不是 A，两侧并没有撑宽；不是 B，腰没有提到胸下；不是 D，裙子都长到地面。馆方给这张照片定的年代是 1872–1886 年。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-02",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 2,
+      "title": "版画里的轮廓",
+      "question": "想象把这位女子身上的外套拿掉，只看里面那条长裙。它的外轮廓最接近哪个字母？说出你的依据。",
+      "work": "pichenot-robe-charmeuse-1913",
+      "options": [
+        {
+          "key": "A",
+          "label": "X：收腰、裙摆张开",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H：修长的柱形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "O：中段鼓起",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "Y：宽肩、下窄",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "从胸口往下看：紫色长罩衫和里面的白裙都顺着身体直直垂下，罩衫下缘的刺绣在小腿处横成一道，白裙到脚踝反而收拢，只在地上拖出一小段，没有任何被撑开的裙摆。腰部只在胸下有一道深色带子，并没有把腰掐细。肩也不宽，外套的毛边从肩一直垂到下摆，又加了两条竖线。肩、腰、下摆差不多宽，整个人是一根长条，所以是 H。这正是 1910 年代前后的直线化。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-03",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 3,
+      "title": "腰线在哪里",
+      "question": "下面两件衣服，哪一件的视觉腰线更低、更接近 1920 年代的轮廓？请指出你是从哪里看出腰线的。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "anon-evening-dress-1920",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "anon-gown-1840",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 的肩、腰、下摆几乎一样宽，身上没有任何收腰的地方；最强的横向分界是身前那块装饰下缘的黑色宽带，横在臀部，眼睛就把这里当成腰；裙子短到膝盖附近，露出小腿。B 胸前两道饰边从两肩斜收，在自然腰处汇成一个向下的尖，腰明显被收细，下面的裙子鼓成钟形一直拖到地上。腰掉到胯部、裙长到膝，是 1920 年代的两条标志，所以是 A。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-04",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 4,
+      "title": "平面还是立体",
+      "question": "这件衣服的裁剪逻辑属于哪一种？请找出画面上能支持你判断的两处地方。",
+      "work": "anon-kimono-1905",
+      "options": [
+        {
+          "key": "A",
+          "label": "西方立体裁剪：按身体曲线裁片，用省道塑形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "东亚平面裁剪：直线布片拼合，靠穿法成形",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "第一，肩线从左袖口到右袖口是一条水平直线，两只大袖是垂下来的长方形，袖边笔直。第二，衣身正中那条竖缝从领下直通下摆，两侧也只有直线接缝，找不到一处为胸、为腰而弯的曲线或三角形省道。第三，图案像画在一张大纸上，扇面和飘带跨过中缝连成一片，只有平放时才能这样构图。下摆向两边张开，是展示架把衣襟拉开的结果，布边本身仍是直的。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-05",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 5,
+      "title": "哪一个是新风貌",
+      "question": "下面两个抽象剪影里，哪一个对应 1947 年在巴黎发布、被称为「新风貌」的那种轮廓？说出你比较了哪几个部位。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c37-id-xshape.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c37-id-hshape.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "比三处就够了。肩：A 圆而窄，向下溜；B 平直。腰：A 收到全身最细，腰下还鼓起一圈；B 从肩到下摆一样宽，没有腰。裙：A 的裙摆张开到小腿，比肩宽得多；B 是一根直筒，停在膝盖附近。细腰加大摆、上下都展开的 X 型，就是新风貌；B 那种不收腰的直身更接近 1920 年代或 1960 年代。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-1-01",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 1,
+      "title": "哪张是退远用长焦拍的",
+      "question": "两张示意图里，前景的人一样大，背后是同一条街。哪一张是摄影者往后退、换长焦拍的？说出你在画面上看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c41-id-scene-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c41-id-scene-b.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看人背后的东西，不看人。第一，B 里只剩一座房子，它的窗户和人头差不多大，屋顶被上边切掉；A 的地平线上排着八座小房子，每座都比人头小。退远换长焦，视角变窄，背景里收进的东西变少，留下的那一部分就被放大、贴到人身后。第二，B 的房子线条发虚，A 的房子线条是实的：长焦在同样光圈下更容易把背景化开。回头对照本章那对铜像照片，上图与下图正是 A 与 B 的关系。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-1-02",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 2,
+      "title": "相机放在多高",
+      "question": "这张街景的相机大约放在什么高度？说出画面上的依据。",
+      "work": "talbot-boulevards-paris-1843",
+      "options": [
+        {
+          "key": "A",
+          "label": "从高处往下看",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "和路上行人的眼睛差不多高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "从低处往上看",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "三处可以看出来。第一，右下那家店门口的遮阳篷，我们看到的是它斜斜的顶面，而人站在街上只能看到篷子的下沿。第二，街心那辆小车，看得到车顶，车子四周的路面也一览无余。第三，石子路面占了画面下方很大一块，一直铺向远处的楼脚：相机越高，地面露得越多。所以相机是从楼上的窗口往下拍的，不是站在街上平视。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-1-03",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 3,
+      "title": "同一组里哪张最远",
+      "question": "这四张出自同一次拍摄。哪一张拍摄者离得最远、画面里帐篷外的环境最多？说出依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "lange-migrant-mother-1936",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "lange-migrant-mother-8b29523-1936",
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": "lange-migrant-mother-8b29525-1936",
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": null,
+          "work": "lange-migrant-mother-8b29527-1936",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "C 是唯一看得到全身的一张：母亲的裙摆一直落到沙地上，左上大半幅是帐篷的布面，前景横着一只木箱和一个平底盘，右边木杆外是空地和远处的树。B 是横幅，人在膝盖处被切断，右侧还留着一片空地；D 是方幅，油灯和纸箱还在，远处只剩右缘一窄条；A 只剩脸、手和两个孩子的背，环境只剩右缘一截支杆。从 C 到 A，拍摄者一步步走近，框外的东西越来越多。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-1-04",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 4,
+      "title": "焦点落在哪里",
+      "question": "这张近距离肖像里，最清楚的是哪一处？说出你怎么判断的。",
+      "work": "cameron-herschel-1867",
+      "options": [
+        {
+          "key": "A",
+          "label": "头顶外缘的白发",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "眼睛和鼻梁一带",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "下巴下面的白领巾",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "画面下方的深色衣服",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "比较边缘。眼睛周围的皱纹、下眼袋的线和鼻梁上的折痕都能一条条分开，左眼里还有一个小小的亮点；往外走，白发的边缘化成一圈发光的雾，看不出一根根的发丝；白领巾的边是软的；衣服干脆和暗背景融在一起。清晰从眼睛向四周很快衰减，说明景深很浅、焦点落在眼睛一带：拍摄者让你先看的，就是这双眼睛。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-1-05",
+      "type": "identify",
+      "chapter": "4.1",
+      "order": 5,
+      "title": "这抹红是怎么来的",
+      "question": "这张 1850 年代的肖像照片上有红色。这颜色最可能是怎么来的？说出画面上的依据。",
+      "work": "anon-workman-red-shirt-1855",
+      "options": [
+        {
+          "key": "A",
+          "label": "照片拍好后手工涂上去",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "三张分色底片合成",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "用彩色胶卷拍的",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看颜色落在哪里、怎么落的。第一，只有衬衫是砖红，脸颊有一点淡淡的肉粉，背景、头发和裤子都还是银灰：真正的彩色照片会把每样东西的颜色都记下来。第二，红色像一层薄薄刷上去的颜料，深浅一块一块的，并不跟着衣褶的明暗走，而那两条白背带被留成了白色，像是绕着它们涂的。再加上年代：彩色胶卷要到二十世纪三十年代才出现。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "id-4-2-01",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 1,
+      "title": "认媒材：金底木板",
+      "question": "这幅画最可能用什么媒材画成？说出你在画面上看到的依据。",
+      "work": "memmi-madonna-child-1350",
+      "options": [
+        {
+          "key": "A",
+          "label": "木板上的蛋彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布面油画",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "纸上透明水彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "墙上的湿壁画",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。第一，背景是一整片金：金面上布满细裂纹，两圈光环的边上压着一圈圈花纹，尖拱形的边框和画面连成一体——这是在木板上先打白底、再贴金箔的做法，画布和纸上做不出来。第二，颜色是一块块平铺的：圣母的深蓝斗篷几乎没有冷暖起伏，衣边和领口的金色花纹一笔一笔描出，边缘清清楚楚，没有油彩那种融开的过渡。克利夫兰艺术博物馆的记录是：杨木板上的蛋彩与金。",
+      "elements": [
+        "texture",
+        "color"
+      ]
+    },
+    {
+      "id": "id-4-2-02",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 2,
+      "title": "认媒材：山间小屋",
+      "question": "这幅画最可能用什么媒材画成？说出你在画面上看到的依据。",
+      "work": "sargent-austrian-tyrol-1911",
+      "options": [
+        {
+          "key": "A",
+          "label": "透明水彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布面油画",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "木板蛋彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "湿壁画",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "先找最白的地方：右上角那朵云、远处雪山最亮的一块、前景两片屋顶上的白，都是没上色的纸，四周的蓝和灰绕着它们画，边缘毛毛的。白是留出来的，不是加上去的。再看左边的墙面和前景的石头：颜色是透明的，能看见下面一层透上来，颜色在边缘干成一圈深线，这是水渍。油画和蛋彩的白要靠白颜料画上去，也不会留下水渍。克利夫兰艺术博物馆的记录是：水彩，少量石墨。",
+      "elements": [
+        "texture",
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-2-03",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 3,
+      "title": "猜尺幅：马群",
+      "question": "这幅画的原作大约有多宽？说出画面上的依据。",
+      "work": "bonheur-horse-fair-1852",
+      "options": [
+        {
+          "key": "A",
+          "label": "不到 50 厘米",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "约 1.5 米",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "超过 5 米",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "第一条线索是画框：画框的木条一般不过十几厘米宽，在这张照片里却只是四周一圈细边，说明画面比画框大得多。第二条是画法：地面的尘土、马的鬃毛、天上的云都是又宽又松的笔，可几十匹马和十来个人仍然各有完整的形——宽笔在很大的画面上才会显得细。第三，构图横着展开，眼睛要从左走到右才看得完马群。原作 244.5 × 506.7 厘米，前排的马在画上约有一米多高。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-2-04",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 4,
+      "title": "猜尺幅：椭圆肖像",
+      "question": "这幅肖像的原作大约有多大？说出画面上的依据。",
+      "work": "hilliard-young-man-1588",
+      "options": [
+        {
+          "key": "A",
+          "label": "约 4 厘米高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "约 40 厘米高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "约 2 米高",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "最直接的线索在顶上：椭圆框上有一个挂环，它的大小和画中人的脸差不多。挂环是穿链子用的，只有指尖大，这张脸也就只有指尖大。第二，背景是一整片平涂的蓝，脸和蕾丝领子却细得像用针点出来，看不到任何笔触——画越小，笔触越藏得住。第三，灰色背景上能看到框投下的影子，它是一件被拿起来、放下的小物件，不是挂在墙上的画。大都会博物馆记录的尺寸是 40 × 33 毫米，画在羊皮纸上，是可以戴在身上的肖像微型画。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-2-05",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 5,
+      "title": "这幅画的状态",
+      "question": "关于这幅祭坛画现在的样子，哪一项最符合画面？说出画面上的依据。",
+      "work": "reni-adoration-magi-1642",
+      "options": [
+        {
+          "key": "A",
+          "label": "画完很久了，颜色整体褪掉",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "没有画完：有些部分只有底色和单色的形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "从墙上揭下来的湿壁画残片",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "褪色会让整幅画一起变淡，而这里是有的地方完整、有的地方几乎没画：右边那人的红斗篷、圣母的衣服颜色饱满，左上方的棚屋却只有几块灰褐色，右下角几个人物也只有单色的明暗。第二，整幅画底下透出一层发银的灰底，天空和衣褶里到处都能看到它。第三，画边是完整的拱形，不是残片的断口。克利夫兰艺术博物馆说明：画家去世时它还在画室里，有些人物没有上色，天使右膝上方还能看到画家改动过的狗头。",
+      "elements": [
+        "color"
+      ]
+    },
+    {
+      "id": "id-4-3-01",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 1,
+      "title": "哪件是给远处看的",
+      "question": "下面三件，哪一件是为了让人在几米之外、几秒之内读懂而设计的？说出你在版面上看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "toulouselautrec-moulin-rouge-1891",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "morris-well-worlds-end-1896",
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": "minard-carte-figurative-1869",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看三处。A：中部一条黑色剪影带、前面一团白裙、左边一块亮黄、最下几行最大的红字——缩到指甲盖大也分得清，颜色只有五六种，边界都很硬。B：两页布满黑白藤蔓花边，正文字小行密，远看只剩一片灰，要捧在手里读。C：两条带子之外全是细小的手写法文、地名和数字，要对着说明慢慢读才懂。只有 A 的第一层信息在远处成立。",
+      "elements": [
+        "composition",
+        "typography"
+      ]
+    },
+    {
+      "id": "id-4-3-02",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 2,
+      "title": "哪一版先看到名称",
+      "question": "同一份活动信息排了三版。站远看，哪一版最先被看到的是活动名称？说出版面上的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-b.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-title-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 里活动名称分两行排，是全版最大最粗的字，放在蓝圆下方的空白里，周围没有东西和它抢；时间降一级，地点再降一级。A 里最大最粗的是「周六」两个字，活动名称只是中部一行小字，远看第一眼读到的是日期。C 里蓝底和红圆占去三分之二，四行字一样大，名称没有被拉开，远看只剩一块蓝和一个红圆。",
+      "elements": [
+        "typography",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-03",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 3,
+      "title": "层级第一位",
+      "question": "站远看这张海报，层级第一位是什么？",
+      "work": "lissitzky-red-wedge-1919",
+      "options": [
+        {
+          "key": "A",
+          "label": "刺入白圆的红色三角形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "几组西里尔字母",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "四周散落的小方块和细条",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "红三角是全幅面积最大的单一色块，也是唯一一大块饱和的红；它从左上斜着伸向画面中央，尖端正顶着白圆，方向感最强。字母都比它小得多，黑字或小块红字散在三角形和圆的边上，要走近才读得出；小方块和细条更小，只给大形添节奏。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-04",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 4,
+      "title": "带子的宽度",
+      "question": "看这张图的下半部分：浅红和黑色带子的宽度代表什么？",
+      "work": "minard-carte-figurative-1869",
+      "options": [
+        {
+          "key": "A",
+          "label": "当时的气温",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "军队的人数",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "行军的天数",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "依据都在图上：下半标题下第一段法文说明写着带宽按一毫米代表一万人，红色表示进入俄国的人，黑色表示撤出的人；带子旁边竖写着数字，左边起点写 422,000，右上角莫斯科写 100,000，黑带回到左边时写 10,000。气温另有一条折线画在最下方的表格里，日期标在折线上，都不靠带宽表示。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-05",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 5,
+      "title": "一根红条是什么",
+      "question": "这张图里，每一根红色横条代表什么？",
+      "work": "dubois-acres-of-land-1900",
+      "options": [
+        {
+          "key": "A",
+          "label": "一个县",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "一年",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "一户人家",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "左边一列手写数字是年份，从 1874 排到 1899，每个年份右侧正好对着一根红条（1880 之后直接跳到 1882，那一年就没有条）。第一根红条里写着 338,769，最后一根写着 1,062,223，顶部标题写的是土地英亩数：条长是当年的英亩数，一根条就是一年。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-3-06",
+      "type": "identify",
+      "chapter": "4.3",
+      "order": 6,
+      "title": "缩小后还认得出",
+      "question": "下面三个标志，每个都从左到右画成原大、缩小、很小三种尺寸。哪一个缩到很小时还认得出原来的样子？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-b.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c43-ex-mark-c.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 是一个实心方块叠一个红色实心圆：形少、边界硬，两种颜色明暗差得远，缩到最小仍是「方块里一个红点」。A 由九圈细线和十六条放射细线组成，原大时精致，缩小后细线挤成一团灰点，圈和线都分不出。C 的浅蓝灰圆和浅灰绿弧线深浅几乎一样，原大时靠颜色勉强分开，缩小后弧线消失，只剩一个淡色圆点；印成黑白时连原大都难分。",
+      "elements": [
+        "form_space",
+        "color"
+      ]
+    },
+    {
+      "id": "id-4-4-01",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 1,
+      "title": "景别：躺着的婴儿",
+      "question": "这一帧的景别是哪一种？说出画框切在哪里。",
+      "work": "eisenstein-potemkin-baby-1925",
+      "options": [
+        {
+          "key": "A",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "中景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "近景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "E",
+          "label": "特写",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "E"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。第一，婴儿的头和举到脸边的拳头占满了画面中部，画框连肩膀都几乎切掉了；第二，周围只剩左上角一点花边枕头和左下角一点藤编，看不出他在哪里、周围有谁。只有脸、没有环境，这是特写。如果是近景，至少会看到胸口和一部分婴儿车。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-02",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 2,
+      "title": "景别：原野上的人",
+      "question": "这一帧的景别是哪一种？说出人在画面里占多大。",
+      "work": "murnau-nosferatu-field-1922",
+      "options": [
+        {
+          "key": "A",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "中景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "特写",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "人影只是画面中下部一个很小的黑点，高度大约只有画面的十分之一，看不清脸和衣服；地平线压在下三分之一附近，上面全是天，原野和天空占了几乎整个画面。人小到只剩和环境的比例，这是大远景。全景里人虽然也完整入画，但会大到能看清姿势。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-03",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 3,
+      "title": "这个镜头离人多近",
+      "question": "这部片的其他镜头大多拍到人的全身。这一个镜头的景别是哪一种？",
+      "work": "porter-great-train-robbery-final-1903",
+      "options": [
+        {
+          "key": "A",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "近景（胸部以上）",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "画框切在胸口附近：上面是脸和宽檐帽，下面只到领巾和伸出的手，腿和脚完全看不到；人正面朝着镜头，脸几乎在画面中央，背景只是一片灰黑，没有任何环境。拍到全身的全景里，人通常只占画面高度的一半左右，而且脚下有地面。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-04",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 4,
+      "title": "摄影机在哪里",
+      "question": "拍这一帧时，摄影机大约在什么位置？说出画面上的依据。",
+      "work": "vertov-man-movie-camera-street-1929",
+      "options": [
+        {
+          "key": "A",
+          "label": "与行人的眼睛一样高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "贴近地面向上仰拍",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "在高处向下俯拍",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据：左边那排楼，看到的是屋顶和烟囱，不是墙和窗，说明摄影机比楼还高；画面顶端几乎没有天，路面像一块立起来的长三角从底边伸向远处；电车只有火柴盒大，行人缩成小黑点。如果摄影机和行人等高，会看到人的正面和大片天空；仰拍则会看到楼的底面和天。",
+      "elements": [
+        "composition",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-4-05",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 5,
+      "title": "画面有多宽",
+      "question": "这部 1922 年影片的画幅比最接近哪一个？可以对照上面三个空画框。",
+      "work": "murnau-nosferatu-field-1922",
+      "options": [
+        {
+          "key": "A",
+          "label": "1.33∶1",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1.85∶1",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "2.39∶1",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "量一下：画面宽大约是高的 1.3 倍，接近一个横放的方块，不像宽银幕那样扁长；四角的遮光是圆的，整个圆几乎碰到上下左右四条边，说明画框本身接近方形。宽银幕在 1950 年代才普及，在那之前的影片大多是接近 4∶3 的画幅。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-06",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 6,
+      "title": "视线接得上吗",
+      "question": "两个人面对面说话，下面两组都是「先拍一人、再切到另一人」。哪一组切过去后，两人的视线仍然对得上，让你觉得他们在看着彼此？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c44-eyeline-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c44-eyeline-b.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看两个人的脸朝哪边、站在画框哪一侧。B 组：第一格的人在左边、脸朝右，第二格的人在右边、脸朝左，两人的视线在两个镜头之间正好相对，摄影机始终在两人连线的同一侧。A 组：两个人都在左边、都朝右看，切过去后像是两人朝着同一个方向看，而不是彼此对望——摄影机越过了两人之间的轴线。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-5-01",
+      "type": "identify",
+      "chapter": "4.5",
+      "order": 1,
+      "title": "柱子有多高：找对尺子",
+      "question": "画面底部有三个人。要估计这些石柱有多高，下面哪种比法最可靠？说出你在画面上看到的依据。",
+      "work": "bechard-ramesseum-hypostyle-1870",
+      "options": [
+        {
+          "key": "A",
+          "label": "拿画面两侧最近的那根柱子，和地上的人直接比",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "找一根和那个站着的人差不多远的柱子，再拿人去比",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "不用比，看柱子在照片里占了多高就够了",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "比例尺要和被量的东西站在同一个深度。看两处：第一，左右两边最粗的那两根柱子离镜头最近，从底边一直顶出上边框，看上去最大，可它们比那个站着的人近得多，直接拿人去比会把柱子量得过高；第二，站着的人在画面中下部、靠近远处那尊倒卧的石像，大致在左边第四根柱子的深度。在照片上量这根柱子，从柱脚到伞形柱头大约是这个人的七倍；人若站得比它更远，实际倍数会小一些，但至少也有好几层楼高。C 不可靠：同一根柱子，镜头退远或换焦段，它在画面里占的高度就全变了。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-5-02",
+      "type": "identify",
+      "chapter": "4.5",
+      "order": 2,
+      "title": "光从哪一侧来",
+      "question": "这条廊道里，光主要从哪一侧进来？至少说出两处画面上的依据。",
+      "work": "bourne-pearl-mosque-aisle-1863",
+      "options": [
+        {
+          "key": "A",
+          "label": "左侧",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "右侧",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "正前方尽头的那扇小门",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "头顶的开口",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看三处。第一，画面最右边的柱子之间几乎是一片白，那是廊外的强光；左边柱间却是暗的。第二，左侧那一排柱子，朝右的那一面被照亮、发白，朝左的那一面落在暗里；越靠前的柱子，这种一亮一暗越清楚。第三，右边扶着柱子的人，身体在亮背景前成了一个深色剪影，轮廓的右缘被光勾出来。正前方尽头的小门是全画最黑的一块，光不从那里来；头顶是一层层实心的石拱，没有开口。",
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-5-03",
+      "type": "identify",
+      "chapter": "4.5",
+      "order": 3,
+      "title": "走进那道拱门之后",
+      "question": "如果从拍照的位置走进左边那道拱门，空间会怎样变化？说出画面上的依据。",
+      "work": "evans-gloucester-cloisters-1900",
+      "options": [
+        {
+          "key": "A",
+          "label": "进入一个比这里更高、更亮的大厅",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "先进入一段更低、更窄的过道，过道不远处就拐弯，看不到尽头",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "门后是一面实墙，走不过去",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "比三样东西。第一，高度：这道拱门的尖顶只到画面一半左右，上方的扇形拱顶却在画面最上部展开，门洞比你现在站的地方低得多。第二，门里面：能看到第二道更低的拱，一圈圈弧形的拱面往里退；拱里左侧有一块被光照亮的墙，再往里就是暗的——光在这里转了个弯，路也跟着转了。第三，地面：门里的地面一直延续进去，说明是一条能走的路，不是死墙。这就是本章说的「压」：先低、先暗、先窄，下一段会通向哪里，要走过去才知道。",
+      "elements": [
+        "form_space",
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-5-04",
+      "type": "identify",
+      "chapter": "4.5",
+      "order": 4,
+      "title": "同一个空间的另一个站位",
+      "question": "把这张照片和本页「代表作品」里那张白色坡道的照片对照：它是在哪里、朝什么方向拍的？",
+      "work": "wright-guggenheim-skylight-1959",
+      "options": [
+        {
+          "key": "A",
+          "label": "同一个圆厅：站在底层中央，几乎垂直向上拍",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "同一个圆厅：站在最高一圈坡道上，向下俯拍",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "另一座建筑：一个由同心圆台阶围成的下沉广场",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "依据有三。第一，画面中心是一块由放射状肋条分格的玻璃天窗，它是全画最亮的地方——光从这里来，镜头朝的是天，不是地；若是往下俯拍，中心会是一块暗的地面。第二，一圈圈白色弧带越靠中心越小、越密，这是越来越远的意思，栏板一层层向上退去。第三，坡道照片的顶上正是同样的格子天窗，而这张右下角露出的白色圆柱，也和坡道照片里贴着栏板的圆柱是同一种形。站在圆厅里沿坡道走的人，平时是侧着看、斜着看，不会看到这样完整的同心圆：这是只有把相机端到正中、垂直朝上才有的一张「标准像」。",
+      "elements": [
+        "form_space",
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-5-05",
+      "type": "identify",
+      "chapter": "4.5",
+      "order": 5,
+      "title": "哪一样能当尺子",
+      "question": "画面里没有站着的人。要判断这些坐像有多大，下面哪一样最适合当比例尺？说出依据。",
+      "work": "beato-abu-simbel-1860",
+      "options": [
+        {
+          "key": "A",
+          "label": "坐像腿边的小立像",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "坐像之间的那扇门洞",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "左下角坍落的那块巨石",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "门是为人做的：它至少要比人高，人才走得进去，所以门是建筑里最可靠的尺子。这扇门的下半截已经被一道沙坡掩住，露出来的部分只有门洞上段，在照片上量，最左边那尊坐像从头冠到脚，大约是门洞露出部分的三到四倍；而整扇门连同埋在沙里的部分，本来就要比人高出一截——坐像有多大，由此可以推想。A 不可靠：腿边的小立像也是雕像，雕刻者想把它做多大都可以。C 也不可靠：那块圆弧形的巨石，看起来正是左数第二尊坐像断下来的上身，它和坐像本身一样大，拿它去量等于用被量的东西量自己。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-01",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 1,
+      "title": "这条长裙是哪种廓形",
+      "question": "眯起眼睛，只看这条长裙的外轮廓。它最接近哪一种廓形？写下你是看哪几处得出的。",
+      "work": "vankerm-evening-gown-1894",
+      "options": [
+        {
+          "key": "A",
+          "label": "A 型：上窄下宽，一路放开",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H 型：上下一样宽的直筒",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "X 型：肩和下摆宽，腰窄",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "O 型：中段鼓起，两头收",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三处一起看：肩部两只鼓起的短袖把上身撑到最宽；尖角腰带那里收到最窄，宽度不到肩宽的一半；腰以下裙摆一路放开，到地面又和肩差不多宽。上宽、中窄、下宽，就是 X。容易误选 A，是因为只看了腰以下——别漏掉被袖子撑宽的肩。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-02",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 2,
+      "title": "左边那件是什么型",
+      "question": "只看画面左边那位女子的长裙（不看右边的斗篷）。它的廓形最接近哪一种？",
+      "work": "anon-gazette-bon-ton-eros-1924",
+      "options": [
+        {
+          "key": "A",
+          "label": "A 型",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H 型",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "X 型",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "从肩带往下描：胸口、胯部和下摆的宽度几乎一样，左右两条边是两条竖直线，像一个竖长方形；身上没有任何一处向里收的腰，下摆也没有向外张开。没有收腰、没有放摆，就是 H。画面中段那条宽带虽然打着褶，却没有把轮廓勒细。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-03",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 3,
+      "title": "腰线在哪里",
+      "question": "这条裙子的腰线落在身体的哪个高度？说出你在图上依据的位置。",
+      "work": "anon-dress-1795",
+      "options": [
+        {
+          "key": "A",
+          "label": "胸部正下方",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "自然腰",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "胯部",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两处依据：一是那条黄白条纹饰带紧贴在胸部下缘，离肩只有一掌宽；二是饰带以下裙身立刻直落到地，下面再没有任何收紧或分割的线。用头长量，这条线大约在第二个头长处，比自然腰高出将近一个头长。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-04",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 4,
+      "title": "哪一件是平面裁剪",
+      "question": "下面两件衣服，哪一件主要用平面裁剪做成——由直边的布片拼起来，拆开后能摊成一个平面？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "anon-noh-costume-1675",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "vankerm-evening-gown-1894",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 摊开是一个 T：袖子和衣身的边全是直线，袖子是两块长方形，正中一道竖直的缝把两幅布接起来，上面的花树还跨过这道缝连成一棵。B 的上身贴着胸和腰鼓起又收紧，尖角腰带下的裙子越往下越宽——这些曲面只能靠边缘弯曲的裁片缝出来，拆开后摊不平。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-05",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 5,
+      "title": "摊开会是什么形",
+      "question": "画中这件衣服是穿在身上的。如果把它脱下来摊平，你认为它更可能是哪一种形状？说出画面上的依据。",
+      "work": "breitner-girl-white-kimono-1894",
+      "options": [
+        {
+          "key": "A",
+          "label": "由直边长方形拼成的 T 字形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "收腰、贴合身体曲线的立体形",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两处依据：右侧那只垂下来的袖子，下缘是一条平直的边，转角接近直角，是一块挂在手臂上的长方形；全身找不到一条收腰的线，胸、腰、膝的形状全由躺姿和布的堆叠给出，衣服本身没有塑形。布在身上起伏，是身体撑起来的，不是裁出来的。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-6-06",
+      "type": "identify",
+      "chapter": "4.6",
+      "order": 6,
+      "title": "这是成衣还是待裁的料",
+      "question": "这件织物是已经缝好的衣服，还是还没裁开的料子？说出你在图上看到的依据。",
+      "work": "anon-uncut-robe-1890",
+      "options": [
+        {
+          "key": "A",
+          "label": "已经缝好的衣服的一部分",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "还没裁开、刺绣已按衣片位置绣好的料子",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "第一，金线勾出的那条边从右上斜着下来、再竖直落下，围出一块衣片的形状，刺绣只在这条线以内，线外是大片空白——如果已经裁好，空白部分早被剪掉了。第二，整幅料子是一个规整的竖长方形，四边是布的原边，找不到领口、袖口或缝合的接缝。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-7-01",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 1,
+      "title": "认皴法：主峰的石面",
+      "question": "这幅立轴主峰上的山石，笔触最接近哪一种皴法？说出你在画面上看到的依据。",
+      "work": "litang-whispering-pines-1124",
+      "options": [
+        {
+          "key": "A",
+          "label": "雨点皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "卷云皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "斧劈皴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "披麻皴",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "放大看主峰中段（画面正中，约在高度四成到六成之间）。第一，石面被切成一块块有棱角的面，每一块的上缘是一道斜下的硬边，像斧子劈开的断面；第二，笔是侧锋斜着刷下去的，一笔就带出一个小块面，块与块之间留出窄窄的亮缝。它不是密密点出来的（雨点皴），不回旋打卷（卷云皴），也不是又长又松的平行线（披麻皴）。山石因此显得方、硬、坚实。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-7-02",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 2,
+      "title": "纸本还是绢本",
+      "question": "这两幅画，哪一幅画在纸上？至少说出两处看得见的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "nizan-rongxi-1372",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "litang-whispering-pines-1124",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看底子和墨。第一，底色：A 的底子浅、偏暖白；B 整幅是深褐色，放大能看到细密的横竖织纹，还有一道道细小的折裂——绢年久变深、容易起折裂。第二，墨：A 远山上的干笔擦过之处墨色发灰，带着细碎的飞白，墨边微微毛开，这是笔在吸墨的纸面上摩擦的痕迹；B 的墨一层层罩上去，块面边缘平整，像浮在一层织物上。台北故宫著录：A 本幅为纸，B 为绢。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-7-03",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 3,
+      "title": "三处字印的先后",
+      "question": "画面上方有三处：最右一行短款、中间一大段长题、压在长题上的一方大红印。它们出现的先后是？说出依据。",
+      "work": "nizan-rongxi-1372",
+      "options": [
+        {
+          "key": "A",
+          "label": "短款 → 长题 → 大印",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "长题 → 短款 → 大印",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "大印 → 短款 → 长题",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据都在画上。第一，最右一行短款写着「壬子岁七月五日云林生写」，壬子是 1372 年。第二，中间长题里一行末尾有小字「甲寅三」月，甲寅比壬子晚两年，长题末尾署「云林子识」——是同一个人两年后补写的。第三，大红印盖在长题左上角，印色压在几个字的墨迹上面，字被印盖住，所以印比字晚；印文可辨出「乾隆」二字，是清宫入藏后盖的。台北故宫著录也记：1372 年作画，1374 年补题。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-7-04",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 4,
+      "title": "这几行大字是谁写的",
+      "question": "马的右边，另一段纸上写着两行大字。它最可能是什么？说出依据。",
+      "work": "hangan-night-shining-white-colophons-750",
+      "options": [
+        {
+          "key": "A",
+          "label": "画家作画时的自题",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "后来的观者看画时留下的题记",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "装裱时匠人写的标签",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "凭位置和内容。位置：这几行大字不在画马的那张纸上，而在右边另接的一段纸上，纸色更浅，与画心之间有一道接缝。内容：能读出「绍兴戊午」「同观于凝香阁」，并有「向子諲」的署名——「同观」是看画的人记下「我们一起看过」，绍兴是南宋的年号，戊午为 1138 年，而这张画是唐代的，相隔近四百年。笔迹也和画心右上那行小字题名完全不同。装裱匠人的标签不会写看画的经过。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-7-05",
+      "type": "identify",
+      "chapter": "4.7",
+      "order": 5,
+      "title": "画心尽头那一条",
+      "question": "这是一卷画的画心末端。图左边那条没有画的浅黄窄条是什么？说出依据。",
+      "work": "guoxi-old-trees-1080",
+      "options": [
+        {
+          "key": "A",
+          "label": "拖尾的题跋纸",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "隔水",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "画心里的留白",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "引首",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两个依据。第一，材质和颜色：窄条更黄、更亮，四边是笔直的裁边，上面没有一笔墨，也没有右边画绢那种暗褐的旧色——画心里的留白会和画同一块绢、同一种旧色。第二，接缝与印：窄条和画之间是一道笔直的接缝，接缝附近盖着几方印；它在画心之后，所以不是卷前的引首。再往左才是写满字的拖尾，窄条本身没有字，所以也不是题跋纸。这条隔在画与题跋之间的裱料，就是隔水。",
+      "elements": [
+        "time_motion"
+      ]
+    }
+  ]
+}

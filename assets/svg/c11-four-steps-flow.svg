@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+  <title>四个上下排列的方框由向下的箭头连接，依次写着感受、描述、分析、判断及各自的一句做法</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="10" width="320" height="58" rx="8"/>
+    <rect x="20" y="92" width="320" height="58" rx="8"/>
+    <rect x="20" y="174" width="320" height="58" rx="8"/>
+    <rect x="20" y="256" width="320" height="58" rx="8"/>
+    <line x1="180" y1="68" x2="180" y2="88" marker-end="url(#arr)"/>
+    <line x1="180" y1="150" x2="180" y2="170" marker-end="url(#arr)"/>
+    <line x1="180" y1="232" x2="180" y2="252" marker-end="url(#arr)"/>
+  </g>
+  <g fill="#C8553D">
+    <circle cx="46" cy="39" r="13"/>
+    <circle cx="46" cy="121" r="13"/>
+    <circle cx="46" cy="203" r="13"/>
+    <circle cx="46" cy="285" r="13"/>
+  </g>
+  <g fill="#FFFFFF" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="46" y="44">1</text>
+    <text x="46" y="126">2</text>
+    <text x="46" y="208">3</text>
+    <text x="46" y="290">4</text>
+  </g>
+  <g fill="currentColor" font-size="16" font-weight="bold">
+    <text x="72" y="34">第一眼感受</text>
+    <text x="72" y="116">描述</text>
+    <text x="72" y="198">分析</text>
+    <text x="72" y="280">判断</text>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="72" y="56">看 10 秒，写下一个词，不修改</text>
+    <text x="72" y="138">只说手指指得到的东西</text>
+    <text x="72" y="220">哪些看见的东西造成了那种感觉</text>
+    <text x="72" y="302">做得好不好，依据是什么</text>
+  </g>
+</svg>

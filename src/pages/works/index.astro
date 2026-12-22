@@ -1,0 +1,57 @@
+---
+// T-WALL 作品墙：领域 / 年代 / 视觉要素筛选（组内或、组间与），状态写进查询串
+import Base from '../../layouts/Base.astro';
+import Stage from '../../components/Stage.astro';
+import { works, creatorLine, eraKey, readSvg } from '../../lib/data';
+import { FIELDS, ERAS, ELEMENTS } from '../../lib/toc.mjs';
+import { workUrl } from '../../lib/url';
+const list = [...works].sort((a, b) => (a.date?.start ?? 0) - (b.date?.start ?? 0) || (a.id < b.id ? -1 : 1));
+const groups = [
+  { key: 'field', name: '领域', items: FIELDS.map(([k, z]) => [k, z]) },
+  { key: 'era', name: '年代', items: ERAS.map(([k, z]) => [k, z]) },
+  { key: 'el', name: '视觉要素', items: ELEMENTS.map(([k, z]) => [k, z]) },
+];
+---
+<Base title="作品墙" navKey="works">
+  <div class="wrap wide">
+    <header class="page-head">
+      <h1>作品墙</h1>
+      <p class="stats">共 <span data-wall-count>{list.length}</span> / {list.length} 件</p>
+    </header>
+    <div class="wall-bar" data-wall-bar>
+      <div class="row">
+        {groups.map((g) => <button class="btn small" type="button" data-wall-open={g.key} aria-haspopup="dialog">{g.name} ▾</button>)}
+        <label class="only-fav"><input type="checkbox" data-wall-fav />只看已收藏</label>
+      </div>
+      <div class="picked" data-wall-picked hidden></div>
+    </div>
+    <div class="sheet-wrap" hidden data-wall-sheet>
+      <div class="scrim" data-wall-close></div>
+      <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="wall-sheet-h">
+        <h4 id="wall-sheet-h" data-wall-sheet-title>筛选</h4>
+        <p class="sub">可以多选；同一组里任一符合即显示</p>
+        {groups.map((g) => (
+          <div class="chips" data-wall-group={g.key} hidden>
+            {g.items.map(([k, z]) => <button class="chip" type="button" data-k={k} data-z={z} aria-pressed="false">{z}</button>)}
+          </div>
+        ))}
+        <div class="sheet-actions"><button class="btn primary" type="button" data-wall-close>完成</button><button class="btn ghost" type="button" data-wall-clear-group>清除这一组</button></div>
+      </div>
+    </div>
+    <div class="wall" data-wall>
+      {list.map((w, i) => {
+        const svg = w.embed !== 'image' && w.diagram_svg ? readSvg(w.diagram_svg) : null;
+        return (
+          <a class="wcard" href={workUrl(w.id)} data-w={w.id} data-field={w.field} data-era={eraKey(w)} data-el={(w.elements || []).join(' ')}>
+            <span class="cv">
+              {w.embed === 'image' ? <Stage w={w} tier="thumb" band={false} eager={i < 4} /> : svg ? <><span class="corner">示意图</span><Fragment set:html={svg.html} /></> : <span class="lo">仅链接<br />{w.title.zh}</span>}
+            </span>
+            <span class="nm">{w.title.zh}{w.part_label && ` · ${w.part_label}`}</span>
+            <span class="by">{creatorLine(w)} · {w.date?.display}</span>
+          </a>
+        );
+      })}
+    </div>
+    <p class="wall-empty" data-wall-empty hidden>没有符合条件的作品。<button class="btn small" type="button" data-wall-clear>清除筛选</button></p>
+  </div>
+</Base>

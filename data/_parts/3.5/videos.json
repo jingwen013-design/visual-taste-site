@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-criterion-notorious-famous-shot",
+      "title": {
+        "zh": "摄影指导约翰·贝利谈《美人计》里最著名的一个镜头",
+        "original": "John Bailey on the Most Famous Shot in NOTORIOUS"
+      },
+      "channel": "CRITERION",
+      "channel_url": "https://www.youtube.com/@criterioncollection",
+      "kind": "video_essay",
+      "youtube_id": "_ixU1RElMzI",
+      "url": "https://www.youtube.com/watch?v=_ixU1RElMzI",
+      "start": 0,
+      "end": null,
+      "duration": 190,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "3 分钟。摄影指导讲希区柯克一个极难拍的长镜头：留意镜头怎样从大厅全景一路把你的眼睛带到一个小细节上，却不让你觉得被摆布。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-studiocanal-breathless-trailer",
+      "title": {
+        "zh": "《筋疲力尽》60 周年修复版预告片",
+        "original": "BREATHLESS - HE Trailer - Directed by Jean-Luc Godard"
+      },
+      "channel": "StudiocanalUK",
+      "channel_url": "https://www.youtube.com/@studiocanaluk",
+      "kind": "trailer",
+      "youtube_id": "iAuqDI4EAl4",
+      "url": "https://www.youtube.com/watch?v=iAuqDI4EAl4",
+      "start": 0,
+      "end": null,
+      "duration": 78,
+      "language": "fr",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "78 秒的发行方官方预告片。留意街头实景、晃动的手持镜头，以及镜头之间突然的跳跃。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-janus-seven-samurai-trailer",
+      "title": {
+        "zh": "《七武士》4K 修复版官方预告片",
+        "original": "SEVEN SAMURAI - Official 4K Restoration Trailer"
+      },
+      "channel": "JANUS",
+      "channel_url": "https://www.youtube.com/@janusfilmsnyc",
+      "kind": "trailer",
+      "youtube_id": "fRUsjrkGs_A",
+      "url": "https://www.youtube.com/watch?v=fRUsjrkGs_A",
+      "start": 0,
+      "end": null,
+      "duration": 98,
+      "language": "ja",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "98 秒的发行方官方预告片。留意一个画面里同时有几层在动：天气、人群、单个人物和摄影机。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>四座抽象殿屋的正立面并排：第一座屋顶四面坡，屋脊比檐口短很多，两端斜收；第二座下半段斜收，上半段两端变成竖直的山面；第三座屋顶两面坡，屋面两端伸出墙外；第四座屋面两端与墙齐平，墙头高出屋面；下方橙色箭头从左到右表示等级由高到低</title>
+  <defs>
+    <marker id="rh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#E07B39"/></marker>
+  </defs>
+  <g fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <!-- 庑殿 -->
+    <path d="M6 110 L30 66 L60 66 L84 110 Z"/>
+    <rect x="16" y="110" width="58" height="46"/>
+    <!-- 歇山 -->
+    <path d="M92 110 L104 92 L104 66 L156 66 L156 92 L168 110 Z"/>
+    <line x1="104" y1="92" x2="156" y2="92" stroke-width="1"/>
+    <rect x="102" y="110" width="56" height="46"/>
+    <!-- 悬山 -->
+    <path d="M180 110 L180 66 L256 66 L256 110 Z"/>
+    <rect x="190" y="110" width="56" height="46"/>
+    <!-- 硬山 -->
+    <path d="M276 110 L276 66 L344 66 L344 110 Z"/>
+    <rect x="276" y="110" width="68" height="46"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3">
+    <path d="M272 112 L272 62 M348 112 L348 62"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="45" y="176">庑殿</text><text x="130" y="176">歇山</text><text x="218" y="176">悬山</text><text x="310" y="176">硬山</text>
+    <text x="45" y="50" font-size="11">四面坡</text><text x="130" y="50" font-size="11">下坡上山面</text><text x="218" y="50" font-size="11">屋面出墙</text><text x="310" y="50" font-size="11">墙包屋面</text>
+    <text x="180" y="24" font-size="11">从正面看屋脊与檐口的长短，以及两端怎样收头</text>
+  </g>
+  <line x1="30" y1="192" x2="330" y2="192" stroke="#E07B39" stroke-width="2.4" marker-end="url(#rh)"/>
+  <g fill="currentColor" font-size="10">
+    <text x="30" y="208">等级高</text>
+    <text x="330" y="208" text-anchor="end">等级低</text>
+    <text x="180" y="208" text-anchor="middle">同一形式做成上下两层檐，还要再高一级</text>
+  </g>
+</svg>

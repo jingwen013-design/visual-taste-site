@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img">
+  <title>竖长海报版面，五行文字字号、粗细相同，居中排列，上下间距相等</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="8" y="8" width="344" height="464" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+    <text font-size="15" x="180" y="150" text-anchor="middle">纸上的山水：宋元刻本与拓片展</text>
+    <text font-size="15" x="180" y="200" text-anchor="middle">2027 年 3 月 12 日 — 6 月 30 日</text>
+    <text font-size="15" x="180" y="250" text-anchor="middle">城市美术馆 二层东厅</text>
+    <text font-size="15" x="180" y="300" text-anchor="middle">门票 30 元，学生半价</text>
+    <text font-size="15" x="180" y="350" text-anchor="middle">主办 城市美术馆 · 协办 古籍保护中心</text>
+  </g>
+</svg>

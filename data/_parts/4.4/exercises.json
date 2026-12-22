@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-4-01",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 1,
+      "title": "景别：躺着的婴儿",
+      "question": "这一帧的景别是哪一种？说出画框切在哪里。",
+      "work": "eisenstein-potemkin-baby-1925",
+      "options": [
+        {
+          "key": "A",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "中景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "近景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "E",
+          "label": "特写",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "E"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。第一，婴儿的头和举到脸边的拳头占满了画面中部，画框连肩膀都几乎切掉了；第二，周围只剩左上角一点花边枕头和左下角一点藤编，看不出他在哪里、周围有谁。只有脸、没有环境，这是特写。如果是近景，至少会看到胸口和一部分婴儿车。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-02",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 2,
+      "title": "景别：原野上的人",
+      "question": "这一帧的景别是哪一种？说出人在画面里占多大。",
+      "work": "murnau-nosferatu-field-1922",
+      "options": [
+        {
+          "key": "A",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "中景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "特写",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "人影只是画面中下部一个很小的黑点，高度大约只有画面的十分之一，看不清脸和衣服；地平线压在下三分之一附近，上面全是天，原野和天空占了几乎整个画面。人小到只剩和环境的比例，这是大远景。全景里人虽然也完整入画，但会大到能看清姿势。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-03",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 3,
+      "title": "这个镜头离人多近",
+      "question": "这部片的其他镜头大多拍到人的全身。这一个镜头的景别是哪一种？",
+      "work": "porter-great-train-robbery-final-1903",
+      "options": [
+        {
+          "key": "A",
+          "label": "全景",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "近景（胸部以上）",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "大远景",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "画框切在胸口附近：上面是脸和宽檐帽，下面只到领巾和伸出的手，腿和脚完全看不到；人正面朝着镜头，脸几乎在画面中央，背景只是一片灰黑，没有任何环境。拍到全身的全景里，人通常只占画面高度的一半左右，而且脚下有地面。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-04",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 4,
+      "title": "摄影机在哪里",
+      "question": "拍这一帧时，摄影机大约在什么位置？说出画面上的依据。",
+      "work": "vertov-man-movie-camera-street-1929",
+      "options": [
+        {
+          "key": "A",
+          "label": "与行人的眼睛一样高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "贴近地面向上仰拍",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "在高处向下俯拍",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "三条依据：左边那排楼，看到的是屋顶和烟囱，不是墙和窗，说明摄影机比楼还高；画面顶端几乎没有天，路面像一块立起来的长三角从底边伸向远处；电车只有火柴盒大，行人缩成小黑点。如果摄影机和行人等高，会看到人的正面和大片天空；仰拍则会看到楼的底面和天。",
+      "elements": [
+        "composition",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-4-4-05",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 5,
+      "title": "画面有多宽",
+      "question": "这部 1922 年影片的画幅比最接近哪一个？可以对照上面三个空画框。",
+      "work": "murnau-nosferatu-field-1922",
+      "options": [
+        {
+          "key": "A",
+          "label": "1.33∶1",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1.85∶1",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "2.39∶1",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "量一下：画面宽大约是高的 1.3 倍，接近一个横放的方块，不像宽银幕那样扁长；四角的遮光是圆的，整个圆几乎碰到上下左右四条边，说明画框本身接近方形。宽银幕在 1950 年代才普及，在那之前的影片大多是接近 4∶3 的画幅。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-4-06",
+      "type": "identify",
+      "chapter": "4.4",
+      "order": 6,
+      "title": "视线接得上吗",
+      "question": "两个人面对面说话，下面两组都是「先拍一人、再切到另一人」。哪一组切过去后，两人的视线仍然对得上，让你觉得他们在看着彼此？",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c44-eyeline-a.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c44-eyeline-b.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "看两个人的脸朝哪边、站在画框哪一侧。B 组：第一格的人在左边、脸朝右，第二格的人在右边、脸朝左，两人的视线在两个镜头之间正好相对，摄影机始终在两人连线的同一侧。A 组：两个人都在左边、都朝右看，切过去后像是两人朝着同一个方向看，而不是彼此对望——摄影机越过了两人之间的轴线。",
+      "elements": [
+        "composition"
+      ]
+    }
+  ]
+}

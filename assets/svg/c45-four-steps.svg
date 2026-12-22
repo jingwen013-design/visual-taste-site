@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230">
+  <title>四格示意，从左到右：远，一个小小的建筑轮廓立在地平线上，旁边一只眼睛；近，一扇门和门边一个人形，比较门与人的高度；内，平面图里一条带箭头的虚线穿过几个大小不同的房间；细节，一个放大镜罩在两块材料相接的转角上</title>
+  <g stroke="currentColor" stroke-width="1.4" fill="none">
+    <rect x="10" y="20" width="165" height="150" rx="6"/>
+    <rect x="190" y="20" width="165" height="150" rx="6"/>
+    <rect x="370" y="20" width="165" height="150" rx="6"/>
+    <rect x="550" y="20" width="160" height="150" rx="6"/>
+    <line x1="20" y1="130" x2="165" y2="130"/>
+    <ellipse cx="40" cy="95" rx="12" ry="7"/>
+    <rect x="200" y="50" width="140" height="100"/>
+    <rect x="245" y="75" width="40" height="75"/>
+    <rect x="385" y="40" width="60" height="50"/><rect x="445" y="55" width="30" height="20"/><rect x="475" y="40" width="50" height="110"/><rect x="385" y="90" width="60" height="60"/>
+    <circle cx="625" cy="90" r="38"/>
+    <line x1="652" y1="117" x2="680" y2="145" stroke-width="3"/>
+  </g>
+  <polygon points="100,130 100,100 120,85 140,100 140,130" fill="#4C7A9E" fill-opacity="0.45" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="40" cy="95" r="3" fill="currentColor"/>
+  <g fill="currentColor"><circle cx="305" cy="112" r="5"/><rect x="302" y="118" width="6" height="32"/></g>
+  <path d="M395 140 L415 100 L460 65 L500 60 L505 120" fill="none" stroke="#B5563E" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <path d="M505 120 l-5 -9 l10 0 Z" fill="#B5563E"/>
+  <rect x="600" y="65" width="25" height="50" fill="#C9A24A" fill-opacity="0.55"/>
+  <rect x="625" y="65" width="25" height="50" fill="#4C7A9E" fill-opacity="0.45"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="92" y="195"><tspan x="92">① 远</tspan><tspan x="92" dy="17">体量与天际线</tspan></text>
+    <text x="272" y="195"><tspan x="272">② 近</tspan><tspan x="272" dy="17">入口、门与人</tspan></text>
+    <text x="452" y="195"><tspan x="452">③ 内</tspan><tspan x="452" dy="17">流线、压放、光</tspan></text>
+    <text x="630" y="195"><tspan x="630">④ 细节</tspan><tspan x="630" dy="17">手摸得到的交接</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <title>穹顶建筑剖面示意：半球形穹顶顶端有一个圆洞，一束平行的阳光斜穿圆洞，落在对面墙上成为一块椭圆亮斑；虚线弧表示亮斑一天中沿墙移动的路径，室内其余部分是暗的</title>
+  <rect x="40" y="60" width="320" height="230" fill="#2b2b2b"/>
+  <path d="M40 160 A160 150 0 0 1 360 160 L360 290 L40 290 Z" fill="#333"/>
+  <path d="M40 160 A160 150 0 0 1 182 11 M218 11 A160 150 0 0 1 360 160" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="40" y1="160" x2="40" y2="290" stroke="currentColor" stroke-width="2"/>
+  <line x1="360" y1="160" x2="360" y2="290" stroke="currentColor" stroke-width="2"/>
+  <line x1="30" y1="290" x2="370" y2="290" stroke="currentColor" stroke-width="2"/>
+  <polygon points="182,11 218,11 352,150 340,196" fill="#f2c14e" fill-opacity="0.28"/>
+  <ellipse cx="346" cy="172" rx="9" ry="26" fill="#f6d27a"/>
+  <path d="M300 92 Q352 150 346 240" fill="none" stroke="#cccccc" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g fill="#cccccc" font-size="12">
+    <text x="120" y="56">顶上圆洞是唯一的窗</text>
+    <text x="230" y="270">亮斑随太阳沿墙移动</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+---
+// C-Stage：远程图 + 标注层 + 回退（04 C-Stage）。不加 referrerpolicy，不用 srcset，档位按场景固定。
+import { renderAnnotations } from '../lib/ann';
+import { creatorLine } from '../lib/data';
+
+interface Props {
+  w: any; tier?: 'display' | 'thumb'; anns?: any[]; hideId?: boolean; zoom?: boolean; eager?: boolean;
+  pending?: boolean; band?: boolean; cls?: string;
+}
+const { w, tier = 'display', anns = [], hideId = false, zoom = tier === 'display', eager = false, pending = false, band = tier === 'display', cls = '' } = Astro.props;
+const im = w?.image;
+const aspect = im?.aspect || 1;
+const src = im ? (tier === 'thumb' ? im.thumb : im.display) : '';
+const pw = tier === 'thumb' ? Math.min(500, im?.display_w || 500) : im?.display_w || 1280;
+const ph = Math.round(pw / aspect);
+const { svg, marks } = anns.length ? renderAnnotations(anns, aspect) : { svg: '', marks: '' };
+const tall = aspect < 0.6;
+const scroll = aspect > 2.5 && band;
+const rtl = scroll && w?.field === 'chinese_art';
+const creators = w ? creatorLine(w) : '';
+const inst = w?.institution?.zh || w?.location || '';
+---
+{im && (
+  band ? (
+    <figure class:list={['stage-band', { tall, scroll }, cls]} data-band>
+      {scroll ? (
+        <>
+          <div class="scroller" data-scroller data-rtl={rtl ? '1' : undefined}>
+            <div class:list={['stage', { 'ann-pending': pending }]} data-stage data-id={w.id} data-tier={tier} data-display={im.display} data-large={im.large} data-aspect={aspect} data-title={hideId ? '' : `${w.title.zh} · ${creators}`} data-hide-id={hideId ? '1' : undefined} style={`--a:${aspect}`}>
+              <img src={src} width={pw} height={ph} alt={w.alt || ''} loading={eager ? undefined : 'lazy'} decoding="async" draggable="false" />
+              {svg && <svg class="ann" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true" set:html={svg}></svg>}
+              {marks && <Fragment set:html={marks} />}
+              <div class="fallback" data-pagefind-ignore role="note">
+                {hideId ? <strong>图片暂时无法加载</strong> : (<><strong>图片暂时无法加载</strong><span>{w.title.zh}{w.part_label ? ` · ${w.part_label}` : ''} · {creators} · {w.date?.display}</span>{inst && <span>{inst}</span>}</>)}
+                <div class="row"><button class="btn small" type="button" data-retry>重试</button><a class="btn small" href={w.source_url} target="_blank" rel="noopener">{hideId ? '到来源页看' : '到来源页看原图'} ↗</a></div>
+              </div>
+              {zoom && <button class="zoom-hit" type="button" data-zoom aria-label="看大图"></button>}
+            </div>
+          </div>
+          <p class="scroll-hint" data-pagefind-ignore>{rtl ? '手卷段 · 从右往左看，左右滑动' : '横长画面 · 左右滑动'}</p>
+        </>
+      ) : (
+        <div class:list={['stage', { 'ann-pending': pending }]} data-stage data-id={w.id} data-tier={tier} data-display={im.display} data-large={im.large} data-aspect={aspect} data-title={hideId ? '' : `${w.title.zh} · ${creators}`} data-hide-id={hideId ? '1' : undefined} style={`--a:${aspect}`}>
+          <img src={src} width={pw} height={ph} alt={w.alt || ''} loading={eager ? undefined : 'lazy'} decoding="async" draggable="false" />
+          {svg && <svg class="ann" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true" set:html={svg}></svg>}
+          {marks && <Fragment set:html={marks} />}
+          <div class="fallback" data-pagefind-ignore role="note">
+            {hideId ? <strong>图片暂时无法加载</strong> : (<><strong>图片暂时无法加载</strong><span>{w.title.zh}{w.part_label ? ` · ${w.part_label}` : ''} · {creators} · {w.date?.display}</span>{inst && <span>{inst}</span>}</>)}
+            <div class="row"><button class="btn small" type="button" data-retry>重试</button><a class="btn small" href={w.source_url} target="_blank" rel="noopener">{hideId ? '到来源页看' : '到来源页看原图'} ↗</a></div>
+          </div>
+          {zoom && <button class="zoom-hit" type="button" data-zoom aria-label="看大图"></button>}
+        </div>
+      )}
+    </figure>
+  ) : (
+    <div class:list={['stage', cls]} data-stage data-id={w.id} data-tier={tier} data-display={im.display} data-large={im.large} data-aspect={aspect} data-hide-id={hideId ? '1' : undefined} style={`--a:${aspect}`}>
+      <img src={src} width={pw} height={ph} alt={w.alt || ''} loading={eager ? undefined : 'lazy'} decoding="async" draggable="false" />
+      <div class="fallback" data-pagefind-ignore role="note"><span>{hideId ? '图片暂时无法加载' : `图片暂时无法加载 · ${w.title.zh}`}</span></div>
+    </div>
+  )
+)}

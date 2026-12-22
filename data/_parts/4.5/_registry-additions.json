@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "bechard-ramesseum-hypostyle-1870",
+      "group": null,
+      "owner": "4.5",
+      "used_by": [],
+      "title_zh": "底比斯拉美西姆神庙多柱厅内部",
+      "creator_zh": "亨利·贝沙尔",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.5": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 2006.118，web/print",
+      "note": "辨认练习 id-4-5-01（比例尺要与被量物同深度）；代表作不重复用于辨认，避免泄题",
+      "status": "planned",
+      "list_refs": {}
+    },
+    {
+      "id": "bourne-pearl-mosque-aisle-1863",
+      "group": null,
+      "owner": "4.5",
+      "used_by": [],
+      "title_zh": "阿格拉珍珠清真寺：整条廊道",
+      "creator_zh": "塞缪尔·伯恩",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.5": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 2024.5.42，web/print",
+      "note": "辨认练习 id-4-5-02（光从哪一侧来）",
+      "status": "planned",
+      "list_refs": {}
+    },
+    {
+      "id": "beato-abu-simbel-1860",
+      "group": null,
+      "owner": "4.5",
+      "used_by": [],
+      "title_zh": "阿布辛拜勒拉美西斯二世神庙",
+      "creator_zh": "安东尼奥·贝亚托",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.5": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1992.307，web/print",
+      "note": "辨认练习 id-4-5-05（找为人做的东西当比例尺）",
+      "status": "planned",
+      "list_refs": {}
+    }
+  ]
+}

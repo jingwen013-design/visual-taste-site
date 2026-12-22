@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-5-01",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 1,
+      "title": "歪斜的布景",
+      "question": "这个画面最可能属于哪一种影像传统？写下你在画面上看到的两条依据。",
+      "work": "wiene-caligari-cesare-1920",
+      "options": [
+        {
+          "key": "A",
+          "label": "早期电影的舞台式特技",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "德国表现主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "意大利新现实主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "古典好莱坞",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是光：画面中下方那块亮区的边缘是一圈锯齿，右上角的白色也是尖角形——真实的灯光不会照出这样的边，它们是直接画在布景上的。二是空间：左边的墙面画满乱线，四周黑色的叶片状图案歪向各处，几乎找不到一个直角，人物也僵直倾斜。把心理状态画进布景，是表现主义的办法；新现实主义用真实街道和天光，古典好莱坞要的是让人察觉不到的正常空间，早期特技片的布景虽然也是画的，但讲究正面、平稳，不会这样处处歪斜。",
+      "elements": [
+        "light",
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-5-02",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 2,
+      "title": "一帧里的冲突",
+      "question": "这一帧最能体现哪一种电影观念？写下你在画面上看到的两条依据。",
+      "work": "eisenstein-potemkin-steps-high-1925",
+      "options": [
+        {
+          "key": "A",
+          "label": "舞台式的固定正面画面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "为剪辑对撞服务的强斜线构图",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "长镜头里的自然光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "低机位的静止空镜",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。一是方向：摄影机从高处俯拍，左边黑色的墙沿从左上角一路斜切到底部，整个画面是倾斜的，不是正面的舞台。二是对抗：台阶上满是倒下的人，中间一位老妇却站着张开手，右边的铁灯柱笔直竖立，斜与直、倒与立在一帧里互相冲突。这样充满张力的单帧，正是用来和下一个方向相反的镜头快速对撞的。画面里有人物、有动作，不是空镜；机位很高，也不是低机位。",
+      "elements": [
+        "composition",
+        "time_motion"
+      ]
+    },
+    {
+      "id": "id-3-5-03",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 3,
+      "title": "拍下来的舞台",
+      "question": "下面两张画面，哪一张更接近早期电影那种「拍下来的舞台」？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "melies-trip-to-the-moon-1902",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "keaton-general-cannon-1926",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 是拍下来的舞台。依据一：A 的主体是一个正对镜头、占满画面中央的圆形月亮，月面上的脸和两侧翻卷的云都是平面的画，像剧场的布景板。依据二：A 的奇观来自布景里的特技（炮弹扎进眼睛），机位就是观众席的正面视角。B 虽然机位也朴素，但背景是真实的田野、树林和木栅栏，人物站在实物臼炮旁，摄影机选的位置是为了把人和炮之间的完整动作关系看清楚——这是在拍真实空间里的动作，而不是拍舞台。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-5-04",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 4,
+      "title": "哪一刀被看见了",
+      "question": "每一组是两个紧挨着的镜头。哪一组更像 1960 年前后法国新浪潮的剪法？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-cut-continuity.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-cut-jump.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 是跳切。依据一：B 的两个框景别相同、背景相同，人却从左框的偏左位置突然出现在右框的偏右位置，中间缺了一段动作。依据二：背景街边的方块也跟着错开了，说明镜头被剪掉了一截，而不是换了角度。A 是古典的正反打：左框里的人朝右看，右框里的人朝左看，各自肩后露出对方的背影，两个镜头的视线方向接得上，剪辑因此几乎察觉不到——这正是新浪潮要打破的规矩。",
+      "elements": [
+        "time_motion"
+      ]
+    },
+    {
+      "id": "id-3-5-05",
+      "type": "identify",
+      "chapter": "3.5",
+      "order": 5,
+      "title": "三种取景",
+      "question": "三张取景示意里，哪一张最接近 1950 年代小津安二郎的室内画面？写下两条依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-painted.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-low.svg"
+        },
+        {
+          "key": "C",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c35-id-frame-handheld.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "B 最接近。依据一：B 的地面线压在画面底部附近，说明摄影机放得很低；画面完全水平、左右对称，门框和横梁一层层套住深处的那一格。依据二：深处两个坐着的人并排朝同一方向，画面安静、没有倾斜。A 的墙面和门洞都是歪斜的尖角形，地上画着锯齿亮块，那是表现主义的布景；C 的地平线整个歪了，人被裁在边上只露半身，是手持摄影机在街头抓拍的样子，更接近新浪潮。",
+      "elements": [
+        "composition"
+      ]
+    }
+  ]
+}

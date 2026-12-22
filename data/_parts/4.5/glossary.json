@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "massing",
+      "zh": "体量",
+      "en": "massing",
+      "aliases": [
+        "形体",
+        "体块"
+      ],
+      "short": "从远处看，建筑作为一整块实体的大小、高低和几块形体怎样组合。",
+      "related": [
+        "scale",
+        "circulation"
+      ]
+    },
+    {
+      "id": "circulation",
+      "zh": "流线",
+      "en": "circulation",
+      "aliases": [
+        "动线",
+        "空间序列"
+      ],
+      "short": "人在建筑里从入口进来、穿过各个空间、再离开的路线和先后顺序。",
+      "related": [
+        "massing",
+        "scale"
+      ]
+    },
+    {
+      "id": "scale",
+      "zh": "尺度",
+      "en": "scale",
+      "aliases": [
+        "人体尺度"
+      ],
+      "short": "建筑和它的各部分与人的身体相比有多大，以及由此带来的感受。",
+      "related": [
+        "massing",
+        "circulation"
+      ]
+    }
+  ]
+}

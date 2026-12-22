@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "yueshandaozong-calligraphy-1660",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "行草书",
+      "creator_zh": "悦山道宗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.7": [
+          "look_first",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 2003.353",
+      "note": "替代先看再讲的祭姪文稿（台北故宫断连）"
+    },
+    {
+      "id": "colonna-hypnerotomachia-1499",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "寻爱绮梦",
+      "creator_zh": "科隆纳（作者）、阿尔杜斯（印刷）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "跨页",
+      "uses": {
+        "2.7": [
+          "look_first",
+          "lecture",
+          "compare",
+          "edit",
+          "task"
+        ]
+      },
+      "source_hint": "Met 365313",
+      "note": "替代古腾堡圣经（Commons 429）"
+    },
+    {
+      "id": "morris-well-worlds-end-1896",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "世界尽头的井",
+      "creator_zh": "威廉·莫里斯",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "第一章开篇跨页",
+      "uses": {
+        "2.7": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 354288",
+      "note": "替代凯尔姆斯科特版乔叟（Commons 429）"
+    },
+    {
+      "id": "muellerbrockmann-musica-viva-1959",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "Musica Viva 音乐会海报",
+      "creator_zh": "米勒-布罗克曼",
+      "embed": "link_only",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.7": [
+          "lecture"
+        ]
+      },
+      "source_hint": "V&A O110243（E.1306-2004）",
+      "note": "定到单张，替换占位 muellerbrockmann-tonhalle-1950"
+    },
+    {
+      "id": "anon-bastet-shopfront-1880",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "T.F. 巴斯特刀具店门面",
+      "creator_zh": "佚名摄影",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "相册中的一页",
+      "uses": {
+        "2.7": [
+          "lecture",
+          "task"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-F-F01181-O",
+      "note": "替代阿杰《商店门面》（Commons 429）"
+    },
+    {
+      "id": "anon-pantheon-portico-118",
+      "group": "anon-pantheon",
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "万神殿",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "门廊正面（十九世纪照片，局部）",
+      "uses": {
+        "2.7": [
+          "lecture"
+        ]
+      },
+      "source_hint": "Rijksmuseum BI-B-72-4，IIIF pct:31,28,37,39",
+      "note": "替代图拉真纪功柱铭文（Commons 429）；与 2.2/2.4 的万神殿记录同 group"
+    },
+    {
+      "id": "tiebao-tengwang-1811",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "行书滕王阁序卷",
+      "creator_zh": "铁保",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部（馆方主图所示一段）",
+      "uses": {
+        "2.7": [
+          "lecture"
+        ]
+      },
+      "source_hint": "CMA 2001.42",
+      "note": "替代寒食帖（台北故宫断连）"
+    },
+    {
+      "id": "jalayir-calligraphy-1855",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "书法画",
+      "creator_zh": "伊斯玛仪·贾拉伊尔",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.7": [
+          "look_first",
+          "lecture"
+        ]
+      },
+      "source_hint": "Met 770740",
+      "note": "替代阿波利奈尔《图画诗》（Commons 429）"
+    },
+    {
+      "id": "griekschea-shop-sign-1778",
+      "group": null,
+      "owner": "2.7",
+      "used_by": [],
+      "title_zh": "陶器店招牌",
+      "creator_zh": "希腊 A 陶坊",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.7": [
+          "analysis"
+        ]
+      },
+      "source_hint": "Rijksmuseum BK-NM-2654",
+      "note": "陌生作品分析专用，替代《童年之国》（Met web-large 284 px 不达标，Commons 镜像 429）；全站不得再用"
+    }
+  ]
+}

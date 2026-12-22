@@ -1,0 +1,17 @@
+---
+// T-CHECK 图片体检页：真实浏览器里 <img> 加载成功（naturalWidth > 0）才算可达。不进导航。
+import Base from '../../layouts/Base.astro';
+import { works } from '../../lib/data';
+const list = works.filter((w) => w.embed === 'image' && w.image).map((w) => ({ id: w.id, a: w.image.aspect, dw: w.image.display_w, lw: w.image.large_w, t: { thumb: w.image.thumb, display: w.image.display, large: w.image.large } }));
+---
+<Base title="图片体检" navKey="">
+  <div class="wrap" data-check-page data-pagefind-ignore>
+    <header class="page-head"><h1>图片体检</h1><p class="lead">共 {list.length} 件 × 3 档 = {list.length * 3} 张。在这台设备、这个网络下逐张加载，判定图片能不能显示。</p>
+    <p class="meta">每个域名同时 1 张、全局同时 4 张、同域名间隔 300 毫秒；单张 20 秒超时。页面不显示图片本身。可在地址后加 <code>?skip=域名1,域名2</code> 或 <code>?only=域名</code> 按域名筛选，跳过的张数单列、不算通过。</p></header>
+    <script type="application/json" data-check-list set:html={JSON.stringify(list).replace(/</g, '\\u003c')}></script>
+    <div class="tools"><button class="btn primary" type="button" data-check-start>开始</button><button class="btn" type="button" data-check-failed disabled>只查失败项</button><button class="btn" type="button" data-check-copy disabled>复制结果 JSON</button></div>
+    <div class="progress"><i data-check-bar></i></div>
+    <p data-check-status>未开始</p>
+    <ul class="check-list" data-check-out></ul>
+  </div>
+</Base>

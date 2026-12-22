@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-6-01",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "哪一件的墨更湿",
+      "question": "只看墨的边缘：哪一件的墨看起来更湿润？",
+      "options": [
+        {
+          "key": "A",
+          "work": "quding-summer-mountains-1050",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "nizan-wind-trees-1363",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 中间那座主峰的石面从浓到淡一层层晕开，山腰的雾带里墨淡到和底色融成一片，几乎找不到一条硬边；B 前景石头的边缘毛毛的，是干笔擦出来的，远山的线也又淡又干，每一笔都分得清。判断的依据是**墨的边缘**：晕开连成一片的湿，毛糙分明的干。补一句：A 画在绢上，B 画在纸上，材料、用墨、用笔三者一起起作用，不能只归给其中一项。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-02",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 2,
+      "title": "厚度还是画出来的",
+      "question": "哪一件的质感主要来自颜料本身的厚度，而不是画出来的样子？",
+      "options": [
+        {
+          "key": "A",
+          "work": "rembrandt-jewish-bride-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "kalf-silver-jug-1655",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 男子的袖子上颜料堆起、刮过，光落在凸起的棱上发亮、落进凹处发暗，金光有一半是颜料真实的起伏；B 的画面平滑，银壶左缘那条冷白高光、瓷碗上均匀的亮、柠檬皮上的小亮点，都是用高光的形状和边缘软硬画出来的。前者是真实质感，后者是视觉质感。也有人选 B，因为它的质感更逼真——但逼真来自描绘，不来自颜料的厚度。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-03",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 3,
+      "title": "哪张更看得见纸",
+      "question": "哪一张让你更能看见纸？",
+      "options": [
+        {
+          "key": "A",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "ingres-bentinck-1815",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的背景是一片均匀的灰色颗粒，蜡笔只擦到纸纹的凸点，凹处留白，纸纹就是明暗本身；脸和背景之间也没有线，只有颗粒疏密的变化。B 用细铅笔线勾出人像，大片纸面空着，纸只是底子，不参与明暗。依据是：**纸纹有没有参与明暗**。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-04",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 4,
+      "title": "哪张更柔",
+      "question": "哪一张更柔，更像隔着一层布在看？",
+      "options": [
+        {
+          "key": "A",
+          "work": "talbot-fruit-sellers-1845",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "delamotte-upper-gallery-1854",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 右上那片常春藤的暗部连成一团、叶子分不清，左边石墙的棱角也是软的；B 的铸铁圆框边缘利落，脚下木板的接缝一条条看得清。A 用纸做底片，纸的纤维夹进了影像；B 用玻璃底片，影像更锐利。媒材决定了照片的质感，这里知道这一点就够了。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-05",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 5,
+      "title": "哪件面料更厚重",
+      "question": "只看褶子的形状和亮光，哪一件的面料更厚重？",
+      "options": [
+        {
+          "key": "A",
+          "work": "worth-fancy-dress-1870",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-wool-cloak-1825",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "B 的披袖沉沉垂下、下摆的褶宽而圆，主体表面几乎找不到亮点，布料整体往下坠；A 左腿上是一道道镜面般的高光，右小腿的折痕窄而尖，像纸折出来的，面料薄而挺。**褶子的形状和高光**就是读面料的线索：圆钝而哑是厚，尖锐而亮是薄挺。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-06",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 6,
+      "title": "砌的还是浇的",
+      "question": "哪一面墙是一层层砌起来的，哪一面是一次浇出来的？你从哪里看出来？",
+      "options": [
+        {
+          "key": "A",
+          "work": "zumthor-vals-wall-1990",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "kahn-salk-court-1965",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "用一句话说出哪面是砌的，以及你的依据",
+      "preferred": "A",
+      "explanation": "A 的墙面满是细长的横条，每条厚薄略有不同，接缝就是肌理，石层顺着长墙向远处收拢——这是砌的；B 是大块平滑的浅灰墙面，只有规则的分格线和一排排小圆孔，表面连续——这是浇的。说出**接缝与层理**就对了。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-07",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 7,
+      "title": "哪种材料记得住时间",
+      "question": "哪一张里的材料更能记住时间？指出具体的痕迹。",
+      "options": [
+        {
+          "key": "A",
+          "work": "kahn-salk-court-1965",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-foguang-dougong-857",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两边都成立。A 的混凝土墙上有细微的色差和水渍般的深浅，柚木窗板晒成了暖黄褐色，时间是慢慢染上去的；B 的木构件纵向开裂、表面起毛，木纹被冲刷得凸起，彩画只剩构件缝里一点红，时间是一层层剥下去的。好的回答不只说古老，而是指出**哪一块表面、什么痕迹**。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-08",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 8,
+      "title": "放大以后",
+      "question": "哪一张更能让你说出这是用什么画在什么纸上？",
+      "options": [
+        {
+          "key": "A",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": "全图",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "seurat-aman-jean-1882",
+          "svg": null,
+          "label": "放大一处",
+          "view": {
+            "crop": [
+              0.47,
+              0.26,
+              0.32,
+              0.245
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 远看是一张柔和的侧面像，纸纹被尺寸吞掉了；B 放大到鼻尖和背景的交界，纸面上一颗颗凸点清楚可见，深色只附在凸点上，凹处还是浅的——这是干的蜡笔擦过粗纹纸的证据。质感需要**尺度**：离得远看到的是形，凑近才看到材料。这也是看原作和看屏幕的差别所在。也有人选 A，因为全图更能看出明暗怎样组织成一张脸——那是另一种观看，不是质感。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "cmp-2-6-09",
+      "type": "compare",
+      "chapter": "2.6",
+      "order": 9,
+      "title": "密与疏",
+      "question": "两件都是用一种笔触反复铺满画面。哪一件让你觉得更热闹，哪一件更静？",
+      "options": [
+        {
+          "key": "A",
+          "work": "wangmeng-simple-retreat-1370",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vangogh-wheat-cypresses-1889",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种感受都说得通。A 山顶到山腰挤满短而弯的皴笔，几乎没有空地，墨色压得很暗，有人觉得闷而繁茂、反而静；B 的笔触有明确的方向——云绕圈、柏树向上卷、麦田横倒，颜料又厚，有人觉得满画都在动。解析不给答案，只请你注意：**笔触的密度**和**笔触的方向**是两件事，密不一定动，有方向才动。",
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "edit-2-6-01",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "去掉颜色还剩什么",
+      "question": "把饱和度拉到 0。麦田、柏树、云的动和厚，还剩多少？",
+      "work": "vangogh-wheat-cypresses-1889",
+      "params": [
+        {
+          "param": "saturation",
+          "control": "slider",
+          "label": "饱和度",
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 0,
+          "tolerance": 10,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 0 以后，左上白云一道道凸起的笔痕、柏树向上卷的笔触、麦田横倒的短笔几乎全都还在：质感来自笔触的方向和明暗起伏，不是来自颜色。再拉到 200，颜色更艳，但笔痕并没有多出一条。看厚涂的画时，可以先在心里把颜色关掉。",
+      "elements": [
+        "texture",
+        "color"
+      ]
+    },
+    {
+      "id": "edit-2-6-02",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 2,
+      "title": "走近袖子",
+      "question": "把取景框移到画面上，找到颜料最厚、最不像布的地方。",
+      "work": "rembrandt-jewish-bride-1665",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.0,
+            "size": 0.25
+          },
+          "initial": [
+            0.41,
+            0.2
+          ],
+          "target": [
+            0.33,
+            0.44
+          ],
+          "tolerance": 0.08,
+          "unit": null
+        }
+      ],
+      "explanation": "解析停在男子袖子中段（画面左侧偏中）。全图里那只是一只金色的袖子；放大后看到的是一层层堆起、被刮过的颜料，一块块像碎掉的灰泥，几乎认不出是布。质感在不同距离下是两件事：远看是织物，近看是颜料。站在原作前往前走一步，就是这个体验（更多见 {{ch 4.2}}）。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "edit-2-6-03",
+      "type": "edit",
+      "chapter": "2.6",
+      "order": 3,
+      "title": "对比度与肌理",
+      "question": "先把对比度拉到 50，再推到 160。停在你觉得混凝土墙最摸得到的位置。",
+      "work": "kahn-salk-court-1965",
+      "params": [
+        {
+          "param": "contrast",
+          "control": "slider",
+          "label": "对比度",
+          "min": 30,
+          "max": 200,
+          "step": 5,
+          "values": null,
+          "frame": null,
+          "initial": 100,
+          "target": 120,
+          "tolerance": 15,
+          "unit": "%"
+        }
+      ],
+      "explanation": "拉到 50 时，右侧塔楼墙面整体变成一块发闷的灰，上半截那些水渍般的深浅和下半截的细微色差糊在一起，只剩一排排小圆孔；推到 160，下半截墙面被冲得发白，色差同样消失，墙又变成一块平板。解析停在 120 左右：中间调略微拉开，水渍、分格接缝、小圆孔都清楚，亮部也没有冲掉。肌理活在中间调里——这也是为什么侧光、不过曝也不欠曝的照片最能拍出质感（见 {{ch 2.2}}）。",
+      "elements": [
+        "texture",
+        "light"
+      ]
+    },
+    {
+      "id": "ana-2-6",
+      "type": "analysis",
+      "chapter": "2.6",
+      "order": 1,
+      "title": "一幅没讲过的雪景山水",
+      "question": "用三到五句话说说这幅画的质感：山、树、雪分别摸起来像什么？画家用什么办法让你有这种感觉？",
+      "work": "gongxian-wintry-mountains-1679",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "山石不是靠轮廓线立起来的，而是一层层叠加的墨点和短笔，越往暗处叠得越密，像一层厚绒或湿土，摸上去应该是沉而软的。石头之间和屋顶上的白不是画出来的，是周围的墨压出来的纸白，于是成了雪：亮处的质感靠暗处成全。中下部那片高树用较干、较细的线，枝条光秃、分叉清楚，和浑厚的山石形成硬与软、瘦与厚的对照。墨色层次很多，但边缘很少晕开，整幅画显得沉、冷、干，正好是寒山的气质。如果你写过字，会认出那种反复积墨的感觉，只是这里的目的不是补笔，而是做出厚度。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我至少说出了两种不同的质感（如山与树、雪与石）"
+        },
+        {
+          "id": "c2",
+          "text": "我指出了质感是用什么手段做出来的（点、干笔、留白、叠加）"
+        },
+        {
+          "id": "c3",
+          "text": "我注意到了纸白在画面里的作用"
+        },
+        {
+          "id": "c4",
+          "text": "我把质感和整幅画的气质联系了起来"
+        },
+        {
+          "id": "c5",
+          "text": "我的判断能在画面上指出具体位置"
+        }
+      ],
+      "explanation": "先找画里最暗和最白的两处，再看它们之间是怎么过渡的：是一条线、一层晕，还是一片点？然后看树和石头的笔是不是同一种。最后用一个词概括整幅画给你的温度。",
+      "elements": [
+        "texture"
+      ]
+    }
+  ]
+}

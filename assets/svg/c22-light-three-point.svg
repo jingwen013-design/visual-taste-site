@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <title>三点布光俯视图：中间一个人，下方是摄影机；左前方是最亮的主光，右前方是较弱的补光，人背后是轮廓光</title>
+  <defs>
+    <marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>
+  </defs>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <circle cx="240" cy="170" r="26" fill="#bbb"/>
+    <path d="M222 190 Q240 200 258 190" />
+    <rect x="222" y="300" width="36" height="24" fill="#777"/>
+    <path d="M232 300 L240 286 L248 300" />
+    <circle cx="110" cy="250" r="20" fill="#f2c14e"/>
+    <circle cx="370" cy="250" r="14" fill="#f2c14e" fill-opacity="0.5"/>
+    <circle cx="300" cy="60" r="14" fill="#f2c14e" fill-opacity="0.8"/>
+    <line x1="126" y1="238" x2="214" y2="182" stroke-dasharray="5 4" stroke-width="2.5" marker-end="url(#a3)"/>
+    <line x1="358" y1="242" x2="266" y2="184" stroke-dasharray="3 4" marker-end="url(#a3)"/>
+    <line x1="292" y1="72" x2="258" y2="148" stroke-dasharray="4 3" stroke-width="2" marker-end="url(#a3)"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="110" y="290">主光 key</text>
+    <text x="110" y="306" font-size="12">最亮，定方向</text>
+    <text x="370" y="284">补光 fill</text>
+    <text x="370" y="300" font-size="12">较弱，控制暗部多黑</text>
+    <text x="350" y="40">轮廓光 back</text>
+    <text x="240" y="346">摄影机</text>
+    <text x="240" y="132" font-size="12">人物</text>
+  </g>
+  <text x="364" y="78" fill="currentColor" font-size="12" text-anchor="start">从背后勾出亮边</text>
+</svg>

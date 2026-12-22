@@ -1,0 +1,1435 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "zhaomengfu-river-village-1302",
+      "title": {
+        "zh": "江村渔乐图",
+        "en": "River Village: Fisherman's Joy",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "赵孟頫",
+          "en": "Zhao Mengfu",
+          "role": null,
+          "life": "1254–1322"
+        }
+      ],
+      "date": {
+        "display": "约 1302–1303 年",
+        "start": 1302,
+        "end": 1303,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "团扇改装为册页，绢本设色",
+      "dimensions": "28.6 × 30 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1978.66",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_print.jpg",
+        "display_w": 750,
+        "large_w": 3400,
+        "aspect": 1.045,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "圆形扇面上，远处是一排青绿色的山，中间是大片黄褐色的水面与沙洲，右侧几棵松树，右下角有青绿色的坡石，右缘有几行小字和两方红印。",
+      "source_url": "https://clevelandart.org/art/1978.66",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "composition"
+      ],
+      "summary": "青绿山水：一抹石青石绿的远山，压在大片赭黄的绢地上。",
+      "today_question": "画里最冷的颜色在哪两处？它们之间隔着什么颜色？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这是一把团扇大小的画。先别看笔墨，只数颜色分几块。远山一抹石青石绿（a1），是画里最冷、也最重的颜色；大片绢地是暖暖的赭黄（a2），水面、沙洲、田埂都没有另外上色，就靠这层底色撑着。右下角的坡石又用了一次青绿（a3），和远山一远一近地呼应，眼睛就在这两块冷色之间来回。这种画法叫青绿山水（blue-and-green landscape）：用矿物颜料的色相把山和地分开，而不只是靠墨的深浅。右缘题字下那方小小的朱印（a4），是冷暖之外的第三种颜色，面积小到只是一个点，却正好收住了画面的右边。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.147,
+                0.279
+              ],
+              "hex": "#4F5E5B",
+              "label": "远山的石青石绿，是画里最冷的颜色。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.3,
+                0.55
+              ],
+              "hex": "#8B7256",
+              "label": "大片绢地是赭黄色，是暖的底。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.727,
+                0.859
+              ],
+              "hex": "#485052",
+              "label": "右下坡石再用一次青绿，和远山呼应。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.86,
+                0.46,
+                0.11,
+                0.11
+              ],
+              "label": "题字下的朱印，小小一点红。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "monet-gardeners-house-antibes-1888",
+      "title": {
+        "zh": "安提布的园丁小屋",
+        "en": "Gardener's House at Antibes",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "莫奈",
+          "en": "Claude Monet",
+          "role": null,
+          "life": "1840–1926"
+        }
+      ],
+      "date": {
+        "display": "1888 年",
+        "start": 1888,
+        "end": 1888,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "66.3 × 93 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1916.1044",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.406,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "几棵细枝发芽的树前，一座橙红屋顶的矮房子，屋檐下和墙面阴影偏蓝，远处是蓝色的海和城镇，上方是浅蓝带粉的天空。",
+      "source_url": "https://clevelandart.org/art/1916.1044",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "light"
+      ],
+      "summary": "橙粉的屋顶夹在蓝天与蓝影之间，冷暖靠色温而不是深浅分开。",
+      "today_question": "屋檐下的阴影是什么颜色？它和屋顶的颜色是什么关系？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "阳光从画外照到屋顶上，受光的瓦是橙粉色（a1）。再看屋檐下、房子背阴的那一面：莫奈（Claude Monet）没有用黑或褐去画阴影，而是用了蓝和蓝紫（a2、a4）。远处的天和海也是灰蓝（a3）。于是整张画分成两组颜色：暖的橙粉在中间横成一条，冷的蓝在上下把它包住。橙和蓝在色环上正好相对，是一对互补色，挨在一起时各自显得更鲜。眯起眼看，屋顶和天空的明度其实很接近，把它们分开的主要是冷暖，而不是深浅——这就是用色温造出阳光感的办法。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.422,
+                0.648
+              ],
+              "hex": "#CC9062",
+              "label": "屋顶受光的瓦是橙粉色，暖。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.489,
+                0.773
+              ],
+              "hex": "#4B75A1",
+              "label": "屋檐下的阴影是蓝，不是黑。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.45,
+                0.3
+              ],
+              "hex": "#839EB7",
+              "label": "天空与海是灰蓝，和屋顶相对。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.7,
+                0.18,
+                0.2
+              ],
+              "label": "房子背阴的一面整体偏蓝紫。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "monet-low-tide-pourville-1882",
+      "title": {
+        "zh": "迪耶普附近普尔维尔的退潮",
+        "en": "Low Tide at Pourville, near Dieppe, 1882",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "莫奈",
+          "en": "Claude Monet",
+          "role": null,
+          "life": "1840–1926"
+        }
+      ],
+      "date": {
+        "display": "1882 年",
+        "start": 1882,
+        "end": 1882,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "59.9 × 81.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1947.196",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.355,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "上半部是蓝灰色的天空，下半部是蓝色的海面，右侧有一段受光的浅色崖壁和绿色坡顶，崖壁在水面上映出一条暖黄的倒影。",
+      "source_url": "https://clevelandart.org/art/1947.196",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "composition"
+      ],
+      "summary": "一大片蓝的深浅里，只放一块暖色崖壁和它的倒影。",
+      "today_question": "画面里暖色出现了几次？各在哪里？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这张画八成以上的面积是蓝：上面是浅一点的蓝灰天空（a1），下面是更深的海水（a2）。它们属于同一个色相的深浅变化，所以画面统一，也很凉。暖色只出现在右边：受光的崖壁是带黄的浅米色（a3），它又在水面上拖出一条暖黄的倒影（a4）。倒影把崖壁的颜色重复了一次，还被打碎成一道道短笔触，夹在蓝里闪动。冷底上放一点暖色，暖色就成了眼睛的落点；让它重复一次，往往比把它画得更大更有效。「冷底暖点」里的那一点暖有多大、多纯、出现几次，决定了整张画是安静还是有生气。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.2,
+                0.2
+              ],
+              "hex": "#59899F",
+              "label": "天空是蓝灰，占去上半幅。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.25,
+                0.75
+              ],
+              "hex": "#5C7986",
+              "label": "海水的蓝更深，和天空同一族。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.53,
+                0.45
+              ],
+              "hex": "#A7A07D",
+              "label": "受光的崖壁是带黄的浅米色。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.58,
+                0.32,
+                0.22
+              ],
+              "label": "水面上的暖黄倒影，把崖壁的颜色重复一次。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "monet-water-lilies-agapanthus-1915",
+      "title": {
+        "zh": "睡莲（百子莲）",
+        "en": "Water Lilies (Agapanthus)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "莫奈",
+          "en": "Claude Monet",
+          "role": null,
+          "life": "1840–1926"
+        }
+      ],
+      "date": {
+        "display": "约 1915–1926 年",
+        "start": 1915,
+        "end": 1926,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "201.3 × 425.6 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1960.81",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 2.148,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长的画面，上半部是灰紫色的水面，漂着几片浅黄白的睡莲叶，下半部是灰绿色的水草，右下角有几点橙色的花。",
+      "source_url": "https://clevelandart.org/art/1960.81",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color"
+      ],
+      "summary": "灰紫和灰绿明度几乎相同，交界因此显得又软又浮。",
+      "today_question": "画的上半和下半，哪一半更亮？眯起眼再看一次。",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这张画很宽，几乎找不到一条清楚的边界。上半部的水面是灰紫（a1），下半部是灰绿（a2），色相差得不小，可两者的明度几乎一样——在图上取样换算，数值只差一点。明度相同、色相不同的两种颜色挨在一起，交界会显得软、浮，像在轻轻晃动，这叫等明度（equiluminance）。最亮的是上方一带浅黄白的睡莲叶（a4），它们靠明度跳出来；右下角几点橙色的花（a3）是全画唯一的暖色，面积极小。如果把这张图去掉颜色，上下两半会融成一片均匀的灰——后面的改一处可以亲手试。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.4,
+                0.3
+              ],
+              "hex": "#6C6A7C",
+              "label": "上半部的水面是灰紫。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.4,
+                0.75
+              ],
+              "hex": "#5D704F",
+              "label": "下半部是灰绿，明度和灰紫几乎相同。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.883,
+                0.871
+              ],
+              "hex": "#D3862E",
+              "label": "右下角几点橙色花，是全画最暖的颜色。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.04,
+                0.42,
+                0.28
+              ],
+              "label": "浅黄白的睡莲叶，是画里最亮的一带。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "vangogh-irises-1890",
+      "title": {
+        "zh": "鸢尾花",
+        "en": "Irises",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "梵高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "1890 年",
+        "start": 1890,
+        "end": 1890,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "73.7 × 92.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "accession": "58.187",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
+        "display_w": 599,
+        "large_w": 4000,
+        "aspect": 1.261,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "白色陶罐里插着一大束蓝紫色的鸢尾花和细长的绿叶，背景是浅粉白的墙，下方是绿色的桌面。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436528",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "line_rhythm"
+      ],
+      "summary": "大片蓝花压在浅墙前，花心里藏着一点黄褐。",
+      "today_question": "蓝色花丛里，有没有一点完全不同的颜色？在哪？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "花瓣是饱和的蓝，带一点紫（a1）；叶子和桌面是偏冷的绿（a3）；墙面则是几乎没有颜色的浅粉白（a2）。蓝花大块地压在浅墙前面，靠的是明度差和饱和度差，一眼就跳出来。再凑近看花心：梵高（Vincent van Gogh）在几朵花里点了黄褐色（a4），那是蓝的补色方向，量很少，却让旁边的蓝显得更蓝。整张画的配色可以概括成「一大片冷色加极少的暖色」：蓝和绿在色环上是邻居，所以统一；黄褐站在对面，所以提神。墙越接近无色，这两种关系就越清楚。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.66,
+                0.27
+              ],
+              "hex": "#406693",
+              "label": "花瓣的蓝，带一点紫。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.6,
+                0.05
+              ],
+              "hex": "#DFD9D5",
+              "label": "墙面是偏粉的浅灰白，几乎不带颜色。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.2,
+                0.92
+              ],
+              "hex": "#80AF94",
+              "label": "桌面是冷绿，和叶子同一族。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.49,
+                0.41,
+                0.07,
+                0.08
+              ],
+              "label": "花心里一点黄褐，是蓝的补色方向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "toulouselautrec-may-milton-1895",
+      "title": {
+        "zh": "梅·米尔顿",
+        "en": "May Milton",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "图卢兹-罗特列克",
+          "en": "Henri de Toulouse-Lautrec",
+          "role": null,
+          "life": "1864–1901"
+        }
+      ],
+      "date": {
+        "display": "1895 年",
+        "start": 1895,
+        "end": 1895,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": "79.5 × 61.5 cm（纸张）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1952.10",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_print.jpg",
+        "display_w": 682,
+        "large_w": 2577,
+        "aspect": 0.758,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "深蓝底色上，一个金黄头发的女子穿着米白色长裙向右跳舞，裙摆张开，左上方是灰白色的大字，左侧露出一角珊瑚红的衣料。",
+      "source_url": "https://clevelandart.org/art/1952.10",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "typography"
+      ],
+      "summary": "深蓝底、米白人形，再用金黄和珊瑚红点题。",
+      "today_question": "离屏幕远一点：最先跳出来的是哪一块？它靠的是颜色还是深浅？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这张海报只用了四五种颜色，站在街对面也能认出来。底色是近黑的深蓝（a1），占去画面一半；人物的长裙直接留出纸色的米白（a2），深蓝和米白之间是全画最大的明度差，人形就这样被一下子「剪」出来。然后才是颜色：金黄的头发（a3）和深蓝底在色环上几乎相对，挨在一起格外亮；左边一角珊瑚红的裙摆（a4）是第二个暖点，把视线拉到画面左侧。图卢兹-罗特列克（Henri de Toulouse-Lautrec）先用明度立起骨架，再用两三个高饱和的颜色点题，这是石版海报最典型的做法：颜色少，每一种都有任务。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.15,
+                0.65
+              ],
+              "hex": "#091B3C",
+              "label": "底色是近黑的深蓝，占去半幅。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.45,
+                0.55
+              ],
+              "hex": "#D5BA9B",
+              "label": "裙子是纸色的米白，和深蓝明度差最大。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.7,
+                0.13
+              ],
+              "hex": "#CAA143",
+              "label": "金黄的头发，和深蓝底几乎隔着色环相对。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.065,
+                0.377
+              ],
+              "hex": "#EA6F50",
+              "label": "左边一角的珊瑚红，是第二个暖点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "anon-festival-robe-qing-1750",
+      "title": {
+        "zh": "吉服袍",
+        "en": "Festival Robe",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "18 世纪下半叶",
+        "start": 1750,
+        "end": 1799,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "缎地绣丝线与金属线",
+      "dimensions": "144.8 × 186.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "accession": "35.84.8",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DT4918.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DT4918.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DT4918.jpg",
+        "display_w": 599,
+        "large_w": 3811,
+        "aspect": 1.331,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "一件平铺展开的长袍挂在横杆上，袍身是金橙黄色，绣满龙纹和彩色云纹，下摆是一圈蓝白色的海浪纹和彩色斜条纹，背景是深青绿色。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/69066",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "line_rhythm"
+      ],
+      "summary": "金橙黄铺满袍身，冷色收在下摆的海水纹里。",
+      "today_question": "这件袍子的冷色集中在哪一段？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这件吉服袍的地色是金橙黄（a1），袖身还有一段更纯的明黄（a2）。在清代宫廷，服色和身份挂钩，黄色一族属于地位很高的颜色，所以这里的黄首先是一种规矩，而不只是好看——同一种黄放在一张海报上，意思就完全不同。再看颜色怎样分布：上半身是大片暖黄，云纹里夹着红、蓝、绿的小块；越往下摆，冷色越集中，海水纹里的蓝（a3）一层层堆起来（a4）。暖色铺满，冷色收在边上，视线会从胸前的龙纹一路落到下摆这一圈最热闹的颜色里。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.45,
+                0.36
+              ],
+              "hex": "#B68239",
+              "label": "袍身的地色是金橙黄，铺满上半身。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.16,
+                0.1
+              ],
+              "hex": "#C08A03",
+              "label": "袖身一段更纯的明黄。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.344,
+                0.753
+              ],
+              "hex": "#3B81B4",
+              "label": "下摆海水纹里的蓝，冷色集中在这里。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.26,
+                0.68,
+                0.5,
+                0.28
+              ],
+              "label": "下摆的海水与斜纹，颜色最多、最密。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "anon-workman-red-shirt-1855",
+      "title": {
+        "zh": "穿红法兰绒衬衫和背带的工人",
+        "en": "Workman in Red Flannel Shirt and Suspenders",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1855–1860 年",
+        "start": 1855,
+        "end": 1860,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "手工上色的银版照片",
+      "dimensions": "图像 7 × 5.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "2024.15",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2024.15/2024.15_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2024.15/2024.15_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2024.15/2024.15_print.jpg",
+        "display_w": 767,
+        "large_w": 2898,
+        "aspect": 0.852,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "金色衬框里的椭圆形肖像，一个年轻男子双手交握坐着，穿砖红色衬衫和白色背带，背景是银灰色。",
+      "source_url": "https://clevelandart.org/art/2024.15",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color"
+      ],
+      "summary": "单色的银版照片上，只在衬衫上涂了一层砖红。",
+      "today_question": "这张照片里有几种颜色？哪一种是后来加上去的？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这是一张银版照片（daguerreotype），本来只有银灰色的深浅。有人在衬衫上手工涂了一层砖红（a1），脸上也淡淡染了一点肉色（a3），其余保持原样：背景是冷灰的银色（a2），外圈是金色的衬框（a4）。颜色只加在一处，这一处立刻成了主角，就像书法作品上的一方朱印。注意这层红很薄、偏灰，饱和度并不高，所以它没有把照片变成「彩色照片」，只是在单色里点出一个重点。一百多年前的人已经知道：在没有颜色的画面里，一点颜色的分量有多重。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.745,
+                0.609
+              ],
+              "hex": "#966058",
+              "label": "衬衫上手工涂的砖红，是全图唯一的色相。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.75,
+                0.25
+              ],
+              "hex": "#55504A",
+              "label": "背景是冷灰的银色，没有色相。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.48,
+                0.26
+              ],
+              "hex": "#B5A48F",
+              "label": "脸上只淡淡染了一点肉色。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.03,
+                0.94,
+                0.07
+              ],
+              "label": "外圈金色衬框，也是画面里的一种颜色。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "legray-effect-sun-1856",
+      "title": {
+        "zh": "阳光效果，诺曼底",
+        "en": "An Effect of the Sun, Normandy",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "勒格雷",
+          "en": "Gustave Le Gray",
+          "role": null,
+          "life": "1820–1884"
+        }
+      ],
+      "date": {
+        "display": "约 1856 年",
+        "start": 1856,
+        "end": 1856,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白印相（湿版火棉胶底片）",
+      "dimensions": "32 × 41.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "accession": "1987.54",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1987.54/1987.54_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1987.54/1987.54_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1987.54/1987.54_print.jpg",
+        "display_w": 1165,
+        "large_w": 3400,
+        "aspect": 1.305,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调的海景照片，上半部是成团的云，阳光从云后照下，在中间的海面上映出一条亮带，前景是暗色的礁滩。",
+      "source_url": "https://clevelandart.org/art/1987.54",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "light"
+      ],
+      "summary": "没有色相的照片，靠一层暖褐色调定下时间感。",
+      "today_question": "这张照片是黑白的吗？最暗的地方是什么颜色？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这张照片没有色相可言，却不是冷冰冰的黑白。蛋白印相（albumen print）本身带着暖调：水面最亮的反光是带黄的米白（a1），前景最暗处是暖褐色的黑（a2），连上方的乌云也染着同一种褐（a3）。光从云后照下来，在水面落成一条亮带（a4）。整张图其实是一个色相、只变明度的「同类色」，和墨分五色是一回事，只不过底色从墨换成了褐。同样的画面如果印成冷调的灰，会更像清晨或寒夜；这一层暖褐让它更像傍晚。黑白照片也有颜色，那就是它的色调。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.5,
+                0.68
+              ],
+              "hex": "#D2C6A6",
+              "label": "水面最亮的反光，是带黄的米白。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.3,
+                0.85
+              ],
+              "hex": "#352E29",
+              "label": "前景最暗处是暖褐色的黑，不是纯黑。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.55,
+                0.04
+              ],
+              "hex": "#786550",
+              "label": "上方乌云也染着同一种褐。"
+            },
+            {
+              "id": "a4",
+              "type": "light",
+              "points": [
+                [
+                  0.45,
+                  0.15
+                ],
+                [
+                  0.5,
+                  0.68
+                ]
+              ],
+              "label": "光从云后照下来，在水面落成一条亮带。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": "原属英国克鲁姆宫（Croome Court），现整体陈列于纽约大都会艺术博物馆",
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "adam-croome-tapestry-room-1763",
+      "title": {
+        "zh": "克鲁姆宫挂毯室",
+        "en": "Tapestry Room from Croome Court",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "罗伯特·亚当",
+          "en": "Robert Adam",
+          "role": "建筑设计",
+          "life": "1728–1792"
+        }
+      ],
+      "date": {
+        "display": "1763–1771 年",
+        "start": 1763,
+        "end": 1771,
+        "precision": "range",
+        "source_url": "https://www.metmuseum.org/art/collection/search/209329"
+      },
+      "field": "architecture",
+      "medium": "灰泥、松木、桃花心木、镀金铜、大理石等；羊毛与丝挂毯",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "accession": "58.75.1–.22",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP341255.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/es/web-large/DP341255.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/es/original/DP341255.jpg",
+        "display_w": 599,
+        "large_w": 4000,
+        "aspect": 1.741,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "一间房间的正面墙，墙上挂满玫瑰红底色的挂毯，挂毯上有两个椭圆形画框，中间是白色大理石壁炉，两侧各有一张红色织物的长沙发。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/209329",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "form_space"
+      ],
+      "summary": "一整间被玫瑰红包住的房间，只留一小块深蓝。",
+      "today_question": "这面红墙上，冷色出现在哪里？有多大？",
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这是一整间搬进博物馆的房间。墙面挂毯的地色是玫瑰红（a1），从左到右铺满，连两张沙发也蒙着同色调的织物，人站在里面会被一种颜色包住。打断它的有两样东西：白色的壁炉框（a3），像在红墙上切开一个口子；壁炉上方一小块深蓝（a2），是整面墙唯一成块的冷色，面积小，却最先被注意到。两幅椭圆画框里是浅肉色和淡蓝（a4），像墙上开的两扇窗。罗伯特·亚当（Robert Adam）设计的这个房间说明，建筑里的颜色不只是刷墙：大面积的一种颜色定下空间的气氛，小块的对比色定下视线的落点。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.32,
+                0.3
+              ],
+              "hex": "#A84546",
+              "label": "挂毯的地色是玫瑰红，铺满整面墙。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.49,
+                0.555
+              ],
+              "hex": "#173568",
+              "label": "壁炉上方一小块深蓝，是唯一成块的冷色。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.395,
+                0.66
+              ],
+              "hex": "#ECDCD2",
+              "label": "白色壁炉框，把红墙切开。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.1,
+                0.17,
+                0.19,
+                0.33
+              ],
+              "label": "椭圆画框里是浅肉色和淡蓝，像墙上开的窗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": null,
+      "alternatives": [],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "hammershoi-moonlight-strandgade-1900",
+      "title": {
+        "zh": "月光，斯特兰德街 30 号",
+        "en": "Moonlight, Strandgade 30",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "哈默修伊",
+          "en": "Vilhelm Hammershøi",
+          "role": null,
+          "life": "1864–1916"
+        }
+      ],
+      "date": {
+        "display": "1900–1906 年",
+        "start": 1900,
+        "end": 1906,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "41 × 51.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "accession": "2012.203",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP273105.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP273105.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP273105.jpg",
+        "display_w": 600,
+        "large_w": 3905,
+        "aspect": 1.253,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一个空房间的墙角，左边是一扇有格子的高窗，右边是一扇关着的门，地板上落着窗格形状的浅色光斑。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/441933",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "elements": [
+        "color",
+        "light"
+      ],
+      "summary": "一个空房间，几乎只有灰褐和灰紫，地上一块冷白的光。",
+      "today_question": null,
+      "notes": []
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": "assets/svg/w-eggleston-red-ceiling-1973.svg",
+      "alternatives": [
+        "anon-workman-red-shirt-1855"
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "eggleston-red-ceiling-1973",
+      "title": {
+        "zh": "无题（格林伍德，密西西比）",
+        "en": "Untitled, Greenwood, Mississippi",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "埃格尔斯顿",
+          "en": "William Eggleston",
+          "role": null,
+          "life": "1939–"
+        }
+      ],
+      "date": {
+        "display": "1973 年",
+        "start": 1973,
+        "end": 1973,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "染料转印照片",
+      "dimensions": "29.37 × 45.4 cm（图像）",
+      "institution": {
+        "zh": "明尼阿波利斯艺术博物馆",
+        "en": "Minneapolis Institute of Art",
+        "url": "https://new.artsmia.org/"
+      },
+      "accession": "88.75.2",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://collections.artsmia.org/art/11225",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内照片（Mia 标 In Copyright，© Eggleston Artistic Trust），只链接不嵌入"
+      },
+      "derivable": false,
+      "elements": [
+        "color"
+      ],
+      "summary": "一整面饱和的红，颜色本身成了照片的主角。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "这张照片在版权期内，本站只放链接；右边的示意图只画结构：几乎整幅是一种饱和的红，偏中处一只白灯泡，几根白线从灯座向四周散开。收藏它的明尼阿波利斯艺术博物馆（Minneapolis Institute of Art）在说明里引了埃格尔斯顿（William Eggleston）的话，大意是：一点红通常就够了，要处理一整面红是个挑战。这正是本章反复讲的面积问题——红一旦铺满，就不再是强调色，而成了环境本身，强调的任务交给了那一点白。去链接看原作时，留意红色里深浅的细微变化，以及那几根白线怎样把视线拉向灯泡。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.2,
+                0.25
+              ],
+              "hex": "#B3121B",
+              "label": "整幅几乎只有这一种饱和的红（示意）。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.42,
+                0.09,
+                0.16
+              ],
+              "label": "白色灯泡在偏中处，是唯一的亮点（示意）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": null,
+      "part_label": null,
+      "location": null,
+      "diagram_svg": "assets/svg/w-wong-in-the-mood-for-love-2000.svg",
+      "alternatives": [
+        "monet-low-tide-pourville-1882"
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null,
+      "id": "wong-in-the-mood-for-love-2000",
+      "title": {
+        "zh": "花样年华",
+        "en": "In the Mood for Love",
+        "original": "花樣年華"
+      },
+      "creators": [
+        {
+          "zh": "王家卫",
+          "en": "Wong Kar-wai",
+          "role": "导演",
+          "life": null
+        },
+        {
+          "zh": "杜可风",
+          "en": "Christopher Doyle",
+          "role": "摄影",
+          "life": null
+        },
+        {
+          "zh": "李屏宾",
+          "en": "Mark Lee Ping-bin",
+          "role": "摄影",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "2000 年",
+        "start": 2000,
+        "end": 2000,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.janusfilms.com/films/1021",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照；链接为发行方 Janus Films 片页"
+      },
+      "derivable": false,
+      "elements": [
+        "color"
+      ],
+      "summary": "暗沉的环境色里，人物身上一点浓色。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.3",
+          "text": "《花样年华》（In the Mood for Love）在版权期内，本站只放链接。示意图不是取自某一帧，而是一种看片方法：把一场戏里的颜色按面积排成一条——大段暗沉的环境色，末端一小段浓色。王家卫（Wong Kar-wai）与摄影杜可风（Christopher Doyle）、李屏宾（Mark Lee Ping-bin）常把墙面、走廊、夜色压得很暗，人物衣服上的颜色因此显得格外浓。看片时试着在一场戏里数一数：画面有几种颜色，最浓的那一块在哪里，它占多大面积。你会发现这种「暗底加一点浓色」的比例，和本章那张红衬衫银版照片是同一个道理。电影整体调色的做法在 {{ch 4.4}} 再细讲。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.333,
+                0.467
+              ],
+              "hex": "#2F4A3A",
+              "label": "大段暗绿：环境色（示意）。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.853,
+                0.467
+              ],
+              "hex": "#A3262A",
+              "label": "一小段深红：人物身上的浓色（示意）。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

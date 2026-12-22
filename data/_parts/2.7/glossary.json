@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "serif",
+      "zh": "衬线",
+      "en": "serif",
+      "aliases": [
+        "衬线体",
+        "字脚"
+      ],
+      "short": "笔画末端的小横脚或三角形收尾；带它的字体叫衬线体，宋体的三角字脚与之相近。",
+      "related": [
+        "sans-serif"
+      ]
+    },
+    {
+      "id": "sans-serif",
+      "zh": "无衬线体",
+      "en": "sans-serif",
+      "aliases": [
+        "黑体",
+        "等线体"
+      ],
+      "short": "笔画末端没有小横脚、粗细大致一致的字体，汉字里的黑体属于这一类。",
+      "related": [
+        "serif"
+      ]
+    },
+    {
+      "id": "tracking",
+      "zh": "字距",
+      "en": "tracking",
+      "aliases": [
+        "字间距"
+      ],
+      "short": "一行里字与字之间的空隙；整段统一加大或缩小，会改变字块的松紧。",
+      "related": [
+        "leading"
+      ]
+    },
+    {
+      "id": "leading",
+      "zh": "行距",
+      "en": "leading",
+      "aliases": [
+        "行间距",
+        "行高"
+      ],
+      "short": "相邻两行之间的距离；正文里行间的白通常要比字间的白更宽。",
+      "related": [
+        "tracking",
+        "baseline"
+      ]
+    },
+    {
+      "id": "justification",
+      "zh": "两端对齐",
+      "en": "justification",
+      "aliases": [
+        "齐行"
+      ],
+      "short": "让每一行的左右两端都落在同一条竖线上，整段成为四边齐整的一块。",
+      "related": [
+        "grid-system"
+      ]
+    },
+    {
+      "id": "grid-system",
+      "zh": "网格",
+      "en": "grid system",
+      "aliases": [
+        "版式网格",
+        "栅格"
+      ],
+      "short": "版面背后看不见的栏、格和基准线，用来决定内容放在哪里、对齐到哪里。",
+      "related": [
+        "justification",
+        "baseline"
+      ]
+    },
+    {
+      "id": "baseline",
+      "zh": "基线",
+      "en": "baseline",
+      "aliases": [],
+      "short": "拉丁字母站立的那条横线，多数字母的底部都落在它上面。",
+      "related": [
+        "x-height"
+      ]
+    },
+    {
+      "id": "x-height",
+      "zh": "x 高度",
+      "en": "x-height",
+      "aliases": [
+        "小写字母高度"
+      ],
+      "short": "小写 x 的高度，即不带上伸下伸部分的小写字母有多高。",
+      "related": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "em-box",
+      "zh": "字身框",
+      "en": "em box",
+      "aliases": [
+        "字身",
+        "全角框"
+      ],
+      "short": "每个字所占的那一格方形空间；汉字的笔画只占格子中间的一部分。",
+      "related": [
+        "tracking"
+      ]
+    }
+  ]
+}

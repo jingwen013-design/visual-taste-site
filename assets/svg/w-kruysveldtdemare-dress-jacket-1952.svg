@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360">
+  <title>抽象的套装外轮廓示意：肩线平直，短上衣在腰部收到最细，腰下向外撑开一圈短摆，下面接一条窄直的筒裙，长到小腿</title>
+  <circle cx="100" cy="30" r="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M76 162 L124 162 L126 300 L74 300 Z"/>
+    <path d="M88 56 Q70 57 62 64 L64 104 Q74 122 84 130 Q66 146 62 164 L138 164 Q134 146 116 130 Q126 122 136 104 L138 64 Q130 57 112 56 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.7">
+    <path d="M90 58 L100 116 L110 58"/>
+    <path d="M70 150 L90 150"/><path d="M110 150 L130 150"/>
+  </g>
+  <g fill="currentColor" opacity="0.7"><circle cx="94" cy="120" r="2"/><circle cx="106" cy="120" r="2"/><circle cx="94" cy="128" r="2"/><circle cx="106" cy="128" r="2"/></g>
+  <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"><line x1="90" y1="302" x2="90" y2="350"/><line x1="110" y1="302" x2="110" y2="350"/></g>
+  <line x1="84" y1="131" x2="116" y2="131" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

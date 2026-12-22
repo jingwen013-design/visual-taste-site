@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img">
+  <title>一本摊开的书，左右两页各有一块蓝色字块，两块都靠近中缝：中缝两侧的内页边最窄，上边居中，外侧较宽，下边最宽；一条红色虚线把两块字框成一个整体</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <path d="M20 30 L180 38 L340 30 L340 200 L180 208 L20 200 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <line x1="180" y1="38" x2="180" y2="208" stroke="currentColor" stroke-width="1.5"/>
+    <rect x="70" y="56" width="98" height="104" fill="#3b7dd8" fill-opacity="0.75"/>
+    <rect x="192" y="56" width="98" height="104" fill="#3b7dd8" fill-opacity="0.75"/>
+    <rect x="66" y="52" width="228" height="112" fill="none" stroke="#d9482b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="180" y="22" font-size="14" text-anchor="middle">上：中</text>
+    <text x="180" y="230" font-size="14" text-anchor="middle">下：最宽　　内（中缝两侧）：最窄</text>
+    <text x="44" y="120" font-size="14" text-anchor="middle"><tspan x="44" dy="0">外</tspan><tspan x="44" dy="18">宽</tspan></text>
+    <text x="316" y="120" font-size="14" text-anchor="middle"><tspan x="316" dy="0">外</tspan><tspan x="316" dy="18">宽</tspan></text>
+  </g>
+</svg>

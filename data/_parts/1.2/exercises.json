@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-1-2-01",
+      "type": "identify",
+      "chapter": "1.2",
+      "order": 1,
+      "title": "给这幅画挑词",
+      "question": "从下面的词里，勾出**适合描述这幅画**的。可以多选；每勾一个，先在画上找到它对应的地方。",
+      "work": "hokusai-red-fuji-1830",
+      "options": [
+        {
+          "key": "A",
+          "label": "几何形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "低调",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "冷暖对比",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "前景、中景、远景分明的纵深",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "E",
+          "label": "重复",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "F",
+          "label": "斜线",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": true,
+      "answer": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "reason_required": false,
+      "explanation": "A：山整个是一个大三角形，占了画面右半部。C：红褐色的山体（暖）压在蓝天上（冷），左下角又是一片深蓝的树林。E：天上的白云是一排排形状相近的横向小块，山脚的树林是成片重复的小点。F：山的左右两条坡线都是长长的斜线，左边那条一直拖到画面左下。B 不对：画面大部分是中等偏亮的红褐、浅蓝和白，深色只占左下角和顶边一条。D 不对：几乎没有前景，山体是一大块平涂的颜色，远近只有山和天两层，纵深很浅。",
+      "elements": [
+        "form_space",
+        "color",
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "cmp-1-2-01",
+      "type": "compare",
+      "chapter": "1.2",
+      "order": 1,
+      "title": "哪一张更高调",
+      "question": "不看画的是什么，只看整张画的明暗：哪一张更接近“高调”？用一句话说出你的依据。",
+      "options": [
+        {
+          "key": "A",
+          "work": "dou-night-school-1665",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "monet-low-tide-pourville-1882",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": "整张画的明暗大多落在哪一段？",
+      "preferred": "B",
+      "explanation": "B 更接近高调：上半幅的天空是浅蓝，下半幅的海面也是浅蓝和淡紫，右边受光的崖壁最亮，全画找不到一块真正的黑。A 大面积接近黑，屋子的上半部和右边几乎看不清，是低调。也有人犹豫选 A，因为它有几处很亮的烛光，比 B 的任何地方都亮。但高调、低调说的是**整体明度落在哪一段**，不是有没有最亮的点：A 的亮点只有几小块，B 的浅色铺满了整张画。",
+      "elements": [
+        "light"
+      ]
+    }
+  ]
+}

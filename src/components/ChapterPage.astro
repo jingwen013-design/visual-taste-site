@@ -1,0 +1,88 @@
+---
+// T-SEE / T-LANG / T-STYLE / T-OUT 共用的章节页。
+import Base from '../layouts/Base.astro';
+import Block from './Block.astro';
+import { parseChapter } from '../lib/chapter';
+import { PARTS, prevNext, exercises, tasks, workById, fieldZh } from '../lib/data';
+import { url, chapterUrl } from '../lib/url';
+import { FIELDS } from '../lib/toc.mjs';
+
+interface Props { c: any }
+const { c } = Astro.props;
+const p = PARTS[c.part - 1];
+const { fm, sections } = parseChapter(c.raw, c.id);
+const tpl = fm.template;
+const { prev, next } = prevNext(c.id);
+const named = sections.filter((s) => s.title !== null);
+const intro = sections.find((s) => s.title === null);
+const chEx = exercises.filter((e) => e.chapter === c.id);
+const chTasks = tasks.filter((t) => t.chapter === c.id);
+const lectureCount = sections.filter((s) => s.kind === 'lecture' || s.kind === 'representative')
+  .flatMap((s) => s.blocks).filter((b: any) => b.type === 'shortcode' && b.name === 'work').length;
+const minutes = Math.max(5, Math.round((c.raw.length / 1.6) / 400 / 5) * 5);
+const fieldsIn = (s: any) => {
+  const set = new Set<string>();
+  for (const b of s.blocks) if (b.type === 'shortcode' && b.name === 'work') { const w = workById.get(b.args.pos[0]); if (w) set.add(w.field); }
+  return FIELDS.filter(([k]) => set.has(k));
+};
+const no = (i: number) => String(i + 1).padStart(2, '0');
+let firstImg = true;
+const eagerOnce = () => { const v = firstImg; firstImg = false; return v; };
+const isLang = tpl === 'lang';
+const isStyle = tpl === 'style';
+const anaIds = chEx.filter((e) => e.type === 'analysis').map((e) => e.id);
+---
+<Base title={`${c.id} ${fm.title}`} part={c.part} chapter={c.id} description={fm.summary}>
+  <div data-chapter-page data-chapter={c.id} data-path={`/${c.dir}/${c.slug}/`} data-title={`${c.id} ${fm.title}`}>
+    <header class="wrap page-head">
+      <div class="crumb"><a href={url(`${p.dir}/`)}>{p.name}</a> › {c.id}</div>
+      <h1>{fm.title}</h1>
+      <p class="en">{fm.title_en}</p>
+      <p class="lead">{fm.summary}</p>
+      {(isLang || isStyle) && <p class="stats">约 {minutes} 分钟 · {lectureCount} 件{isLang ? '精讲' : '代表作'} · {chEx.length} 个练习{chTasks.length ? ` · ${chTasks.length} 个拍摄任务` : ''}</p>}
+    </header>
+    <div class="chapter-grid">
+      {named.length > 1 && (
+        <nav class="chapnav" aria-label="本章段落" data-chapnav>
+          <ol>{named.map((s, i) => <li><a href={`#${s.anchor}`} data-nav={s.anchor}>{tpl !== 'out' && <span class="n">{no(i)}</span>}{s.title}</a></li>)}</ol>
+        </nav>
+      )}
+      <div class="chapter-main" data-pagefind-body>
+        <span hidden data-pagefind-meta={`title:${c.id} ${fm.title}`}></span>
+        <div class="wrap">
+          {intro && intro.blocks.map((b) => <Block b={b} chapter={c.id} />)}
+          {named.map((s, i) => (
+            <section class="seg" id={s.anchor} data-seg={s.anchor}>
+              {tpl !== 'out' && <div class="seg-no" data-pagefind-ignore>{no(i)}</div>}
+              <h2>{s.title}</h2>
+              {isLang && s.anchor === 'look-first' && fm.look_first_question && <p class="question">{fm.look_first_question}</p>}
+              {isStyle && s.anchor === 'checklist' && Array.isArray(fm.checklist) && (
+                <ol class="checks" style="list-style:none">{fm.checklist.map((t: string) => <li><label><input type="checkbox" />{t}</label></li>)}</ol>
+              )}
+              {(s.kind === 'lecture' || s.kind === 'representative') && fieldsIn(s).length > 1 && (
+                <div class="filters" role="group" aria-label="按领域筛选" data-field-filter data-pagefind-ignore>
+                  <button type="button" aria-pressed="true" data-f="">全部</button>
+                  {fieldsIn(s).map(([k, z]) => <button type="button" aria-pressed="false" data-f={k}>{z}</button>)}
+                </div>
+              )}
+              {(s.anchor === 'compare' || s.anchor === 'identify') && <p class="ex-progress" data-ex-progress={s.anchor} data-pagefind-ignore></p>}
+              {s.blocks.map((b) => <Block b={b} chapter={c.id} eager={b.type === 'shortcode' && ['work', 'fig'].includes(b.name) && eagerOnce()} />)}
+              {isLang && s.anchor === 'look-first' && <p class="goon"><a class="btn" href="#concepts">我想好了，往下看 ↓</a></p>}
+            </section>
+          ))}
+          {(isLang || isStyle) && (
+            <div class="summary-box" data-chapter-summary data-ex-ids={chEx.map((e) => e.id).join(',')} data-task-ids={chTasks.map((t) => t.id).join(',')} data-ana-ids={anaIds.join(',')} data-pagefind-ignore>
+              <div data-sum-line>本章小结：已作答 0 / {chEx.length}{chTasks.length ? ` · 任务 0 / ${chTasks.length}` : ''}</div>
+              <div class="missing" data-sum-missing hidden></div>
+              <a href={url(`me/exercises/#c${c.id.replace('.', '-')}`)}>看本章练习记录 ›</a>
+            </div>
+          )}
+          <nav class="pager" aria-label="上一章 / 下一章" data-pagefind-ignore>
+            {prev ? <a href={chapterUrl(prev)}><small>上一{tpl === 'out' ? '页' : '章'}</small>{prev.id} {prev.title}</a> : <span></span>}
+            {next ? <a class="next" href={chapterUrl(next)}><small>下一{tpl === 'out' ? '页' : '章'}</small>{next.id} {next.title}</a> : <a class="next" href={url(`${p.dir}/`)}><small>回到</small>{p.name}</a>}
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</Base>

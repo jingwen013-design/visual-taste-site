@@ -1,0 +1,1692 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "malin-scholar-clouds-1256",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "坐看云起图",
+        "en": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "马麟",
+          "en": "Ma Lin",
+          "role": null,
+          "life": "约 1185–1260 后"
+        }
+      ],
+      "date": {
+        "display": "约 1256 年",
+        "start": 1256,
+        "end": 1256,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本水墨",
+      "dimensions": "画心 25.1 × 25.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1961.421.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.205,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色衬纸中央一面圆形团扇，左下角是坡岸、树丛和一个斜倚的小人，扇面其余大半只有淡淡的云气。",
+      "source_url": "https://clevelandart.org/art/1961.421.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "团扇里的山石和人全缩在左下角，大半个圆留给云。",
+      "today_question": "扇面里画了东西的部分占多大？剩下的空在做什么？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "这是一面圆形团扇（round fan）。先用手遮住扇面左下角——圆里几乎什么都没有了。马麟（Ma Lin）把坡岸、树丛、斜倚的读书人全挤在左下约四分之一的地方，人只有指甲盖大，靠着山坡把脸转向右上。顺着他的朝向往右上看，绢面上有几缕极淡的云，要凑近才看得见。画题取王维诗「坐看云起时」：真正的主角是人望着的那片空，而不是人本身。分量全压在一角，画面却不倒，是因为空白够大、够安静，像一块平稳的底；圆形扇面又没有四个角可以「靠」，空白顺着圆弧流动。和同一句诗的那页书法放在一起看（见对比练习），你会发现画家和写字的人在同一块圆里，用两种办法安排「空」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.21,
+                0.49,
+                0.32,
+                0.27
+              ],
+              "label": "坡岸、树和人全挤在团扇的左下角。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.29,
+                  0.575
+                ],
+                [
+                  0.45,
+                  0.46
+                ],
+                [
+                  0.6,
+                  0.33
+                ]
+              ],
+              "label": "顺着斜倚者的朝向，视线飘向右上方的云。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.42,
+                0.16,
+                0.38,
+                0.38
+              ],
+              "label": "大半个圆只有淡云，这片空才是画题。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "songlizong-wangwei-poem-1256",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "王维诗",
+        "en": "Poem by Wang Wei in the Cursive Script Style",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "宋理宗",
+          "en": "Song Lizong",
+          "role": null,
+          "life": "1205–1264"
+        }
+      ],
+      "date": {
+        "display": "1256 年",
+        "start": 1256,
+        "end": 1256,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本水墨",
+      "dimensions": "画心 25.1 × 25.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1961.421.2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1961.421.2/1961.421.2_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1961.421.2/1961.421.2_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1961.421.2/1961.421.2_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.211,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色衬纸中央一面圆形团扇，扇面上两行竖写的行草大字，右行五字较长，左行五字较短，左边缘有一行小字和两方红印。",
+      "source_url": "https://clevelandart.org/art/1961.421.2",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "十个字分两行写在圆扇上，两行之间留出一条宽宽的空。",
+      "today_question": "两行字之间的空，比一行字宽还是窄？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "同一句诗「行到水穷处，坐看云起时」，宋理宗（Song Lizong）写在一面团扇上，和马麟那幅画原是一对。你写过字，先看章法：十个字只分两行，右行先读，从扇面上缘稍下起笔，一直写到圆心偏下；左行起笔的高度差不多，却收得更早，「时」字停在右行「处」字上方。两行一长一短，避免了像对联那样死板地齐头齐尾。再看两行之间：中间那条空比任何一行字都宽，左右两行像两岸，空白像河。题款小字和两方红印贴在左边缘，分量极轻，却把整块圆往左轻轻一拽，和右行的长度抵消。圆形纸面没有天头地脚，字只能往中间收，四周的空白一圈圈包着它们——这就是书法里的「布白」在一块不方的纸上怎么做。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.6,
+                  0.28
+                ],
+                [
+                  0.6,
+                  0.68
+                ]
+              ],
+              "closed": false,
+              "label": "右行五字自上而下，是先读的一行，也更长。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.39,
+                  0.28
+                ],
+                [
+                  0.39,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "左行起得一样高，收得更早。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.44,
+                0.25,
+                0.12,
+                0.45
+              ],
+              "label": "两行之间的空，比一行字还宽。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.26,
+                0.36,
+                0.06,
+                0.25
+              ],
+              "label": "小字题款和两方印贴在左边，分量轻却压得住。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mayuan-watching-deer-nansong",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "松溪观鹿图",
+        "en": "Watching the Deer by a Pine Shaded Stream",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "马远",
+          "en": "Ma Yuan",
+          "role": null,
+          "life": "约 1150–1255 后"
+        }
+      ],
+      "date": {
+        "display": "南宋",
+        "start": 1127,
+        "end": 1279,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本水墨淡设色",
+      "dimensions": "33.7 × 39.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1997.88",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1997.88/1997.88_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1997.88/1997.88_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1997.88/1997.88_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.071,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "右侧一株老松从画外斜伸进来，枝条向左下垂，松下一人坐在栏边望向左下角的一只鹿，左上大片是淡淡的水汽。",
+      "source_url": "https://clevelandart.org/art/1997.88",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "松树从右边伸进来压住一角，人和鹿隔着一片空对望。",
+      "today_question": "画面哪一边重？是什么让另一边不显得空洞？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "马远（Ma Yuan）常被叫作「马一角」，这页册页就是例子。画面右侧那株老松从画外伸进来，树干、浓墨的松针、栏杆、坐着的人和身后的小童，几乎所有重东西都堆在右边和下边；左上将近一半只有淡淡的水汽。先找人：右下栏边坐着一位高士，身子朝左。再顺着他的方向往左下看，坡边有一只很小的鹿——画题「观鹿」就在这条看不见的线上。这条视线从右下穿过空地到左下，把重的一边和空的一边缝在一起。松枝也在帮忙：上面几根长枝一路向左下斜垂，像手指一样把眼睛往左引。分量明明不平均，画面却稳，因为左边的空不是「没画完」，而是被人的视线和枝条的方向「用上了」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.08,
+                0.43,
+                0.82
+              ],
+              "label": "松干、松针、人和栏杆，重量全压在右侧。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.02,
+                0.48,
+                0.42
+              ],
+              "label": "左上将近一半只有水汽，是留出来的空。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.58,
+                  0.72
+                ],
+                [
+                  0.36,
+                  0.76
+                ],
+                [
+                  0.12,
+                  0.785
+                ]
+              ],
+              "label": "高士望向左下，视线穿过空地落在小鹿身上。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.97,
+                  0.12
+                ],
+                [
+                  0.6,
+                  0.42
+                ],
+                [
+                  0.37,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "长松枝从右上斜垂到左下，把眼睛往左带。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hiroshige-sudden-shower-1857",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "大桥安宅骤雨",
+        "en": "Sudden Shower over Ohashi Bridge at Atake",
+        "original": "Ôhashi Atake no yudachi"
+      },
+      "creators": [
+        {
+          "zh": "歌川广重",
+          "en": "Utagawa Hiroshige",
+          "role": null,
+          "life": "1797–1858"
+        }
+      ],
+      "date": {
+        "display": "1857 年",
+        "start": 1857,
+        "end": 1857,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "彩色木刻版画",
+      "dimensions": "36.4 × 24.9 cm（纸张）",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-1956-752",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/NrgzO/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/NrgzO/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/NrgzO/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.693,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/NrgzO",
+        "photo_credit": null
+      },
+      "alt": "竖长画面里一座木桥从左下斜向右上，桥上几个行人打伞或披草席奔跑，密密的雨线从顶部黑云一直落到桥下深蓝的河面，河中有人撑一只木筏。",
+      "source_url": "https://id.rijksmuseum.nl/200134877",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "line_rhythm"
+      ],
+      "summary": "窄竖幅里，桥被边框切断，雨线从顶落到底。",
+      "today_question": "桥的两头在哪里？你看得到它从哪儿开始吗？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "先注意画幅：这是一张很窄的竖幅，高度几乎是宽度的一倍半。歌川广重（Utagawa Hiroshige）利用这个形状做了两件事。第一，雨线几乎竖直，从顶上那条黑云一直落到最下方的河面，竖幅给了它们最长的跑道，雨显得又密又重。第二，桥面从左下斜着升到右边，两头都撞上边框被切断——你看不到桥从哪里开始、到哪里结束，只看到中间一段，于是桥上的人像是被困在雨里，前后都没有尽头。行人缩在画面下半，个子很小，弯腰、拉低帽檐，和顶上压下来的黑云形成上下夹击。中段的对岸树影是一条横灰带，给竖直的雨一个可以穿过的「幕」。把这张想成横幅（见改一处），雨就从主角退成了背景。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.8
+                ],
+                [
+                  0.5,
+                  0.64
+                ],
+                [
+                  0.93,
+                  0.55
+                ]
+              ],
+              "closed": false,
+              "label": "桥面从左下斜升向右，两头都被边框切断。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.07
+                ],
+                [
+                  0.48,
+                  0.96
+                ]
+              ],
+              "closed": false,
+              "label": "雨线几乎竖直，从顶边一路落到河面。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.06,
+                0.85,
+                0.08
+              ],
+              "label": "顶上一条黑云，把天空压低。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.2,
+                0.54,
+                0.55,
+                0.2
+              ],
+              "label": "行人缩在下半，被云和雨上下夹住。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "degas-dance-class-1874",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "舞蹈课",
+        "en": "The Dance Class",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "德加",
+          "en": "Edgar Degas",
+          "role": null,
+          "life": "1834–1917"
+        }
+      ],
+      "date": {
+        "display": "1874 年",
+        "start": 1874,
+        "end": 1874,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "83.5 × 77.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1987.47.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP-20101-001.jpg",
+        "display_w": 579,
+        "large_w": 3710,
+        "aspect": 0.928,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "排练厅里一群穿白纱裙的舞者挤在左侧并斜向远处墙角排开，右边一位拄杖的老人站着，画面右下是一大片空着的木地板。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/438817",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "人挤在左边斜向纵深，右下空着一大块地板。",
+      "today_question": "右下那块空地板，让你想站在哪里看？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "德加（Edgar Degas）这张画看上去「没摆正」。舞者们挤在左半边，从左前方的近景一路斜着退到右后方的墙角，形成一条对角线；右下角却空出差不多四分之一个画面的木地板。这块空不是浪费：它正好是看画的人站的位置，你像是刚推开门、站在地板边上往里看。拄杖的老师站在空地边缘，是眼睛从人群转过来后的第二个落点。再看左边缘：大提琴的琴身、一个舞者的半边身子被画框直接切掉，像照片随手按下快门时没来得及框好。正是这些「不完美」——偏心、空地、被切断的边——让画面有了偶然撞见的感觉。在这张图上叠一张三分线（见概念 6），你会发现有些东西刚好落在线上，有些完全不理会它。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.47,
+                0.62,
+                0.5,
+                0.34
+              ],
+              "label": "右下一大块空地板，是观者站的地方。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.28,
+                  0.9
+                ],
+                [
+                  0.55,
+                  0.45
+                ],
+                [
+                  0.85,
+                  0.25
+                ]
+              ],
+              "closed": false,
+              "label": "人群从左前方斜着退向右后方的墙角。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.78,
+                0.3,
+                0.15,
+                0.44
+              ],
+              "label": "拄杖的老师站在空地边，是第二个落点。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.3,
+                0.14,
+                0.68
+              ],
+              "label": "左边缘切掉了大提琴和舞者的半边身体。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vermeer-little-street-1658",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "小街",
+        "en": "View of Houses in Delft, Known as ‘The Little Street’",
+        "original": "Gezicht op huizen in Delft, bekend als ‘Het straatje’"
+      },
+      "creators": [
+        {
+          "zh": "维米尔",
+          "en": "Johannes Vermeer",
+          "role": null,
+          "life": "1632–1675"
+        }
+      ],
+      "date": {
+        "display": "约 1658 年",
+        "start": 1658,
+        "end": 1658,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "54.3 × 44 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-2860",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/wcmnK/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/wcmnK/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/wcmnK/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.817,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/wcmnK",
+        "photo_credit": null
+      },
+      "alt": "一排砖砌房屋的正面占据画面右侧和下部，左上是多云的天空，左下一条窄巷里有个女人弯腰干活，右边门口坐着一个低头做针线的女人，街边有两个孩子蹲着。",
+      "source_url": "https://id.rijksmuseum.nl/200108371",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "一面砖墙切出横竖格子，几个小人藏在门和巷子里。",
+      "today_question": "这张画里你一共找到几个人？他们都在哪种「框」里？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "维米尔（Johannes Vermeer）几乎是正对着一面房子画的。右边那栋房子的墙角从顶到底竖下来，把画面切成两块：右边是满满的砖墙和窗格，左边上半是天空、下半是矮房子和一条巷子。墙上的窗、门、百叶都是横平竖直的长方形，整张画像一张格子纸，稳得很。可人都很小，而且都被「框」着：左下巷口的门洞里，一个女人背对我们弯着腰；右边门口，一个女人低头做针线；门前街边还蹲着两个孩子。眼睛在格子里慢慢逛，从一个门框走到另一个门框，沿着街边那条亮白的墙基横着来回。左上角的天空是全画唯一大块的空，给满墙的砖留了一口气。试着用取景框只框住其中一块（见改一处），看看哪一块单独拿出来也成立。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.47,
+                  0.2
+                ],
+                [
+                  0.47,
+                  0.88
+                ]
+              ],
+              "closed": false,
+              "label": "右边房子的墙角把画面竖着切成两块。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.38,
+                0.71,
+                0.1,
+                0.17
+              ],
+              "label": "巷子门洞里弯腰的女人，一个小小的出口。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.76,
+                0.74,
+                0.11,
+                0.13
+              ],
+              "label": "门口低头做针线的女人，是右半的落点。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.81,
+                  0.8
+                ],
+                [
+                  0.61,
+                  0.86
+                ],
+                [
+                  0.43,
+                  0.8
+                ]
+              ],
+              "label": "眼睛沿着街边墙基，在两扇门之间横着来回。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.47,
+                0.4
+              ],
+              "label": "左上的天空是全画唯一大块的空。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "stieglitz-steerage-1907",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "统舱",
+        "en": "The Steerage",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "阿尔弗雷德·斯蒂格利茨",
+          "en": "Alfred Stieglitz",
+          "role": null,
+          "life": "1864–1946"
+        }
+      ],
+      "date": {
+        "display": "1907 年",
+        "start": 1907,
+        "end": 1907,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "照相凹版",
+      "dimensions": "影像 32 × 25.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2019.22",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2019.22/2019.22_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2019.22/2019.22_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2019.22/2019.22_print.jpg",
+        "display_w": 679,
+        "large_w": 2566,
+        "aspect": 0.754,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "衬纸中央一张黑白照片：一条白色舷梯斜穿画面，上层甲板挤满站着往下看的人，下层挤着坐着和低头的人，左边有粗大的烟囱，右边有一架斜梯。",
+      "source_url": "https://clevelandart.org/art/2019.22",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "一条白色舷梯把人群切成上下两层。",
+      "today_question": "这张照片能拦腰切成两半吗？是什么在切？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "斯蒂格利茨（Alfred Stieglitz）这张照片里，你也许先看到的不是人，而是形状：一条白色的舷梯从左往右微微上斜，横穿画面中部，把船上的人切成上下两层。上层是站在甲板上往下看的人，下层是坐着、蹲着、低头的人，两层的姿态完全不同。切开之后，又有东西把它们缝回去：右边一架斜梯从下层爬向上层；左边那根粗大的烟囱竖贯上下；顶上一根横杆和舷梯平行，像给上层加了一道框。上层人群里有一顶白草帽，是上半部最亮的一点，眼睛常常先落在那里，再顺着舷梯滑下去。这些几何关系——斜线、竖线、圆形帽子——先于故事被看见，这是构图在照片里最直接的样子。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.16,
+                  0.57
+                ],
+                [
+                  0.7,
+                  0.46
+                ]
+              ],
+              "closed": false,
+              "label": "白色舷梯斜着横切画面，分开上下两层。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.2,
+                0.53,
+                0.2
+              ],
+              "label": "上层：站着往下看的人。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.6,
+                0.68,
+                0.2
+              ],
+              "label": "下层：坐着、低头、挤在一起的人。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.46,
+                0.27,
+                0.08,
+                0.06
+              ],
+              "label": "一顶白草帽，是上半层最亮的点。"
+            },
+            {
+              "id": "a5",
+              "type": "structure",
+              "points": [
+                [
+                  0.76,
+                  0.66
+                ],
+                [
+                  0.83,
+                  0.36
+                ]
+              ],
+              "closed": false,
+              "label": "右侧斜梯把下层和上层重新连起来。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "evans-gloucester-cloisters-1900",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "格洛斯特大教堂回廊：南廊与西廊",
+        "en": "Gloucester Cathedral - Cloisters: South and West Alleys",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗雷德里克·H·埃文斯",
+          "en": "Frederick H. Evans",
+          "role": null,
+          "life": "1853–1943"
+        }
+      ],
+      "date": {
+        "display": "约 1900 年",
+        "start": 1900,
+        "end": 1900,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "铂金印相",
+      "dimensions": "影像 15.2 × 11.2 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1975.37",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1975.37/1975.37_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1975.37/1975.37_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1975.37/1975.37_print.jpg",
+        "display_w": 662,
+        "large_w": 2520,
+        "aspect": 0.741,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "灰色衬纸上一张黑白照片：哥特式回廊的扇形拱顶在上方展开，右侧是彩色玻璃窗，中间一根粗石柱，左侧一个拱门通向暗处，地面被窗光照亮。",
+      "source_url": "https://clevelandart.org/art/1975.37",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "light"
+      ],
+      "summary": "窗光照亮地面，眼睛被拱门一层层拉进暗处。",
+      "today_question": "你的眼睛最后停在照片的哪一块暗处？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "埃文斯（Frederick H. Evans）拍的是一座教堂回廊的拐角，画面里没有人，眼睛却一直在「走」。光从右上的彩色玻璃窗进来，落在左下的石地板上，那块地面是全图最亮、最平的地方，眼睛先在这里落脚。接着，左侧有一个拱门，门洞里由亮到暗一层层退进去，像一条隧道把视线吸进去；最深的那块暗就是这条路的终点。画面正中偏右有一根粗大的石柱，从中部一直站到地面，把画面分成左边的「通道」和右边的「窗墙」两半。抬头看，扇形拱顶的肋条像伞骨一样向四周散开，又把眼睛往上、往两边送。没有一个人物在指路，指路的是明暗和线：亮地面、拱门的弧线、拱肋的放射线。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.92,
+                  0.3
+                ],
+                [
+                  0.35,
+                  0.8
+                ]
+              ],
+              "label": "光从右上的窗进来，落在左下的地面。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.4,
+                  0.84
+                ],
+                [
+                  0.36,
+                  0.66
+                ],
+                [
+                  0.2,
+                  0.58
+                ]
+              ],
+              "label": "从亮地面往里走，被拉进左侧拱门。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.09,
+                0.46,
+                0.21,
+                0.27
+              ],
+              "label": "最暗的拱门洞，是视线的终点。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.57,
+                  0.4
+                ],
+                [
+                  0.57,
+                  0.82
+                ]
+              ],
+              "closed": false,
+              "label": "中间一根石柱，把通道和窗墙分开。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "bonnard-revue-blanche-1894",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "《白色评论》海报",
+        "en": "La Revue Blanche",
+        "original": "La Revue Blanche"
+      },
+      "creators": [
+        {
+          "zh": "皮埃尔·博纳尔",
+          "en": "Pierre Bonnard",
+          "role": "设计",
+          "life": "1867–1947"
+        },
+        {
+          "zh": "爱德华·昂古",
+          "en": "Edward Ancourt",
+          "role": "出版",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1894 年",
+        "start": 1894,
+        "end": 1894,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2009.556",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2009.556/2009.556_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2009.556/2009.556_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2009.556/2009.556_print.jpg",
+        "display_w": 695,
+        "large_w": 2646,
+        "aspect": 0.778,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅海报：左上一个穿深色大衣、戴帽子的女人占去大半画面，只露出浅色的脸，右边一个小男孩伸手做鬼脸，下半部是一行很高的细长大字，背景是一面贴满小海报的墙。",
+      "source_url": "https://clevelandart.org/art/2009.556",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "typography"
+      ],
+      "summary": "一大块暗色压住左上，大字横兜在下，小脸成了焦点。",
+      "today_question": "整张海报最先跳出来的是哪一小块颜色？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "博纳尔（Pierre Bonnard）这张杂志海报几乎用一块颜色解决了构图：女人的深色大衣是一整片暗褐，占去左上大半张纸，没有衣褶，只有几道浅色的线。在这一大片暗里，只露出一张浅肉色的脸——它是全图最小的浅色块之一，却最先被看见，因为四周全是暗。右下的小男孩是第二个落点，他和女人一高一低、一左一右，斜着对望。眼睛的路线大致是：脸、女人手里那本浅色的杂志、再横过去到男孩。下半部的刊名字母又细又高，像一排栅栏横兜住画面底部，把上面那块重的暗色托住。背景墙上贴满写着刊名的小海报，是一层浅色的碎纹，衬得前面的大色块更整。重心偏左上，却被下面的大字和右边的男孩拉住。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.19,
+                0.13,
+                0.1
+              ],
+              "label": "女人的脸，暗色里最先被看到的浅色块。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.02,
+                0.6,
+                0.58
+              ],
+              "label": "一整片暗色大衣，压住左上大半张纸。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.31,
+                  0.24
+                ],
+                [
+                  0.37,
+                  0.52
+                ],
+                [
+                  0.68,
+                  0.54
+                ]
+              ],
+              "label": "从脸到手里的杂志，再横到右边的男孩。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.04,
+                0.6,
+                0.92,
+                0.3
+              ],
+              "label": "细高的大字横在下半，把上面的重量托住。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-taj-mahal-1631",
+      "group": "anon-taj-mahal",
+      "part_label": "从花园看",
+      "title": {
+        "zh": "泰姬陵",
+        "en": "Taj Mahal",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1631–1648 年",
+        "start": 1631,
+        "end": 1648,
+        "precision": "range",
+        "source_url": "https://whc.unesco.org/en/list/252/"
+      },
+      "field": "architecture",
+      "medium": "白色大理石",
+      "dimensions": null,
+      "institution": null,
+      "location": "印度 阿格拉",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2024.5.40/2024.5.40_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2024.5.40/2024.5.40_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2024.5.40/2024.5.40_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.2,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Samuel Bourne，1863–1870 年，蛋白印相，克利夫兰艺术博物馆 2024.5.40"
+      },
+      "alt": "黑白老照片：前景是花园小路和两侧浓密的树，左边大树、右边高柏像两扇门，中间远处露出一座白色圆顶建筑和一座细塔，路边站着两个小小的人。",
+      "source_url": "https://clevelandart.org/art/2024.5.40",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "两侧树木像门框，把对称的白色圆顶框在中间。",
+      "today_question": "圆顶的中线在哪里？两边的树一样吗？",
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "这张 1860 年代的照片里，泰姬陵（Taj Mahal）只占画面中上方一小块，却一眼就能认出它是主角。建筑本身是严格左右对称的：圆顶的尖顶、拱门、两侧的小圆顶都沿一根看不见的竖线对齐，这根中轴几乎落在画面中线上。摄影师没有让它独自站在正中，而是让左边一棵大树、右边几株高柏伸进画面，像两扇门把白色的圆顶「框」在一个缺口里。两边的树并不对称——左边是一团低垂的阔叶，右边是瘦高的柏树——这种不对称让严格对称的建筑显得更静、更远。前景小路尽头站着两个人，个子很小，给了尺度：你立刻知道那座白色建筑有多大、有多远。框、对称轴、小人，三件事一起让一个只占五分之一画面的东西胜出。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.45,
+                  0.2
+                ],
+                [
+                  0.45,
+                  0.62
+                ]
+              ],
+              "closed": false,
+              "label": "圆顶的中轴，整座陵墓左右对称。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.38,
+                0.75
+              ],
+              "label": "左边的大树和右边的高柏像两扇门。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.31,
+                0.17,
+                0.26,
+                0.44
+              ],
+              "label": "白色穹顶缩在中上方，被树叶围成一扇窗。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.32,
+                0.66,
+                0.12,
+                0.16
+              ],
+              "label": "路尽头两个小人，给出建筑的尺度。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-taj-mahal-river-1631",
+      "group": "anon-taj-mahal",
+      "part_label": "从亚穆纳河岸看",
+      "title": {
+        "zh": "泰姬陵",
+        "en": "Taj Mahal",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1631–1648 年",
+        "start": 1631,
+        "end": 1648,
+        "precision": "range",
+        "source_url": "https://whc.unesco.org/en/list/252/"
+      },
+      "field": "architecture",
+      "medium": "白色大理石",
+      "dimensions": null,
+      "institution": null,
+      "location": "印度 阿格拉",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2022.10/2022.10_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2022.10/2022.10_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2022.10/2022.10_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.154,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：John Murray，约 1858–1862 年，蛋白印相，克利夫兰艺术博物馆 2022.10"
+      },
+      "alt": "黑白老照片：左半边和前景是坍塌的砖石废墟和土坡，右侧是一条河，白色圆顶建筑和几座细塔小小地立在画面中部偏右的远处。",
+      "source_url": "https://clevelandart.org/art/2022.10",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "废墟占满前景，白色陵墓退到远处一小块。",
+      "today_question": "这张照片里最大的东西是什么？它是主角吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "lianzhong-misty-grove-1117",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "烟村秋霭图",
+        "en": "Cottages in a Misty Grove in Autumn",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "李安忠",
+          "en": "Li Anzhong",
+          "role": null,
+          "life": "活跃于 12 世纪上半叶"
+        }
+      ],
+      "date": {
+        "display": "1117 年",
+        "start": 1117,
+        "end": 1117,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本设色",
+      "dimensions": "24.2 × 26.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1963.588",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1963.588/1963.588_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1963.588/1963.588_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1963.588/1963.588_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.202,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色衬纸中央一页近方形的绢画：左半一片茂密的树林里藏着一间小屋，右下一棵枝干弯曲的孤树，中下部是几道横向的水岸和淡淡的雾，上部是空的天色。",
+      "source_url": "https://clevelandart.org/art/1963.588",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "一片树林、一棵孤树、几道水岸，隔着雾横向铺开。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "welles-citizen-kane-1941",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "公民凯恩",
+        "en": "Citizen Kane",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "奥逊·威尔斯",
+          "en": "Orson Welles",
+          "role": "导演",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1941 年",
+        "start": 1941,
+        "end": 1941,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.bfi.org.uk/film/f4c92833-af39-5cd6-a41e-8df5933d0dc1/citizen-kane",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-welles-citizen-kane-1941.svg",
+      "alternatives": [
+        "vermeer-little-street-1658"
+      ],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "前景、中景、远景同时清楚，人站在哪里就决定谁是主角。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "《公民凯恩》（Citizen Kane）常被拿来讲「纵深调度」：在同一个镜头里，前景、中景、远景的人同时清楚，导演奥逊·威尔斯（Orson Welles）不靠剪辑切来切去，而是靠人站的位置决定谁更重要。旁边的示意图只画方块：前景一侧一个很大的暗块，中景一个中等的块，远景窗框里一个很小的块。三者连起来是一个三角形。最大的那块离镜头最近，分量最重；最小的那块却被窗框「框」住、又在三角形的顶点上，眼睛反而会一次次回到它身上——主次不只看大小，也看谁被框住、谁处在线的交点。看片时留意：当人物在画面里前后移动时，谁变大、谁变小，谁被门窗框起来，权力关系就跟着变了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.056,
+                0.2,
+                0.194,
+                0.775
+              ],
+              "label": "前景：离镜头最近、最大的暗块。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.444,
+                0.15,
+                0.25,
+                0.35
+              ],
+              "label": "远景：窗框里最小、却被框住的一块。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.153,
+                  0.3
+                ],
+                [
+                  0.353,
+                  0.4
+                ],
+                [
+                  0.567,
+                  0.34
+                ]
+              ],
+              "closed": true,
+              "label": "三层位置连成三角，眼睛在三点间来回。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ozu-tokyo-story-1953",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "东京物语",
+        "en": "Tokyo Story",
+        "original": "東京物語"
+      },
+      "creators": [
+        {
+          "zh": "小津安二郎",
+          "en": "Yasujirō Ozu",
+          "role": "导演",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1953 年",
+        "start": 1953,
+        "end": 1953,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "电影",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.bfi.org.uk/film/65edaa59-6546-57b5-9fa3-9409f93d1383/tokyo-story",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内电影，不嵌入剧照"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-ozu-tokyo-story-1953.svg",
+      "alternatives": [
+        "vermeer-little-street-1658",
+        "anon-taj-mahal-1631"
+      ],
+      "elements": [
+        "composition"
+      ],
+      "summary": "低机位、正面、不动，门框一层层把人收进小格子。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.1",
+          "text": "小津安二郎（Yasujirō Ozu）的《东京物语》（Tokyo Story）几乎不移动摄影机。示意图概括了他常用的一种画面：机位很低，接近坐在榻榻米上的人的视线高度；镜头正对着房间，门框、隔扇的竖线和横梁层层叠叠，把画面分成一格一格；人物坐在最里面那一格里，常常两人并排，分在一条看不见的中轴两侧。这种画面接近对称，所以非常安静；而门框一层套一层，人显得被「收」在很深的地方，离观众有一段距离。和泰姬陵照片里树木围出的「窗」一样，框中框会让被框住的东西胜出；但小津让框比人还多，于是你看到的不只是人，还有人和家之间的关系。看片时可以数一数：一个镜头里有几道竖线把人围住？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.306,
+                0.3,
+                0.389,
+                0.55
+              ],
+              "label": "门框一层层，把人收进中间的小格。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.014,
+                  0.85
+                ],
+                [
+                  0.986,
+                  0.85
+                ]
+              ],
+              "closed": false,
+              "label": "机位低，地面线压在画面下部。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.3
+                ],
+                [
+                  0.5,
+                  0.85
+                ]
+              ],
+              "closed": false,
+              "label": "近乎对称：两个人分在中轴两侧。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

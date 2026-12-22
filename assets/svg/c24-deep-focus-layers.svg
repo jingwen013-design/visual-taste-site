@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>同一画面里三个人形剪影：左前方一个很大，中间一个中等，后方窗边一个很小，三个轮廓都同样清楚</title>
+  <rect x="240" y="30" width="80" height="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor">
+    <circle cx="70" cy="80" r="26"/><path d="M28,220 C30,130 110,130 112,220 Z"/>
+    <circle cx="180" cy="110" r="13"/><path d="M158,190 C160,135 200,135 202,190 Z"/>
+    <circle cx="280" cy="70" r="6"/><path d="M270,108 C271,82 289,82 290,108 Z"/>
+  </g>
+  <g fill="#C0392B" font-size="13" text-anchor="middle">
+    <text x="70" y="40">近</text><text x="180" y="84">中</text><text x="280" y="22">远</text>
+  </g>
+  <text x="180" y="212" fill="currentColor" font-size="13" text-anchor="middle">三层都清楚：看哪一层由你决定</text>
+</svg>

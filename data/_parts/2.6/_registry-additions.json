@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "nizan-wind-trees-1363",
+      "group": null,
+      "owner": "2.6",
+      "used_by": [],
+      "title_zh": "江渚风林图",
+      "creator_zh": "倪瓒",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.6": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 41154（1989.363.39），图用 Commons Met OA 镜像 DT6291",
+      "note": "顶替台北故宫 nizan-rongxi-1372（NPM IIIF 当日断连）。"
+    },
+    {
+      "id": "quding-summer-mountains-1050",
+      "group": null,
+      "owner": "2.6",
+      "used_by": [],
+      "title_zh": "夏山图",
+      "creator_zh": "屈鼎（传）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.6": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 39915（1973.120.1），图用 Commons Met OA 镜像 DP226465",
+      "note": "绢本湿墨，顶替 guoxi-early-spring-1072 在 2.6 的使用。"
+    },
+    {
+      "id": "wangmeng-simple-retreat-1370",
+      "group": null,
+      "owner": "2.6",
+      "used_by": [],
+      "title_zh": "素庵图",
+      "creator_zh": "王蒙",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.6": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 39550（2012.526.2），图用 Commons Met OA 镜像 DP274196",
+      "note": "顶替 huanggongwang-fuchun-yuan（NPM IIIF 当日断连）。"
+    },
+    {
+      "id": "huangtingjian-lianpo-1095",
+      "group": null,
+      "owner": "2.6",
+      "used_by": [],
+      "title_zh": "草书廉颇蔺相如传",
+      "creator_zh": "黄庭坚",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "局部：卷中一段",
+      "uses": {
+        "2.6": [
+          "look_first",
+          "lecture"
+        ]
+      },
+      "source_hint": "Met 39918（1989.363.4），图用 Commons Met OA 镜像 DP153769",
+      "note": "飞白的书法入口。"
+    }
+  ]
+}

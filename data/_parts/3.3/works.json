@@ -1,0 +1,1453 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "daguerre-boulevard-du-temple-1838",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣殿大道",
+        "en": "Boulevard du Temple",
+        "original": "Boulevard du Temple"
+      },
+      "creators": [
+        {
+          "zh": "路易·达盖尔",
+          "en": "Louis Daguerre",
+          "role": null,
+          "life": "1787–1851"
+        }
+      ],
+      "date": {
+        "display": "约 1838 年",
+        "start": 1838,
+        "end": 1838,
+        "precision": "circa",
+        "source_url": "https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph)"
+      },
+      "field": "photography",
+      "medium": "达盖尔银版（今见为翻拍复制）",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Boulevard_du_Temple_by_Daguerre.jpg/500px-Boulevard_du_Temple_by_Daguerre.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Boulevard_du_Temple_by_Daguerre.jpg/1280px-Boulevard_du_Temple_by_Daguerre.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Boulevard_du_Temple_by_Daguerre.jpg/1920px-Boulevard_du_Temple_by_Daguerre.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.391,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从高处俯瞰一条两旁种树的城市大道，路面空无车马；左下角人行道上有一个站立的小人影和一个弯腰的人影，右侧是一幢窗户清晰的浅色楼房。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-100-1923（章节清单 2026-11-25 核验）；原银版已严重损坏，今见影像为早年翻拍"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "light"
+      ],
+      "summary": "长曝光把大街上走动的人都抹掉了，只留下一个站着擦鞋的人。",
+      "today_question": "这条大街上有几个人？为什么只有这么几个？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "达盖尔（Louis Daguerre）从楼上的窗口俯拍巴黎的圣殿大道（Boulevard du Temple）。那时一张{{term daguerreotype|达盖尔银版}}（daguerreotype）要曝光很久，街上来往的马车和行人都在动，没能在银版上留下痕迹，于是一条繁华大道看上去空空荡荡（a2）。只有左下角一个擦鞋的人，一直站着让人擦鞋，成了画面里少有的人影（a1），这张照片因此常被称作最早拍到人的照片之一。反过来，一动不动的楼房连窗格都清清楚楚（a3）。在早期摄影里，「什么能被看见」由曝光时间决定，拍摄者说了不算。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.18,
+                0.73,
+                0.06,
+                0.09
+              ],
+              "label": "左下角：擦鞋的人站得够久，被留在银版上。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.14,
+                  0.8
+                ],
+                [
+                  0.22,
+                  0.63
+                ],
+                [
+                  0.33,
+                  0.48
+                ],
+                [
+                  0.45,
+                  0.35
+                ]
+              ],
+              "closed": false,
+              "label": "大道本该车来人往，路面却空空荡荡。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.62,
+                0.52,
+                0.17,
+                0.4
+              ],
+              "label": "不动的楼房连窗格都清清楚楚。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.0,
+                0.3,
+                0.16
+              ],
+              "label": "上方的划痕与斑点是银版表面的损伤。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "talbot-scene-in-york-1845",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "约克一景",
+        "en": "A Scene in York",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·亨利·福克斯·塔尔博特",
+          "en": "William Henry Fox Talbot",
+          "role": null,
+          "life": "1800–1877"
+        }
+      ],
+      "date": {
+        "display": "1845 年",
+        "start": 1845,
+        "end": 1845,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "盐纸照片（卡罗法纸底片印相）",
+      "dimensions": "影像 16.1 × 20.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1984.163",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1984.163/1984.163_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1984.163/1984.163_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1984.163/1984.163_print.jpg",
+        "display_w": 750,
+        "large_w": 3400,
+        "aspect": 1.208,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调的街景照片，街道尽头一座有两座方塔的大教堂淡淡地浮在天空里，两侧是砖砌楼房，街面空无一人，四周有一圈深色边框。",
+      "source_url": "https://clevelandart.org/art/1984.163",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "纸底片印出来的街景：一切都像隔着一层纸，柔和而安静。",
+      "today_question": "远处的教堂和近处的砖墙，哪一个更清楚？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "同一时期，塔尔博特（William Henry Fox Talbot）走的是另一条路：{{term calotype|卡罗法}}（calotype）先在纸上得到一张负片，再拿它印出正片，可以印很多张。代价是清晰度：光要穿过纸底片的纤维，影像就带上了纸的柔和。远处约克大教堂的双塔几乎溶进天空（a1），连近处砖墙的砖缝也不锐利（a2）。街面同样空无一人（a3）。把它和上一张并排看：一边像金属刻出来的，一边像铅笔在粗纸上淡淡擦出来的。两种工艺，给了照片两种最初的「性格」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.28,
+                0.24,
+                0.26,
+                0.52
+              ],
+              "label": "远处大教堂的双塔几乎溶进天空。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.66,
+                0.09,
+                0.26,
+                0.72
+              ],
+              "label": "近处砖墙的砖缝也不锐利，像隔着一层纸。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.79,
+                0.62,
+                0.13
+              ],
+              "label": "街面空无一人：长曝光里留不下行人。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cameron-julia-jackson-cma-1867",
+      "group": "cameron-julia-jackson",
+      "part_label": null,
+      "title": {
+        "zh": "朱莉娅·杰克逊",
+        "en": "Julia Jackson",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "朱莉娅·玛格丽特·卡梅伦",
+          "en": "Julia Margaret Cameron",
+          "role": null,
+          "life": "1815–1879"
+        }
+      ],
+      "date": {
+        "display": "1867 年",
+        "start": 1867,
+        "end": 1867,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白照片（湿版火棉胶底片）",
+      "dimensions": "26.4 × 20.8 cm（纸张）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2015.15",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2015.15/2015.15_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2015.15/2015.15_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2015.15/2015.15_print.jpg",
+        "display_w": 715,
+        "large_w": 2700,
+        "aspect": 0.794,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调的女子胸像，正面直视前方，长发从中间分开垂向两侧，脸被光照亮，头发和身体几乎沉进深色背景。",
+      "source_url": "https://clevelandart.org/art/2015.15",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "凑得很近、不求锐利：卡梅伦要的是人的神情，不是细节清单。",
+      "today_question": "这张脸上最亮的是哪里？头发的边界在哪里结束？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "卡梅伦（Julia Margaret Cameron）把相机凑得很近，近到一张脸几乎占满画面，背景沉入暗褐色。她用的是湿版底片，印成{{term albumen-print|蛋白照片}}（albumen print）。当时就有人批评她的照片焦点不准、有划痕，她并不在乎：她要的是一个人的神情，不是五官的清单。看光：它从右上方来，照亮额头、鼻梁和左颊，另半边脸落进阴影（a1、a2）；头发和背景之间没有清楚的边界（a3），胸口以下几乎全黑（a4），眼睛别无去处，只能停在脸上。对焦不准在这里是一种选择，而不是失误。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.34,
+                0.21,
+                0.37,
+                0.4
+              ],
+              "label": "脸部被照亮，五官没有刻意追求锐利。"
+            },
+            {
+              "id": "a2",
+              "type": "light",
+              "points": [
+                [
+                  0.95,
+                  0.08
+                ],
+                [
+                  0.6,
+                  0.36
+                ]
+              ],
+              "label": "光从右上方来，左半边脸落进阴影。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.35,
+                0.28,
+                0.55
+              ],
+              "label": "头发与暗背景溶在一起，边界模糊。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.66,
+                0.96,
+                0.32
+              ],
+              "label": "胸口以下几乎全暗，画面只留下脸。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "white-edge-of-wood-1900",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "林边·黄昏（莱蒂希娅·费利克斯）",
+        "en": "The Edge of the Wood - Evening (Letitia Felix)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "克拉伦斯·H·怀特",
+          "en": "Clarence H. White",
+          "role": null,
+          "life": "1871–1925"
+        }
+      ],
+      "date": {
+        "display": "1900 年",
+        "start": 1900,
+        "end": 1900,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "照相凹版",
+      "dimensions": "影像 14.6 × 10 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1989.405",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1989.405/1989.405_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1989.405/1989.405_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1989.405/1989.405_print.jpg",
+        "display_w": 714,
+        "large_w": 2699,
+        "aspect": 0.793,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色衬纸中央一幅灰调竖幅照片：一位穿深色衣服的女子站在树林边，回头看向画外，左上方的树叶被逆光勾出亮边，背景是一片朦胧的光雾；衬纸右下有手写签名。",
+      "source_url": "https://clevelandart.org/art/1989.405",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture"
+      ],
+      "summary": "人像溶进树影和光雾里，整张照片像一幅炭笔画。",
+      "today_question": "人物的衣服和背后的树影，你能分清边界吗？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "这就是{{term pictorialism|画意摄影}}（pictorialism）最典型的样子。怀特（Clarence H. White）让一位女子站在林边，回头看向画外（a1）。树叶被逆光勾出亮边，背后的一切化成一团光雾（a2）；她的深色衣裙和身后的树影几乎分不开（a3）。这张是{{term photogravure|照相凹版}}（photogravure）：把照片蚀刻在铜版上，再用油墨印出来，灰调细腻，像炭笔素描。衬纸右下还有手写签名（a4），像版画家在作品下签名一样。这些手段都在说一件事：照片也可以是艺术品，和画挂在一起毫不逊色。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.58,
+                0.16,
+                0.13,
+                0.16
+              ],
+              "label": "人物回头，脸是画面里最亮的部分之一。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.24,
+                0.14,
+                0.3,
+                0.22
+              ],
+              "label": "树叶被逆光勾边，背景化成一片光雾。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.54,
+                0.34,
+                0.23,
+                0.42
+              ],
+              "label": "深色衣裙和背后的树影几乎分不开。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.76,
+                0.23,
+                0.07
+              ],
+              "label": "衬纸上的签名，像版画家在作品下签名。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "strand-wall-street-1915",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "华尔街",
+        "en": "Wall Street, New York",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "保罗·斯特兰德",
+          "en": "Paul Strand",
+          "role": null,
+          "life": "1890–1976"
+        }
+      ],
+      "date": {
+        "display": "1915 年",
+        "start": 1915,
+        "end": 1915,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "照相凹版（刊于《摄影作品》杂志）",
+      "dimensions": "影像 12.7 × 16.3 cm",
+      "institution": {
+        "zh": "费城艺术博物馆",
+        "en": "Philadelphia Museum of Art",
+        "url": "https://philamuseum.org/"
+      },
+      "location": null,
+      "accession": "1966-205-48(2)",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://philamuseum.org/collection/object/61618",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "权利状况各馆不一：Getty 标 Open Content，克利夫兰艺术博物馆标 Copyrighted，荷兰国立博物馆标作者继承人版权；拿不准，按版权期内处理，只链接不嵌入"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-strand-wall-street-1915.svg",
+      "alternatives": [
+        "stieglitz-steerage-1907"
+      ],
+      "elements": [
+        "composition",
+        "light"
+      ],
+      "summary": "巨大的深色窗洞压着一排小小的行人，城市成了几何。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "这张照片仍有版权争议，本站只放示意图，原作请点链接看。斯特兰德（Paul Strand）站在街对面的台阶上，对着华尔街一栋银行大楼拍：墙上排着几个巨大的深色窗洞，一个比一个高（a1）；墙脚下，早晨赶路的行人小得像一排符号（a2），低角度的阳光从一侧照来，把每个人的影子拉得很长（a3）。没有柔焦，没有手工加工，明暗和几何形就足以组织整个画面。斯蒂格利茨在他主编的《摄影作品》（Camera Work）上刊出这类照片，宣告画意摄影的时代过去了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.556,
+                0.085,
+                0.189,
+                0.62
+              ],
+              "label": "巨大的深色窗洞，一个比一个高。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.81,
+                0.74,
+                0.19
+              ],
+              "label": "行人小得像一排符号。"
+            },
+            {
+              "id": "a3",
+              "type": "light",
+              "points": [
+                [
+                  1.0,
+                  0.62
+                ],
+                [
+                  0.55,
+                  0.92
+                ]
+              ],
+              "label": "低角度阳光从右边来，把人影拉长。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "atget-montagne-ste-genevieve-1898",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣热纳维耶芙山街",
+        "en": "Rue de la Montagne-Sainte-Geneviève",
+        "original": "Rue de la Montagne-Sainte-Geneviève"
+      },
+      "creators": [
+        {
+          "zh": "欧仁·阿杰",
+          "en": "Eugène Atget",
+          "role": null,
+          "life": "1857–1927"
+        }
+      ],
+      "date": {
+        "display": "1898 年",
+        "start": 1898,
+        "end": 1898,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白照片，金调色",
+      "dimensions": "影像 22 × 17.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1985.115",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1985.115/1985.115_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1985.115/1985.115_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1985.115/1985.115_print.jpg",
+        "display_w": 699,
+        "large_w": 2660,
+        "aspect": 0.783,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调的竖幅街景：两侧是挂着招牌的旧楼，石板路弯向远处，街道尽头矗立一座带钟的高塔；路中有一个半透明的模糊人影。",
+      "source_url": "https://clevelandart.org/art/1985.115",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "平平正正地站在街口：阿杰把正在消失的旧巴黎一条条记下来。",
+      "today_question": "街上那个半透明的人影在哪里？它为什么是透明的？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "阿杰（Eugène Atget）一生拍了几千张巴黎街巷、店面和门窗，最初是卖给画家和建筑师做参考资料的。这张正对一条老街：石板路从脚下收向远处（a2），街尽头的钟楼正好落在两排房子中间（a1）。两边店招上的字迹清清楚楚（a3），像一份档案。仔细看路中央，有一个半透明的人影（a4）：有人在曝光时走过，只留下虚影。阿杰不追求戏剧性，只是平平正正地站在街口，把一个正在被改造、即将消失的巴黎记下来。后来的人正是从这种平实里看出了力量。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.36,
+                0.14,
+                0.13,
+                0.57
+              ],
+              "label": "街道尽头的钟楼正好落在两排房子中间。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.92
+                ],
+                [
+                  0.32,
+                  0.76
+                ],
+                [
+                  0.52,
+                  0.76
+                ],
+                [
+                  0.63,
+                  0.98
+                ]
+              ],
+              "closed": false,
+              "label": "石板路从脚下收向远处，把眼睛送到塔下。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.58,
+                0.45,
+                0.1,
+                0.1
+              ],
+              "label": "招牌上的字清清楚楚，像一份街道档案。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.49,
+                0.71,
+                0.05,
+                0.08
+              ],
+              "label": "半透明的人影：走动的人只留下虚影。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hine-sadie-pfeiffer-1908",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "纺纱女工萨迪·法伊弗",
+        "en": "Sadie Pfeiffer, Spinner in a Cotton Mill",
+        "original": "Sadie Pfeiffer aan het werk in de katoenfabriek"
+      },
+      "creators": [
+        {
+          "zh": "刘易斯·海因",
+          "en": "Lewis Hine",
+          "role": null,
+          "life": "1874–1940"
+        }
+      ],
+      "date": {
+        "display": "1908 年",
+        "start": 1908,
+        "end": 1908,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "照片 12.5 × 17.1 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-2011-73",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/KnslI/pct:22.5,24,55,34.5/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/KnslI/pct:22.5,24,55,34.5/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/KnslI/pct:22.5,24,55,34.5/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.399,
+        "region": "pct:22.5,24,55,34.5",
+        "seek": null,
+        "iiif": "https://iiif.micr.io/KnslI",
+        "photo_credit": null
+      },
+      "alt": "黑白照片：纺织厂车间里一排长长的纺纱机从左前方延伸到远处，一个穿长裙的小女孩站在机器旁的过道上，身高只到机器中部，远处还站着另一个孩子，右侧是一排窗户。",
+      "source_url": "https://id.rijksmuseum.nl/200540334",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 藏品数据许可为 PDM 1.0；IIIF 区域裁去衬纸"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "一个小女孩站在望不到头的纺纱机旁：照片成了童工的证据。",
+      "today_question": "女孩的身高和机器比起来怎样？机器延伸到哪里？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "海因（Lewis Hine）为美国国家童工委员会走访工厂，用照片证明童工的存在。这张里，一排长长的纺纱机从左前方一直伸到车间深处（a2），右墙的墙脚线也收向同一处（a3），机器像没有尽头。一个小女孩站在机器旁，身高只到纱架中部（a1）；远处还有另一个孩子（a4）。海因不把孩子拍得模糊或美化，而是交代清楚环境、身高与工作，再配上说明文字——这张的原注写着她身高 48 英寸、已经做了半年工。这里照片要说服人，靠的是「清楚」和「证据」，不是美。这就是{{term documentary-photography|纪实摄影}}（documentary photography）。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.51,
+                0.38,
+                0.11,
+                0.44
+              ],
+              "label": "女孩站在机器旁，身高只到纱架中部。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.04,
+                  0.17
+                ],
+                [
+                  0.63,
+                  0.41
+                ]
+              ],
+              "closed": false,
+              "label": "纱架顶边一路斜向远处，像没有尽头。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.85,
+                  0.95
+                ],
+                [
+                  0.66,
+                  0.53
+                ]
+              ],
+              "closed": false,
+              "label": "右墙脚线也收向同一处，车间被拉得很深。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.59,
+                0.39,
+                0.05,
+                0.18
+              ],
+              "label": "远处还站着另一个孩子。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "rothstein-dust-storm-1936",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "沙尘暴中的农夫，俄克拉何马州锡马龙县",
+        "en": "Farmer Walking in Dust Storm, Cimarron County, Oklahoma",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "阿瑟·罗斯坦",
+          "en": "Arthur Rothstein",
+          "role": null,
+          "life": "1915–1985"
+        }
+      ],
+      "date": {
+        "display": "1936 年",
+        "start": 1936,
+        "end": 1936,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": null,
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg/500px-Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg/1280px-Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg/1920px-Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.023,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "漫天风沙中，一个戴帽子的男人和一个男孩弯着腰朝右走，另一个更小的孩子落在后面用手挡脸；左边是一座被沙埋住半截的木板棚屋，地上只露出几截木桩。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-USGov-FSA，带 Retouched picture 模板（章节清单 2026-11-25 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "风沙吞掉了地平线，一家人弯着腰往棚屋走。",
+      "today_question": "这张照片里天空和地面的分界在哪里？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "1930 年代，美国政府的重新安置管理局（后改组为农业安全局，Farm Security Administration，简称 FSA）派摄影师下乡记录大萧条和沙尘暴中的农民，罗斯坦（Arthur Rothstein）拍下了这一张。风沙把天空和远处的地面糊成一片，看不见地平线（a3）；一个父亲和大儿子低头弓身，顶着风往棚屋走（a1），小儿子落在后面，用手挡着脸（a2）；栅栏的木桩只露出一截，其余都埋在沙里（a4）。画面几乎只有一种灰褐色，人显得很小。FSA 的照片在报刊上广泛刊登，让城里人看见乡村的灾难，照片被当作支持救济政策的论据。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.53,
+                0.45,
+                0.14,
+                0.23
+              ],
+              "label": "父亲和大儿子低头弓身，顶风往前走。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.82,
+                0.55,
+                0.06,
+                0.12
+              ],
+              "label": "小儿子落在后面，用手挡着脸。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                1.0,
+                0.45
+              ],
+              "label": "天空和远处地面糊成一片，看不见地平线。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.41,
+                0.64,
+                0.55,
+                0.11
+              ],
+              "label": "木桩只露出一截，其余埋在沙里。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "prokudingorsky-alim-khan-1911",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "布哈拉埃米尔阿利姆汗",
+        "en": "Alim Khan, Emir of Bukhara",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "谢尔盖·普罗库金-戈尔斯基",
+          "en": "Sergei Prokudin-Gorsky",
+          "role": null,
+          "life": "1863–1944"
+        }
+      ],
+      "date": {
+        "display": "1911 年",
+        "start": 1911,
+        "end": 1911,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "玻璃底片三色分色（数字合成彩色）",
+      "dimensions": null,
+      "institution": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress",
+        "url": "https://www.loc.gov/"
+      },
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg/500px-Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg/1280px-Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg/1920px-Alim_Khan_%281880%E2%80%931944%29%2C_Emir_of_Bukhara%2C_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.157,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "彩色照片：一位戴白头巾、留黑胡子的男子端坐在灰墙前，身穿绣满花草的宝蓝色长袍，腰系金色腰带，手扶佩刀，两侧是雕花的橙褐色木门。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alim_Khan_(1880%E2%80%931944),_Emir_of_Bukhara,_photographed_by_S.M._Prokudin-Gorskiy_in_1911.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired（章节清单 2026-11-25 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color"
+      ],
+      "summary": "1911 年的彩色：三张分色底片合出一件鲜艳的蓝袍。",
+      "today_question": "这张照片里最鲜艳的颜色是什么？它在画面哪里？",
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "彩色摄影并不是 1970 年代才出现。普罗库金-戈尔斯基（Sergei Prokudin-Gorsky）1911 年用三张分别透过红、绿、蓝滤镜拍的黑白玻璃底片记录了俄罗斯帝国各地，今天的彩色版是后来用这三张底片合成的。埃米尔的长袍蓝得饱满，绣满花草（a1、a2），身旁的木门是暖暖的橙褐（a3）。三张底片要分别曝光，人必须端坐不动；画面右边缘那一窄条泛着品红（a4），是几张底片没有完全对齐的痕迹。技术早就有了，但彩色在很长时间里没被当成艺术。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.27,
+                0.33,
+                0.46,
+                0.57
+              ],
+              "label": "蓝袍和花纹颜色饱满，拍于一百多年前。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.4,
+                0.7
+              ],
+              "hex": "#3B6FC4",
+              "label": "长袍的宝蓝。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.85,
+                0.35
+              ],
+              "hex": "#C77A3A",
+              "label": "木门的橙褐。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.96,
+                0.0,
+                0.04,
+                0.7
+              ],
+              "label": "右边缘泛品红：几张分色底片没完全对齐。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "eggleston-tricycle-memphis-1969",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "三轮车，孟菲斯",
+        "en": "Tricycle, Memphis",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·埃格尔斯顿",
+          "en": "William Eggleston",
+          "role": null,
+          "life": "1939–"
+        }
+      ],
+      "date": {
+        "display": "1969–1971 年",
+        "start": 1969,
+        "end": 1971,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "染料转印照片",
+      "dimensions": "影像 30.3 × 44.3 cm",
+      "institution": {
+        "zh": "维多利亚与阿尔伯特博物馆",
+        "en": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/"
+      },
+      "location": null,
+      "accession": "PH.246-1981",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://collections.vam.ac.uk/item/O82652/tricycle-memphis-photograph-eggleston-william",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "V&A 藏品页标 Copyright William Eggleston；版权期内，只链接不嵌入"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-eggleston-tricycle-memphis-1969.svg",
+      "alternatives": [
+        "prokudingorsky-alim-khan-1911"
+      ],
+      "elements": [
+        "color",
+        "composition"
+      ],
+      "summary": "贴着地面仰拍一辆旧三轮车，平常物件被拍成了纪念碑。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "这张照片在版权期内，原作请点链接到 V&A 看；示意图只画结构。埃格尔斯顿（William Eggleston）把相机几乎放到地面，从低处仰拍一辆旧三轮车：地平线压得极低（a1），三轮车占满画面中央（a2），背景的房子反而显得矮小（a3）。1976 年纽约现代艺术博物馆为他办彩色照片个展，不少评论者批评这些照片平庸、俗气，因为彩色在当时属于广告和家庭快照。今天回头看，正是颜色和机位让平常的东西变得陌生，彩色摄影由此被认真对待。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.813
+                ],
+                [
+                  1.0,
+                  0.813
+                ]
+              ],
+              "closed": false,
+              "label": "地平线压得极低，几乎贴着画面底边。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.27,
+                0.19,
+                0.56,
+                0.69
+              ],
+              "label": "一辆普通三轮车占满了画面中央。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.67,
+                0.21,
+                0.14
+              ],
+              "label": "背景的房屋反而显得矮小。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "sherman-film-still-21-1978",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "无题电影剧照 #21",
+        "en": "Untitled Film Still #21",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "辛迪·舍曼",
+          "en": "Cindy Sherman",
+          "role": null,
+          "life": "1954–"
+        }
+      ],
+      "date": {
+        "display": "1978 年",
+        "start": 1978,
+        "end": 1978,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "18.7 × 23.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1992.5147",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/266784",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met API isPublicDomain=false，版权期内，只链接不嵌入"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-sherman-film-still-21-1978.svg",
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "艺术家自己扮成一部并不存在的电影里的女主角。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.3",
+          "text": "这张照片在版权期内，原作请点链接到 Met 看。舍曼（Cindy Sherman）在 1977–1980 年间自己化妆、换装，扮成一个个「好像在哪部老电影里见过」的女主角，再自己拍下来。这一张是近景：戴帽子的女子占满画面下部大半（a1），身后是从低处仰望的城市楼房（a2），她的神情像是电影里某个紧张时刻的一帧。可是根本没有这部电影。这就是{{term staged-photography|编排摄影}}（staged photography）：照片不再记录一个发生过的场面，而是构造一个，让看的人发现自己有多熟悉这些套路。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.289,
+                0.211,
+                0.511,
+                0.789
+              ],
+              "label": "人物近景，占满画面下部大半。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.056,
+                  1.0
+                ],
+                [
+                  0.128,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "label": "背后楼房的竖线向上收拢：从低处仰望。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "white-at-the-window-1896",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "窗边",
+        "en": "At the Window",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "克拉伦斯·H·怀特",
+          "en": "Clarence H. White",
+          "role": null,
+          "life": "1871–1925"
+        }
+      ],
+      "date": {
+        "display": "1896 年",
+        "start": 1896,
+        "end": 1896,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "铂金照片，加水彩与水粉",
+      "dimensions": "影像 20.3 × 15.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1980.129",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1980.129/1980.129_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1980.129/1980.129_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1980.129/1980.129_print.jpg",
+        "display_w": 670,
+        "large_w": 2551,
+        "aspect": 0.75,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "灰褐色调的竖幅照片：一位穿白色长裙的女子倚在菱格玻璃窗前，一只手搭在窗上向外望，身前是一把木椅，左下角有手写字迹和蓝色笔触。",
+      "source_url": "https://clevelandart.org/art/1980.129",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture"
+      ],
+      "summary": "白裙、窗光与柔和的灰调：一张照片想当一幅画。",
+      "today_question": "这张照片上哪里有画笔的痕迹？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "talbot-articles-of-glass-1844",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "玻璃器皿",
+        "en": "Articles of Glass",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·亨利·福克斯·塔尔博特",
+          "en": "William Henry Fox Talbot",
+          "role": null,
+          "life": "1800–1877"
+        }
+      ],
+      "date": {
+        "display": "1844 年",
+        "start": 1844,
+        "end": 1844,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "盐纸照片（卡罗法纸底片印相）",
+      "dimensions": "影像 13.2 × 15.1 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1992.121",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1992.121/1992.121_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1992.121/1992.121_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1992.121/1992.121_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.128,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调照片：三层搁板上整齐摆着各式玻璃酒瓶、酒杯和一只浅碗，背景深暗，玻璃器的轮廓发亮，四周有一圈深色边。",
+      "source_url": "https://clevelandart.org/art/1992.121",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "三层搁板上的玻璃器：早期摄影最爱拍不会动的东西。",
+      "today_question": "这些玻璃器的边缘是锐利还是柔和？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

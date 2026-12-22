@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <title>暗室示意：一面几乎全黑的墙上开着一条十字形的窄缝，缝里透出的光是画面最亮的形状；墙前地面有几排长椅的轮廓，越靠后越暗</title>
+  <rect x="20" y="20" width="360" height="270" fill="#141414"/>
+  <rect x="120" y="30" width="160" height="190" fill="#1f1f1f"/>
+  <rect x="196" y="40" width="8" height="170" fill="#fff6dc"/>
+  <rect x="140" y="96" width="120" height="8" fill="#fff6dc"/>
+  <path d="M20 290 L120 220 L280 220 L380 290 Z" fill="#202020"/>
+  <g stroke="#555" stroke-width="2">
+    <line x1="110" y1="236" x2="185" y2="236"/><line x1="215" y1="236" x2="290" y2="236"/>
+    <line x1="88" y1="256" x2="180" y2="256"/><line x1="220" y1="256" x2="312" y2="256"/>
+    <line x1="62" y1="276" x2="175" y2="276"/><line x1="225" y1="276" x2="338" y2="276"/>
+  </g>
+  <rect x="20.75" y="20.75" width="358.5" height="268.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="290" y="70" fill="#cccccc" font-size="12">墙上的十字缝</text>
+</svg>

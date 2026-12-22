@@ -1,0 +1,1170 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "fankuan-travelers-song",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "溪山行旅图",
+        "en": "Travelers Among Mountains and Streams",
+        "original": "谿山行旅圖"
+      },
+      "creators": [
+        {
+          "zh": "范宽",
+          "en": "Fan Kuan",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "宋",
+        "start": 960,
+        "end": 1279,
+        "precision": "dynasty",
+        "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/1195?dep=P&mode=full"
+      },
+      "field": "chinese_art",
+      "medium": "绢本立轴",
+      "dimensions": "206.3 × 103.3 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 000826",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg/500px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg/1280px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg/1920px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.499,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长画面上方大半被一座正面耸立的巨大山峰占满，右侧有一道细长瀑布，山脚一层薄雾，下方是岩石与浓密树丛，右下角一队很小的骡马正在路上行走。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（PD-Art 忠实复制），图出自台北故宫藏品；台北故宫 IIIF 当日不可用，暂用此副本"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "composition"
+      ],
+      "summary": "一座山正面压过来，崖壁由成千上万个短笔点成。",
+      "today_question": "走近崖壁：这些笔触是点、短条还是长线？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "范宽（Fan Kuan）这幅要先退远、再走近。退远：主峰几乎正面压过来，山脚一层薄雾把它和前景的岩石树丛隔开。走近：放大到崖壁，整面山是由无数短促、近于竖直的小笔一层层点出来的，一点挨一点，越往阴面越密——通常称为雨点皴（raindrop texture strokes），像雨打在石面上，厚重密实。短笔连续点下去，力气全在笔尖那一顿；成千上万次的一顿，把石头的硬写了出来。然后从右下角找路：一队驮货的骡马正从树丛下走出，小得几乎看不见；眼睛跟着它们，经过树后的屋顶，沿右侧那道细瀑一路爬上主峰。台北故宫著录画上有「范宽」二字款，藏在右下树丛里，不放大很难找到。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.25,
+                0.3,
+                0.15
+              ],
+              "label": "崖壁满是短促近竖的小笔，一层压一层。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.1,
+                0.55,
+                0.35,
+                0.1
+              ],
+              "label": "山脚一层薄雾，把主峰和前景隔开。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.77,
+                0.85,
+                0.13,
+                0.05
+              ],
+              "label": "一队骡马从树丛下走出，小得几乎看不见。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.83,
+                  0.87
+                ],
+                [
+                  0.86,
+                  0.69
+                ],
+                [
+                  0.825,
+                  0.55
+                ],
+                [
+                  0.82,
+                  0.33
+                ],
+                [
+                  0.6,
+                  0.05
+                ]
+              ],
+              "label": "从行旅经屋顶、沿瀑布，一路上到主峰。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "guoxi-early-spring-1072",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "早春图",
+        "en": "Early Spring",
+        "original": "早春圖"
+      },
+      "creators": [
+        {
+          "zh": "郭熙",
+          "en": "Guo Xi",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1072 年",
+        "start": 1072,
+        "end": 1072,
+        "precision": "year",
+        "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/47?dep=P&mode=full"
+      },
+      "field": "chinese_art",
+      "medium": "绢本立轴",
+      "dimensions": "158.3 × 108.1 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 000053",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Guo_Xi_-_Early_Spring_%28large%29.jpg/500px-Guo_Xi_-_Early_Spring_%28large%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Guo_Xi_-_Early_Spring_%28large%29.jpg/1280px-Guo_Xi_-_Early_Spring_%28large%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Guo_Xi_-_Early_Spring_%28large%29.jpg/1920px-Guo_Xi_-_Early_Spring_%28large%29.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.687,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅画面中央一座层层叠起、轮廓回旋的高山，山间雾气缭绕，中景有枝梢弯曲的老树和瀑布，右侧远处有楼阁，右上角有几行整齐的小字，四周散布红色印章。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（PD-Art 忠实复制），图出自台北故宫藏品；台北故宫 IIIF 当日不可用，暂用此副本"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "整座山像一团升起的云：线在回旋，墨在雾里化开。",
+      "today_question": "这座山的轮廓线是直的、折的，还是打着卷的？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "郭熙（Guo Xi）的山和范宽的正好相反。整座主峰像一团正在升起的云：轮廓线是回旋的弧，皴笔跟着打卷，墨湿而浓淡相融，边缘常常化进雾里——这就是卷云皴（cloud-like texture strokes）。换成写字的手感：它不是一下一下地点，而是腕子带着笔转，线有起伏却很少断。中景的老树枝梢向下勾、像爪子一样张开，通称「蟹爪」，出锋很快。再找字：左边山崖边上有一行极小的款，台北故宫著录为「早春 壬子年郭熙画」，壬子即 1072 年；右上角那几行整齐的小楷，是乾隆在己卯（1759 年）题的诗，晚了近七百年，却占了画心最显眼的天空。作者把名字藏起来，后人把字写在当中。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.35,
+                0.05,
+                0.45,
+                0.4
+              ],
+              "label": "主峰轮廓与皴笔都在回旋，像升起的云。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.55,
+                0.25,
+                0.2
+              ],
+              "label": "老树枝梢向下勾，像蟹爪。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.38,
+                0.045,
+                0.08
+              ],
+              "label": "崖边一行极小的字：作者款。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.64,
+                0.0,
+                0.21,
+                0.1
+              ],
+              "label": "乾隆题诗，写在画心上方的天空里。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "litang-whispering-pines-1124",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "万壑松风图",
+        "en": "Whispering Pines in Myriad Valleys",
+        "original": "萬壑松風圖"
+      },
+      "creators": [
+        {
+          "zh": "李唐",
+          "en": "Li Tang",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1124 年",
+        "start": 1124,
+        "end": 1124,
+        "precision": "year",
+        "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/33?dep=P&mode=full"
+      },
+      "field": "chinese_art",
+      "medium": "绢本立轴",
+      "dimensions": "188.7 × 139.8 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 000896",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg/500px-Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg/1280px-Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg/1920px-Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.75,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅画面中央是一座巨大的山峰，左右各有几根细高的石柱，山腰飘着白云，下半部是密密的松林，左下角有溪水从石间流下。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（PD-Art 忠实复制），图出自台北故宫藏品；台北故宫 IIIF 当日不可用，暂用此副本"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture"
+      ],
+      "summary": "山石被一块块侧锋切成方硬的面。",
+      "today_question": "主峰的石面是点出来的，还是一块块刷出来的？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "nizan-rongxi-1372",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "容膝斋图",
+        "en": "The Rongxi Studio",
+        "original": "容膝齋圖"
+      },
+      "creators": [
+        {
+          "zh": "倪瓒",
+          "en": "Ni Zan",
+          "role": null,
+          "life": "1306–1374"
+        }
+      ],
+      "date": {
+        "display": "1372 年",
+        "start": 1372,
+        "end": 1372,
+        "precision": "year",
+        "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/610?dep=P&mode=full"
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨立轴",
+      "dimensions": "74.7 × 35.5 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 000299",
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg/500px-Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg/1280px-Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg",
+        "display_w": 1280,
+        "large_w": 1788,
+        "aspect": 0.487,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色竖幅：上方有一大段楷书题字、一行短款和几方红印；中间是淡墨远山，下方近岸有几株细瘦的树和一座空亭，中间大片空白。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 Public domain（PD-Art 忠实复制），图出自台北故宫藏品；原图宽不足 1920，large 取 1280；台北故宫 IIIF 当日不可用"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "水分很少的笔，横拖、一折、再擦，干净得像小楷。",
+      "today_question": "远山那几笔，墨是湿的还是干的？凭什么看出来？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "倪瓒（Ni Zan）几乎不用湿墨。远山的笔这样走：侧锋横着拖出去，到转角处一折，再往下擦——横、折、擦在一笔里完成，通称折带皴；笔里水分少，擦过的地方墨色发灰，带着细碎的飞白。前景几株树，树干是干笔两三下写成，叶子是一个个横点，点与点不相连，却排得有疏有密。画面中间一大片空白是水，一笔不画。写过小楷的人会认出画上题字和画里的笔是同一种手感：干净、偏瘦、不拖泥带水。看这样的画，墨色本身就是时间：哪一笔是刚蘸墨时下的，哪一笔是笔快干时擦的，你可以大致排出他落笔的先后。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.27,
+                0.95,
+                0.19
+              ],
+              "label": "远山：侧锋横拖再一折，干笔擦出灰调。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.48,
+                0.63,
+                0.38
+              ],
+              "label": "树干两三笔，树叶是不相连的横点。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.46,
+                0.37,
+                0.24
+              ],
+              "label": "中间这片空白是水，一笔不画。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "hangan-night-shining-white-750",
+      "group": "hangan-night-shining-white",
+      "part_label": "局部：画心",
+      "title": {
+        "zh": "照夜白图",
+        "en": "Night-Shining White",
+        "original": "照夜白圖"
+      },
+      "creators": [
+        {
+          "zh": "韩幹",
+          "en": "Han Gan",
+          "role": null,
+          "life": "活跃于约 742–756"
+        }
+      ],
+      "date": {
+        "display": "约 750 年",
+        "start": 750,
+        "end": 750,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨手卷",
+      "dimensions": "画心 30.8 × 34 cm；连装裱 35.4 cm × 11.4 m",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1977.78",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153705.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153705.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153705.jpg",
+        "display_w": 600,
+        "large_w": 2000,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一匹白马被拴在一根黑色木柱上，前蹄扬起、回头张口，马身大部分留白，四周纸面上密密盖满大小不一的红色印章，上方有两处小字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39901",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ],
+      "summary": "三十厘米见方的一匹马，四周盖满了一千多年的印。",
+      "today_question": "数一数：马的左边有多少方红印？它们为什么挤在这里？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "韩幹（Han Gan）的《照夜白》（Night-Shining White）画心只有三十来厘米见方，连同装裱却长达十一米多，多出来的部分装的都是后人的题跋。先看马：轮廓是一根细而匀的墨线，几乎不见提按，只在鬃毛、口鼻和四蹄处加了淡墨晕染，马身大半留着纸色。马被拴在柱上，前蹄扬起、回头嘶鸣，力量都在扭转的颈和腿上。再把眼睛移开：画心四周盖满了大大小小的朱印，左边一片尤其密，几乎贴到马尾；右上角一行小字题名，上方偏左还有一段小字。这些都是这件画在历代收藏者手里留下的痕迹——每一方印意味着一位藏家或一次入藏。看这样的画，要分两次看：先只看笔，再只看印和字。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.63,
+                0.18,
+                0.18,
+                0.2
+              ],
+              "label": "马头：细匀的线勾轮廓，口鼻处淡墨晕染。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.4,
+                0.46,
+                0.55
+              ],
+              "label": "马身大半留着纸色，只靠一根线撑起体积。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.03,
+                0.22,
+                0.95
+              ],
+              "label": "左侧密密的收藏印，几乎贴到马尾。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.86,
+                0.0,
+                0.08,
+                0.33
+              ],
+              "label": "右上一行小字题名。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hangan-night-shining-white-colophons-750",
+      "group": "hangan-night-shining-white",
+      "part_label": "局部：画心与右侧题字",
+      "title": {
+        "zh": "照夜白图",
+        "en": "Night-Shining White",
+        "original": "照夜白圖"
+      },
+      "creators": [
+        {
+          "zh": "韩幹",
+          "en": "Han Gan",
+          "role": null,
+          "life": "活跃于约 742–756"
+        }
+      ],
+      "date": {
+        "display": "约 750 年",
+        "start": 750,
+        "end": 750,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨手卷",
+      "dimensions": "画心 30.8 × 34 cm；连装裱 35.4 cm × 11.4 m",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1977.78",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153679.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153679.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153679.jpg",
+        "display_w": 599,
+        "large_w": 4000,
+        "aspect": 1.99,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长画面：左半是一匹拴在黑柱上的白马，四周满是红印；右半写着大小不同的几段字，其中一段是两行大字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39901",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "画心右边接着几张纸，每一段字都出自不同的手。",
+      "today_question": "马右边那几行大字，和马是同一张纸吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "guoxi-old-trees-1080",
+      "group": "guoxi-old-trees",
+      "part_label": "局部：画心末段与隔水",
+      "title": {
+        "zh": "古木平远图",
+        "en": "Old Trees, Level Distance",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "郭熙",
+          "en": "Guo Xi",
+          "role": null,
+          "life": "约 1000–约 1090"
+        }
+      ],
+      "date": {
+        "display": "约 1080 年",
+        "start": 1080,
+        "end": 1080,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本水墨设色手卷",
+      "dimensions": "画心 35.6 × 104.4 cm；连装裱 37.5 × 853.8 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1981.276",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP167812_CRD.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP167812_CRD.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP167812_CRD.jpg",
+        "display_w": 600,
+        "large_w": 3508,
+        "aspect": 1.875,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅：左侧是一条不带画的浅黄色竖条，上面散着几方红印；右侧暗褐色绢面上有一组枝干虬曲的老树和一座亭子，左边小路上走着两个人，右上角一方大红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39668",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "手卷画心的最后一段：老树、亭子，然后是一条隔水。",
+      "today_question": "画和左边那条浅黄窄条之间，界线在哪里？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "guoxi-old-trees-start-1080",
+      "group": "guoxi-old-trees",
+      "part_label": "局部：画心开端与隔水",
+      "title": {
+        "zh": "古木平远图",
+        "en": "Old Trees, Level Distance",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "郭熙",
+          "en": "Guo Xi",
+          "role": null,
+          "life": "约 1000–约 1090"
+        }
+      ],
+      "date": {
+        "display": "约 1080 年",
+        "start": 1080,
+        "end": 1080,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本水墨设色手卷",
+      "dimensions": "画心 35.6 × 104.4 cm；连装裱 37.5 × 853.8 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1981.276",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP167811.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP167811.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP167811.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.974,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅：右端是一段洒着金点的白纸，接着一条浅黄色竖条，左边大部分是暗褐色绢面，上面淡淡的远山、开阔的水面，水中小洲上有两株枯树，旁边两只小船。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39668",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "一卷画的开头：先过隔水，再进一片空阔的水面。",
+      "today_question": "从右往左看：你的眼睛在哪里第一次停下来？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "郭熙《古木平远图》（Old Trees, Level Distance）这一段是卷首，正好拿来练读手卷。从最右边看起：先是一段洒金的纸，接着一条没有画的浅黄窄条，这就是隔水，把前面的裱料和画隔开；接缝附近上下盖着几方印。过了隔水，画才开始——一上来不是山也不是树，而是开阔的水面，几座远山淡得快要化掉，水中小洲上两株枯树，旁边两只小船。开头这么空，是让你先「进门」，把呼吸放慢。照原作的比例，这张图差不多就是一臂之宽：看完这一段，右手卷起，左手再展开下一段，虬曲的老树、亭子和过路的行人才陆续出来。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.93,
+                0.04,
+                0.07,
+                0.9
+              ],
+              "label": "最右是另一段裱纸，洒着金点。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.78,
+                0.04,
+                0.15,
+                0.9
+              ],
+              "label": "隔水：一条不画的浅黄窄条。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.1,
+                0.35,
+                0.2
+              ],
+              "label": "画一开始是淡得快化掉的远山。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.33,
+                0.58,
+                0.12,
+                0.18
+              ],
+              "label": "小洲上两株枯树，是第一个落脚点。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mayuan-scholar-waterfall-c13",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "高士观瀑图",
+        "en": "Scholar viewing a waterfall",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "马远",
+          "en": "Ma Yuan",
+          "role": null,
+          "life": "活跃于约 1190–1225"
+        }
+      ],
+      "date": {
+        "display": "13 世纪初",
+        "start": 1200,
+        "end": 1299,
+        "precision": "century",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本水墨设色册页",
+      "dimensions": "25.1 × 26 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1973.120.9",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP154090.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP154090.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP154090.jpg",
+        "display_w": 600,
+        "large_w": 3407,
+        "aspect": 1.136,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "近方形的画面贴在浅色衬纸上：一株老松从左上角斜伸向右下，左下崖边站着一位长袍文士和一名童子，身旁有一道细瀑，右上大半是空的淡色天空。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/40086",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "一张捧在手里看的画：松枝斜下，人在一角，其余是空。",
+      "today_question": "松枝把你的眼睛带向哪里？最后停在哪？",
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "马远（Ma Yuan）这开册页原作只有二十五厘米见方，比一页书大不了多少——它本来就是捧在手里、低头近看的。画面是典型的「一角」：一株老松从左上角斜伸下来，枝的走向把眼睛一路带向右下；文士站在左下的崖边，侧身望着身旁那道细瀑。右上大半张是空的绢，只染了一层淡淡的雾。近看松针是一簇簇放射的短线，每一簇起笔重、出锋轻，像连写许多短撇；山石则用侧锋大笔刷出暗面。左边岩壁上有三个比松针还小的字「臣马远」，「臣」字是宫廷画家落款的口气。图上四周浅色的一圈是后来托裱的纸，不属于画。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.2,
+                  0.2
+                ],
+                [
+                  0.45,
+                  0.38
+                ],
+                [
+                  0.71,
+                  0.6
+                ]
+              ],
+              "closed": false,
+              "label": "松枝从左上斜下，把眼睛带向右下。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.43,
+                0.63,
+                0.08,
+                0.17
+              ],
+              "label": "文士在崖边侧身看瀑。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.12,
+                0.33,
+                0.43
+              ],
+              "label": "右上大半是空绢，只染一层淡雾。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0.74,
+                0.03,
+                0.07
+              ],
+              "label": "岩壁上三个小字款。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "huanggongwang-fuchun-1350",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "富春山居图（无用师卷）",
+        "en": "Dwelling in the Fuchun Mountains (Master Wuyong Scroll)",
+        "original": "富春山居圖（無用師卷）"
+      },
+      "creators": [
+        {
+          "zh": "黄公望",
+          "en": "Huang Gongwang",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1350 年",
+        "start": 1350,
+        "end": 1350,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨手卷",
+      "dimensions": "本幅 33 × 636.9 cm；拖尾 32.5 × 324.8 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 001016",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/1194?dep=P&mode=full",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "原作为公有领域；台北故宫 IIIF 当日不可用，Commons 全卷图只能按宽度缩放、无法分段阅读，暂只链接馆方详情页"
+      },
+      "derivable": true,
+      "diagram_svg": "assets/svg/w-huanggongwang-fuchun-1350.svg",
+      "alternatives": [
+        "guoxi-old-trees-start-1080",
+        "wubin-greeting-spring-1600"
+      ],
+      "elements": [
+        "time_motion",
+        "texture"
+      ],
+      "summary": "六米多长的山水，十臂之宽，读到最后才遇见作者的题。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "黄公望（Huang Gongwang）《富春山居图·无用师卷》（Dwelling in the Fuchun Mountains）最适合练读手卷，本站暂不嵌图，请到台北故宫页面放大读。本幅长约 637 厘米，约合十个一臂之宽，后接 325 厘米的拖尾。读法：放大到画心高度，从最右端开始每次横移一屏，留意平坡与高峰交替；岸边长而松的平行皴笔，就是披麻皴（hemp-fiber texture strokes）。走到本幅最左端，会遇到作者自己的长题，纪年至正十年（1350）。拖尾的题跋，台北故宫著录逐条列出作者；其中乾隆御识由梁诗正代书——乾隆当时把这卷当成了伪本。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.348,
+                0.35,
+                0.621,
+                0.25
+              ],
+              "label": "本幅：约十臂之宽，从右端读起。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.353,
+                0.37,
+                0.041,
+                0.21
+              ],
+              "label": "本幅末端：作者自题。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.031,
+                0.35,
+                0.317,
+                0.25
+              ],
+              "label": "拖尾：历代题跋。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "zhaomengfu-autumn-colors-scroll-1295",
+      "group": "zhaomengfu-autumn-colors",
+      "part_label": "全卷：引首、本幅、拖尾",
+      "title": {
+        "zh": "鹊华秋色",
+        "en": "Autumn Colors on the Qiao and Hua Mountains",
+        "original": "鵲華秋色"
+      },
+      "creators": [
+        {
+          "zh": "赵孟頫",
+          "en": "Zhao Mengfu",
+          "role": null,
+          "life": "1254–1322"
+        }
+      ],
+      "date": {
+        "display": "1295 年",
+        "start": 1295,
+        "end": 1295,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本设色手卷",
+      "dimensions": "引首 28.2 × 99.6 cm；本幅 28.4 × 93.2 cm；拖尾 28.4 × 320.2 cm",
+      "institution": {
+        "zh": "台北故宫博物院",
+        "en": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/"
+      },
+      "location": null,
+      "accession": "故画 001011",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/909?dep=P&mode=full",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "原作为公有领域；台北故宫 IIIF 当日不可用，Commons 全卷图高度仅约两百像素无法阅读，全卷暂只链接馆方详情页；画心另有本站记录"
+      },
+      "derivable": true,
+      "diagram_svg": "assets/svg/w-zhaomengfu-autumn-colors-scroll-1295.svg",
+      "alternatives": [
+        "zhaomengfu-autumn-colors-1295"
+      ],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "画只占全卷不到五分之一，其余是引首与三米多的题跋。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "4.7",
+          "text": "赵孟頫（Zhao Mengfu）《鹊华秋色》（Autumn Colors on the Qiao and Hua Mountains）的全卷，台北故宫著录逐段给了尺寸：引首约一米，本幅九十三厘米，拖尾三米多。画本身只占全卷不到五分之一——书上印的「那幅画」，在原物上只是中间一小段。展开的顺序是：先读引首，过隔水，看画，再进入三米多长的题跋。这个比例提醒我们，一件手卷在古人手里从来不只是一张画，而是一卷不断加厚的对话：每个收藏者展开它、看完、在后面接一段纸写下自己的话。画心本身被乾隆在空白处多次题字，可以对照本站收录的画心图看。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.787,
+                0.35,
+                0.182,
+                0.25
+              ],
+              "label": "引首：卷前的一段，最先展开。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.616,
+                0.35,
+                0.171,
+                0.25
+              ],
+              "label": "本幅：画只占全卷不到五分之一。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.031,
+                0.35,
+                0.585,
+                0.25
+              ],
+              "label": "拖尾：三米多的题跋。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

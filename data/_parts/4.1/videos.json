@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-moma-dorothea-lange-words-pictures",
+      "title": {
+        "zh": "多萝西娅·兰格：文字与图片",
+        "original": "Dorothea Lange: Words & Pictures | MoMA EXHIBITION"
+      },
+      "channel": "The Museum of Modern Art",
+      "channel_url": "https://www.youtube.com/@themuseumofmodernart",
+      "kind": "museum",
+      "youtube_id": "21nPEFybmtQ",
+      "url": "https://www.youtube.com/watch?v=21nPEFybmtQ",
+      "start": 0,
+      "end": null,
+      "duration": 178,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "现代艺术博物馆的展览短片：留意兰格的照片怎样和文字、和前后几张一起被阅读。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-nerdwriter-migrant-mother",
+      "title": {
+        "zh": "杰作：《移民母亲》是怎样拍成的",
+        "original": "Masterpiece: The Making of Migrant Mother"
+      },
+      "channel": "Nerdwriter1",
+      "channel_url": "https://www.youtube.com/@Nerdwriter1",
+      "kind": "video_essay",
+      "youtube_id": "DgZPQMyzKiE",
+      "url": "https://www.youtube.com/watch?v=DgZPQMyzKiE",
+      "start": 0,
+      "end": null,
+      "duration": 414,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "作者本人频道的影像短论：对照本章的辨认练习，看同一次拍摄的几张怎样一步步走近，最后为什么是那一张。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

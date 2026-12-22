@@ -1,0 +1,5 @@
+- [换作品] lange-migrant-mother-1936（移民母亲）→ cameron-herschel-1867（约翰·赫歇尔爵士像，2.2 已入库，owner 2.2）：兰格一条在登记表为 owner 4.1、status reassigned，尚无完整记录，本章不能只写 patch 引用。改用同为人物肖像照片、可分"描述 / 解释"的卡梅隆《赫歇尔像》，用于"图例 · 描述和解释"与 id-1-1-01。请总控在登记表 cameron-herschel-1867 的 used_by 加 1.1（uses: figure, identify），并从 lange-migrant-mother-1936 的 used_by 去掉 1.1。
+- [登记] hiroshige-sudden-shower-1857：本章 ana-1-1-01 的参考描述按 owner 2.1 记录的图（Rijksmuseum RP-P-1956-752，IIIF NrgzO）写成，不按清单里的 CMA 1921.318 印本。
+- [登记] bruegel-harvesters-1565：本章只作图例，用 2.4 的记录（Commons The_Harvesters.jpg），不写 patch。
+- [核验] avercamp-winter-skaters-1608：2026-11-25 核 Rijksmuseum linked-art 页（c. 1608、olieverf op paneel、77.3 × 131.9 cm、SK-A-1718、PDM 1.0），IIIF info.json 宽 6337，三档 500/1280/2560 均 200 image/jpeg。
+- [说明] 小练习数：本章 2 个（schema 3.6 第一部分"合计 1–2 个"与本次任务"2–4 个"的交集）。

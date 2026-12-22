@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "shot-scale",
+      "zh": "景别",
+      "en": "shot scale",
+      "aliases": [
+        "镜头大小"
+      ],
+      "short": "人或景物在画框里显得多大：大远景、全景、中景、近景、特写。",
+      "related": [
+        "mise-en-scene"
+      ]
+    },
+    {
+      "id": "mise-en-scene",
+      "zh": "场面调度",
+      "en": "mise-en-scène",
+      "aliases": [
+        "调度"
+      ],
+      "short": "画框之内的一切安排：人站在哪里、怎么走，布景、道具和光怎么摆。",
+      "related": [
+        "shot-scale",
+        "frame-within-frame"
+      ]
+    },
+    {
+      "id": "aspect-ratio",
+      "zh": "画幅比",
+      "en": "aspect ratio",
+      "aliases": [
+        "画幅"
+      ],
+      "short": "画面宽与高的比例，如 1.33∶1、1.85∶1、2.39∶1。",
+      "related": [
+        "shot-scale"
+      ]
+    },
+    {
+      "id": "axis-of-action",
+      "zh": "轴线",
+      "en": "axis of action",
+      "aliases": [
+        "180 度规则",
+        "动作轴线"
+      ],
+      "short": "两个对话或相对运动的人之间的假想连线；机位留在同一侧，方向才不乱。",
+      "related": [
+        "eyeline-match"
+      ]
+    },
+    {
+      "id": "eyeline-match",
+      "zh": "视线匹配",
+      "en": "eyeline match",
+      "aliases": [],
+      "short": "前一个镜头里人朝某处看，下一个镜头接上他看到的东西，方向对得上。",
+      "related": [
+        "axis-of-action"
+      ]
+    },
+    {
+      "id": "tinting",
+      "zh": "染色",
+      "en": "tinting",
+      "aliases": [
+        "胶片染色"
+      ],
+      "short": "默片时代把整段黑白胶片染成一种颜色，给一段戏定下调子。",
+      "related": []
+    }
+  ]
+}

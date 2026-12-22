@@ -1,0 +1,29 @@
+---
+// C-WorkCard（{{work}}）：舞台 → 标注开关与说明 → 作品名 · 作者 · 年代 → 精讲 → 署名（常显）→ 收藏 + 作品页
+import Stage from './Stage.astro';
+import LinkOnly from './LinkOnly.astro';
+import AnnList from './AnnList.astro';
+import Credit from './Credit.astro';
+import Fav from './Fav.astro';
+import { creatorLine, noteFor, fieldZh } from '../lib/data';
+import { filterAnns } from '../lib/ann';
+import { renderMd } from '../lib/chapter';
+import { workUrl } from '../lib/url';
+
+interface Props { w: any; chapter: string; kv?: Record<string, string>; eager?: boolean }
+const { w, chapter, kv = {}, eager = false } = Astro.props;
+const note = noteFor(w, kv.note || chapter);
+const anns = kv.annotations === 'off' ? [] : filterAnns(note, kv.show);
+const showText = kv.text !== 'off';
+---
+<article class="workcard" data-field={w.field} data-ann-scope data-work-card>
+  <div class="bleed">
+    {w.embed === 'image' ? <Stage w={w} anns={anns} eager={eager} /> : <LinkOnly w={w} anns={anns} />}
+  </div>
+  <AnnList anns={anns} chapter={chapter} toggle={w.embed === 'image'} />
+  <h3 class="wtitle"><span class="field-tag">{fieldZh(w.field)}</span>{w.title.zh}{w.part_label && <span class="pl"> · {w.part_label}</span>}</h3>
+  <p class="wsub">{creatorLine(w)} · {w.date?.display}{w.title.en && ` · ${w.title.en}`}</p>
+  {showText && note?.text && <div class="wtext prose" set:html={renderMd(note.text, chapter)} />}
+  {w.embed === 'image' && <Credit w={w} />}
+  <div class="card-foot" data-pagefind-ignore><Fav w={w} /><a class="btn small ghost" href={workUrl(w.id, chapter)}>作品页 ›</a></div>
+</article>

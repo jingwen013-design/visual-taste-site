@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "castiglione-qianlong-consorts-1736",
+      "group": null,
+      "owner": "1.4",
+      "used_by": [],
+      "title_zh": "乾隆帝及后妃图卷",
+      "creator_zh": "郎世宁等",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "1.4": [
+          "demo"
+        ]
+      },
+      "source_hint": "CMA 1969.31（主图为卷首乾隆帝像）",
+      "note": "顶替 castiglione-hundred-horses-1728（台北故宫 IIIF 不可用）。"
+    },
+    {
+      "id": "zhashibiao-after-nizan-1684",
+      "group": null,
+      "owner": "1.4",
+      "used_by": [],
+      "title_zh": "四季山水图册·仿倪瓒山水",
+      "creator_zh": "查士标",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "1.4": [
+          "demo"
+        ]
+      },
+      "source_hint": "CMA 1955.37.1",
+      "note": "顶替 nizan-rongxi-1372 在 1.4 的位置（台北故宫 IIIF 不可用、owner 4.7 未入库）。"
+    },
+    {
+      "id": "white-old-canal-1896",
+      "group": null,
+      "owner": "1.4",
+      "used_by": [],
+      "title_zh": "旧运河边",
+      "creator_zh": "克拉伦斯·H·怀特",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "1.4": [
+          "figure"
+        ]
+      },
+      "source_hint": "CMA 1980.128",
+      "note": "顶替 white-edge-of-wood-1900 在 1.4 的位置（owner 3.3 未入库）。"
+    },
+    {
+      "id": "atget-rue-du-regard-1899",
+      "group": null,
+      "owner": "1.4",
+      "used_by": [],
+      "title_zh": "雷加尔街",
+      "creator_zh": "欧仁·阿杰",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "1.4": [
+          "figure"
+        ]
+      },
+      "source_hint": "CMA 1980.35",
+      "note": "顶替 atget-montagne-ste-genevieve-1898 在 1.4 的位置（owner 3.3 未入库）。"
+    }
+  ]
+}

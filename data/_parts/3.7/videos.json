@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-va-dior-bar-suit",
+      "title": {
+        "zh": "拆解迪奥「Bar」套装",
+        "original": "Fashion Unpicked: The Bar suit by Christian Dior | V&A"
+      },
+      "channel": "Victoria and Albert Museum",
+      "channel_url": "https://www.youtube.com/@vamuseum",
+      "kind": "museum",
+      "youtube_id": "K8ch2Ixxf2M",
+      "url": "https://www.youtube.com/watch?v=K8ch2Ixxf2M",
+      "start": 0,
+      "end": null,
+      "duration": 272,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "V&A 的裁缝志愿者翻开上衣看里面：留意胯部的衬垫和腰部的结构，示意图里鼓起的那一圈就是这样做出来的。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-va-victorian-gigot-sleeves",
+      "title": {
+        "zh": "维多利亚时代的鲸骨胸衣与羊腿袖",
+        "original": "Inside Victorian whaleboned bodices and leg of mutton sleeves | Fashion Unpicked | Victoria and Albert Museum"
+      },
+      "channel": "Victoria and Albert Museum",
+      "channel_url": "https://www.youtube.com/@vamuseum",
+      "kind": "museum",
+      "youtube_id": "MOxD8Zborw0",
+      "url": "https://www.youtube.com/watch?v=MOxD8Zborw0",
+      "start": 89,
+      "end": null,
+      "duration": 746,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从 1:29 看两件 1890 年代的上衣：3:42 起翻开里面看鲸骨撑条，5:53 起看巨大的羊腿袖是怎么撑起来的，8:35 处讲到裙撑。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-va-banyan-dragon-robe",
+      "title": {
+        "zh": "用龙袍料改做的欧洲晨袍",
+        "original": "Fashion Unpicked: Banyan made from a dragon robe | V&A | Victoria and Albert Museum"
+      },
+      "channel": "Victoria and Albert Museum",
+      "channel_url": "https://www.youtube.com/@vamuseum",
+      "kind": "museum",
+      "youtube_id": "E3sKPyLQaGc",
+      "url": "https://www.youtube.com/watch?v=E3sKPyLQaGc",
+      "start": 0,
+      "end": null,
+      "duration": 635,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "一块原本要做成中国龙袍的绣料，被意大利裁缝改成了欧洲式晨袍：留意两位策展人怎样对照真龙袍，指出平面裁片被改成立体裁片的地方。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

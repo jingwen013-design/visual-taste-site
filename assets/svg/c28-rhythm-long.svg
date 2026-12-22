@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90">
+  <title>一条 60 秒的时间轴被分成三段长色块，长度分别约占四成、三成半和二成半</title>
+  <g stroke="currentColor" stroke-width="2">
+    <rect x="10" y="25" width="136" height="36" fill="#2B7BB9" opacity="0.75"/>
+    <rect x="146" y="25" width="119" height="36" fill="#D9822B" opacity="0.75"/>
+    <rect x="265" y="25" width="85" height="36" fill="#2B7BB9" opacity="0.45"/>
+  </g>
+  <g fill="currentColor" font-size="13"><text x="10" y="82">0 秒</text><text x="350" y="82" text-anchor="end">60 秒</text></g>
+</svg>

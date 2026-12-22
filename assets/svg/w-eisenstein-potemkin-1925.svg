@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>上半部分是一排向右下延伸的斜向台阶线和一根竖直的灯柱；下半部分一条时间轴被切成许多长短不一的短段，中间一段明显变密</title>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <line x1="20" y1="20" x2="200" y2="140"/>
+    <line x1="50" y1="20" x2="230" y2="140"/>
+    <line x1="80" y1="20" x2="260" y2="140"/>
+    <line x1="110" y1="20" x2="290" y2="140"/>
+    <line x1="140" y1="20" x2="320" y2="140"/>
+  </g>
+  <rect x="300" y="15" width="8" height="125" fill="currentColor"/>
+  <g stroke="currentColor" stroke-width="1" fill="#2B7BB9" opacity="0.8">
+    <rect x="10" y="180" width="60" height="26"/><rect x="70" y="180" width="38" height="26"/>
+    <rect x="108" y="180" width="14" height="26"/><rect x="122" y="180" width="9" height="26"/><rect x="131" y="180" width="12" height="26"/><rect x="143" y="180" width="7" height="26"/>
+    <rect x="150" y="180" width="10" height="26"/><rect x="160" y="180" width="6" height="26"/><rect x="166" y="180" width="11" height="26"/><rect x="177" y="180" width="8" height="26"/>
+    <rect x="185" y="180" width="16" height="26"/><rect x="201" y="180" width="22" height="26"/><rect x="223" y="180" width="34" height="26"/><rect x="257" y="180" width="93" height="26"/>
+  </g>
+  <rect x="108" y="174" width="115" height="38" fill="none" stroke="#D9822B" stroke-width="2"/>
+</svg>

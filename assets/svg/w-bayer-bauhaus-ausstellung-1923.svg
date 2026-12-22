@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img">
+  <title>示意图：竖长版面上，左上一块黑色正方形、右上一个红色圆、中间一个黄色小三角形，一根粗黑横条横贯版面中部；左边一行粗黑字竖着排，右下一条斜线向右上方升起，几行字靠左排在横条下方</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="0.5" y="0.5" width="359" height="479" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+    <circle cx="252" cy="132" r="70" fill="#d9482b"/>
+    <rect x="62" y="76" width="112" height="112" fill="currentColor"/>
+    <polygon points="190,226 240,226 215,183" fill="#e0a526"/>
+    <rect x="24" y="246" width="312" height="18" fill="currentColor"/>
+    <text x="0" y="0" font-size="32" font-weight="800" letter-spacing="8" transform="translate(58 456) rotate(-90)">开放工坊</text>
+    <text x="92" y="306" font-size="24" font-weight="800">形 · 色 · 材料</text>
+    <text x="92" y="332" font-size="15" font-weight="400">第三期作业展</text>
+    <text x="92" y="352" font-size="13" font-weight="400" fill-opacity="0.75">周一至周五 · 北楼二层</text>
+    <line x1="92" y1="446" x2="336" y2="300" stroke="currentColor" stroke-width="4"/>
+    <rect x="300" y="404" width="28" height="28" fill="#d9482b"/>
+  </g>
+</svg>

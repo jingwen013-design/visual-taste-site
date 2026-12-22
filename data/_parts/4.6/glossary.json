@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "flat-pattern-cutting",
+      "zh": "平面裁剪",
+      "en": "flat pattern cutting",
+      "aliases": [
+        "直线裁剪"
+      ],
+      "short": "衣片按平面直线裁出、摊开就是平面的做法。",
+      "related": [
+        "silhouette"
+      ]
+    },
+    {
+      "id": "draping",
+      "zh": "立体裁剪",
+      "en": "draping",
+      "aliases": [
+        "立裁"
+      ],
+      "short": "按身体曲线裁出边缘弯曲的衣片，缝起来才鼓成贴身的立体形。",
+      "related": [
+        "flat-pattern-cutting",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "a-la-disposition",
+      "zh": "按位刺绣",
+      "en": "à la disposition",
+      "aliases": [],
+      "short": "先在整块未裁的料子上按衣片位置绣好纹样，再裁剪缝制的做法。",
+      "related": [
+        "flat-pattern-cutting"
+      ]
+    }
+  ]
+}

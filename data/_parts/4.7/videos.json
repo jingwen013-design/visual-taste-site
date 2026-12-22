@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-met-chinese-handscroll-2",
+      "title": {
+        "zh": "山与水：探索中国手卷（下）",
+        "original": "Mountains and Water: Exploring the Chinese Handscroll - Part 2 of 2"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "nv-UDym-bYc",
+      "url": "https://www.youtube.com/watch?v=nv-UDym-bYc",
+      "start": 0,
+      "end": null,
+      "duration": 644,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "接着上集，留意题跋和印章在卷里的位置，以及策展人怎样一段段收放手卷。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-npm-fuchun-listen",
+      "title": {
+        "zh": "听我说文物：黄公望《富春山居图》",
+        "original": "聽我說文物—元 黃公望 富春山居圖"
+      },
+      "channel": "National Palace Museum國立故宮博物院",
+      "channel_url": "https://www.youtube.com/@NPMmedia",
+      "kind": "museum",
+      "youtube_id": "Ivjy4qR37RU",
+      "url": "https://www.youtube.com/watch?v=Ivjy4qR37RU",
+      "start": 0,
+      "end": null,
+      "duration": 402,
+      "language": "zh",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "台北故宫的中文讲解：对照本章的结构图，听无用师卷的笔墨与题跋各在卷中哪一段。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

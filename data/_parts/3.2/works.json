@@ -1,0 +1,1513 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "zhaozhiqian-couplet-1867",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "篆书对联",
+        "en": "Couplet",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "赵之谦",
+          "en": "Zhao Zhiqian",
+          "role": null,
+          "life": "1829–1884"
+        }
+      ],
+      "date": {
+        "display": "1867 年",
+        "start": 1867,
+        "end": 1867,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "对联（一对立轴），纸本墨笔",
+      "dimensions": "每联画心 181.9 × 48.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2000.345.1, .2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DT4688.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DT4688.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DT4688.jpg",
+        "display_w": 500,
+        "large_w": 2978,
+        "aspect": 0.8,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "两条竖长的纸并排挂着，每条上竖写五个粗黑的大字，笔画粗细均匀、转弯圆滑，两条外侧各有一行小字，左条小字下有一方红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/55495",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "typography"
+      ],
+      "summary": "等粗的线、圆转的弯：晚清人用毛笔重写最古老的书体。",
+      "today_question": "找一笔从头到尾粗细几乎不变的线，它在哪里转弯？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "一副对联，从右联读起，每联五个篆字（seal script）。先看线：几乎每一笔从起到收一样粗，转弯处是圆弧，没有楷书起笔收笔的顿挫棱角——这就是篆书的「等线」。再看字形：字修长、上下拉开，不少字左右大致对称，端正得像铸在青铜器上的铭文。但它不是古人写的，而是清代赵之谦（Zhao Zhiqian）1867 年所书：线的边缘带一点涩和起伏，偶尔露出方笔，这是清代书家学碑、把石刻的味道写进篆书。最古老的书体，被晚清人拿来回答「怎样写出金石气」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.57,
+                0.17,
+                0.15,
+                0.68
+              ],
+              "label": "右联五个篆字：字形修长，左右大致对称。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.57,
+                0.17,
+                0.13,
+                0.13
+              ],
+              "label": "首字的转弯是圆弧，线几乎等粗。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.28,
+                0.06,
+                0.28
+              ],
+              "label": "上款小字写在右联外侧。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.22,
+                0.39,
+                0.07,
+                0.27
+              ],
+              "label": "下款与印在左联外侧，款中「同治丁卯」即 1867 年。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mayuan-moonlight-nansong",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "举杯邀月图",
+        "en": "Drinking in the Moonlight",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "马远",
+          "en": "Ma Yuan",
+          "role": null,
+          "life": "约 1150–1255 后"
+        }
+      ],
+      "date": {
+        "display": "南宋",
+        "start": 1127,
+        "end": 1279,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，绢本水墨",
+      "dimensions": "画心 24.5 × 25 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1997.89",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1997.89/1997.89_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1997.89/1997.89_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1997.89/1997.89_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.161,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色衬纸中央一方近正方形的绢面，右侧是陡峭的崖壁，一根折来折去的枯枝从崖上横伸出来，左下坡上坐着一个小小的人，右下有一张石案，左上大片只有淡墨。",
+      "source_url": "https://clevelandart.org/art/1997.89",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "崖壁、枯枝、人和石案都挤在右边和下边，左上留给空。",
+      "today_question": "画了东西的地方都在哪一侧？剩下的空在做什么？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "马远（Ma Yuan）的这开册页只有巴掌大。先看重量放在哪里：右侧一面陡崖，崖上伸出一根折来折去的老枝，几乎横穿画面；左下坡上坐着一个人，右下是一张石案——画了东西的地方都挤在右边和下边，左上大半片绢面只罩着一层淡墨。北宋要把整座山搬进画里，南宋画院却只截取一角，把剩下的交给空白：那片空既是夜色，也是人望出去的方向。画题「举杯邀月」，要紧的是人与空之间的那段距离。笔也变了：崖壁用大块墨面扫出硬朗的面，枝干的转折像铁丝一样方折有力。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.08,
+                0.21,
+                0.55
+              ],
+              "label": "右侧崖壁：画面的重量集中在这一边。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.39,
+                  0.25
+                ],
+                [
+                  0.43,
+                  0.31
+                ],
+                [
+                  0.44,
+                  0.4
+                ],
+                [
+                  0.52,
+                  0.35
+                ],
+                [
+                  0.55,
+                  0.41
+                ],
+                [
+                  0.62,
+                  0.44
+                ],
+                [
+                  0.67,
+                  0.36
+                ],
+                [
+                  0.7,
+                  0.2
+                ]
+              ],
+              "closed": false,
+              "label": "老枝方折着横穿画面，把左右连起来。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.24,
+                0.57,
+                0.1,
+                0.13
+              ],
+              "label": "坐在坡上的人，只有指甲大。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.19,
+                0.07,
+                0.14,
+                0.45
+              ],
+              "label": "左上大片绢面留空，只罩一层淡墨。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "dongqichang-qingbian-1617",
+      "group": null,
+      "part_label": "局部：画面上半",
+      "title": {
+        "zh": "青弁图",
+        "en": "Mt. Qingbian",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "董其昌",
+          "en": "Dong Qichang",
+          "role": null,
+          "life": "1555–1636"
+        }
+      ],
+      "date": {
+        "display": "1617 年",
+        "start": 1617,
+        "end": 1617,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "立轴，纸本水墨",
+      "dimensions": "画心 225 × 67.6 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1980.10",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_alt9_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_alt9_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_alt9_print.jpg",
+        "display_w": 685,
+        "large_w": 2448,
+        "aspect": 0.767,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅水墨山水的上半部：一块块带硬边的山石团块层层堆叠、向上扭转，顶上一座山峰浮在白云之上，左侧有一小片平静的水面和一排小树。",
+      "source_url": "https://clevelandart.org/art/1980.10",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "山被切成带硬边的团块，一块压一块地砌上去。",
+      "today_question": "顶上那座峰靠什么「站」在画面里？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "董其昌（Dong Qichang）在题字里写「青弁图，仿北苑笔」——说是学五代的董源。可这张图的上半段一点也不像自然里的山：山体被切成一块块带硬边的团块，一块压一块往上叠，接缝处故意错开、扭转；顶峰像被云托起、悬在半空。石块的明暗不是光照出来的，而是在每块的边缘用干笔一层层皴擦压暗，让块与块分得清。这是有意的：明末董其昌把画史分为「南北宗」，主张画的价值在笔墨，不在像不像。他把古人的笔法当作砖，自己来砌一座山，画面成了笔墨结构的演示。北宋要你相信这座山，董其昌要你看他怎样搭这座山。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.5,
+                0.02,
+                0.45,
+                0.29
+              ],
+              "label": "顶峰浮在云上，像被托起来。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.42,
+                  0.98
+                ],
+                [
+                  0.4,
+                  0.76
+                ],
+                [
+                  0.5,
+                  0.6
+                ],
+                [
+                  0.45,
+                  0.48
+                ],
+                [
+                  0.6,
+                  0.38
+                ],
+                [
+                  0.7,
+                  0.28
+                ]
+              ],
+              "closed": false,
+              "label": "山体一块压一块，向上扭转着堆叠。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.55,
+                0.4,
+                0.3
+              ],
+              "label": "块与块的边缘用干笔压暗，接缝清楚。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.5,
+                0.2,
+                0.1
+              ],
+              "label": "左侧一小片平远水面，与堆叠的山对照。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "huizong-finches-bamboo-1100",
+      "group": null,
+      "part_label": "局部：画心",
+      "title": {
+        "zh": "竹禽图",
+        "en": "Finches and bamboo",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "宋徽宗",
+          "en": "Emperor Huizong",
+          "role": null,
+          "life": "1082–1135"
+        }
+      ],
+      "date": {
+        "display": "12 世纪初",
+        "start": 1100,
+        "end": 1127,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，绢本设色",
+      "dimensions": "画心 33.7 × 55.4 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1981.278",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP151504_CRD.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP151504_CRD.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP151504_CRD.jpg",
+        "display_w": 598,
+        "large_w": 3824,
+        "aspect": 1.851,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黄褐色绢面上，几枝青绿色竹叶从右侧一块湖石旁斜伸出来，两只深色小鸟一高一低停在枝上，画面两侧和四周密布大大小小的红色印章。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39936",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "细线勾出鸟与竹，再层层敷色：宫廷花鸟要像写生一样准确。",
+      "today_question": "鸟的轮廓是先有线，还是直接一块颜色？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "宋徽宗（Emperor Huizong）的《竹禽图》（Finches and bamboo），北宋宫廷花鸟的样子。凑近看两只小鸟：头、背、尾羽的轮廓用极细的线勾出，再一层层敷色，眼睛点得发亮；竹叶的青绿色薄薄铺开，叶缘清楚。这就是工笔（gong bi）：先勾线、后设色，追求写生般的准确——宫廷画院看重对实物的细致观察。构图却很疏朗：湖石和竹从右侧斜伸进来，两只鸟一高一低错开，大片绢地留空。四周盖满历代收藏印，右边还有一个形似「天」字的墨书花押：画在后人手里被反复鉴赏，印章一层层长了出来。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.3,
+                0.25,
+                0.07,
+                0.16
+              ],
+              "label": "上面那只鸟：细线勾出轮廓，再层层敷色。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.33,
+                  0.3
+                ],
+                [
+                  0.55,
+                  0.58
+                ]
+              ],
+              "closed": false,
+              "label": "两只鸟一高一低错开，构图疏朗。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.66,
+                0.05,
+                0.19,
+                0.9
+              ],
+              "label": "湖石与竹从右侧斜伸进画面。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.83,
+                0.35,
+                0.08,
+                0.15
+              ],
+              "label": "形似「天」字的墨书花押。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.05,
+                0.12,
+                0.9
+              ],
+              "label": "左侧密布历代收藏印。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "badashanren-fish-rocks-1650",
+      "group": null,
+      "part_label": "局部：双鱼与怪石一段",
+      "title": {
+        "zh": "鱼石图",
+        "en": "Fish and Rocks",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "八大山人",
+          "en": "Bada Shanren",
+          "role": null,
+          "life": "1626–1705"
+        }
+      ],
+      "date": {
+        "display": "17 世纪中后期",
+        "start": 1650,
+        "end": 1699,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，纸本水墨",
+      "dimensions": "画心 29.6 × 158.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1953.247",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 3.289,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长纸面：左边一大片浓淡交叠的墨块，中间偏下两条小鱼一前一后游着，右边一块上大下小的怪石悬着似的立着，左上和右侧各有几行竖写的小字和一方红印。",
+      "source_url": "https://clevelandart.org/art/1953.247",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "texture"
+      ],
+      "summary": "墨块直接晕开、鱼只几笔：形象夸张，笔墨本身成了内容。",
+      "today_question": "这块石头站得稳吗？它哪一头更重？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "八大山人（Bada Shanren）的《鱼石图》（Fish and Rocks）。和徽宗的竹禽比，几乎每样东西都变了：没有细线勾勒，没有层层设色，鱼、石、荷叶都是直接用墨「写」出来的。左边墨块晕开、浓淡相叠，是荷叶与石；中间两条小鱼只用几笔勾出，鱼眼一个圈加一点；右边那块怪石上大下小，像悬着、立不稳，轮廓用枯笔拖出。形象夸张、笔墨简省，这是写意（xie yi）：不求像，要的是笔墨本身和画家的心境。两段题诗写进空白，也参与构图。八大是明朝宗室后裔，经历明清易代，孤冷与倔强都落在这块站不稳的石头上。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.1,
+                0.28,
+                0.85
+              ],
+              "label": "荷叶与石：墨块直接晕开，没有勾线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.29,
+                0.62,
+                0.18,
+                0.2
+              ],
+              "label": "两条小鱼只用几笔勾出。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.47,
+                  0.47
+                ],
+                [
+                  0.57,
+                  0.12
+                ],
+                [
+                  0.65,
+                  0.37
+                ],
+                [
+                  0.76,
+                  0.6
+                ],
+                [
+                  0.65,
+                  0.9
+                ],
+                [
+                  0.58,
+                  0.62
+                ]
+              ],
+              "closed": true,
+              "label": "怪石上大下小，像悬着站不稳。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.78,
+                0.17,
+                0.09,
+                0.71
+              ],
+              "label": "题诗写进右侧空白，成为构图的一部分。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ligonglin-longmian-1100",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "龙眠山庄图",
+        "en": "Dwelling in the Longmian (\"Sleeping Dragon\") Mountains",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "李公麟追随者",
+          "en": "Follower of Li Gonglin",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "12–13 世纪",
+        "start": 1100,
+        "end": 1299,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷改装为册页，绢本水墨设色",
+      "dimensions": "画心 26.3 × 43 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1981.57.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1981.57.1/1981.57.1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1981.57.1/1981.57.1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1981.57.1/1981.57.1_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.514,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黄褐色绢面上，用细线勾出的山崖、洞口、树丛和篱笆围起的屋舍，崖下和路上散着三个穿长袍的小人，颜色只是淡淡的赭与绿。",
+      "source_url": "https://clevelandart.org/art/1981.57.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "人、山、树、屋全用细线勾成：人物画把力量押在线上。",
+      "today_question": "站在路上的那个人，袍子的线往哪个方向垂？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "《龙眠山庄图》（Dwelling in the Longmian Mountains），克利夫兰馆标为李公麟（Li Gonglin）的追随者所作。这一段画文人在山中隐居：洞口、崖下、路上各有一个人，衣纹只用几根细长而匀的线勾出，略施淡彩，却看得出袍子的垂坠和人的姿态。山崖、树木、屋舍也用同一种线来画——这是李公麟一路的白描（bai miao）传统：不靠明暗造体积，只靠线的走向、疏密与转折。中国人物画不走光影塑形的路，而把力量押在线上：线的粗细、速度、顿挫各成一种「描法」，衣褶怎么走，人就怎么动。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.535,
+                0.31,
+                0.035,
+                0.11
+              ],
+              "label": "站在路上的人：几根细线勾出袍子的垂坠。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.34,
+                0.29,
+                0.06,
+                0.08
+              ],
+              "label": "崖下坐着的人。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.01,
+                0.1,
+                0.38
+              ],
+              "label": "山崖也用同样的细线勾出，几乎不靠墨色。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.72,
+                0.67,
+                0.27,
+                0.31
+              ],
+              "label": "屋舍、树和篱笆一样用线勾成。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-streams-mountains-1100",
+      "group": null,
+      "part_label": "局部：卷首一段",
+      "title": {
+        "zh": "溪山无尽图",
+        "en": "Streams and Mountains without End",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1100–1150 年",
+        "start": 1100,
+        "end": 1150,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，绢本水墨淡设色",
+      "dimensions": "画心 35.1 × 213 cm；全卷 35.1 × 1103.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1953.126",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_alt4_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_alt4_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_alt4_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.533,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横向展开的绢本山水：右半是开阔的水面和低平的远岸，左半山峰一座接一座升起，山脚有树丛、屋舍和小桥，画面上方和右缘压着几方大红印。",
+      "source_url": "https://clevelandart.org/art/1953.126",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "time_motion"
+      ],
+      "summary": "从右往左展开：先是开阔的水，山才一座接一座升起。",
+      "today_question": "从右往左看，山是在哪里开始升起来的？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "《溪山无尽图》（Streams and Mountains without End）是一卷长约两米的山水，北宋末至金代之间，作者佚名，这里是卷首一段。手卷（handscroll）不是一眼看完的：它在案上从右往左展开，每次只露出一臂来宽。所以画家不必安排一个全画的中心，而要安排一段段「出场」：卷首右边先是开阔的水面和低平远岸，眼睛往左移，山才一座接一座升起，屋舍、小路、树丛在山脚等你。整卷之后另有九段题跋、四十八方印。形制决定构图：这是一种要用时间来读的画。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.38,
+                0.34,
+                0.5
+              ],
+              "label": "卷首右侧：开阔的水面与低平的远岸。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.9,
+                  0.6
+                ],
+                [
+                  0.7,
+                  0.55
+                ],
+                [
+                  0.5,
+                  0.48
+                ],
+                [
+                  0.3,
+                  0.35
+                ],
+                [
+                  0.1,
+                  0.28
+                ]
+              ],
+              "label": "眼睛从右往左走，山一座接一座升起。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.15,
+                0.35,
+                0.5
+              ],
+              "label": "山群在左侧聚起，等着下一段展开。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.56,
+                0.03,
+                0.28,
+                0.21
+              ],
+              "label": "绢面上方压着的大印。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "shenzhou-tiger-hill-1491",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "虎丘十二景图·运河停舟远望虎丘",
+        "en": "Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "沈周",
+          "en": "Shen Zhou",
+          "role": null,
+          "life": "1427–1509"
+        }
+      ],
+      "date": {
+        "display": "1490 年后",
+        "start": 1491,
+        "end": 1509,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，纸本水墨（或略施淡色）",
+      "dimensions": "画心 31.5 × 40.6 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1964.371.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1964.371.1/1964.371.1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1964.371.1/1964.371.1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1964.371.1/1964.371.1_print.jpg",
+        "display_w": 1136,
+        "large_w": 3400,
+        "aspect": 1.272,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一页横幅水墨：下方河面停着几条小船，岸上站着两个人，中间是城门和寺庙屋顶，左上一座多层塔，右上是长满墨点的山坡，右下角一方小红印。",
+      "source_url": "https://clevelandart.org/art/1964.371.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "一开一景：船、城门、塔三层往上叠，一页就走完一程。",
+      "today_question": "从船到塔，你的眼睛走了几步？",
+      "notes": [
+        {
+          "chapter": "3.2",
+          "text": "沈周（Shen Zhou）《虎丘十二景》（Twelve Views of Tiger Hill）中的一开：从运河停船处远望苏州虎丘。册页（album leaf）是一页页装订、捧在手里翻看的，一开只画一景，四边就是画面的全部。所以构图收得紧：船、岸和两个小人在下方，城门与寺庙屋顶居中，塔和山坡在上方，三层一层层往上叠，眼睛从船走到城门再走到塔，一页就走完了。笔墨是文人的：树叶是一团团浓淡不一的墨点，屋顶几根干脆的直线，不求精细。十二开连起来是一次游虎丘的行程：册页把「游」拆成一页一页的停顿。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.6,
+                  0.88
+                ],
+                [
+                  0.42,
+                  0.78
+                ],
+                [
+                  0.36,
+                  0.47
+                ],
+                [
+                  0.12,
+                  0.16
+                ]
+              ],
+              "label": "眼睛从船走到城门，再上到塔。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.05,
+                0.08,
+                0.23
+              ],
+              "label": "左上的塔，是虎丘的标志。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.42,
+                0.28,
+                0.25
+              ],
+              "label": "树叶是一团团浓淡不一的墨点。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.92,
+                0.89,
+                0.06,
+                0.07
+              ],
+              "label": "唯一一方小印落在右下角。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "xiaoyuncong-album-leaf-1668",
+      "group": null,
+      "part_label": "第 G 开（原第 7 开）",
+      "title": {
+        "zh": "山水图册",
+        "en": "Album of Seasonal Landscapes, Leaf G (previous leaf 7)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "萧云从",
+          "en": "Xiao Yuncong",
+          "role": null,
+          "life": "1596–1673"
+        }
+      ],
+      "date": {
+        "display": "1668 年",
+        "start": 1668,
+        "end": 1668,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，纸本水墨淡设色",
+      "dimensions": "21 × 15.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1955.302.7",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1955.302.7/1955.302.7_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1955.302.7/1955.302.7_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1955.302.7/1955.302.7_print.jpg",
+        "display_w": 678,
+        "large_w": 2583,
+        "aspect": 0.759,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖幅小画：一根高耸的石柱占据画面中央，顶上长着几棵松树，柱脚站着一个拄杖的小人，左下有一间小屋，右上空白处写着几行小字，右下角有一方红印。",
+      "source_url": "https://clevelandart.org/art/1955.302.7",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "一根石柱顶着几棵松，题诗收在右上的空白里。",
+      "today_question": "柱脚那个小人，让石柱显得有多高？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "chenjiru-four-poems-1558",
+      "group": null,
+      "part_label": "局部",
+      "title": {
+        "zh": "行书诗四首",
+        "en": "Four Poems: Calligraphy in Cursive Script (xingshu)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "陈继儒",
+          "en": "Chen Jiru",
+          "role": null,
+          "life": "1558–1639"
+        }
+      ],
+      "date": {
+        "display": "16–17 世纪",
+        "start": 1558,
+        "end": 1639,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，洒金纸本墨笔",
+      "dimensions": "书法部分 27 × 195 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2004.65",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2004.65/2004.65_alt27_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2004.65/2004.65_alt27_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2004.65/2004.65_alt27_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.693,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "金色斑点的纸上，从右到左竖写着十行左右的墨字，字形倾斜、笔画常连成一气，有的字拖出长长的竖线，字与字之间牵着细丝。",
+      "source_url": "https://clevelandart.org/art/2004.65",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "一行字连成一条线，长竖拖过半行：速度看得见。",
+      "today_question": "哪一行里，有一笔拖得最长？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "yangyisun-lezhi-1871",
+      "group": null,
+      "part_label": "局部",
+      "title": {
+        "zh": "篆书乐志论",
+        "en": "On Happiness, Calligraphy in Seal Script Style (zhuanshu)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "杨沂孙",
+          "en": "Yang Yisun",
+          "role": null,
+          "life": "1813–1881"
+        }
+      ],
+      "date": {
+        "display": "1871 年",
+        "start": 1871,
+        "end": 1871,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "立轴（六条屏之一），纸本墨笔",
+      "dimensions": "132.7 × 32.3 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1999.174.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1999.174.1/1999.174.1_alt1_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1999.174.1/1999.174.1_alt1_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1999.174.1/1999.174.1_alt1_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.404,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "浅色纸上画着红色方格，格中每格一个粗黑的大字，笔画粗细均匀、弯处圆转，右边一格空着，钤着两方红印。",
+      "source_url": "https://clevelandart.org/art/1999.174.1",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "红格里一格一字，线等粗、弯是圆的。",
+      "today_question": "这些字的转弯，是方的还是圆的？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "wangmeng-writing-books-1308",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "松下著书图",
+        "en": "Writing Books under the Pine Trees",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "王蒙",
+          "en": "Wang Meng",
+          "role": null,
+          "life": "约 1308–1385"
+        }
+      ],
+      "date": {
+        "display": "元（14 世纪）",
+        "start": 1271,
+        "end": 1368,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "册页，纸本水墨设色",
+      "dimensions": "画心 39.8 × 56.9 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1997.94",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1997.94/1997.94_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1997.94/1997.94_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1997.94/1997.94_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.422,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅纸本山水：几棵高大的松树立在中央，松下屋里坐着一个人，四周山坡、树丛、石头被密密的短笔和墨点填满，右上角写着几行小字，左侧也有一行小字和一方红印。",
+      "source_url": "https://clevelandart.org/art/1997.94",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture"
+      ],
+      "summary": "密密的短笔和墨点把山和树织满，松下一人读书。",
+      "today_question": "画面里有哪一块地方是空着的？",
+      "notes": [],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
+      "id": "anon-purple-lychees-song",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "紫荔图",
+        "en": "Bunch of Purple Lychees",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "宋",
+        "start": 960,
+        "end": 1279,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "团扇改装为册页，绢本设色",
+      "dimensions": "22.9 × 23.5 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "13.100.113",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP154549.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP154549.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP154549.jpg",
+        "display_w": 600,
+        "large_w": 3507,
+        "aspect": 1.017,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "圆角方形的黄褐色绢面上，一根挂着几串紫红荔枝的枝条从左上伸出，一只蓝背小鸟倒挂在枝上，叶子深浅两种绿，右上有一行竖写小字，四角有红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/51396",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color"
+      ],
+      "summary": "荔枝一粒粒点出、叶子先勾后染：小小的扇面也一丝不苟。",
+      "today_question": "荔枝表面的小颗粒，是一粒粒画出来的吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-jintang-xiaokai-c17",
+      "group": null,
+      "part_label": "其中一开",
+      "title": {
+        "zh": "晋唐小楷八种",
+        "en": "Eight Kinds of Jin and Tang Writings in Small Standard Script",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "多位书家",
+          "en": "Various artists",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "17 世纪（拓本）",
+        "start": 1600,
+        "end": 1699,
+        "precision": "century",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "拓本，剪裱为 45 开册页，纸本墨拓",
+      "dimensions": "每开最大 25.1 × 9.7 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.141.2a–gg",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP363631_crd.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP363631_crd.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP363631_crd.jpg",
+        "display_w": 600,
+        "large_w": 2848,
+        "aspect": 1.109,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一本册页摊开两面：左页黑底上排着整齐的白色小字，右页黑底小字上压着许多红色印章，最右边一条浅色纸签上写着两行小字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/41477",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography"
+      ],
+      "summary": "黑底白字的小楷拓本：一字一格，笔笔独立。",
+      "today_question": "左页每一行有几个字？字与字之间连着吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

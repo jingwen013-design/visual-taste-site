@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <title>五个抽象的服装外轮廓并排：直筒的 H、上窄下宽的 A、收腰后上下展开的 X、宽肩窄下的 Y、中段鼓起的 O</title>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M32 60 L88 60 L90 250 L30 250 Z"/>
+    <path d="M165 60 L195 60 L222 250 L138 250 Z"/>
+    <path d="M272 60 L328 60 Q318 100 312 130 Q330 190 347 250 L253 250 Q270 190 288 130 Q282 100 272 60 Z"/>
+    <path d="M362 60 L478 60 Q462 100 448 140 L440 250 L400 250 L392 140 Q378 100 362 60 Z"/>
+    <path d="M520 60 L560 60 Q605 120 588 190 Q578 230 562 250 L518 250 Q502 230 492 190 Q475 120 520 60 Z"/>
+  </g>
+  <g stroke="#D9822B" stroke-width="2.5" stroke-linecap="round">
+    <line x1="284" y1="130" x2="316" y2="130"/>
+  </g>
+  <g fill="currentColor" text-anchor="middle">
+    <text x="60" y="282" font-size="20" font-weight="bold">H</text>
+    <text x="180" y="282" font-size="20" font-weight="bold">A</text>
+    <text x="300" y="282" font-size="20" font-weight="bold">X</text>
+    <text x="420" y="282" font-size="20" font-weight="bold">Y</text>
+    <text x="540" y="282" font-size="20" font-weight="bold">O</text>
+    <text x="60" y="306" font-size="13">直筒</text>
+    <text x="180" y="306" font-size="13">上窄下宽</text>
+    <text x="300" y="306" font-size="13">收腰、上下展开</text>
+    <text x="420" y="306" font-size="13">宽肩、下窄</text>
+    <text x="540" y="306" font-size="13">中段鼓起</text>
+  </g>
+</svg>

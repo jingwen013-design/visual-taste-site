@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>跷跷板示意：支点左侧近处一个大的浅灰方块，右侧远端一个小黑圆，两边保持水平</title>
+  <g stroke="currentColor" stroke-width="2" fill="none">
+    <line x1="30" y1="140" x2="330" y2="140"/>
+    <polygon points="160,140 150,165 170,165"/>
+    <line x1="20" y1="166" x2="340" y2="166" opacity="0.4"/>
+  </g>
+  <rect x="85" y="68" width="72" height="72" fill="#9a9a9a" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <circle cx="314" cy="124" r="16" fill="currentColor"/>
+  <g fill="currentColor" font-size="13">
+    <text x="78" y="60">大而浅，离支点近</text>
+    <text x="232" y="98">小而深，离支点远</text>
+  </g>
+</svg>

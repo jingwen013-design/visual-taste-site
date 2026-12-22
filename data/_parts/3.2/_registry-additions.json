@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "zhaozhiqian-couplet-1867",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "篆书对联",
+      "creator_zh": "赵之谦",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "representative"
+        ]
+      },
+      "source_hint": "Met 55495（2000.345.1, .2），web-large DT4688",
+      "note": "顶替 wuchangshuo-seal-couplet-1927（台北故宫不可用）承担篆书代表作。"
+    },
+    {
+      "id": "huizong-finches-bamboo-1100",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "竹禽图",
+      "creator_zh": "宋徽宗",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "representative"
+        ]
+      },
+      "source_hint": "Met 39936（1981.278），web-large DP151504_CRD",
+      "note": "顶替 cuibai-magpies-hare-1061（台北故宫不可用）承担工笔花鸟代表作。"
+    },
+    {
+      "id": "yangyisun-lezhi-1871",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "篆书乐志论",
+      "creator_zh": "杨沂孙",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1999.174.1，图 1999.174.1_alt1（局部）",
+      "note": "辨认练习 id-3-2-01（顶替 1.3 owner 的 wenzhengming-running-script-1525，后者 CMA 主图宽 265 px 不足 500）。"
+    },
+    {
+      "id": "wangmeng-writing-books-1308",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "松下著书图",
+      "creator_zh": "王蒙",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "CMA 1997.94",
+      "note": "辨认练习 id-3-2-06（时期判断）。"
+    },
+    {
+      "id": "anon-purple-lychees-song",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "紫荔图",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "Met 51396（13.100.113），web-large DP154549",
+      "note": "辨认练习 id-3-2-05（顶替 cuibai-magpies-hare-1061）。"
+    },
+    {
+      "id": "anon-jintang-xiaokai-c17",
+      "group": null,
+      "owner": "3.2",
+      "used_by": [],
+      "title_zh": "晋唐小楷八种",
+      "creator_zh": "多位书家",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.2": [
+          "identify"
+        ]
+      },
+      "source_hint": "Met 41477（1989.141.2a–gg），web-large DP363631_crd",
+      "note": "辨认练习 id-3-2-04 选项 B（顶替 ouyangxun-jiuchenggong-tang，台北故宫不可用）。"
+    }
+  ]
+}

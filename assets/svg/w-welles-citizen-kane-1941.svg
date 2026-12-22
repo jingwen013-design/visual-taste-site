@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>纵深调度示意：前景一侧一个大方块，中景一个中等方块，远景窗框里一个很小的方块，三者连成一个三角</title>
+  <rect x="5" y="5" width="350" height="190" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="160" y="30" width="90" height="70" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="205" y1="30" x2="205" y2="100" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+  <rect x="198" y="62" width="12" height="20" fill="currentColor"/>
+  <rect x="110" y="70" width="34" height="80" fill="currentColor" fill-opacity="0.6"/>
+  <rect x="20" y="40" width="70" height="155" fill="currentColor"/>
+  <polyline points="55,60 127,80 204,68 55,60" fill="none" stroke="#d0553a" stroke-width="1.5" stroke-dasharray="5 4"/>
+</svg>

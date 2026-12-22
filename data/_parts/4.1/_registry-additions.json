@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "breitner-dam-1890",
+      "group": null,
+      "owner": "4.1",
+      "used_by": [],
+      "title_zh": "达姆广场一景",
+      "creator_zh": "布赖特纳",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.1": [
+          "representative"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-F-K89497（rijksid:200407635, rijksiiif:aykNh）",
+      "note": "顶替 rothstein-dust-storm-1936（owner 3.3，本章写作时未落盘），承担“瞬间：没完成的动作”。"
+    },
+    {
+      "id": "florinsky-olga-dmitrieff-1907",
+      "group": null,
+      "owner": "4.1",
+      "used_by": [],
+      "title_zh": "奥尔加·维克托罗夫娜·德米特里耶娃",
+      "creator_zh": "弗洛林斯基",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "4.1": [
+          "representative"
+        ]
+      },
+      "source_hint": "Met 270350（61.564.3），图 DP170693",
+      "note": "顶替 prokudingorsky-alim-khan-1911（owner 3.3，本章写作时未落盘），承担“黑白与彩色”中的早期彩色照片。"
+    }
+  ]
+}

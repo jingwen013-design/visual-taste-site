@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <title>左右两框同一场景：左框一个圆点停在半路，右框同一圆点拉成一条横向的长条，两框里的竖柱都清楚</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="10" y="20" width="160" height="130"/>
+    <rect x="190" y="20" width="160" height="130"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="130" y="50" width="12" height="90"/>
+    <rect x="310" y="50" width="12" height="90"/>
+    <circle cx="70" cy="105" r="10" fill="#2B7BB9"/>
+    <rect x="200" y="96" width="100" height="18" rx="9" fill="#2B7BB9" opacity="0.55"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="90" y="172">一瞬：动的停住</text>
+    <text x="270" y="172">长曝光：动的拉成线</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+  <title>五个同样大小的画框，同一个抽象人形在里面依次变大：大远景里只是地平线上的小点，全景是从头到脚，中景切在腰，近景切在胸口，特写只剩头和肩；第六格是一个人形标尺，标出四条切线的位置</title>
+  <defs>
+    <clipPath id="c44ssl0"><rect x="8" y="10" width="104" height="78"/></clipPath>
+    <clipPath id="c44ssl1"><rect x="128" y="10" width="104" height="78"/></clipPath>
+    <clipPath id="c44ssl2"><rect x="248" y="10" width="104" height="78"/></clipPath>
+    <clipPath id="c44ssl3"><rect x="8" y="118" width="104" height="78"/></clipPath>
+    <clipPath id="c44ssl4"><rect x="128" y="118" width="104" height="78"/></clipPath>
+  </defs>
+  <g clip-path="url(#c44ssl0)">
+    <line x1="8" y1="66" x2="112" y2="66" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+    <g transform="translate(70.0 53) scale(0.13)" fill="#D9822B"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  </g>
+  <rect x="8" y="10" width="104" height="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="60.0" y="104" font-size="13" text-anchor="middle" fill="currentColor">大远景</text>
+  <g clip-path="url(#c44ssl1)">
+    <line x1="128" y1="82" x2="232" y2="82" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+    <g transform="translate(180.0 20) scale(0.62)" fill="#D9822B"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  </g>
+  <rect x="128" y="10" width="104" height="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="180.0" y="104" font-size="13" text-anchor="middle" fill="currentColor">全景</text>
+  <g clip-path="url(#c44ssl2)">
+    <g transform="translate(300.0 14.7) scale(1.3)" fill="#D9822B"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  </g>
+  <rect x="248" y="10" width="104" height="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="300.0" y="104" font-size="13" text-anchor="middle" fill="currentColor">中景</text>
+  <g clip-path="url(#c44ssl3)">
+    <g transform="translate(60.0 122.05) scale(1.95)" fill="#D9822B"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  </g>
+  <rect x="8" y="118" width="104" height="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="60.0" y="212" font-size="13" text-anchor="middle" fill="currentColor">近景</text>
+  <g clip-path="url(#c44ssl4)">
+    <g transform="translate(180.0 117.4) scale(3.6)" fill="#D9822B"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  </g>
+  <rect x="128" y="118" width="104" height="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="180.0" y="212" font-size="13" text-anchor="middle" fill="currentColor">特写</text>
+  <g transform="translate(276 120) scale(0.72)" fill="currentColor" opacity="0.55"><circle cx="0" cy="10" r="9"/><rect x="-13" y="21" width="26" height="35" rx="6"/><rect x="-11" y="54" width="9" height="46" rx="3"/><rect x="2" y="54" width="9" height="46" rx="3"/></g>
+  <line x1="254" y1="135.1" x2="310" y2="135.1" stroke="#2B7BB9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="314" y="139.1" font-size="12" fill="currentColor">特写</text>
+  <line x1="254" y1="147.4" x2="310" y2="147.4" stroke="#2B7BB9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="314" y="151.4" font-size="12" fill="currentColor">近景</text>
+  <line x1="254" y1="159.6" x2="310" y2="159.6" stroke="#2B7BB9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="314" y="163.6" font-size="12" fill="currentColor">中景</text>
+  <line x1="254" y1="192.0" x2="310" y2="192.0" stroke="#2B7BB9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="314" y="196.0" font-size="12" fill="currentColor">全景</text>
+  <text x="300" y="212" font-size="13" text-anchor="middle" fill="currentColor">切线标尺</text>
+</svg>

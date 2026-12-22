@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 470" role="img">
+  <title>八格示意：左列四格是拉丁字母的衬线、无衬线、手写、展示四类笔画，右列四格是宋体、黑体、楷体、仿宋的一横一竖</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <text font-size="14" font-weight="700" x="12" y="24">拉丁字母</text>
+    <text font-size="14" font-weight="700" x="188" y="24">汉字</text>
+    <rect x="8" y="34" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="22" y="46" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <path fill="currentColor" d="M36 56 h10 v44 h-10 z M62 56 h10 v44 h-10 z"/>
+    <rect fill="currentColor" x="46" y="76" width="16" height="3"/>
+    <path fill="currentColor" d="M30 54 h22 v2 q-6 0 -6 4 h-10 q0 -4 -6 -4 z M56 54 h22 v2 q-6 0 -6 4 h-10 q0 -4 -6 -4 z"/>
+    <path fill="currentColor" d="M30 102 h22 v-2 q-6 0 -6 -4 h-10 q0 4 -6 4 z M56 102 h22 v-2 q-6 0 -6 -4 h-10 q0 4 -6 4 z"/>
+    <text font-size="13" font-weight="700" x="94" y="64">衬线</text>
+    <text font-size="12" x="94" y="80" fill-opacity="0.75">serif</text>
+    <text font-size="12" x="94" y="100">端点有横脚</text>
+    <text font-size="12" x="94" y="116">粗细有对比</text>
+    <rect x="8" y="138" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="22" y="150" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <rect fill="currentColor" x="36" y="158" width="7" height="48"/>
+    <rect fill="currentColor" x="65" y="158" width="7" height="48"/>
+    <rect fill="currentColor" x="43" y="179" width="22" height="7"/>
+    <text font-size="13" font-weight="700" x="94" y="168">无衬线</text>
+    <text font-size="12" x="94" y="184" fill-opacity="0.75">sans-serif</text>
+    <text font-size="12" x="94" y="204">粗细一致</text>
+    <text font-size="12" x="94" y="220">端点平切</text>
+    <rect x="8" y="242" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="22" y="254" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <path d="M30 304 C40 300 48 274 52 264 C54 258 46 260 44 274 C42 288 38 302 40 308 M42 288 C52 284 62 284 68 286 M72 264 C68 278 62 298 64 306 C66 312 74 306 80 300" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <text font-size="13" font-weight="700" x="94" y="272">手写</text>
+    <text font-size="12" x="94" y="288" fill-opacity="0.75">script</text>
+    <text font-size="12" x="94" y="308">连笔、倾斜</text>
+    <text font-size="12" x="94" y="324">像笔写出来</text>
+    <rect x="8" y="346" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="22" y="358" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <rect fill="currentColor" x="28" y="364" width="22" height="52"/>
+    <rect fill="currentColor" x="58" y="364" width="22" height="52"/>
+    <rect fill="currentColor" x="50" y="384" width="8" height="12"/>
+    <rect fill="#d9482b" x="28" y="364" width="52" height="4"/>
+    <text font-size="13" font-weight="700" x="94" y="376">展示</text>
+    <text font-size="12" x="94" y="392" fill-opacity="0.75">display</text>
+    <text font-size="12" x="94" y="412">为远看夸张</text>
+    <text font-size="12" x="94" y="428">只用于大字</text>
+    <rect x="184" y="34" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="198" y="46" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <rect fill="currentColor" x="204" y="74" width="50" height="3.5"/>
+    <path fill="currentColor" d="M248 77.5 L254 68 L258 77.5 z"/>
+    <path fill="currentColor" d="M226 54 L236 57 L236 104 L226 104 z"/>
+    <text font-size="13" font-weight="700" x="270" y="64">宋体</text>
+    <text font-size="12" x="270" y="80" fill-opacity="0.75">Song</text>
+    <text font-size="12" x="270" y="100">横细竖粗</text>
+    <text font-size="12" x="270" y="116">横末有三角</text>
+    <rect x="184" y="138" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="198" y="150" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <rect fill="currentColor" x="204" y="177" width="52" height="8"/>
+    <rect fill="currentColor" x="226" y="156" width="8" height="52"/>
+    <text font-size="13" font-weight="700" x="270" y="168">黑体</text>
+    <text font-size="12" x="270" y="184" fill-opacity="0.75">Hei</text>
+    <text font-size="12" x="270" y="204">横竖一样粗</text>
+    <text font-size="12" x="270" y="220">方头方尾</text>
+    <rect x="184" y="242" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="198" y="254" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <path fill="currentColor" d="M204 287 Q207 281 212 283 L250 280 Q258 280 256 285 Q254 288 248 286 L212 288 Q207 290 204 287 z"/>
+    <path fill="currentColor" d="M226 264 Q229 259 234 263 L233 306 Q233 312 230 312 Q227 312 227 306 z"/>
+    <text font-size="13" font-weight="700" x="270" y="272">楷体</text>
+    <text font-size="12" x="270" y="288" fill-opacity="0.75">Kai</text>
+    <text font-size="12" x="270" y="308">毛笔的起笔</text>
+    <text font-size="12" x="270" y="324">与收笔</text>
+    <rect x="184" y="346" width="168" height="96" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="198" y="358" width="64" height="64" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="2 2"/>
+    <path fill="currentColor" d="M206 392 L254 385 L255 387.5 L207 394.5 z"/>
+    <path fill="currentColor" d="M228 366 L231.5 367 L231 416 L228.5 416 z"/>
+    <text font-size="13" font-weight="700" x="270" y="376">仿宋</text>
+    <text font-size="12" x="270" y="392" fill-opacity="0.75">Fangsong</text>
+    <text font-size="12" x="270" y="412">细而匀</text>
+    <text font-size="12" x="270" y="428">横画上扬</text>
+    <text font-size="12" x="12" y="458" fill-opacity="0.75">示意只画笔画粗细与端点，不是任何字体的字形</text>
+  </g>
+</svg>

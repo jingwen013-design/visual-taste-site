@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+  <title>左边是房间平面示意：同一个站位，标准镜头的视角是一个窄三角，超广角的视角是一个宽扇形，几乎装下整个房间。右边是两个取景框：上面相机端平时，竖直的墙线保持平行；下面相机向上仰时，竖直的墙线向上方收拢</title>
+  <rect x="30" y="30" width="300" height="200" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <polygon points="180,220 40,40 320,40" fill="#C9A24A" fill-opacity="0.22"/>
+  <polygon points="180,220 140,40 220,40" fill="#4C7A9E" fill-opacity="0.4"/>
+  <circle cx="180" cy="222" r="5" fill="currentColor"/>
+  <g stroke="currentColor" stroke-width="1.4" fill="none">
+    <rect x="420" y="25" width="140" height="95"/>
+    <line x1="450" y1="25" x2="450" y2="120"/><line x1="530" y1="25" x2="530" y2="120"/>
+    <rect x="420" y="150" width="140" height="95"/>
+    <line x1="440" y1="245" x2="470" y2="150"/><line x1="540" y1="245" x2="510" y2="150"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="180" y="262" text-anchor="middle"><tspan x="180">同一站位：蓝色为标准视角，浅黄为超广角</tspan></text>
+    <text x="575" y="68"><tspan x="575">相机端平</tspan><tspan x="575" dy="18">竖线平行</tspan></text>
+    <text x="575" y="193"><tspan x="575">相机上仰</tspan><tspan x="575" dy="18">竖线向上收拢</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-4-2-01",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 1,
+      "title": "认媒材：金底木板",
+      "question": "这幅画最可能用什么媒材画成？说出你在画面上看到的依据。",
+      "work": "memmi-madonna-child-1350",
+      "options": [
+        {
+          "key": "A",
+          "label": "木板上的蛋彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布面油画",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "纸上透明水彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "墙上的湿壁画",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看两处。第一，背景是一整片金：金面上布满细裂纹，两圈光环的边上压着一圈圈花纹，尖拱形的边框和画面连成一体——这是在木板上先打白底、再贴金箔的做法，画布和纸上做不出来。第二，颜色是一块块平铺的：圣母的深蓝斗篷几乎没有冷暖起伏，衣边和领口的金色花纹一笔一笔描出，边缘清清楚楚，没有油彩那种融开的过渡。克利夫兰艺术博物馆的记录是：杨木板上的蛋彩与金。",
+      "elements": [
+        "texture",
+        "color"
+      ]
+    },
+    {
+      "id": "id-4-2-02",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 2,
+      "title": "认媒材：山间小屋",
+      "question": "这幅画最可能用什么媒材画成？说出你在画面上看到的依据。",
+      "work": "sargent-austrian-tyrol-1911",
+      "options": [
+        {
+          "key": "A",
+          "label": "透明水彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "布面油画",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "木板蛋彩",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "湿壁画",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "先找最白的地方：右上角那朵云、远处雪山最亮的一块、前景两片屋顶上的白，都是没上色的纸，四周的蓝和灰绕着它们画，边缘毛毛的。白是留出来的，不是加上去的。再看左边的墙面和前景的石头：颜色是透明的，能看见下面一层透上来，颜色在边缘干成一圈深线，这是水渍。油画和蛋彩的白要靠白颜料画上去，也不会留下水渍。克利夫兰艺术博物馆的记录是：水彩，少量石墨。",
+      "elements": [
+        "texture",
+        "light"
+      ]
+    },
+    {
+      "id": "id-4-2-03",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 3,
+      "title": "猜尺幅：马群",
+      "question": "这幅画的原作大约有多宽？说出画面上的依据。",
+      "work": "bonheur-horse-fair-1852",
+      "options": [
+        {
+          "key": "A",
+          "label": "不到 50 厘米",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "约 1.5 米",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "超过 5 米",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "第一条线索是画框：画框的木条一般不过十几厘米宽，在这张照片里却只是四周一圈细边，说明画面比画框大得多。第二条是画法：地面的尘土、马的鬃毛、天上的云都是又宽又松的笔，可几十匹马和十来个人仍然各有完整的形——宽笔在很大的画面上才会显得细。第三，构图横着展开，眼睛要从左走到右才看得完马群。原作 244.5 × 506.7 厘米，前排的马在画上约有一米多高。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "id-4-2-04",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 4,
+      "title": "猜尺幅：椭圆肖像",
+      "question": "这幅肖像的原作大约有多大？说出画面上的依据。",
+      "work": "hilliard-young-man-1588",
+      "options": [
+        {
+          "key": "A",
+          "label": "约 4 厘米高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "约 40 厘米高",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "约 2 米高",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "最直接的线索在顶上：椭圆框上有一个挂环，它的大小和画中人的脸差不多。挂环是穿链子用的，只有指尖大，这张脸也就只有指尖大。第二，背景是一整片平涂的蓝，脸和蕾丝领子却细得像用针点出来，看不到任何笔触——画越小，笔触越藏得住。第三，灰色背景上能看到框投下的影子，它是一件被拿起来、放下的小物件，不是挂在墙上的画。大都会博物馆记录的尺寸是 40 × 33 毫米，画在羊皮纸上，是可以戴在身上的肖像微型画。",
+      "elements": [
+        "texture"
+      ]
+    },
+    {
+      "id": "id-4-2-05",
+      "type": "identify",
+      "chapter": "4.2",
+      "order": 5,
+      "title": "这幅画的状态",
+      "question": "关于这幅祭坛画现在的样子，哪一项最符合画面？说出画面上的依据。",
+      "work": "reni-adoration-magi-1642",
+      "options": [
+        {
+          "key": "A",
+          "label": "画完很久了，颜色整体褪掉",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "没有画完：有些部分只有底色和单色的形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "从墙上揭下来的湿壁画残片",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "褪色会让整幅画一起变淡，而这里是有的地方完整、有的地方几乎没画：右边那人的红斗篷、圣母的衣服颜色饱满，左上方的棚屋却只有几块灰褐色，右下角几个人物也只有单色的明暗。第二，整幅画底下透出一层发银的灰底，天空和衣褶里到处都能看到它。第三，画边是完整的拱形，不是残片的断口。克利夫兰艺术博物馆说明：画家去世时它还在画室里，有些人物没有上色，天使右膝上方还能看到画家改动过的狗头。",
+      "elements": [
+        "color"
+      ]
+    }
+  ]
+}

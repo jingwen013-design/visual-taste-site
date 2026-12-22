@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200">
+  <title>按馆方著录尺寸画出的比例示意：右边一段长约 637 厘米的本幅，左边接一段长约 325 厘米的拖尾；本幅最左端标出作者自题的位置，箭头表示从右往左读</title>
+  <rect x="20" y="70" width="202.7" height="50" fill="currentColor" opacity="0.12"/>
+  <rect x="222.7" y="70" width="397.3" height="50" fill="#D9822B" opacity="0.2"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="70" width="202.7" height="50"/>
+    <rect x="222.7" y="70" width="397.3" height="50"/>
+  </g>
+  <rect x="226" y="74" width="26" height="42" fill="none" stroke="#2B7BB9" stroke-width="2"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="421" y="58">本幅 33 × 636.9 厘米</text>
+    <text x="121" y="58">拖尾 32.5 × 324.8 厘米</text>
+    <text x="239" y="140">作者自题</text>
+  </g>
+  <line x1="600" y1="170" x2="40" y2="170" stroke="currentColor" stroke-width="2"/>
+  <polyline points="50,164 40,170 50,176" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="320" y="192" fill="currentColor" font-size="13" text-anchor="middle">从右往左；只画长短比例，高度放大，非原作</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360">
+  <title>抽象的套装外轮廓示意：圆而窄的溜肩，腰部收到最细，上衣下缘向外鼓起，下面接一条张开到小腿的宽大长裙，裙下露出两条小腿</title>
+  <circle cx="100" cy="30" r="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M60 186 L140 186 Q170 240 178 300 Q100 312 22 300 Q30 240 60 186 Z"/>
+    <path d="M88 56 Q70 58 64 72 L66 110 Q72 130 82 140 Q68 160 58 186 L142 186 Q132 160 118 140 Q128 130 134 110 L136 72 Q130 58 112 56 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.7">
+    <path d="M80 190 L52 300"/><path d="M92 190 L80 304"/><path d="M108 190 L120 304"/><path d="M120 190 L148 300"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"><line x1="90" y1="306" x2="90" y2="350"/><line x1="110" y1="306" x2="110" y2="350"/></g>
+  <line x1="82" y1="140" x2="118" y2="140" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

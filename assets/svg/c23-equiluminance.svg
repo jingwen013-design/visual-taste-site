@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 178">
+  <title>左边上灰紫下灰绿两块，右边是它们去色后的样子，两块灰几乎一样深</title>
+  <rect x="20" y="30" width="150" height="56" fill="#7A6A9C"/>
+  <rect x="20" y="86" width="150" height="56" fill="#5F7A4E"/>
+  <rect x="190" y="30" width="150" height="56" fill="#727272"/>
+  <rect x="190" y="86" width="150" height="56" fill="#727272"/>
+  <text x="95" y="20" font-size="13" text-anchor="middle" fill="currentColor">彩色</text>
+  <text x="265" y="20" font-size="13" text-anchor="middle" fill="currentColor">去掉颜色</text>
+  <text x="180" y="166" font-size="13" text-anchor="middle" fill="currentColor">灰紫与灰绿明度相同，去色后分界消失</text>
+</svg>

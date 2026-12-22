@@ -1,0 +1,1636 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "muybridge-leapfrog-1887",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "跳背游戏的男孩",
+        "en": "[Boys Playing Leap Frog]",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "迈布里奇",
+          "en": "Eadweard Muybridge",
+          "role": null,
+          "life": "1830–1904"
+        }
+      ],
+      "date": {
+        "display": "1887 年印制（1883–1886 年拍摄）",
+        "start": 1887,
+        "end": 1887,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "珂罗版",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "38.82.3",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP263584.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP263584.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP263584.jpg",
+        "display_w": 598,
+        "large_w": 3919,
+        "aspect": 2.207,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "两排小格照片：上排十二格从侧面拍一个男孩助跑、撑在另一人背上跃过再落地，下排同一动作从正面拍。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/268638",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "一个跳跃被切成十二格，从左往右连起来看就是一段动作。",
+      "today_question": "上排哪一格人离地最高？它前后两格差在哪里？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "degas-race-horses-1885",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "赛马",
+        "en": "Race Horses",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "德加",
+          "en": "Edgar Degas",
+          "role": null,
+          "life": "1834–1917"
+        }
+      ],
+      "date": {
+        "display": "约 1885–1888 年",
+        "start": 1885,
+        "end": 1888,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板色粉",
+      "dimensions": "30.2 × 40.6 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1999.288.3",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP131000.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP131000.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP131000.jpg",
+        "display_w": 599,
+        "large_w": 3811,
+        "aspect": 1.274,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "草地上几匹马和穿彩色骑手服的骑手，中间一匹棕马侧身站着，左边远处一匹马正向左跑开，远处是一排房子。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437994",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "几匹马在等，只有远处一匹在跑：动和静放在同一块草地上。",
+      "today_question": "哪一匹马在动？你从它身上哪里看出来的？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anschuetz-horse-1884",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "马",
+        "en": "Horse",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "安许茨",
+          "en": "Ottomar Anschütz",
+          "role": null,
+          "life": "1846–1907"
+        }
+      ],
+      "date": {
+        "display": "1884 年",
+        "start": 1884,
+        "end": 1884,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白银盐照片",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1992.5013",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP111353.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP111353.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP111353.jpg",
+        "display_w": 600,
+        "large_w": 3851,
+        "aspect": 1.327,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "草地上一名穿制服的人拉着缰绳，一匹黑马前蹄扬起、鬃毛飞散，蹄下扬起一团尘土，画面上叠着一组网格线。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/266656",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "鬃毛和尘土都停在半空：早期快门抓住的一瞬。",
+      "today_question": "画面里哪些东西本来不可能停住？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "talbot-boulevards-paris-1843",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "巴黎林荫大道",
+        "en": "The Boulevards at Paris",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "塔尔博特",
+          "en": "William Henry Fox Talbot",
+          "role": null,
+          "life": "1800–1877"
+        }
+      ],
+      "date": {
+        "display": "1843 年 5–6 月",
+        "start": 1843,
+        "end": 1843,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "纸负片盐纸照片",
+      "dimensions": "15.1 × 19.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2005.100.609",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP148632.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP148632.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP148632.jpg",
+        "display_w": 600,
+        "large_w": 3453,
+        "aspect": 1.19,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从高处俯看一条宽阔的石子街道，左边路边停着一排马车，街心停着一辆小车，右边是带遮阳篷的楼房和一棵大树，路面上不见行人。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/283070",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "light"
+      ],
+      "summary": "繁忙的大道上只剩停着的车：走动的人被长曝光抹掉了。",
+      "today_question": "这条大街上为什么看不到一个走路的人？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "这是巴黎最热闹的林荫大道之一，可照片里的路面几乎是空的。原因在曝光时间：1843 年的纸负片要曝光好几十秒甚至几分钟，在这段时间里一直不动的东西才会留下来——楼房、树、路边排着等客的出租马车、街心那辆停住的小车。走过的行人、跑过的马车只在某一处停留了一瞬，摊到整段曝光里就淡得看不见了。所以这张照片并不是\"某一刻的大街\"，而是\"几分钟里一直没走的东西\"。看的时候试试先找出所有停着的车（左边一排、街心一辆），再去看大片空白的路面：那片空白不是没人，是人走得太快，被时间洗掉了。这和你用手机\"长曝光\"拍车流时，车变成光带、行人消失，是同一件事。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.19,
+                0.64,
+                0.24,
+                0.08
+              ],
+              "label": "左边一排停着等客的马车，停得够久才留得下来。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.385,
+                0.67,
+                0.07,
+                0.1
+              ],
+              "label": "街心这辆小车也是停着的，车轮很清楚。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.76,
+                0.5,
+                0.14
+              ],
+              "label": "本该人来车往的路面，一个行人也没有。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.3,
+                  0.88
+                ],
+                [
+                  0.45,
+                  0.72
+                ],
+                [
+                  0.56,
+                  0.62
+                ]
+              ],
+              "label": "顺着空街往里看，眼睛一路找不到人。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "muybridge-horse-galloping-1887",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "骑手与奔马",
+        "en": "[Horse and Rider Galloping]",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "迈布里奇",
+          "en": "Eadweard Muybridge",
+          "role": null,
+          "life": "1830–1904"
+        }
+      ],
+      "date": {
+        "display": "1887 年印制（1883–1886 年拍摄）",
+        "start": 1887,
+        "end": 1887,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "珂罗版",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1991.1135.9.69",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP275559.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP275559.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP275559.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.418,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张图版上三排小照片：上两排各六格，从侧面拍一名骑手骑马向左奔跑；第三排十二格从正面拍骑手和马。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/266441",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ],
+      "summary": "一步奔跑被切成十二格：眼睛第一次看清马腿在哪一刻离地。",
+      "today_question": "哪几格里马的四只蹄子都不着地？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "迈布里奇（Eadweard Muybridge）把一排相机沿跑道摆开，马跑过时依次触发，一步之内拍下十二个瞬间。这张图版里马向左跑，格子上的编号也是从右往左排的：第一排最右边是第 1 格，读到最左边，再回到第二排最右边接着读。顺着编号读，你会看见一步奔跑的完整过程：前腿伸出、着地、后腿蹬地，然后在第二排中间那两格里，四条腿全收在肚子下面，整匹马离开了地面。这个姿势画家画了几百年都没画对——肉眼来不及看见，相机替眼睛把时间切开了。第三排是从正面拍的另一组。这张图版就像一卷横着展开的时间：格子是刻度，你的眼睛一格一格走过去，自己在脑子里把动作接起来。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.89,
+                  0.21
+                ],
+                [
+                  0.73,
+                  0.21
+                ],
+                [
+                  0.57,
+                  0.21
+                ],
+                [
+                  0.41,
+                  0.21
+                ],
+                [
+                  0.25,
+                  0.21
+                ],
+                [
+                  0.09,
+                  0.21
+                ]
+              ],
+              "label": "编号从右往左排：第一排从最右边读起。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.34,
+                0.32,
+                0.32,
+                0.16
+              ],
+              "label": "第二排中间两格：四条腿收在腹下，全部离地。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.5,
+                0.94,
+                0.21
+              ],
+              "label": "第三排从正面拍另一组，换个角度看同一种步伐。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "marey-heron-1883",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "飞鹭连续摄影",
+        "en": "Chronophotograph of a Flying Heron",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "马雷",
+          "en": "Étienne-Jules Marey",
+          "role": null,
+          "life": "1830–1904"
+        }
+      ],
+      "date": {
+        "display": "约 1883–1887 年",
+        "start": 1883,
+        "end": 1887,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "8.3 × 9.4 cm（影像）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2009.349",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2009.349/2009.349_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2009.349/2009.349_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2009.349/2009.349_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 2.511,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑色背景上一串白色的鹭鸟从左到右排成一条略向上扬的带子，每只翅膀的姿态都不同，上方有一把白色刻度尺，右端是一段浅色纸边。",
+      "source_url": "https://clevelandart.org/art/2009.349",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ],
+      "summary": "一只鹭飞过同一张底片十几次：时间排成一条带子。",
+      "today_question": "哪一只鹭的翅膀张得最开？它在这条带子的哪一段？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "马雷（Étienne-Jules Marey）的办法和迈布里奇不一样：他不用十二台相机，而是让一台相机在同一张底片上每隔一小段时间曝光一次，黑背景让前一次的影像不被冲掉。于是同一只鹭在一张图里出现了十一次，没有格子隔开，首尾相接成一条带子。从左往右看，翅膀从压下到抬起再压下，位置一点点往右上方升——到最右边几只，鸟已经明显爬高，你能感觉到它在起飞。上方那把白色刻度尺是马雷量距离用的，提醒你：这是一份测量记录，不是为了好看。和分格的照片比，这条带子更像一个连续的动作，眼睛不必在格边停顿，顺着白色的鸟影一口气滑过去。这正是后来电影要做的事：把一串瞬间重新接成流动的时间。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.03,
+                  0.44
+                ],
+                [
+                  0.17,
+                  0.53
+                ],
+                [
+                  0.32,
+                  0.49
+                ],
+                [
+                  0.5,
+                  0.45
+                ],
+                [
+                  0.68,
+                  0.46
+                ],
+                [
+                  0.84,
+                  0.32
+                ]
+              ],
+              "label": "鸟影从左往右连成带子，末端向右上扬起。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.72,
+                0.3,
+                0.09,
+                0.18
+              ],
+              "label": "这一只翅膀高举、脖子伸直，形最舒展。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.37,
+                0.02,
+                0.29,
+                0.08
+              ],
+              "label": "上方的刻度尺：用来量每一刻飞了多远。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.6,
+                  0.45
+                ],
+                [
+                  0.76,
+                  0.39
+                ],
+                [
+                  0.84,
+                  0.32
+                ]
+              ],
+              "closed": false,
+              "label": "最后几只一只比一只高：起飞的上升线。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "demeny-fencer-1906",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "击剑者",
+        "en": "[Fencer]",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "德梅尼",
+          "en": "Georges Demeny",
+          "role": null,
+          "life": "1850–1917"
+        }
+      ],
+      "date": {
+        "display": "1906 年",
+        "start": 1906,
+        "end": 1906,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "17.5 × 26.5 cm（影像）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2010.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP231109.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP231109.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP231109.jpg",
+        "display_w": 599,
+        "large_w": 3911,
+        "aspect": 1.498,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑色背景上一个击剑者在画面右侧站直，身前叠着几个半透明的弓步身影，一把剑挥过的轨迹在左侧展开成一大片扇形细线。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/291656",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "line_rhythm"
+      ],
+      "summary": "剑挥过的每一刻都留在底片上，叠成一把扇子。",
+      "today_question": "剑是从哪边挥到哪边的？你从哪些线看出来？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "德梅尼（Georges Demeny）是马雷的助手。这张照片用的是同一种连续曝光，但他让影像彼此重叠：击剑者从左边的弓步收回到右边站直，剑在这段时间里扫过的每一个位置都留下一道细白线，排成左边那一大片扇形。看的顺序很自然：先被最亮、最清楚的右侧人影吸住，再往左看到几层半透明的身影——那是更早的时刻——最后落到剑尖扫出的扇面。越早的越淡，越晚的越实，亮度本身就成了时间的刻度。这里没有格子，也没有一条带子，动作被压进同一个人身上。几年后的杜尚在画布上做了几乎一样的事：把一个人下楼梯的许多时刻叠在一起。照片先做到了，绘画接着把它变成一种看世界的办法。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.26,
+                0.55,
+                0.32
+              ],
+              "label": "剑扫过的轨迹排成扇形细线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.42,
+                0.42,
+                0.24,
+                0.53
+              ],
+              "label": "半透明的弓步身影：更早的时刻，所以更淡。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.68,
+                0.24,
+                0.3,
+                0.73
+              ],
+              "label": "最清楚的站姿：动作的最后一刻。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.82,
+                  0.35
+                ],
+                [
+                  0.55,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.42
+                ],
+                [
+                  0.06,
+                  0.4
+                ]
+              ],
+              "label": "眼睛从亮处往淡处退，倒着读出动作。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cartierbresson-saint-lazare-1932",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣拉扎尔火车站后",
+        "en": "Behind the Gare Saint-Lazare, Paris",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "卡蒂埃-布列松",
+          "en": "Henri Cartier-Bresson",
+          "role": null,
+          "life": "1908–2004"
+        }
+      ],
+      "date": {
+        "display": "1932 年",
+        "start": 1932,
+        "end": 1932,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "明胶银盐照片",
+      "dimensions": "35.6 × 24.3 cm（影像）",
+      "institution": {
+        "zh": "国际摄影中心",
+        "en": "International Center of Photography",
+        "url": "https://www.icp.org/"
+      },
+      "location": null,
+      "accession": "197.1994",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.icp.org/browse/archive/objects/behind-the-gare-saint-lazare-paris",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内摄影作品，只链接 ICP 藏品页，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-cartierbresson-saint-lazare-1932.svg",
+      "alternatives": [
+        "anschuetz-horse-1884",
+        "muybridge-horse-galloping-1887"
+      ],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "脚跟将触水面的那一刻：人、倒影、背景同时成立。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "这张照片版权仍在，请点链接去 ICP 的藏品页看原作，旁边的示意图只画它的几何关系。画面里一个男人从积水上跃起，脚跟离水面只差一点，下一刻就会踩进去。卡蒂埃-布列松（Henri Cartier-Bresson）后来把这种时刻叫作\"决定性瞬间\"：在连续的动作里，有一刻形状最完整、意思最满。这一刻里同时成立的东西很多——人和水里的倒影上下对称；水面是一条稳定的横线，人是一个向前倾的楔形；背景海报上也有一个跳跃的人形，和他遥相呼应。早半秒，脚还高，倒影不完整；晚半秒，水花一溅，对称就碎了。看原作时先找那条水平线，再找脚跟和倒影相接的那一点：整张照片就悬在这一点上。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.0,
+                  0.625
+                ],
+                [
+                  1.0,
+                  0.625
+                ]
+              ],
+              "closed": false,
+              "label": "水面是一条稳定的横线，把画面分成上下两半。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.41,
+                0.25,
+                0.19,
+                0.35
+              ],
+              "label": "跃起的人：一个向前倾的楔形。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.41,
+                0.65,
+                0.19,
+                0.35
+              ],
+              "label": "水中倒影与人上下对称。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.78,
+                0.14,
+                0.11,
+                0.17
+              ],
+              "label": "背景海报上的跳跃人形与他呼应。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "duchamp-nude-descending-1912",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "下楼梯的裸女，第 2 号",
+        "en": "Nude Descending a Staircase (No. 2)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "杜尚",
+          "en": "Marcel Duchamp",
+          "role": null,
+          "life": "1887–1968"
+        }
+      ],
+      "date": {
+        "display": "1912 年",
+        "start": 1912,
+        "end": 1912,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "147 × 89.2 cm",
+      "institution": {
+        "zh": "费城艺术博物馆",
+        "en": "Philadelphia Museum of Art",
+        "url": "https://www.philamuseum.org/"
+      },
+      "location": null,
+      "accession": "1950-134-59",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.philamuseum.org/objects/51449",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "作者 1968 年去世，版权期内；只链接费城艺术博物馆藏品页"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-duchamp-nude-descending-1912.svg",
+      "alternatives": [
+        "demeny-fencer-1906",
+        "marey-heron-1883"
+      ],
+      "elements": [
+        "time_motion",
+        "form_space"
+      ],
+      "summary": "一个人下楼的许多时刻叠在一张画里，像会动的折线。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "这幅画版权仍在，请点链接去费城艺术博物馆看原作；示意图只画结构。画面里找不到一个完整的人，只有一串由折线和弧线组成的形体，从左上角一层层错位着往右下角走。杜尚（Marcel Duchamp）画的不是某一刻的人，而是一段时间里的人：下楼时每走一步的身体位置都叠了上去，就像德梅尼那张击剑照片里一层层的半透明身影。画面里还有一些弧形的虚点线，像在标出膝盖和胯部摆动的路径。看原作时，先别找\"人在哪\"，只顺着那条从左上到右下的斜轴走一遍：形体在这条轴上越来越密、越来越暗，你的眼睛也跟着一级一级往下走。静止的油画，就这样被画成了一段向下的时间。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.083,
+                  0.056
+                ],
+                [
+                  0.917,
+                  0.972
+                ]
+              ],
+              "closed": false,
+              "label": "从左上到右下的斜轴：一级级往下走。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.15,
+                0.05,
+                0.35,
+                0.4
+              ],
+              "label": "上方的形体淡而散：较早的时刻。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.6,
+                0.35,
+                0.38
+              ],
+              "label": "下方的形体实而密：最后到达的位置。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "toulouselautrec-jockey-1899",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "骑师",
+        "en": "The Jockey",
+        "original": "Le Jockey"
+      },
+      "creators": [
+        {
+          "zh": "图卢兹-罗特列克",
+          "en": "Henri de Toulouse-Lautrec",
+          "role": null,
+          "life": "1864–1901"
+        }
+      ],
+      "date": {
+        "display": "1899 年",
+        "start": 1899,
+        "end": 1899,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "彩色石版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1967.234",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1967.234/1967.234_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1967.234/1967.234_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1967.234/1967.234_print.jpg",
+        "display_w": 637,
+        "large_w": 2407,
+        "aspect": 0.708,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "从背后看一名穿白衫的骑手骑着棕马向右前方冲去，马的后腿蹬地、前腿收起，左边被画框切掉一半的另一匹马跑在前面，地面是绿色的斜向笔触。",
+      "source_url": "https://clevelandart.org/art/1967.234",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "从背后看马冲向远方，画框切掉一半的马让速度冲出了画面。",
+      "today_question": "左边那匹马为什么只画了一半？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "图卢兹-罗特列克（Henri de Toulouse-Lautrec）没有从侧面画赛马，而是让我们站在马屁股后面：大棕马从左下角的后腿一直斜冲到右边的马头，整个身体是一条往画面深处扎进去的斜线。你看到的不是马\"在哪\"，而是马\"要去哪\"。几个细节加快了速度：前腿收起、后腿还在蹬地，正处在一步当中；骑手的身体前倾到马脖子上方；左边另一匹马被画框切掉了半个身子，像是刚刚冲出画外。地面上绿色的短笔触都朝同一个方向斜着，像被风刮过。被切掉的那匹马最值得注意：画框不是把动作框住，而是让它溢出去。你的眼睛会顺着它往左外面找，画面因此像电影里一个镜头的一帧，前后都还有东西。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.9
+                ],
+                [
+                  0.45,
+                  0.6
+                ],
+                [
+                  0.86,
+                  0.44
+                ]
+              ],
+              "closed": false,
+              "label": "大棕马从左下后腿斜冲到右边马头。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.27,
+                0.35,
+                0.21
+              ],
+              "label": "另一匹马被画框切掉一半，像正冲出画外。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.55,
+                0.58,
+                0.32,
+                0.18
+              ],
+              "label": "前腿收起、后腿蹬地：一步的正中间。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.6,
+                  0.95
+                ],
+                [
+                  0.9,
+                  0.78
+                ]
+              ],
+              "closed": false,
+              "label": "地面的绿色短笔触都斜向同一方向。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "wanghui-kangxi-tour-1698",
+      "group": null,
+      "part_label": "第三卷局部",
+      "title": {
+        "zh": "康熙南巡图 第三卷：济南至泰山",
+        "en": "The Kangxi Emperor's Southern Inspection Tour, Scroll Three: Ji'nan to Mount Tai",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "王翚",
+          "en": "Wang Hui",
+          "role": null,
+          "life": "1632–1717"
+        }
+      ],
+      "date": {
+        "display": "1698 年",
+        "start": 1698,
+        "end": 1698,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本设色手卷",
+      "dimensions": "67.9 × 1393.8 cm（本幅）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1979.5a–d",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP105303_CRD.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP105303_CRD.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP105303_CRD.jpg",
+        "display_w": 599,
+        "large_w": 3001,
+        "aspect": 2.186,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "层层叠叠的青绿山峰占满画面，山顶有殿宇，一条山路从下方广场穿过牌坊和城门向上通往山顶，画面底部一队人马沿山脚向左走来。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/49156",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "队伍沿山脚走到牌坊前，山路再把眼睛引上山顶：一卷画是一段行程。",
+      "today_question": "画里的人马从哪边走来？他们接下来要去哪？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "《康熙南巡图》（The Kangxi Emperor's Southern Inspection Tour）的这第三卷画从济南到泰山一段，单这一卷就将近十四米长，这张图只是其中一段。王翚（Wang Hui）主持绘制。手卷从右往左展开，所以队伍也是从右边走来：画面右下角山脚下一串小人和马向左行进，走到中间的广场，聚在牌坊前。接下来画家用山势接管你的眼睛：牌坊后面是城门，城门后一条石阶在山缝里往上折，一路通到山顶的殿宇。你会不自觉地跟着它爬上去——这就是\"跟着队伍走\"的观看。画里同时有好几个时刻：还在山脚赶路的人、已经到广场的人。手卷不是一瞬间，而是一条路线；你看的顺序，就是画家安排好的行程。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.62,
+                  0.97
+                ],
+                [
+                  0.515,
+                  0.95
+                ],
+                [
+                  0.39,
+                  0.89
+                ],
+                [
+                  0.38,
+                  0.82
+                ],
+                [
+                  0.37,
+                  0.73
+                ],
+                [
+                  0.37,
+                  0.64
+                ]
+              ],
+              "label": "队伍从右下山脚走来，经牌坊、城门往山上去。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.3,
+                0.84,
+                0.17,
+                0.12
+              ],
+              "label": "广场上聚集的人群：队伍走到了这一站。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.91,
+                0.18,
+                0.09
+              ],
+              "label": "还在山脚赶路的人马。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.5,
+                0.0,
+                0.1,
+                0.12
+              ],
+              "label": "山顶殿宇：这一段行程的终点。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "wubin-greeting-spring-1600",
+      "group": null,
+      "part_label": "局部：卷首一段",
+      "title": {
+        "zh": "迎春图",
+        "en": "Greeting the Spring",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "吴彬",
+          "en": "Wu Bin",
+          "role": null,
+          "life": "活跃于约 1591–1626"
+        }
+      ],
+      "date": {
+        "display": "1600 年",
+        "start": 1600,
+        "end": 1600,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本淡设色手卷",
+      "dimensions": "34.3 × 252.8 cm（画心）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1959.45",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1959.45/1959.45_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1959.45/1959.45_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1959.45/1959.45_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 4.114,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长画面：右边是密集的山石、树丛和屋舍，中间是一大片空白的湖面，只有一只小船，左边又是成片的岸树、楼阁和一座拱桥，最右侧露出一段花纹裱绫。",
+      "source_url": "https://clevelandart.org/art/1959.45",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "密的岸、空的湖、又密的岸：手卷像呼吸一样一紧一松。",
+      "today_question": "从右往左看，你在哪里\"喘了一口气\"？",
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "吴彬（Wu Bin）这卷画的是江南新春的节庆，这里是卷首一段。照手卷的看法从右往左：一开头就是堆得很满的山石、瀑布、树和屋舍，眼睛要在里面钻来钻去；然后忽然一大片空白的湖面，只有中间一只小船；再往左，岸树、楼阁和一座拱桥又密起来。这一密、一疏、再一密，就是手卷的节奏。手卷一次只展开一臂宽，你看到空湖时，右边的密岸刚卷进去，左边的还没展开——空白在这时候就像音乐里的休止，让你停一下、换口气。写过长卷的人对这种节奏很熟：一行写得紧，下一行就松开一点，字距的疏密带着读的人一快一慢。看手卷时留意自己在哪里放慢、在哪里加速，那就是画家安排的时间。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.58,
+                0.0,
+                0.35,
+                0.95
+              ],
+              "label": "卷首的山石、瀑布和屋舍，堆得最满。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.35,
+                0.2,
+                0.5
+              ],
+              "label": "中间大片空湖，只有一只小船：一次停顿。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.38,
+                0.65
+              ],
+              "label": "往左又密起来：岸树、楼阁和拱桥。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.9,
+                  0.5
+                ],
+                [
+                  0.7,
+                  0.55
+                ],
+                [
+                  0.47,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.45
+                ],
+                [
+                  0.03,
+                  0.45
+                ]
+              ],
+              "label": "照手卷的顺序从右往左看。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "eisenstein-potemkin-1925",
+      "group": "eisenstein-potemkin",
+      "part_label": null,
+      "title": {
+        "zh": "战舰波将金号",
+        "en": "Battleship Potemkin",
+        "original": "Броненосец «Потёмкин»"
+      },
+      "creators": [
+        {
+          "zh": "爱森斯坦",
+          "en": "Sergei Eisenstein",
+          "role": "导演",
+          "life": "1898–1948"
+        }
+      ],
+      "date": {
+        "display": "1925 年",
+        "start": 1925,
+        "end": 1925,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.acmi.net.au/works/115686/",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页 Battleship_Potemkin_(1925).webm 标 PD-Russia-expired（2026-11-25 经 API 读取）；本章不嵌入影片帧，只链接 ACMI 影片藏品页"
+      },
+      "derivable": true,
+      "diagram_svg": "assets/svg/w-eisenstein-potemkin-1925.svg",
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "敖德萨阶梯：几分钟的屠杀被剪成几百个碎片，时间被拉长了。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.8",
+          "text": "《战舰波将金号》（Battleship Potemkin）里最有名的\"敖德萨阶梯\"一场，讲士兵沿着长长的石阶向下开枪、人群向下奔逃。真正跑下台阶也许只要一两分钟，银幕上却长得多：爱森斯坦（Sergei Eisenstein）把它剪成了大量很短的镜头，台阶全景、惊恐的脸、士兵的靴子、滚下台阶的婴儿车轮番出现，同一段下行被反复看了几次。示意图上半部分是阶梯的斜线和一根竖直的灯柱——斜线负责\"往下冲\"，竖线让画面有个不动的参照；下半部分是镜头长度的示意：开头几个镜头还长，进入屠杀后镜头越切越短，像心跳加快。这就是剪辑节奏：镜头的长短决定时间在你心里的快慢。默数每个镜头停几秒，最紧张处往往不到一秒。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.08,
+                0.85,
+                0.52
+              ],
+              "label": "阶梯的斜线：整场戏一直在往下冲。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.83,
+                0.06,
+                0.03,
+                0.53
+              ],
+              "label": "竖直的灯柱：斜线中一个不动的参照。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.72,
+                0.32,
+                0.17
+              ],
+              "label": "镜头越切越短的一段：时间被拉长了。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "songguangzong-hanyu-couplet-nansong",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "书韩愈诗句团扇",
+        "en": "Couplet by Han Yu",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "宋光宗",
+          "en": "Emperor Guangzong",
+          "role": null,
+          "life": "1147–1200"
+        }
+      ],
+      "date": {
+        "display": "南宋",
+        "start": 1127,
+        "end": 1279,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本墨书团扇，裱为册页",
+      "dimensions": "21.3 × 21 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.11",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153483.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153483.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153483.jpg",
+        "display_w": 599,
+        "large_w": 3496,
+        "aspect": 1.097,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "圆形的绢面上两行楷书，右行五字、左行五字，字字分开、大小相近，周围钤有多方红色印章。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/40061",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "十个字各自站稳，起笔收笔都交代清楚。",
+      "today_question": "哪两个字之间有笔画连起来？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "nardunbu-horsemanship-shunzhi-1662",
+      "group": null,
+      "part_label": "局部",
+      "title": {
+        "zh": "顺治皇帝御前马术",
+        "en": "Horsemanship Competition for the Shunzhi Emperor",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "纳尔敦布",
+          "en": "Nardunbu",
+          "role": null,
+          "life": "活跃于 17 世纪中叶"
+        }
+      ],
+      "date": {
+        "display": "1662 年",
+        "start": 1662,
+        "end": 1662,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本设色手卷",
+      "dimensions": "20.3 × 1663.7 cm（本幅）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2002.328",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP104395_crd.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP104395_crd.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP104395_crd.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.376,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "蓝色织锦裱边内，左边一匹马四腿前后张开腾空向左，马背上站着一人双臂平举一件长物；右边和上下两排人物持彩旗列队站立，右侧和左下各有一张黄色签条。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/65013",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（2026-11-25 API 核验）"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion"
+      ],
+      "summary": "一匹飞奔的马和一群站着的人，静衬托了动。",
+      "today_question": "画里哪些东西在动，哪些在等？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

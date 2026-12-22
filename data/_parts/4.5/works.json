@@ -1,0 +1,925 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "anon-pantheon-exterior-118",
+      "group": "anon-pantheon",
+      "part_label": "外观：自圆亭广场看门廊",
+      "title": {
+        "zh": "万神殿",
+        "en": "Pantheon",
+        "original": "Pantheon"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "118–125 年",
+        "start": 118,
+        "end": 125,
+        "precision": "range",
+        "source_url": "https://www.turismoroma.it/it/luoghi/pantheon"
+      },
+      "field": "architecture",
+      "medium": "砖、混凝土、石材",
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pantheon%2C_Roma%2C_LZ%2C_IT.jpg/500px-Pantheon%2C_Roma%2C_LZ%2C_IT.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pantheon%2C_Roma%2C_LZ%2C_IT.jpg/1280px-Pantheon%2C_Roma%2C_LZ%2C_IT.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pantheon%2C_Roma%2C_LZ%2C_IT.jpg/1920px-Pantheon%2C_Roma%2C_LZ%2C_IT.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Warren LeMay，2019"
+      },
+      "alt": "阴天的广场上，一座带三角形山花和一排粗大石柱的门廊正对镜头，门廊后露出一截圆筒形墙面和低平的圆顶，前景挤满游人，右侧立着方尖碑和喷泉。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pantheon,_Roma,_LZ,_IT.jpg",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 CC0（摄影者 Warren LeMay）；建筑为古罗马建筑，早已进入公有领域"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "门廊挡在前面，后面巨大的圆筒和穹顶从广场上几乎看不出来。",
+      "today_question": "门廊后面还藏着什么形状？从哪里能看出来？",
+      "notes": [
+        {
+          "chapter": "4.5",
+          "text": "站在万神殿（Pantheon）前的圆亭广场（Piazza della Rotonda）上，你先看到的是一座神庙式的门廊：正面一排 8 根石柱，上面压着三角形的山花。眯起眼，把它简化成几何块：前面是一个方盒子加三角顶；后面藏着一个大圆筒——只在门廊左边露出一截弧形墙，屋顶上方露出一线低平的穹顶。从广场这个位置，后面的大体量几乎全被门廊挡住，你很难想到里面是一个高和直径都在 43 米上下的圆形大厅（罗马市旅游局的数据）。这就是体量的戏剧：外面给你一个熟悉、看得懂的门脸，进门之后才放开。再看底部：门洞两侧的人群只到柱子的最下段，门廊本身已经有好几层楼高。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.195,
+                  0.52
+                ],
+                [
+                  0.47,
+                  0.375
+                ],
+                [
+                  0.73,
+                  0.52
+                ]
+              ],
+              "closed": true,
+              "label": "前面的块：三角山花压在柱廊上"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.168,
+                0.43,
+                0.09,
+                0.42
+              ],
+              "label": "门廊左边露出后面圆筒的一截弧墙"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.32,
+                0.34,
+                0.17,
+                0.06
+              ],
+              "label": "穹顶只露出低平的一线"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.39,
+                0.66,
+                0.11,
+                0.19
+              ],
+              "label": "门洞与人群：拿人当尺子量门廊"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-chartres-nave-1194",
+      "group": null,
+      "part_label": "室内：中殿与侧廊（清洗修复后）",
+      "title": {
+        "zh": "沙特尔主教堂",
+        "en": "Chartres Cathedral",
+        "original": "Cathédrale Notre-Dame de Chartres"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1194 年大火后重建，历时 26 年",
+        "start": 1194,
+        "end": 1220,
+        "precision": "range",
+        "source_url": "https://whc.unesco.org/en/list/81/"
+      },
+      "field": "architecture",
+      "medium": "石材、彩色玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "法国 沙特尔",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cleaned_and_restored_Nave_Chartres_Cathedral.jpg/500px-Cleaned_and_restored_Nave_Chartres_Cathedral.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cleaned_and_restored_Nave_Chartres_Cathedral.jpg/1280px-Cleaned_and_restored_Nave_Chartres_Cathedral.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cleaned_and_restored_Nave_Chartres_Cathedral.jpg/1920px-Cleaned_and_restored_Nave_Chartres_Cathedral.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Stephen Taber，2019"
+      },
+      "alt": "教堂室内：左侧是浅色的高大拱廊和墙面，中间一根粗大的深色柱墩直通画面顶部，右侧一条较暗的侧廊向远处退去，地面上排着一排排草编木椅，几位游客站在柱墩旁。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cleaned_and_restored_Nave_Chartres_Cathedral.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Stephen Taber",
+        "note": "Commons 文件页 CC BY-SA 4.0（阶段 0 清单 2026-11-25 核验）；室内照片，建筑为中世纪建筑，无建筑版权问题"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "拱顶在画面之外；只能从椅子、游客和柱墩往上推算它有多高。",
+      "today_question": "画面里最好用的比例尺是什么？柱墩是它的几倍？",
+      "notes": [
+        {
+          "chapter": "4.5",
+          "text": "沙特尔主教堂（Chartres Cathedral）的中殿和唱诗坛在 1194 年大火后重建，联合国教科文组织的介绍说这次重建用了 26 年。这张照片里，拱顶根本不在画面里——它在上边框之外。要感到它的尺度，只能从脚下往上数：前景一排排草编椅子，是最熟悉的尺子；中间几位游客站在一根深色的柱墩旁，柱墩比人宽得多，往上一直伸出画面，人只占它底部很短的一段。再比左右两边：左边清洗修复过的中殿露出浅色的墙和柱，教科文组织提到修复揭示了 13 世纪的彩绘饰面；右边侧廊的柱和拱还是暗的。最后注意机位：相机放得低、镜头偏广，近处的椅子显得很大，把远处的侧廊推得更深。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.66,
+                0.74,
+                0.32
+              ],
+              "label": "草编椅子：最熟悉的第一把尺子"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.44,
+                0.6,
+                0.1,
+                0.12
+              ],
+              "label": "柱墩旁的游客：人只到柱墩底部"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.425,
+                  0.66
+                ],
+                [
+                  0.425,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "label": "柱墩一直伸出画面，拱顶还在更上面"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.09,
+                0.0,
+                0.3,
+                0.62
+              ],
+              "label": "清洗后的中殿：浅色墙面"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.57,
+                0.03,
+                0.22,
+                0.6
+              ],
+              "label": "侧廊仍暗，向远处退去"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wright-guggenheim-ramp-1959",
+      "group": "wright-guggenheim",
+      "part_label": "室内：圆厅与螺旋坡道",
+      "title": {
+        "zh": "所罗门·R·古根海姆美术馆",
+        "en": "Solomon R. Guggenheim Museum",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗兰克·劳埃德·赖特",
+          "en": "Frank Lloyd Wright",
+          "role": null,
+          "life": "1867–1959"
+        }
+      ],
+      "date": {
+        "display": "1959 年开馆（1943 年受托设计，1956 年动工）",
+        "start": 1959,
+        "end": 1959,
+        "precision": "year",
+        "source_url": "https://www.guggenheim.org/about-us/architecture/frank-lloyd-wright-and-the-guggenheim"
+      },
+      "field": "architecture",
+      "medium": "钢筋混凝土",
+      "dimensions": null,
+      "institution": null,
+      "location": "美国 纽约",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg/500px-Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg/1280px-Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg/1920px-Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_%28R%29.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 0.668,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Bmzuckerman，1995"
+      },
+      "alt": "从圆形大厅底部斜向上看：一圈圈白色弧形栏板层层叠起，顶上是格子玻璃天窗，栏板上落着格子状的淡影，下方和两侧的栏板边各有一个人倚着往外看。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_New_York,_NY_-_Solomon_R._Guggenheim_Museum_(R).jpg",
+      "license": {
+        "code": "CC-BY",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bmzuckerman",
+        "note": "Commons 文件页 CC BY 4.0（阶段 0 清单 2026-11-25 核验）；室内照片"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm",
+        "light"
+      ],
+      "summary": "一圈圈栏板不是一层层楼，而是同一条坡道：展线就是流线。",
+      "today_question": "这些白色栏板是几层楼，还是一条路？凭什么判断？",
+      "notes": [
+        {
+          "chapter": "4.5",
+          "text": "所罗门·R·古根海姆美术馆（Solomon R. Guggenheim Museum）由弗兰克·劳埃德·赖特（Frank Lloyd Wright）设计，1959 年开馆。这张照片站在底层圆厅里斜着往上看：一圈圈白色栏板看上去像一层层楼，其实是同一条坡道绕着圆厅盘上去，中间没有分层的楼板。美术馆的教育材料写道，赖特设想观众从底层进门，乘电梯到顶，再顺着坡道慢慢往下走、边走边看，一直回到入口，不必走回头路——展线就是流线。倚着栏板的人在看对面，也被对面看见。同一份材料还写道，从入口进来要先经过一段低矮的区域，然后才豁然进入圆厅，视线被拉向近 30 米高的天窗：先压后放。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.0,
+                0.66,
+                0.12
+              ],
+              "label": "顶上的天窗：圆厅唯一的大光源"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.42,
+                  0.93
+                ],
+                [
+                  0.5,
+                  0.72
+                ],
+                [
+                  0.56,
+                  0.52
+                ],
+                [
+                  0.6,
+                  0.36
+                ],
+                [
+                  0.64,
+                  0.22
+                ]
+              ],
+              "label": "一圈圈栏板其实是同一条坡道往上盘"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.21,
+                0.36,
+                0.09
+              ],
+              "label": "天窗格子的淡影落在栏板上"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.36,
+                0.87,
+                0.12,
+                0.07
+              ],
+              "label": "倚栏的人：在路上，也被对面看见"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "wright-guggenheim-skylight-1959",
+      "group": "wright-guggenheim",
+      "part_label": "室内：仰拍天窗",
+      "title": {
+        "zh": "所罗门·R·古根海姆美术馆",
+        "en": "Solomon R. Guggenheim Museum",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "弗兰克·劳埃德·赖特",
+          "en": "Frank Lloyd Wright",
+          "role": null,
+          "life": "1867–1959"
+        }
+      ],
+      "date": {
+        "display": "1959 年开馆（1943 年受托设计，1956 年动工）",
+        "start": 1959,
+        "end": 1959,
+        "precision": "year",
+        "source_url": "https://www.guggenheim.org/about-us/architecture/frank-lloyd-wright-and-the-guggenheim"
+      },
+      "field": "architecture",
+      "medium": "钢筋混凝土、玻璃",
+      "dimensions": null,
+      "institution": null,
+      "location": "美国 纽约",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Solomon_R._Guggenheim_Museum_skylight.jpg/500px-Solomon_R._Guggenheim_Museum_skylight.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Solomon_R._Guggenheim_Museum_skylight.jpg/1280px-Solomon_R._Guggenheim_Museum_skylight.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Solomon_R._Guggenheim_Museum_skylight.jpg/1920px-Solomon_R._Guggenheim_Museum_skylight.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.499,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：T meltzer，2019"
+      },
+      "alt": "黑白照片：画面中央是一个由放射状肋条分格的圆形玻璃天窗，四周一圈圈白色弧带和黑色间隙交替，越靠近中心越小，下方几圈弧带的边缘向画面下方弯出。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_skylight.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "T meltzer",
+        "note": "Commons 文件页 CC BY-SA 4.0（阶段 0 清单 2026-11-25 核验）；室内照片"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "垂直仰拍把螺旋坡道变成了一圈圈同心圆。",
+      "today_question": "镜头是朝上还是朝下？画面上哪里告诉你？",
+      "notes": [],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "kahn-kimbell-galleries-1972",
+      "group": null,
+      "part_label": "室内：拱顶展厅",
+      "title": {
+        "zh": "金贝尔美术馆",
+        "en": "Kimbell Art Museum",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "路易斯·康",
+          "en": "Louis I. Kahn",
+          "role": null,
+          "life": "1901–1974"
+        }
+      ],
+      "date": {
+        "display": "1972 年建成",
+        "start": 1972,
+        "end": 1972,
+        "precision": "year",
+        "source_url": "https://www.design.upenn.edu/architectural-archives/collections/kahn-kimbell-art-museum"
+      },
+      "field": "architecture",
+      "medium": "混凝土、石灰华、木地板",
+      "dimensions": null,
+      "institution": null,
+      "location": "美国 得克萨斯州 沃斯堡",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg/500px-Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg/1280px-Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg/1920px-Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.353,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：Andreas Praefcke，2009"
+      },
+      "alt": "美术馆展厅：上方是一道长长的银灰色弧形拱顶，拱顶正中有一条带弯曲金属板的长缝，右侧浅色石墙上挂着几幅金色画框的油画，中间一个玻璃展柜里放着雕像，一位观众在旁观看，木地板泛着暖色。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_Fort_Worth_galleries_1.jpg",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页：摄影者 Andreas Praefcke 将照片释出为公有领域（阶段 0 清单 2026-11-25 核验）；室内照片"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture",
+        "form_space"
+      ],
+      "summary": "光从拱顶缝进来，先打在弯板上，再把整片拱面照成均匀的银灰。",
+      "today_question": "这间展厅最亮的是开口，还是被照亮的面？",
+      "notes": [
+        {
+          "chapter": "4.5",
+          "text": "金贝尔美术馆（Kimbell Art Museum）由路易斯·康（Louis I. Kahn）设计，1972 年建成。展厅由一道道长拱顶并排组成。先找开口：拱顶正中有一条贯通的长缝，缝下吊着一条弯曲的浅色金属板。从照片上看，阳光不直接落到画上，而是先打在这块板上，再被反到两侧的拱面——所以整片拱面亮成均匀的银灰色，找不到一块刺眼的光斑。再看右边：拱顶和墙之间还留着一道细细的亮缝，让拱看上去像浮在墙上。这是一种「看不见光源」的顶光：画面里最亮的不是开口，而是被光照亮的面。和万神殿正好相反，那里你一眼就看到光从哪个洞来。最后比一比人：站在展柜旁的观众头顶离拱脚不远，这里的尺度是安静、可亲近的。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.17,
+                  0.25
+                ],
+                [
+                  0.55,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "label": "拱顶正中的长缝，下面吊着弯板"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.36,
+                0.0,
+                0.6,
+                0.3
+              ],
+              "label": "拱面被反射光照成均匀的银灰"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.53,
+                  0.34
+                ],
+                [
+                  1.0,
+                  0.215
+                ]
+              ],
+              "closed": false,
+              "label": "拱与墙之间一道细亮缝"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.26,
+                0.47,
+                0.06,
+                0.16
+              ],
+              "label": "观众：拱顶离人头并不远"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "anon-katsura-villa-1615",
+      "group": null,
+      "part_label": "外观：池畔与书院",
+      "title": {
+        "zh": "桂离宫",
+        "en": "Katsura Imperial Villa",
+        "original": "桂離宮"
+      },
+      "creators": [
+        {
+          "zh": "八条宫智仁亲王、智忠亲王（主持营造）",
+          "en": "Prince Toshihito and Prince Toshitada of the Hachijo-no-miya family (patrons)",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1615–1662 年",
+        "start": 1615,
+        "end": 1662,
+        "precision": "circa",
+        "source_url": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu"
+      },
+      "field": "architecture",
+      "medium": "木构、茅草与瓦屋顶、园林",
+      "dimensions": null,
+      "institution": null,
+      "location": "日本 京都",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/500px-Katsura_Imperial_Villa_in_Spring.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/1280px-Katsura_Imperial_Villa_in_Spring.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/1920px-Katsura_Imperial_Villa_in_Spring.jpg",
+        "display_w": 1280,
+        "large_w": 1920,
+        "aspect": 1.333,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：John Chang，2008"
+      },
+      "alt": "春日的园林：前景草地上立着一盏石灯笼和几块平石，右侧一棵枝干横伸的松树，中景是一片水池，远处树丛后露出两栋深色屋顶、白墙木格的低矮房屋。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg",
+      "license": {
+        "code": "CC-BY-SA",
+        "version": "3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "John Chang",
+        "note": "Commons 文件页 CC BY-SA 3.0（阶段 0 清单 2026-11-25 核验）；室外照片，建筑为 17 世纪建筑"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "composition"
+      ],
+      "summary": "房子只露出一角，园路沿池绕行，景一段一段展开。",
+      "today_question": "画面里有几栋房子？哪一栋你能看到全貌？",
+      "notes": [
+        {
+          "chapter": "4.5",
+          "text": "桂离宫（Katsura Imperial Villa）在京都西南。按日本宫内厅的介绍，它大约从 1615 年到 1662 年前后，由八条宫智仁亲王和其子智忠亲王两代建成：主体是几栋错落排开的书院，池边散布着茶屋。这张照片几乎看不到一栋完整的房子：左边的书院只露出屋顶和一段白墙木格，中间另一栋藏在树后，前景的松树、石灯笼、石块一层层挡着。这就是它的流线——园路从岸边绕池而行，每转一个弯，才露出一段新的景，像手卷一段一段展开。宫内厅的介绍还写到，当年人们乘船游池、走访散在园中的茶屋。尺度也贴近身体：屋檐低，石灯笼、踏石、树都是手边大小的东西。下面要看的太和殿，正好是反过来的做法。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.28,
+                0.36,
+                0.16
+              ],
+              "label": "书院只露出屋顶和一段白墙"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.46,
+                0.33,
+                0.2,
+                0.12
+              ],
+              "label": "另一栋藏在树后"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.52,
+                0.3,
+                0.38,
+                0.52
+              ],
+              "label": "前景松树挡住视线，转过去才看清"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.41,
+                0.63,
+                0.1,
+                0.21
+              ],
+              "label": "石灯笼：手边大小的尺度"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-15",
+      "verified_by": null
+    },
+    {
+      "id": "bechard-ramesseum-hypostyle-1870",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "底比斯拉美西姆神庙多柱厅内部",
+        "en": "Thebes, Temple of the Ramesseum, Interior of the Hypostyle Hall",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "亨利·贝沙尔",
+          "en": "Henri Béchard",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1870 年代",
+        "start": 1870,
+        "end": 1879,
+        "precision": "decade",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "湿版火棉胶底片蛋白印相",
+      "dimensions": "36 × 26.9 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2006.118",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2006.118/2006.118_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2006.118/2006.118_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2006.118/2006.118_print.jpg",
+        "display_w": 668,
+        "large_w": 2543,
+        "aspect": 0.748,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白老照片：两排刻满浮雕的粗大石柱从画面两侧直通顶部，顶上横着一道石梁，中间是明亮的天空和远处的残墙，底部地面上有两个坐着的人和一个站着的人。",
+      "source_url": "https://clevelandart.org/art/2006.118",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "light"
+      ],
+      "summary": "柱下的三个人是全画唯一的比例尺，柱子因此显得极高。",
+      "today_question": "画面里的人站在第几根柱子旁？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "bourne-pearl-mosque-aisle-1863",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "阿格拉珍珠清真寺：整条廊道",
+        "en": "Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "塞缪尔·伯恩",
+          "en": "Samuel Bourne",
+          "role": null,
+          "life": "1834–1912"
+        }
+      ],
+      "date": {
+        "display": "1863–1870 年",
+        "start": 1863,
+        "end": 1870,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白印相",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2024.5.42",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2024.5.42/2024.5.42_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2024.5.42/2024.5.42_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2024.5.42/2024.5.42_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.235,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑白老照片：一条长长的白色石廊向远处一扇小门延伸，两侧是一排排方柱和层层叠叠的花瓣形拱，右侧柱子旁站着一个包头巾的人，手扶柱子，右边柱间透进强光。",
+      "source_url": "https://clevelandart.org/art/2024.5.42",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "line_rhythm"
+      ],
+      "summary": "一排排拱向远处的小门收去，强光从右侧柱间进来。",
+      "today_question": "光从哪一边进来？柱子的哪一面最亮？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "beato-abu-simbel-1860",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "阿布辛拜勒拉美西斯二世神庙",
+        "en": "Temple of Ramesses II, Abu Simbel",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "安东尼奥·贝亚托",
+          "en": "Antonio Beato",
+          "role": null,
+          "life": "约 1825–1903"
+        }
+      ],
+      "date": {
+        "display": "约 1860 年代",
+        "start": 1860,
+        "end": 1869,
+        "precision": "decade",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "湿版火棉胶底片蛋白印相",
+      "dimensions": "26.1 × 38.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1992.307",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1992.307/1992.307_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1992.307/1992.307_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1992.307/1992.307_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.488,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "棕调老照片：岩壁上凿出几尊巨大的坐像，腿边立着小雕像，中间一扇深色门洞下半部被沙坡掩住，左下角躺着一块坍落的巨石，右侧沙丘斜斜盖过一尊坐像的下半身。",
+      "source_url": "https://clevelandart.org/art/1992.307",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "没有人站在画里，只有为人开的门洞能告诉你坐像有多大。",
+      "today_question": "画里哪一样东西是按人的大小做的？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

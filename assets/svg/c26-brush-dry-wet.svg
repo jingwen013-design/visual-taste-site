@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <title>米色纸面上同一条从左到右的横向墨笔：左段墨饱满、边缘光滑；越往右墨越少，笔画中间出现一丝丝平行的白线，末端只剩几缕分叉的细丝</title>
+  <defs>
+    <clipPath id="c26bdw-stroke"><path d="M24 70 C 80 58, 200 60, 336 72 L 336 108 C 200 116, 80 118, 24 104 Z"/></clipPath>
+  </defs>
+  <rect x="10" y="46" width="340" height="84" rx="3" fill="#F1EBDD" stroke="currentColor" stroke-width="1"/>
+  <g clip-path="url(#c26bdw-stroke)" fill="#1A1A1A">
+    <rect x="20" y="50" width="320" height="80"/>
+  </g>
+  <g stroke="#F1EBDD" stroke-linecap="round" fill="none">
+    <path d="M175 80 L 240 79" stroke-width="1.2"/>
+    <path d="M190 95 L 260 96" stroke-width="1.5"/>
+    <path d="M205 87 L 300 86" stroke-width="2.5"/>
+    <path d="M220 101 L 340 103" stroke-width="3.5"/>
+    <path d="M230 77 L 340 77" stroke-width="4"/>
+    <path d="M250 92 L 340 93" stroke-width="5"/>
+    <path d="M280 84 L 340 84" stroke-width="3"/>
+    <path d="M300 99 L 340 98" stroke-width="4"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="80" y="154">墨饱：实、黑、边光</text>
+    <text x="280" y="154">墨尽：露白、发毛</text>
+  </g>
+  <path d="M60 28 L 300 28 M300 28 L 292 23 M300 28 L 292 33" stroke="currentColor" stroke-width="1.2" fill="none"/>
+  <text x="180" y="20" fill="currentColor" font-size="13" text-anchor="middle">运笔方向</text>
+</svg>

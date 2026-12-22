@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-7-01",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 1,
+      "title": "老照片里的裙子",
+      "question": "这张老照片里，女子们的裙子体量主要堆在哪里？据此判断，照片最可能拍于哪个年代？请写出你在画面上看到的依据。",
+      "work": "anon-bustle-photo-1872",
+      "options": [
+        {
+          "key": "A",
+          "label": "1770 年代：裙子向两侧撑宽",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "1810 年代：胸下高腰，裙身直落",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "1870–1880 年代：裙子向身后突起",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "1920 年代：直筒低腰，裙长到膝",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "C"
+      ],
+      "reason_required": true,
+      "explanation": "看右边那位侧身的女子：她身后、腰以下的裙子一层层堆起，向后突出一大截，前身却平而贴，这正是裙撑时代把体量推到身后的轮廓。再看左边那位坐着的女子：上衣又长又紧，一直包过胯部，裙下是一层层打褶的荷叶边。三人都是高领、长袖、裙子拖到地面，腰在自然位置。排除法：不是 A，两侧并没有撑宽；不是 B，腰没有提到胸下；不是 D，裙子都长到地面。馆方给这张照片定的年代是 1872–1886 年。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-02",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 2,
+      "title": "版画里的轮廓",
+      "question": "想象把这位女子身上的外套拿掉，只看里面那条长裙。它的外轮廓最接近哪个字母？说出你的依据。",
+      "work": "pichenot-robe-charmeuse-1913",
+      "options": [
+        {
+          "key": "A",
+          "label": "X：收腰、裙摆张开",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "H：修长的柱形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "O：中段鼓起",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "Y：宽肩、下窄",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "从胸口往下看：紫色长罩衫和里面的白裙都顺着身体直直垂下，罩衫下缘的刺绣在小腿处横成一道，白裙到脚踝反而收拢，只在地上拖出一小段，没有任何被撑开的裙摆。腰部只在胸下有一道深色带子，并没有把腰掐细。肩也不宽，外套的毛边从肩一直垂到下摆，又加了两条竖线。肩、腰、下摆差不多宽，整个人是一根长条，所以是 H。这正是 1910 年代前后的直线化。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-03",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 3,
+      "title": "腰线在哪里",
+      "question": "下面两件衣服，哪一件的视觉腰线更低、更接近 1920 年代的轮廓？请指出你是从哪里看出腰线的。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "anon-evening-dress-1920",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "anon-gown-1840",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "A 的肩、腰、下摆几乎一样宽，身上没有任何收腰的地方；最强的横向分界是身前那块装饰下缘的黑色宽带，横在臀部，眼睛就把这里当成腰；裙子短到膝盖附近，露出小腿。B 胸前两道饰边从两肩斜收，在自然腰处汇成一个向下的尖，腰明显被收细，下面的裙子鼓成钟形一直拖到地上。腰掉到胯部、裙长到膝，是 1920 年代的两条标志，所以是 A。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-04",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 4,
+      "title": "平面还是立体",
+      "question": "这件衣服的裁剪逻辑属于哪一种？请找出画面上能支持你判断的两处地方。",
+      "work": "anon-kimono-1905",
+      "options": [
+        {
+          "key": "A",
+          "label": "西方立体裁剪：按身体曲线裁片，用省道塑形",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "东亚平面裁剪：直线布片拼合，靠穿法成形",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "第一，肩线从左袖口到右袖口是一条水平直线，两只大袖是垂下来的长方形，袖边笔直。第二，衣身正中那条竖缝从领下直通下摆，两侧也只有直线接缝，找不到一处为胸、为腰而弯的曲线或三角形省道。第三，图案像画在一张大纸上，扇面和飘带跨过中缝连成一片，只有平放时才能这样构图。下摆向两边张开，是展示架把衣襟拉开的结果，布边本身仍是直的。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-7-05",
+      "type": "identify",
+      "chapter": "3.7",
+      "order": 5,
+      "title": "哪一个是新风貌",
+      "question": "下面两个抽象剪影里，哪一个对应 1947 年在巴黎发布、被称为「新风貌」的那种轮廓？说出你比较了哪几个部位。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c37-id-xshape.svg"
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": null,
+          "svg": "assets/svg/c37-id-hshape.svg"
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "比三处就够了。肩：A 圆而窄，向下溜；B 平直。腰：A 收到全身最细，腰下还鼓起一圈；B 从肩到下摆一样宽，没有腰。裙：A 的裙摆张开到小腿，比肩宽得多；B 是一根直筒，停在膝盖附近。细腰加大摆、上下都展开的 X 型，就是新风貌；B 那种不收腰的直身更接近 1920 年代或 1960 年代。",
+      "elements": [
+        "form_space"
+      ]
+    }
+  ]
+}

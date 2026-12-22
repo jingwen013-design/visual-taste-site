@@ -1,0 +1,1590 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "yueshandaozong-calligraphy-1660",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "行草书",
+        "en": "Calligraphy in Semi-Cursive Style (xing-caoshu)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "悦山道宗",
+          "en": "Yueshan Daozong",
+          "role": null,
+          "life": "1629–1709"
+        }
+      ],
+      "date": {
+        "display": "约 1660–1709 年",
+        "start": 1660,
+        "end": 1709,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "立轴，纸本墨笔",
+      "dimensions": "书心 28.6 × 64.1 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2003.353",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2003.353/2003.353_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2003.353/2003.353_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2003.353/2003.353_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.911,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长纸面上，右侧一个极大的浓墨字占满整个高度，左边四行小字自上而下竖写，最左是落款和两方红印。",
+      "source_url": "https://clevelandart.org/art/2003.353",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status = CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "一个大字压住整幅，后面四行小字像在回应它。",
+      "today_question": "最大的那个字，和旁边小字的高度差了几倍？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "colonna-hypnerotomachia-1499",
+      "group": null,
+      "part_label": "跨页",
+      "title": {
+        "zh": "寻爱绮梦",
+        "en": "Hypnerotomachia Poliphili",
+        "original": "Hypnerotomachia Poliphili"
+      },
+      "creators": [
+        {
+          "zh": "弗朗切斯科·科隆纳",
+          "en": "Francesco Colonna",
+          "role": "作者",
+          "life": "约 1453–1517"
+        },
+        {
+          "zh": "阿尔杜斯·马努提乌斯",
+          "en": "Aldus Manutius",
+          "role": "印刷",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1499 年 12 月",
+        "start": 1499,
+        "end": 1499,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "木刻插图印本",
+      "dimensions": "29.5 × 22 × 4 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "23.73.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP102816.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/dp/web-large/DP102816.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/dp/original/DP102816.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.415,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一本摊开的旧书，左页是一整块文字，下部逐行收窄成倒三角；右页上方是一幅带柱子与山墙框的线刻插图，下方几行文字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/365313",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain = true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "左页字块收成一只酒杯，右页图框和字块一样宽。",
+      "today_question": "左页的字块最后收成了什么形状？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "先眯眼看左页：上半是一块四边齐整的灰，每一行左右两端都对得笔直，这就是{{term justification|两端对齐}}。到下半，行一行比一行短，而且每行都居中，字块收成一只倒立的酒杯，最后三行只剩几个字母。排字的人没有让最后一行随它短在左边，而是把整段的轮廓当成一个图形来安排。再看右页：插图外框的左右两边，正好对着下面文字块的左右两边，图和字共用同一个宽度，所以一页里虽然有图有字，看上去仍是一个整体。书法里讲一行字的「行气」，这里是一整页的字在走同一口气。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.19,
+                0.04,
+                0.31,
+                0.62
+              ],
+              "label": "上半是四边齐整的一块灰：两端对齐。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.19,
+                  0.66
+                ],
+                [
+                  0.3,
+                  0.93
+                ],
+                [
+                  0.38,
+                  0.93
+                ],
+                [
+                  0.5,
+                  0.66
+                ]
+              ],
+              "closed": false,
+              "label": "下半逐行收窄、居中，收成倒三角。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.55,
+                  0.09
+                ],
+                [
+                  0.55,
+                  0.84
+                ]
+              ],
+              "closed": false,
+              "label": "图框左边与下方字块左边对在一条线上。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.09,
+                0.335,
+                0.56
+              ],
+              "label": "插图外框与字块同宽。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "morris-well-worlds-end-1896",
+      "group": null,
+      "part_label": "第一章开篇跨页",
+      "title": {
+        "zh": "世界尽头的井",
+        "en": "The Well at the World's End",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "威廉·莫里斯",
+          "en": "William Morris",
+          "role": "作者与设计",
+          "life": "1834–1896"
+        }
+      ],
+      "date": {
+        "display": "1896 年",
+        "start": 1896,
+        "end": 1896,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "木刻插图印本，八部犊皮纸装之一",
+      "dimensions": "28.9 × 21 × 5.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "17.3.2641(13)",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP322255.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/dp/web-large/DP322255.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/dp/original/DP322255.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.456,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "摊开的书页，两页四周都是黑底白色的藤蔓花边；左页上方一幅两人在林中的插图，下面几行大写字；右页是密排的黑色文字，左上有一个大装饰字母。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/354288",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain = true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "texture"
+      ],
+      "summary": "花边、首字母和密排的黑字，把一页书做成一块织物。",
+      "today_question": "右页的字块和花边，你先看到哪一个？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这对页先给眼睛的不是字，而是黑白藤蔓花边：它绕着两页走了一整圈，宽度几乎和字块一样重。右页的正文排得很密，行距很紧，字又粗，整块文字是深灰偏黑的，和花边的黑白纹理连在一起，字块的边界要仔细找才找得到。开头一个大装饰字母占了七八行高，它是这一页的第一级；左上方那行红字是章题，是第二级；其余全是第三级的正文。左页反过来：上图下字，下面几行大写标题像碑额。和《寻爱绮梦》那种浅灰、透气的页面对照，你会看到同样是两端对齐，字重、行距和装饰的多少，决定了一页是「透气」还是「织满」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.53,
+                0.29,
+                0.1,
+                0.22
+              ],
+              "label": "大装饰字母占七八行高，是第一级。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.54,
+                0.16,
+                0.27,
+                0.04
+              ],
+              "label": "红色章题是第二级。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.53,
+                0.13,
+                0.45,
+                0.83
+              ],
+              "label": "正文行距紧、字重，整块偏黑。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.04,
+                0.46,
+                0.93
+              ],
+              "label": "花边宽而黑，和字块抢分量。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "toulouselautrec-moulin-rouge-1891",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "红磨坊：拉古吕",
+        "en": "Moulin Rouge: La Goulue",
+        "original": "Moulin Rouge. La Goulue"
+      },
+      "creators": [
+        {
+          "zh": "亨利·德·图卢兹-罗特列克",
+          "en": "Henri de Toulouse-Lautrec",
+          "role": null,
+          "life": "1864–1901"
+        }
+      ],
+      "date": {
+        "display": "1891 年",
+        "start": 1891,
+        "end": 1891,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石印，两张纸拼接后裱于亚麻布",
+      "dimensions": "171.5 × 120.5 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-1912-2476",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/ilLSo/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/ilLSo/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/ilLSo/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.71,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/ilLSo",
+        "photo_credit": null
+      },
+      "alt": "竖长海报：顶部是红黑两色的大字，中部一排黑色人影前，一位穿白裙红上衣的女子扬起裙摆跳舞，右前方是一个灰色男子侧影，下部是大号红字。",
+      "source_url": "https://id.rijksmuseum.nl/200438286",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；馆方记录：海报顶端一截缺失"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "color",
+        "composition"
+      ],
+      "summary": "红字分三层出现，把一张舞厅海报变成一份能远看的告示。",
+      "today_question": "这张海报里，红字出现在几个高度上？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这张印本顶端缺了一截（馆方记录），但字的骨架还在。眼睛先落在哪？多数人先被右下角的大红字「BAL MASQUÉ」和顶部的「MOULIN ROUGE」拉住：红字分三层出现——顶部一行、中部左侧一组、底部两行最大，像三声越来越响的吆喝。黑字「LA GOULUE」只有一行，却用了最宽的字距，横着拉满上方。字都是手绘的，粗细一致、笔画方硬，远看像招牌；它们不进人物的地盘，而是填在人物留下的空处：中部红字躲在黄色灯形和舞裙之间，底部红字压在地板上。层级不是靠排在格子里，而是靠颜色（红对黄）和大小拉开。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.03,
+                0.56,
+                0.13
+              ],
+              "label": "顶部红字：第一声吆喝。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.12,
+                0.56,
+                0.045
+              ],
+              "label": "黑字一行，字距拉得最宽。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.51,
+                0.47,
+                0.09
+              ],
+              "label": "中部红字填在灯形与舞裙之间的空处。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.68,
+                0.9,
+                0.28
+              ],
+              "label": "底部红字最大，压住整张画面。"
+            },
+            {
+              "id": "a5",
+              "type": "gaze",
+              "points": [
+                [
+                  0.35,
+                  0.08
+                ],
+                [
+                  0.42,
+                  0.28
+                ],
+                [
+                  0.3,
+                  0.56
+                ],
+                [
+                  0.65,
+                  0.86
+                ]
+              ],
+              "label": "视线：顶部字→舞者→中部字→底部大字。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mucha-job-1896",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "JOB 卷烟纸海报",
+        "en": "Job",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "阿尔丰斯·穆夏",
+          "en": "Alphonse Mucha",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1896 年",
+        "start": 1896,
+        "end": 1896,
+        "precision": "year",
+        "source_url": "https://muchafoundation.org/gallery/browse-works/object/44"
+      },
+      "field": "graphic_design",
+      "medium": "彩色石印",
+      "dimensions": "58 × 45.1 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-1916-552",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/TjrSf/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/TjrSf/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/TjrSf/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.801,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/TjrSf",
+        "photo_credit": null
+      },
+      "alt": "海报中一位长发金黄的女子侧脸闭眼，手持一支冒烟的卷烟，她身后是三个绿色镶边的大字母，四周是金紫两色的锯齿花边。",
+      "source_url": "https://id.rijksmuseum.nl/200178878",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；年代据穆夏基金会藏品页（1896），馆方记录只给作者生卒区间"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "三个字母被头发吞掉一半，字成了装饰的一部分。",
+      "today_question": "三个字母里，哪一个被挡住了？挡住它的是什么？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "三个大字母横在上方，每个都用绿色描边、金色镶框，像镶嵌画里的砖块。可中间那个字母一大半被女子的头发盖住了——设计者宁可让品牌名缺一块，也要让头发的曲线压在字上。字母的空心里、背景上，还反复出现同一组字母拼成的小花纹，字被拆成了纹样。好处是整张海报浑然一体，字、发、烟、花边都是同一种弯曲的线；代价是「读」变慢了：你得先认出头发后面藏着的字母，才拼得出名字。和罗特列克那种红字压在空处的做法正相反：这里字退到图后面，成了背景的一部分。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.14,
+                0.68,
+                0.23
+              ],
+              "label": "三个大字母横在上方，带镶嵌边框。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.39,
+                0.12,
+                0.2,
+                0.22
+              ],
+              "label": "中间字母被头发盖住大半。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.17,
+                0.43,
+                0.27,
+                0.16
+              ],
+              "label": "背景里字母拼成的小花纹。"
+            },
+            {
+              "id": "a4",
+              "type": "gaze",
+              "points": [
+                [
+                  0.46,
+                  0.36
+                ],
+                [
+                  0.24,
+                  0.26
+                ],
+                [
+                  0.74,
+                  0.26
+                ],
+                [
+                  0.75,
+                  0.6
+                ]
+              ],
+              "label": "视线：脸→左边字母→右边字母→顺头发往下。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "muellerbrockmann-musica-viva-1959",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "Musica Viva 音乐会海报",
+        "en": "Musica Viva",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "约瑟夫·米勒-布罗克曼",
+          "en": "Josef Müller-Brockmann",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1959 年",
+        "start": 1959,
+        "end": 1959,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色胶版印刷",
+      "dimensions": "127.9 × 90.5 cm",
+      "institution": {
+        "zh": "维多利亚与艾伯特博物馆",
+        "en": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/"
+      },
+      "location": null,
+      "accession": "E.1306-2004",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://collections.vam.ac.uk/item/O110243/",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，不嵌入图片；本站示意图为自绘抽象网格"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-muellerbrockmann-musica-viva-1959.svg",
+      "alternatives": [
+        "colonna-hypnerotomachia-1499"
+      ],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "网格先于画面：所有东西都落在看不见的格子里。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这张海报在版权期内，请点链接到 V&A 藏品页看原作。馆方的描述是：红底上排着几块深色长方形，让人想到琴键；海报为苏黎世音乐厅（Tonhalle）的 Musica Viva 系列音乐会而作，上面列着指挥、独奏者、四位作曲家的曲目、日期和票价。V&A 也指出他的招牌做法：简单的几何网格、对比色、无衬线字体。看原作时对照右边这张示意图（不是原作的复制）：先找文字块的左边线，看它是不是和某块几何形的边对齐；再数一数文字分了几级——标题、曲目、日期票价；最后看右边缘：齐左不齐右的行尾参差，是不是被故意留着。这里的秩序不是写出来的，是先画好格子再往里放。风格的来龙去脉放在 {{ch 3.4}}。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.289,
+                  0.047
+                ],
+                [
+                  0.289,
+                  0.953
+                ]
+              ],
+              "closed": false,
+              "label": "所有文字的左端落在同一条竖线上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.289,
+                0.66,
+                0.52,
+                0.2
+              ],
+              "label": "文字只占下方几格，齐左不齐右。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.067,
+                0.047,
+                0.866,
+                0.45
+              ],
+              "label": "几何块都卡在栏的边界上。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-bastet-shopfront-1880",
+      "group": null,
+      "part_label": "相册中的一页",
+      "title": {
+        "zh": "T.F. 巴斯特刀具店门面，阿姆斯特丹卡尔弗街",
+        "en": "Shop front of Coutellerie Royale T.F. Bastet, Kalverstraat, Amsterdam",
+        "original": "Winkelpui met etalage van Coutellerie Royale T.F. Bastet, winkel voor keukengerei in de Kalverstraat te Amsterdam"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Anonymous",
+          "role": "摄影",
+          "life": null
+        },
+        {
+          "zh": "亨德里克·格罗特",
+          "en": "Hendrik Groote",
+          "role": "出版",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1880–1895 年",
+        "start": 1880,
+        "end": 1895,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白印相，贴于印字卡纸",
+      "dimensions": "照片 26.9 × 21.3 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-F01181-O",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/WVvmL/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/WVvmL/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/WVvmL/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.289,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/WVvmL",
+        "photo_credit": null
+      },
+      "alt": "相册一页：中间一张老照片是一间店铺的正面，门楣上有立体大字和一条横招牌，两侧橱窗里挂满刀叉；照片左右两边的卡纸上各印着一栏相同的店名地址。",
+      "source_url": "https://id.rijksmuseum.nl/200338713",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "同一个店名出现在三种字里：立体招牌、横匾和印刷卡纸。",
+      "today_question": "店名在这一页上出现了几次？每次的字一样吗？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这一页上，同一个店名出现了三种身份。照片里，门楣上方是一排立体字母，站在窗台上，字距很松，从街对面也认得出；下面一条黑底横匾写着店号和「Coutellerie Royale」（皇家刀具店），字小而密，像名片。照片两侧，卡纸上用铅字把店名、街名、门牌、城市排成一栏：一行靠左、一行靠右、一行撑满，左右交替，像一条之字路，两栏又左右对称。最底下一行出版者的小字换成了无衬线体，一看就知道它不属于店铺本身。摄影把建筑上的字和印刷的字放在同一页，你能直接比较：招牌的字为远看服务，卡纸的字为近读服务。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.3,
+                0.225,
+                0.32,
+                0.105
+              ],
+              "label": "门楣立体字：字距松，为远看。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.245,
+                0.35,
+                0.44,
+                0.06
+              ],
+              "label": "横匾小字：密，像名片。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.08,
+                  0.31
+                ],
+                [
+                  0.15,
+                  0.37
+                ],
+                [
+                  0.1,
+                  0.48
+                ],
+                [
+                  0.08,
+                  0.58
+                ],
+                [
+                  0.15,
+                  0.645
+                ],
+                [
+                  0.1,
+                  0.745
+                ]
+              ],
+              "label": "卡纸上的行左右交替，读起来走之字。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.245,
+                0.935,
+                0.45,
+                0.03
+              ],
+              "label": "出版者小字换成无衬线体。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-pantheon-portico-118",
+      "group": "anon-pantheon",
+      "part_label": "门廊正面（十九世纪照片，局部）",
+      "title": {
+        "zh": "万神殿",
+        "en": "Pantheon",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "118–125 年",
+        "start": 118,
+        "end": 125,
+        "precision": "range",
+        "source_url": "https://www.turismoroma.it/it/luoghi/pantheon"
+      },
+      "field": "architecture",
+      "medium": "建筑",
+      "dimensions": null,
+      "institution": null,
+      "location": "意大利 罗马",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/tfnrV/pct:31,28,37,39/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/tfnrV/pct:31,28,37,39/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/tfnrV/pct:31,28,37,39/1480,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 1480,
+        "aspect": 1.269,
+        "region": "pct:31,28,37,39",
+        "seek": null,
+        "iiif": "https://iiif.micr.io/tfnrV",
+        "photo_credit": "照片：佚名，1870–1890 年，蛋白印相（荷兰国立博物馆 BI-B-72-4）"
+      },
+      "alt": "一座古典神庙式门廊的正面：三角形山墙下是一条刻字的横带，下面八根圆柱，前方立着一座方尖碑，挡住了横带上的几个字母。",
+      "source_url": "https://id.rijksmuseum.nl/200148105",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0；IIIF 区域裁切门廊部分"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "form_space"
+      ],
+      "summary": "一行大写字母横跨整条檐壁，建筑把自己的名字刻在额头上。",
+      "today_question": "檐壁上那行字，从哪根柱子上方开始，到哪根结束？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "门廊山墙下有一条平平的横带（檐壁），上面刻着一行罗马大写字母，从左数第二根柱子上方排到右数第二根柱子上方，占去横带的大半——这是建筑给自己写的标题。前景的方尖碑正好挡住开头几个字母，可你仍能看出字母等高、间距均匀。字的高度和横带的高度配得刚好，上下各留一点边，像碑额四周的留白。再往上，三角山墙底部还有一行小得多的字，同一面墙上于是有了大小两级。罗马石刻大写字母笔画末端的小横脚，常被看作印刷{{term serif|衬线}}的源头之一。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.185,
+                0.375,
+                0.61,
+                0.05
+              ],
+              "label": "檐壁上一行大写字母，占去横带大半。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.29,
+                0.265,
+                0.42,
+                0.04
+              ],
+              "label": "上方一行小得多的字：第二级。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.245,
+                0.37,
+                0.045,
+                0.07
+              ],
+              "label": "方尖碑挡住开头几个字母。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.36
+                ],
+                [
+                  0.96,
+                  0.36
+                ],
+                [
+                  0.96,
+                  0.44
+                ],
+                [
+                  0.05,
+                  0.44
+                ]
+              ],
+              "closed": true,
+              "label": "字高与横带高度配合，上下留边。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-shichen-rubbing-c19",
+      "group": null,
+      "part_label": "首开",
+      "title": {
+        "zh": "史晨碑拓本",
+        "en": "Rubbing of Stele for Shi Chen",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unidentified artist",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "19 世纪拓本（碑立于 169 年）",
+        "start": 1800,
+        "end": 1899,
+        "precision": "century",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "拓本，剪裱为三十二开册页，纸本墨拓",
+      "dimensions": "拓片 27.6 × 14.3 cm；连装裱 35.2 × 18.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1992.166.2a–ff",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP363587.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP363587.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP363587.jpg",
+        "display_w": 600,
+        "large_w": 3899,
+        "aspect": 1.07,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一本册页摊开两面，每面是一块黑底白字的拓片，白色隶书字竖排三行，两面之间有一道中缝，旁边钤着几方红印。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/36445",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain = true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "composition"
+      ],
+      "summary": "碑上的大行列被剪开重排：同一段字的第二种版式。",
+      "today_question": "每一面有几行字？每行几个字？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "碑原本是一整块石头，字排成很长的竖行。拓下来以后，装裱的人把拓片一行行剪开，再按册页的大小重新拼：现在每一面只有三行，每行五六个字，字和字之间几乎没有空隙，行和行之间也只有一线窄缝——黑底上白字一格一格排满，像被装进了看不见的方格。中间那道中缝把原来连着的文字切成左右两页，读的人要从右页三行读完，再跳到左页。你写隶书时讲「字扁、横画舒展」，这里能看到：字宽大于字高，所以每一行显得很宽，整面就是几根粗壮的柱子。红印散在空白处，是后来的收藏者加上的第三层信息。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.53,
+                0.16,
+                0.34,
+                0.8
+              ],
+              "label": "右页三行，每行五六字，排得满满。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.1
+                ],
+                [
+                  0.5,
+                  0.97
+                ]
+              ],
+              "closed": false,
+              "label": "中缝把原本连着的文字切成两页。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.83,
+                  0.18
+                ],
+                [
+                  0.83,
+                  0.93
+                ],
+                [
+                  0.71,
+                  0.18
+                ],
+                [
+                  0.71,
+                  0.93
+                ],
+                [
+                  0.59,
+                  0.18
+                ]
+              ],
+              "label": "读法：右起竖读，到底再回到下一行顶端。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.88,
+                0.65,
+                0.08,
+                0.22
+              ],
+              "label": "收藏印：后加的第三层信息。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "tiebao-tengwang-1811",
+      "group": null,
+      "part_label": "局部（馆方主图所示一段）",
+      "title": {
+        "zh": "行书王勃《滕王阁序》卷",
+        "en": "Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "铁保",
+          "en": "Tiebao",
+          "role": null,
+          "life": "1752–1824"
+        }
+      ],
+      "date": {
+        "display": "1811 年",
+        "start": 1811,
+        "end": 1811,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "手卷，纸本墨笔",
+      "dimensions": "书心 43.4 × 647.9 cm；全卷 44.4 × 863.6 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "2001.42",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/2001.42/2001.42_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/2001.42/2001.42_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/2001.42/2001.42_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 2.496,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横长纸面上，十几行行书从右向左竖写，每行九字左右，字与字挨得较近，行与行之间留出明显的白。",
+      "source_url": "https://clevelandart.org/art/2001.42",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status = CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "字距紧、行距宽：竖行之间的白是眼睛走的路。",
+      "today_question": "字和字之间的空，与行和行之间的空，哪个大？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这是你最熟悉的版面：竖写、右起、行书。先别读字，比两种空白：同一行里，上一个字的末笔和下一个字的起笔几乎挨着，字距很紧；而两行之间，总留着差不多半个字宽的白。于是每一行像一根串好的绳，绳与绳之间是一条条白路，眼睛读到行底，顺着白路回到下一行的顶端，不会读串。每行的字有大有小、有正有斜，可它们的中心大致落在一条竖线上，这就是「行气」。这和排版里的{{term leading|行距}}要大于{{term tracking|字距}}是同一条规律，只是书法家靠手感，排字工靠尺寸。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.934,
+                  0.04
+                ],
+                [
+                  0.934,
+                  0.96
+                ]
+              ],
+              "closed": false,
+              "label": "第一行的字心大致落在一条竖线上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.897,
+                0.04,
+                0.018,
+                0.92
+              ],
+              "label": "两行之间的白：比字距宽。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.934,
+                  0.05
+                ],
+                [
+                  0.934,
+                  0.95
+                ],
+                [
+                  0.878,
+                  0.05
+                ],
+                [
+                  0.878,
+                  0.95
+                ],
+                [
+                  0.82,
+                  0.05
+                ]
+              ],
+              "label": "读到行底，顺白路回到下一行顶端。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "jalayir-calligraphy-1855",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "书法画",
+        "en": "Calligraphy Painting",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "伊斯玛仪·贾拉伊尔",
+          "en": "Isma'il Jalayir",
+          "role": null,
+          "life": "约 1858–1881 年间活跃"
+        }
+      ],
+      "date": {
+        "display": "约 1860 年",
+        "start": 1855,
+        "end": 1865,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸板上不透明水彩与墨",
+      "dimensions": "画心 45.1 × 36.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "2018.26",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP-15525-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/is/web-large/DP-15525-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/is/original/DP-15525-001.jpg",
+        "display_w": 504,
+        "large_w": 2990,
+        "aspect": 0.808,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "竖长画面上，四行粗大的黑色波斯体文字斜向铺开，笔画末端拉得很长；文字背后是绿褐色的细密小景，有人物、动物、树和建筑。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/770740",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain = true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography",
+        "line_rhythm"
+      ],
+      "summary": "字在前、画在后：四行大字把一整幅细密小景压成了底纹。",
+      "today_question": "黑字和背景小画，哪一层离你更近？",
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这幅画里，字和图叠在同一块纸板上。前景是四行粗黑的波斯体书法，从右往左写，每一行的末笔都向左拉得很长，形成几道近乎水平、微微下沉的大弧。字上的点被写成一颗颗黑色菱形，聚在第一行上方，像一串音符。背景则是满满的细小人物、动物、房屋，颜色只有绿、褐、金几种，明度接近，于是整体退成了一层底纹。颜色和尺寸把层级分得很清楚：最黑最大的字是第一层，细小彩画是第二层。你可以把它想成题画诗被放大一百倍、反过来压住了画——中国书画里字通常让着画，这里画让着字。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "gaze",
+              "points": [
+                [
+                  0.93,
+                  0.12
+                ],
+                [
+                  0.6,
+                  0.15
+                ],
+                [
+                  0.1,
+                  0.2
+                ]
+              ],
+              "label": "第一行从右向左写，末笔拉长。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.17,
+                0.03,
+                0.6,
+                0.12
+              ],
+              "label": "字上的点写成菱形，聚在上方。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.33,
+                0.43,
+                0.3,
+                0.12
+              ],
+              "label": "背景小景：明度接近，退成底纹。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "demuth-figure-5-1928",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "我看见金色的数字 5",
+        "en": "I Saw the Figure 5 in Gold",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "查尔斯·德穆斯",
+          "en": "Charles Demuth",
+          "role": null,
+          "life": "1883–1935"
+        }
+      ],
+      "date": {
+        "display": "1928 年",
+        "start": 1928,
+        "end": 1928,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸板上油彩、石墨、墨与金箔",
+      "dimensions": "90.2 × 76.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "49.59.1",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/488315",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met 标 isPublicDomain = false，不嵌入图片；本站示意图为自绘几何"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-demuth-figure-5-1928.svg",
+      "alternatives": [
+        "jalayir-calligraphy-1855"
+      ],
+      "elements": [
+        "typography",
+        "form_space"
+      ],
+      "summary": "一个数字被画了三遍、一层比一层小，读变成了看。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.7",
+          "text": "这幅画在版权期内，请点链接到大都会博物馆藏品页看原作，再对照这张自绘示意（只画几何关系，不是原作的复制）。画里的主角是一个数字：它被画了三遍，一个套一个、一层比一层小，中心对在同一点，像镜头往里推，数字本身成了画面的空间。四周的放射线从这个中心向外散，进一步把视线吸进去。注意你在画里是怎么「读」这个数字的：你不需要读，它太大了，你是在「看」它。字一旦大到超过阅读尺度，就变成了形状——这是本章讲层级时的另一端：最大的那一级，有时根本不是文字，而是图形。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.22,
+                0.1,
+                0.65,
+                0.72
+              ],
+              "label": "最外层的数字：最大，几乎占满画面。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.5,
+                  0.18
+                ],
+                [
+                  0.53,
+                  0.33
+                ],
+                [
+                  0.545,
+                  0.46
+                ]
+              ],
+              "label": "三层数字逐级缩小，视线被推向中心。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.544,
+                  0.46
+                ],
+                [
+                  1.0,
+                  0.2
+                ]
+              ],
+              "closed": false,
+              "label": "放射线从中心散开。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "griekschea-shop-sign-1778",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "陶器店招牌",
+        "en": "Sign",
+        "original": "Uithangbord"
+      },
+      "creators": [
+        {
+          "zh": "希腊 A 陶坊（扬·范登布里尔）",
+          "en": "De Grieksche A (Jan van den Briel)",
+          "role": "工作室",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1778 年",
+        "start": 1778,
+        "end": 1778,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "锡釉陶（代尔夫特陶）",
+      "dimensions": "31 × 31 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "BK-NM-2654",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/ZUBDb/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/ZUBDb/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/ZUBDb/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.976,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/ZUBDb",
+        "photo_credit": null
+      },
+      "alt": "一块切角方形的白底蓝彩陶板：上半画着海上两艘帆船，下半是五行蓝色大写字母，四角各有一朵凸起的小花。",
+      "source_url": "https://id.rijksmuseum.nl/200113077",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "typography"
+      ],
+      "summary": "五行手写大写字母挤在船下：一块十八世纪的店铺招牌。",
+      "today_question": "最上面一行字，右端和左端比，字变小了还是变挤了？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

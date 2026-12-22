@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "task-2-5-01",
+      "chapter": "2.5",
+      "order": 1,
+      "title": "一组有节奏的重复",
+      "purpose": "分清「重复」和「节奏」：等距重复是秩序，间隔或大小有变化才有节奏。",
+      "requirements": {
+        "what": "身边一组人造的重复物：栏杆、台阶、窗户、停车位、货架、晾衣夹都可以。",
+        "count": "同一组物体 3 张",
+        "constraints": [
+          "第 1 张正对着拍，让重复单元尽量等大等距",
+          "第 2 张换斜角度，让重复单元由近到远逐渐变小",
+          "第 3 张在这组物体里找一处间隔、大小或形状不同的地方，把它放进画面",
+          "每张至少 5 个重复单元入画，不裁剪、不修图"
+        ],
+        "minutes": 15,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "delamotte-upper-gallery-1854",
+          "svg": null,
+          "text": "正对中轴拍，圆环由近到远一个套一个。"
+        },
+        {
+          "kind": "work",
+          "work": "anon-cordoba-mezquita-786",
+          "svg": null,
+          "text": "斜着看柱列，越远越矮越密。"
+        },
+        {
+          "kind": "text",
+          "work": null,
+          "svg": null,
+          "text": "第 3 张不一定更好看，但一定更像在说话。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "三张拍的是同一组物体"
+        },
+        {
+          "id": "c2",
+          "text": "第 2 张里能明显看出重复单元由大到小"
+        },
+        {
+          "id": "c3",
+          "text": "第 3 张里有一处不一样，并且我能指出它在哪"
+        },
+        {
+          "id": "c4",
+          "text": "每张至少 5 个重复单元"
+        }
+      ],
+      "reflection": [
+        "三张里哪一张最单调，哪一张最有节奏？节奏是从哪来的？"
+      ],
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "task-2-5-02",
+      "chapter": "2.5",
+      "order": 2,
+      "title": "只拍斜线",
+      "purpose": "体会斜线带来的动势和不稳定，以及它和横竖线性格上的差别。",
+      "requirements": {
+        "what": "画面里主导的线必须是斜线：楼梯扶手、影子、坡道、斜拉索、倒下的自行车……",
+        "count": "8 张",
+        "constraints": [
+          "每张画面里最显眼的线不能是水平或垂直的",
+          "至少 5 张的斜线来自物体本身或透视，不靠倾斜手机得到",
+          "最多 3 张允许故意倾斜手机拍，用来和其他照片对比",
+          "不修图、不加滤镜"
+        ],
+        "minutes": 20,
+        "setting": "outdoor"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "text": "雨线和桥是两组方向不同的斜线。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c25-line-direction-four.svg",
+          "text": "横、竖、斜、曲四种方向的性格。"
+        },
+        {
+          "kind": "text",
+          "work": null,
+          "svg": null,
+          "text": "傍晚低角度的阳光下，影子最容易拉成长斜线。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "8 张都以斜线为主导"
+        },
+        {
+          "id": "c2",
+          "text": "至少 5 张的斜线不是靠倾斜手机得到的"
+        },
+        {
+          "id": "c3",
+          "text": "我能说出真实的斜线和歪拍出来的斜线在感觉上有什么不同"
+        },
+        {
+          "id": "c4",
+          "text": "至少一张里有两组方向不同、彼此交错的斜线"
+        }
+      ],
+      "reflection": [
+        "歪着拍出来的斜线和真实存在的斜线，给你的感觉一样吗？为什么？"
+      ],
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "task-2-5-03",
+      "chapter": "2.5",
+      "order": 3,
+      "title": "打破重复的一处",
+      "purpose": "发现变化中的统一：一处打破能让整组重复活起来，也可能让它乱掉。",
+      "requirements": {
+        "what": "一组很规整的重复（一排相同的窗、一列停着的车、整齐排着的东西），以及它被打破的时刻。",
+        "count": "2 个场景，每个场景一对，共 4 张",
+        "constraints": [
+          "每对两张取景完全相同，只差那一处变化",
+          "打破可以是等来的（行人走过、一扇窗打开），也可以是找到的（一块颜色不同的砖）",
+          "不摆拍、不移动物体"
+        ],
+        "minutes": 20,
+        "setting": "any"
+      },
+      "examples": [
+        {
+          "kind": "work",
+          "work": "anon-robe-printed-cotton-1775",
+          "svg": null,
+          "text": "条纹之间的小花是规则里的变化。"
+        },
+        {
+          "kind": "svg",
+          "work": null,
+          "svg": "assets/svg/c25-rhythm-repeat-vary.svg",
+          "text": "同样的圆点，大小一变就有了起伏。"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "每对照片取景一致，只差一处"
+        },
+        {
+          "id": "c2",
+          "text": "打破的那一处在画面里一眼能找到"
+        },
+        {
+          "id": "c3",
+          "text": "我判断了哪一张更好，并能说出理由"
+        },
+        {
+          "id": "c4",
+          "text": "至少一对里，被打破的那张反而更好看"
+        }
+      ],
+      "reflection": [
+        "那一处不一样让画面更好还是更乱？打破得恰当和打破得多余，区别在哪？"
+      ],
+      "elements": [
+        "line_rhythm"
+      ]
+    }
+  ]
+}

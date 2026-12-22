@@ -1,0 +1,14 @@
+---
+// C-Figure（{{fig}}）：无标注、无精讲，署名常显
+import Stage from './Stage.astro';
+import LinkOnly from './LinkOnly.astro';
+import Credit from './Credit.astro';
+import { workUrl } from '../lib/url';
+interface Props { w: any; caption?: string | null; chapter?: string | null }
+const { w, caption, chapter = null } = Astro.props;
+---
+<figure class="figure" data-ann-scope>
+  <div class="bleed">{w.embed === 'image' ? <Stage w={w} /> : <LinkOnly w={w} />}</div>
+  <figcaption class="figcap">{caption || w.summary} <a href={workUrl(w.id, chapter || undefined)}>作品页 ›</a></figcaption>
+  {w.embed === 'image' && <Credit w={w} />}
+</figure>

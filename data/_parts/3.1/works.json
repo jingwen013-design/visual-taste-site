@@ -1,0 +1,1762 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cima-virgin-saints-donors-1515",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣母子与圣徒和供养人",
+        "en": "Virgin and Child with Saints and Donors",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "奇马·达·科内利亚诺",
+          "en": "Giovanni Battista Cima da Conegliano",
+          "role": "画家",
+          "life": "约 1459–1518"
+        },
+        {
+          "zh": "工作室",
+          "en": "Workshop",
+          "role": "工作室",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1515 年",
+        "start": 1515,
+        "end": 1515,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板油画",
+      "dimensions": "56 × 78.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1942.636",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1942.636/1942.636_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1942.636/1942.636_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1942.636/1942.636_print.jpg",
+        "display_w": 1262,
+        "large_w": 3400,
+        "aspect": 1.413,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一位披头纱的女子坐在正中，怀抱裸身婴儿；左侧一位白须老人和一位跪着合掌的男子，右侧一位年轻女子和一位跪着的女子，背后两侧露出云天、远山和村镇，前景横着一道石台。",
+      "source_url": "https://clevelandart.org/art/1942.636",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space",
+        "light"
+      ],
+      "summary": "人物排成稳定三角，前景石台像窗台，画面是一扇窗。",
+      "today_question": "从圣母头顶往两边看，人物排成了什么形状？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "这是一幅「神圣对话」（sacra conversazione）：圣母抱着婴儿坐在正中，两侧是圣徒，前排跪着出钱订画的供养人。先看整体：人物从圣母头顶向两侧铺开，正好是一个稳稳的三角形（a1），没有谁往画外跑。再看前景那道石台（a2），它像窗台，把我们放在窗外往里看——画面被当成一扇窗，这正是文艺复兴想要的「可信的世界」。婴儿的身体（a4）没有勾粗线，全靠由亮到暗的渐变鼓出体积；两侧的风景（a3）越远越淡、越偏蓝，空间一层层往后退。人物、明暗、远近，都在为同一件事服务：让你相信这一切就在眼前。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.11
+                ],
+                [
+                  0.05,
+                  0.92
+                ],
+                [
+                  0.95,
+                  0.92
+                ]
+              ],
+              "closed": true,
+              "label": "人物从圣母头顶向两侧铺开，成稳定的三角形。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.915,
+                1.0,
+                0.08
+              ],
+              "label": "前景一道石台，像窗台，把画面变成一扇窗。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.25,
+                0.46
+              ],
+              "label": "远山和村镇越远越淡、越偏蓝。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.26,
+                0.36,
+                0.25,
+                0.42
+              ],
+              "label": "婴儿身体靠明暗渐变鼓出体积，没有粗轮廓。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "caravaggio-crucifixion-andrew-1606",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣安德烈被钉十字架",
+        "en": "The Crucifixion of Saint Andrew",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "卡拉瓦乔",
+          "en": "Caravaggio",
+          "role": null,
+          "life": "1571–1610"
+        }
+      ],
+      "date": {
+        "display": "1606–1607 年",
+        "start": 1606,
+        "end": 1607,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "202.5 × 152.7 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1976.2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_print.jpg",
+        "display_w": 678,
+        "large_w": 2563,
+        "aspect": 0.753,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黑暗背景前，一位消瘦的白须老人双臂被绑在十字架横木上，左侧一个男人踩在梯子上解绳，右下有穿盔甲的士兵和几个仰头的人，左下有一位老妇抬头看。",
+      "source_url": "https://clevelandart.org/art/1976.2",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "黑暗里一束光挑出圣徒，斜线交错，像戏刚开场。",
+      "today_question": "光从哪边来？它先照亮了谁？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "卡拉瓦乔（Caravaggio）把场景放进一片黑暗：没有房间，没有天空，人物周围是大面积的暗部（a4）。光从左上方斜射进来（a1），先落在圣徒瘦削的胸腹上，再一级级照亮刑吏的背、老妇的脸和右下的围观者（a5）——谁亮谁暗，就是故事的先后。线也不再平稳：十字架横木微微倾斜（a2），左边刑吏的身体从左上一路斜到左下（a3），和圣徒竖直下垂的身体交错。它不像摆好姿势的合影，更像舞台灯骤然打亮的一瞬间。拿它和上一件的稳定三角形比，你能感到巴洛克要的是「抓住你」。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "light",
+              "points": [
+                [
+                  0.0,
+                  0.05
+                ],
+                [
+                  0.47,
+                  0.28
+                ]
+              ],
+              "label": "光从左上方射入，落在圣徒的躯干上。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.02,
+                  0.04
+                ],
+                [
+                  0.97,
+                  0.13
+                ]
+              ],
+              "closed": false,
+              "label": "十字架横木略微倾斜，不是端正的横线。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.06,
+                  0.04
+                ],
+                [
+                  0.25,
+                  0.55
+                ],
+                [
+                  0.22,
+                  0.92
+                ]
+              ],
+              "closed": false,
+              "label": "左侧刑吏的身体是一条从上到下的长斜线。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.64,
+                0.38,
+                0.22,
+                0.16
+              ],
+              "label": "人物周围是大片暗部，看不出房间。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.58,
+                0.45,
+                0.25
+              ],
+              "label": "右下围观者被光分级照亮，像台下观众。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "david-cupid-psyche-1817",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "丘比特与普叙赫",
+        "en": "Cupid and Psyche",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "雅克-路易·大卫",
+          "en": "Jacques-Louis David",
+          "role": null,
+          "life": "1748–1825"
+        }
+      ],
+      "date": {
+        "display": "1817 年",
+        "start": 1817,
+        "end": 1817,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "184.2 × 241.6 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1962.37",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_print.jpg",
+        "display_w": 1180,
+        "large_w": 3400,
+        "aspect": 1.321,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一个带白色翅膀的裸身少年坐在床沿，咧嘴看向画外，身旁一位裸身女子侧卧熟睡，床后是深红帷幔，右上方一扇窗外是山和树林。",
+      "source_url": "https://clevelandart.org/art/1962.37",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "轮廓像浮雕一样清楚，空间只有一层浅舞台。",
+      "today_question": "找一找：画里哪一处能看出笔触？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "大卫（Jacques-Louis David）的画面像一块浮雕。人物都排在床沿这条平直的横线上（a1），身后是帷幔和一扇窗（a3），空间只有一层舞台那么浅，没有巴洛克那种往深处冲的斜线。看少年的腿（a2）：轮廓清楚到像用刀切出来；皮肤表面（a4）打磨得极光滑，几乎找不到一笔笔触。新古典要的就是这种「讲清楚」：形体先于色彩，秩序先于激情。可以把这种干净想成楷书的收笔，每一笔都交代得清清楚楚。拿它和下一件透纳的画并排看：大致同一个年代，答案截然相反。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.75
+                ],
+                [
+                  0.94,
+                  0.75
+                ]
+              ],
+              "closed": false,
+              "label": "床沿是一条平直横线，人物都排在这条线上。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.355,
+                0.63,
+                0.075,
+                0.345
+              ],
+              "label": "腿部轮廓清楚锐利，像浮雕的边。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.597,
+                0.0,
+                0.276,
+                0.4
+              ],
+              "label": "窗景像舞台布景，空间很浅。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.42,
+                0.42
+              ],
+              "hex": "#E6C8B2",
+              "label": "皮肤表面打磨得极光滑，看不到笔触。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "turner-burning-parliament-1835",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "上下议院的大火，1834 年 10 月 16 日",
+        "en": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "透纳",
+          "en": "Joseph Mallord William Turner",
+          "role": null,
+          "life": "1775–1851"
+        }
+      ],
+      "date": {
+        "display": "1835 年",
+        "start": 1835,
+        "end": 1835,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "92 × 123.2 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1942.647",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.347,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "河面上方一团橙黄色的火光和烟雾冲向天空，远处有一座长桥和淡淡的塔楼影子，火光在水面上映出一条长倒影，左下岸边挤着暗色的人群，右下有几条船。",
+      "source_url": "https://clevelandart.org/art/1942.647",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "color"
+      ],
+      "summary": "火光和烟雾吞掉轮廓，倒影把光拉到观者脚下。",
+      "today_question": "画里有哪一样东西的边缘是清楚的？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "透纳（J. M. W. Turner）画的是伦敦议会大厦失火的那一夜。画面里几乎找不到一条清楚的轮廓：火（a1）是一团没有边的橙黄，远处的塔楼（a3）溶在烟里只剩淡影，左下岸边看热闹的人群（a4）只是一片暗色笔触。真正把画面拉在一起的是光——火光在河面上拖出一条长长的倒影（a2），一直伸到画面底部，好像烧到了我们脚下。这就是浪漫主义的回答：理性的轮廓压不住自然和灾难的力量，那就让光、色彩和大气把形体吞没，让人先感到震动，再去辨认画的是什么。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.33,
+                0.1,
+                0.3,
+                0.4
+              ],
+              "label": "火光是全画最亮最暖的一团，没有清楚的边。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.39,
+                0.57,
+                0.23,
+                0.42
+              ],
+              "label": "火光在河面拉出长倒影，伸到画面底部。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.67,
+                0.41,
+                0.08,
+                0.1
+              ],
+              "label": "远处塔楼溶在烟雾里，只剩淡影。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.6,
+                0.35,
+                0.4
+              ],
+              "label": "左下岸边的人群只是一团暗色笔触。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cezanne-sainte-victoire-1904",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣维克多山",
+        "en": "Mount Sainte-Victoire",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "保罗·塞尚",
+          "en": "Paul Cezanne",
+          "role": null,
+          "life": "1839–1906"
+        }
+      ],
+      "date": {
+        "display": "约 1904 年",
+        "start": 1904,
+        "end": 1904,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "72.2 × 92.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1958.21",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1958.21/1958.21_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1958.21/1958.21_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1958.21/1958.21_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.261,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一座蓝紫色的山横在画面中上部，山脊用深蓝线勾出，前景是橙色和土黄色的坡地，中间散布绿色树丛，右侧一棵墨绿色的圆形大树，天空由许多斜向的蓝色笔触组成。",
+      "source_url": "https://clevelandart.org/art/1958.21",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "form_space"
+      ],
+      "summary": "笔触外露却不为捕光：方向一致的色块把风景砌牢。",
+      "today_question": "前景的橙色笔触大多朝哪个方向？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "塞尚（Paul Cézanne）一辈子反复画这座山。和莫奈比，他的笔触同样外露，目的却相反：不是捕捉一闪而过的光，而是把风景「砌」牢。前景的橙色（a2）、天空的蓝（a3）都由方向相近的斜向色块组成，像一块块砖；山脊被一条深蓝线重新勾回来（a1），印象派溶掉的轮廓又回来了；右边那团墨绿的树（a4）压住画面一角。远近不靠透视线，靠暖色往前、冷色往后。这有点像写字时的「结字」：一笔一画各有位置，合起来才站得住。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.12,
+                  0.33
+                ],
+                [
+                  0.53,
+                  0.17
+                ],
+                [
+                  0.72,
+                  0.37
+                ],
+                [
+                  0.84,
+                  0.4
+                ],
+                [
+                  0.99,
+                  0.49
+                ]
+              ],
+              "closed": false,
+              "label": "山脊用一条深蓝线重新勾回来。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.62,
+                0.38,
+                0.36
+              ],
+              "label": "前景橙色色块方向一致，像砌上去的砖。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.62,
+                0.0,
+                0.38,
+                0.3
+              ],
+              "label": "天空也是一块块斜向笔触，和山同一种砌法。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.59,
+                0.46,
+                0.3,
+                0.33
+              ],
+              "label": "右边墨绿的树是一整块重色，压住画面。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vangogh-plane-trees-1889",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "大梧桐（圣雷米的修路工）",
+        "en": "The Large Plane Trees (Road Menders at Saint-Rémy)",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "文森特·梵高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "1889 年",
+        "start": 1889,
+        "end": 1889,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "73.4 × 91.8 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1947.209",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.253,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "几棵巨大的树干扭曲着占据画面，树冠是黄橙色，左侧有黄墙绿窗的房子和一盏路灯，前景是一大堆白色石块，右侧是排列的石料，远处有几个干活的人，左下一位穿蓝衣的行人。",
+      "source_url": "https://clevelandart.org/art/1947.209",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture",
+        "color"
+      ],
+      "summary": "扭动的树干和短笔触，把情绪直接写在画面上。",
+      "today_question": "树干的边缘是用什么颜色勾出来的？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "梵高（Vincent van Gogh）在圣雷米画的这条街正在修路，可他关心的不是修路，而是树。巨大的梧桐树干用深色线勾边（a1），像在扭动；树冠（a3）是黄与橙的短线密密排出；前景的石堆（a2）被画成一圈圈弯曲的短笔，比真实的石头躁动得多。颜色也不完全照搬：左下行人身上的蓝（a4）和树干上的蓝互相呼应，是为了画面，而不是为了真实。笔触在这里不只是记录光，而是直接写出情绪——这和书法里的线最接近：一笔的快慢、转折，本身就带着写字人当时的心气。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.24,
+                  0.77
+                ],
+                [
+                  0.26,
+                  0.4
+                ],
+                [
+                  0.2,
+                  0.02
+                ]
+              ],
+              "closed": false,
+              "label": "树干用深色线勾边，像在扭动。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.67,
+                0.46,
+                0.33
+              ],
+              "label": "石堆是一圈圈弯曲短笔，比真实更躁动。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.45,
+                0.0,
+                0.55,
+                0.3
+              ],
+              "label": "树冠用黄与橙的短线密密排出。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.65,
+                0.09,
+                0.23
+              ],
+              "label": "行人的蓝和树干上的蓝互相呼应。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "gauguin-in-the-waves-1889",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "浪中",
+        "en": "In the Waves (Dans les Vagues)",
+        "original": "Dans les Vagues"
+      },
+      "creators": [
+        {
+          "zh": "保罗·高更",
+          "en": "Paul Gauguin",
+          "role": null,
+          "life": "1848–1903"
+        }
+      ],
+      "date": {
+        "display": "1889 年",
+        "start": 1889,
+        "end": 1889,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "92.5 × 72.4 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1978.63",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1978.63/1978.63_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1978.63/1978.63_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1978.63/1978.63_print.jpg",
+        "display_w": 700,
+        "large_w": 2646,
+        "aspect": 0.778,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一位红发裸身女子背对观者、双手抱头，向一片深绿色的海水里走去，身边翻起几道白色浪花。",
+      "source_url": "https://clevelandart.org/art/1978.63",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "line_rhythm"
+      ],
+      "summary": "平涂的绿与红，浪头成了装饰性的白线。",
+      "today_question": "红发和海水是什么关系的两种颜色？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "高更（Paul Gauguin）走的是另一条路。大片海水（a1）几乎是同一种绿平平地铺开，看不出光从哪里来；女子的红发（a2）是一块不讲明暗的纯红，和绿正好是一对互补色，撞得很响；浪头（a3）被画成一排装饰性的白色卷曲线，更像图案而不像水。人体的轮廓清楚（a4），内部的明暗压得很浅，整个人像贴在绿色的平面上。他不再追问「看起来是什么样」，而是让平涂色块和轮廓线去承载象征和情绪。与塞尚的结构、梵高的情感并排看，正好是后印象派的三条出路。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.6,
+                0.43,
+                0.3
+              ],
+              "label": "海水几乎是一种绿平涂开，看不出光源。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.38,
+                0.17
+              ],
+              "hex": "#C8452A",
+              "label": "红发是一块不讲明暗的平面红。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.45
+                ],
+                [
+                  0.62,
+                  0.37
+                ],
+                [
+                  0.8,
+                  0.37
+                ],
+                [
+                  0.97,
+                  0.38
+                ]
+              ],
+              "closed": false,
+              "label": "浪头被画成装饰性的白色卷曲线。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.15,
+                0.6,
+                0.7
+              ],
+              "label": "人体轮廓清楚，内部明暗压得很浅。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kirchner-wrestlers-1909",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "马戏团里的摔跤手",
+        "en": "Wrestlers in a Circus",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "恩斯特·路德维希·基希纳",
+          "en": "Ernst Ludwig Kirchner",
+          "role": null,
+          "life": "1880–1938"
+        }
+      ],
+      "date": {
+        "display": "1909 年",
+        "start": 1909,
+        "end": 1909,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "80.5 × 94 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1966.49",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg",
+        "display_w": 750,
+        "large_w": 3400,
+        "aspect": 1.172,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "两个摔跤手缠成一团伏在花纹地毯上，一人皮肤是粉色，另一人身穿深蓝，背景是黄色的场地和几个用黑色块画出的观众。",
+      "source_url": "https://clevelandart.org/art/1966.49",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "line_rhythm"
+      ],
+      "summary": "粉、蓝、黄直接相撞，颜色不再描述物体，只管发热。",
+      "today_question": "画里哪一种颜色最不像真实的颜色？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "基希纳（Ernst Ludwig Kirchner）是德国表现主义的代表画家之一。先看颜色：摔跤手的皮肤是粉色（a1），对手只剩一块浓蓝（a2），地面的黄和场边的红绿直接撞在一起（a4）——没有一种是「真实的颜色」，它们只负责让画面发热、紧张。背景的观众（a3）用粗黑色块一笔涂出，连脸都没画。形体也被简化、拉扭，两人缠在一起像一团肉。和高更相比，平涂与粗轮廓被推得更狠：颜色和线条已经脱离物体本身，直接承载情绪。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "swatch",
+              "point": [
+                0.45,
+                0.6
+              ],
+              "hex": "#E49A9A",
+              "label": "摔跤手的皮肤是粉色，不是肉色。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.7,
+                0.35
+              ],
+              "hex": "#2E3FA8",
+              "label": "另一人只剩一块浓蓝。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                1.0,
+                0.3
+              ],
+              "label": "背景观众用粗黑色块一笔涂出。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.25,
+                0.4,
+                0.15
+              ],
+              "label": "地面的黄和场边的红绿直接相撞。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mondrian-red-yellow-blue-1927",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "红、黄、蓝构成",
+        "en": "Composition with Red, Yellow, and Blue",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "皮特·蒙德里安",
+          "en": "Piet Mondrian",
+          "role": null,
+          "life": "1872–1944"
+        }
+      ],
+      "date": {
+        "display": "1927 年",
+        "start": 1927,
+        "end": 1927,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "49.5 × 49.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1967.215",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
+        "display_w": 887,
+        "large_w": 3352,
+        "aspect": 0.986,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一块近方形的白色画面被几条粗黑横竖线分割，左上角有两块红色方块，右侧一条窄黄条，底部一块蓝色长方形，中央是一大块白。",
+      "source_url": "https://clevelandart.org/art/1967.215",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "color"
+      ],
+      "summary": "没有题材，只靠黑线、三块颜色和一大片白站住。",
+      "today_question": "红、黄、蓝三块，哪一块最重？",
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "蒙德里安（Piet Mondrian）把题材整个拿掉了：没有人，没有风景，只剩黑线和几块颜色。那画面靠什么站住？靠位置和分量。一条粗黑竖线（a1）把画面分成窄、宽两部分；左上的红（a2）面积最大、最重，压在一角；右边极窄的一条黄（a3）和底部一块蓝（a4）在另外两侧把它接住，谁也不在正中，整体却是平衡的。中央那块大白（a5）不是空白，而是全画最大的形。这和书法的布白是一个道理：字落在哪里、空出哪里，空白本身就是作品的一部分。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.24,
+                  0.04
+                ],
+                [
+                  0.24,
+                  0.94
+                ]
+              ],
+              "closed": false,
+              "label": "一条粗黑竖线把画面分成窄、宽两部分。"
+            },
+            {
+              "id": "a2",
+              "type": "swatch",
+              "point": [
+                0.14,
+                0.2
+              ],
+              "hex": "#D9453C",
+              "label": "左上的红块最重，占据一角。"
+            },
+            {
+              "id": "a3",
+              "type": "swatch",
+              "point": [
+                0.935,
+                0.5
+              ],
+              "hex": "#E8DF8A",
+              "label": "右侧黄条极窄，从另一侧接住红。"
+            },
+            {
+              "id": "a4",
+              "type": "swatch",
+              "point": [
+                0.42,
+                0.9
+              ],
+              "hex": "#3B78C4",
+              "label": "底部一块蓝，把视线拉向下方。"
+            },
+            {
+              "id": "a5",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.2,
+                0.655,
+                0.66
+              ],
+              "label": "中央大白块不是空，是全画最大的形。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "honthorst-samson-delilah-1616",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "参孙与大利拉",
+        "en": "Samson and Delilah",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "赫里特·范洪特霍斯特",
+          "en": "Gerrit van Honthorst",
+          "role": null,
+          "life": "1592–1656"
+        }
+      ],
+      "date": {
+        "display": "约 1616 年",
+        "start": 1616,
+        "end": 1616,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "129 × 94 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1968.23",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1968.23/1968.23_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1968.23/1968.23_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1968.23/1968.23_print.jpg",
+        "display_w": 646,
+        "large_w": 2459,
+        "aspect": 0.723,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "深色背景中一支蜡烛照亮三个人：左边一位包头巾的老妇竖起手指放在唇边，中间一位年轻女子低头在一个伏睡男人的头发上动手，男人赤裸的背在前景。",
+      "source_url": "https://clevelandart.org/art/1968.23",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light"
+      ],
+      "summary": "一支蜡烛照亮三张脸，其余大半画面沉在黑里。",
+      "today_question": "画里唯一的光源在哪里？它照不到哪里？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ingres-antiochus-stratonice-1838",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "安条克与斯特拉托妮丝",
+        "en": "Antiochus and Stratonice",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "让-奥古斯特-多米尼克·安格尔",
+          "en": "Jean-Auguste-Dominique Ingres",
+          "role": null,
+          "life": "1780–1867"
+        }
+      ],
+      "date": {
+        "display": "约 1838 年",
+        "start": 1838,
+        "end": 1838,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "亚麻布油画",
+      "dimensions": "48.1 × 63.9 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1966.13",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.335,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一间立着凹槽石柱的古典厅堂，左边一位女子倚柱低头，中间一个人伏在床边，红布垂到地上，右边床上躺着一个人，地面铺着回纹图案的地砖。",
+      "source_url": "https://clevelandart.org/art/1966.13",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "line_rhythm"
+      ],
+      "summary": "立柱、地砖和清楚的人物轮廓，搭出一层浅舞台。",
+      "today_question": "画里最清楚的一条轮廓线在哪里？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "cezanne-brook-1895",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "小溪",
+        "en": "The Brook",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "保罗·塞尚",
+          "en": "Paul Cezanne",
+          "role": null,
+          "life": "1839–1906"
+        }
+      ],
+      "date": {
+        "display": "约 1895–1900 年",
+        "start": 1895,
+        "end": 1900,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "59.2 × 81 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1958.20",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg",
+        "display_w": 900,
+        "large_w": 3400,
+        "aspect": 1.382,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一条小溪从画面中部穿过，两岸是浓密的绿树和土黄色的岸坡，左侧一根斜伸的树干，右上方枝条横过水面，水中映出树和天空。",
+      "source_url": "https://clevelandart.org/art/1958.20",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "form_space"
+      ],
+      "summary": "树和水都被概括成方向相近的色块。",
+      "today_question": "水面的倒影是碎光，还是一块块色块？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "kirchner-on-the-street-1914",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "街上",
+        "en": "On the Street",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "恩斯特·路德维希·基希纳",
+          "en": "Ernst Ludwig Kirchner",
+          "role": null,
+          "life": "1880–1938"
+        }
+      ],
+      "date": {
+        "display": "约 1914 年",
+        "start": 1914,
+        "end": 1914,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "蚀刻与飞尘版画",
+      "dimensions": null,
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1963.213",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1963.213/1963.213_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1963.213/1963.213_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1963.213/1963.213_print.jpg",
+        "display_w": 597,
+        "large_w": 2274,
+        "aspect": 0.669,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一幅黑白版画：街上几个戴礼帽、穿长大衣的男人和一位戴宽檐帽的女子并排走来，身形瘦长，线条密集交错，左下有一只狗，背景人影拥挤。",
+      "source_url": "https://clevelandart.org/art/1963.213",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "瘦长的人形、急促的刻线，城市显得紧张疏离。",
+      "today_question": "这些人彼此在看对方吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "picasso-demoiselles-1907",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "亚维农的少女",
+        "en": "Les Demoiselles d'Avignon",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "巴勃罗·毕加索",
+          "en": "Pablo Picasso",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1907 年",
+        "start": 1907,
+        "end": 1907,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "243.9 × 233.7 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "333.1939",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/79766",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-picasso-demoiselles-1907.svg",
+      "alternatives": [],
+      "elements": [
+        "form_space"
+      ],
+      "summary": "人体被切成棱角分明的面，正面和侧面同时出现。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "毕加索（Pablo Picasso）这件作品仍在版权期，本站只放示意图和到 MoMA 的链接。示意图只画结构：五个竖立的人形都由折线和三角形拼成（a1），像被劈开的木板；右边两个人的头被切成几块朝向不同的面（a2），正面和侧面同时出现。文艺复兴以来的单一视点和明暗渐变，在这里被一起放弃了，空间被压成一层层碎面。它被看作立体主义的前夜：画家不再假装从一个固定位置看世界，而是把从不同角度知道的东西拼在同一个平面上。看原作时留意：哪些地方你分不清是在前还是在后？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.05,
+                0.07,
+                0.55,
+                0.88
+              ],
+              "label": "五个人形由折线和三角形拼成。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.67,
+                0.1,
+                0.29,
+                0.55
+              ],
+              "label": "右边两张脸被切成几块朝向不同的面。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "pollock-one-number-31-1950",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "一：第 31 号，1950",
+        "en": "One: Number 31, 1950",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "杰克逊·波洛克",
+          "en": "Jackson Pollock",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1950 年",
+        "start": 1950,
+        "end": 1950,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画与瓷漆",
+      "dimensions": "269.5 × 530.8 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "7.1968",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/78386",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-pollock-one-number-31-1950.svg",
+      "alternatives": [
+        "mondrian-red-yellow-blue-1927"
+      ],
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ],
+      "summary": "滴洒的线网铺满巨幅画布，没有中心。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "波洛克（Jackson Pollock）把画布铺在地上，绕着它走，滴洒、甩动颜料。示意图只画了这种结构：粗细不一的线交缠成网，均匀铺满整个画面，一直延伸到四边（a1），没有中心，也没有哪里算「背景」——这叫满幅构图。原作宽超过 5 米，站在它前面，画面会超出你的视野，眼睛只能顺着线一路走下去（a2）。画面记录的不再是某个对象，而是画家身体动作留下的痕迹。可以想想狂草：看的是笔势的连贯和速度，而不是每个字的意思。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.01,
+                0.01,
+                0.98,
+                0.98
+              ],
+              "label": "线网均匀铺到四边，没有中心。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.1,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.35
+                ],
+                [
+                  0.55,
+                  0.6
+                ],
+                [
+                  0.8,
+                  0.3
+                ],
+                [
+                  0.95,
+                  0.55
+                ]
+              ],
+              "label": "眼睛顺着线游走，找不到停下来的点。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "warhol-campbells-soup-1962",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "金宝汤罐头",
+        "en": "Campbell's Soup Cans",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "安迪·沃霍尔",
+          "en": "Andy Warhol",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1962 年",
+        "start": 1962,
+        "end": 1962,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "合成聚合物颜料，32 块画布",
+      "dimensions": "每块 50.8 × 40.6 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "476.1996.1-32",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/79809",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-warhol-campbells-soup-1962.svg",
+      "alternatives": [],
+      "elements": [
+        "composition"
+      ],
+      "summary": "32 个几乎一样的罐头，像超市货架。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "3.1",
+          "text": "沃霍尔（Andy Warhol）的 32 块画布一样大小，每块画一种口味的金宝汤罐头。示意图只画了它们并置的方式：同一个罐形一格一格重复（a1）。画面上看不到笔触，没有主次，也没有构图上的「重点」——它借用的是超市货架和广告的样子。抽象表现主义强调画家的手和个人情感；波普艺术反其道而行，用现成的商品图像和机械般的重复，让你注意到我们每天被同样的图像包围。看原作时留意：32 块里，你能一眼看出哪几块不同吗？靠的是什么？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.01,
+                0.03,
+                0.98,
+                0.2
+              ],
+              "label": "同一个罐形一格一格重复，没有主次。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.022,
+                0.034,
+                0.1,
+                0.19
+              ],
+              "label": "每一格里罐形的位置、大小几乎一样。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

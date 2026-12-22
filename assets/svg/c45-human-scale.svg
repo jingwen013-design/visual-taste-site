@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <title>尺度对比示意，按同一高度比例画在一条地面线上：最左一个 1.7 米高的小人形；旁边一个约 3 米高的住宅房间剖面；中间一个从地面到天窗约 29 米高的圆厅剖面；右边一个高约 43 米、上半部是半球穹顶的大厅剖面。每个剖面里都放着同样大小的人形，越往右人显得越小</title>
+  <line x1="20" y1="260" x2="700" y2="260" stroke="currentColor" stroke-width="1.4"/>
+  <rect x="90" y="245" width="40" height="15" fill="#C9A24A" fill-opacity="0.35" stroke="currentColor" stroke-width="1.4"/>
+  <rect x="250" y="115" width="110" height="145" fill="#4C7A9E" fill-opacity="0.15" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M450 260 L450 152.5 A107.5 107.5 0 0 1 665 152.5 L665 260" fill="#B5563E" fill-opacity="0.14" stroke="currentColor" stroke-width="1.4"/>
+  <line x1="450" y1="152.5" x2="665" y2="152.5" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <g fill="currentColor">
+    <circle cx="50" cy="252.8" r="1.6"/><rect x="49" y="254.4" width="2" height="5.6"/>
+    <circle cx="110" cy="252.8" r="1.6"/><rect x="109" y="254.4" width="2" height="5.6"/>
+    <circle cx="305" cy="252.8" r="1.6"/><rect x="304" y="254.4" width="2" height="5.6"/>
+    <circle cx="557" cy="252.8" r="1.6"/><rect x="556" y="254.4" width="2" height="5.6"/>
+  </g>
+  <g stroke="currentColor" stroke-width="0.8">
+    <line x1="50" y1="248" x2="50" y2="230"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="50" y="224">人 1.7 米</text>
+    <text x="125" y="200"><tspan x="125">住宅房间</tspan><tspan x="125" dy="17">约 3 米</tspan></text>
+    <text x="305" y="80"><tspan x="305">圆厅：地面到天窗</tspan><tspan x="305" dy="17">约 29 米</tspan></text>
+    <text x="557" y="22"><tspan x="557">穹顶大厅 高约 43 米</tspan></text>
+    <text x="360" y="288">高度按同一比例画；人形一样大，空间越大，人越小</text>
+  </g>
+</svg>

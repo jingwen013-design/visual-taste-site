@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img">
+  <title>十二行长短不一的中英混排短讯，每行左端对齐在同一条竖线上，右边自然参差</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" fill="currentColor">
+    <rect x="8" y="8" width="344" height="304" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+    <text font-size="15" x="40" y="40" text-anchor="start">本周六起，二层东厅的</text>
+    <text font-size="15" x="40" y="63" text-anchor="start">「纸上的山水」展览</text>
+    <text font-size="15" x="40" y="86" text-anchor="start">延长开放到晚上 8:00。</text>
+    <text font-size="15" x="40" y="109" text-anchor="start">讲座 Paper &amp; Ink 改在</text>
+    <text font-size="15" x="40" y="132" text-anchor="start">周日下午 2:30 举行，</text>
+    <text font-size="15" x="40" y="155" text-anchor="start">主讲人是 Dr. Lin，</text>
+    <text font-size="15" x="40" y="178" text-anchor="start">用中英双语讲刻本</text>
+    <text font-size="15" x="40" y="201" text-anchor="start">和拓片的版式。</text>
+    <text font-size="15" x="40" y="224" text-anchor="start">座位 60 个，需提前在</text>
+    <text font-size="15" x="40" y="247" text-anchor="start">官网 city-art.cn 预约；</text>
+    <text font-size="15" x="40" y="270" text-anchor="start">未预约的观众请在</text>
+    <text font-size="15" x="40" y="293" text-anchor="start">一楼服务台排队领号。</text>
+  </g>
+</svg>

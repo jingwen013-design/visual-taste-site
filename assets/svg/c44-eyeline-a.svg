@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120">
+  <title>两个前后相接的画框：第一格里一个人站在左侧，脸朝右；切到第二格，另一个人站在左侧，脸也朝右</title>
+  <rect x="20" y="15" width="130" height="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="210" y="15" width="130" height="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="#D9822B">
+    <circle cx="65" cy="52" r="16"/><path d="M80 45 L93 54 L80 61 Z"/><rect x="45" y="72" width="40" height="33" rx="7"/>
+    <circle cx="255" cy="52" r="16"/><path d="M270 45 L283 54 L270 61 Z"/><rect x="235" y="72" width="40" height="33" rx="7"/>
+  </g>
+  <path d="M160 60 L200 60 M193 54 L200 60 L193 66" stroke="currentColor" stroke-width="1.5" fill="none"/>
+  <text x="180" y="50" font-size="12" text-anchor="middle" fill="currentColor">切</text>
+</svg>

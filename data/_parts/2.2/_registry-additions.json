@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "caravaggio-denial-peter-1610",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "圣彼得不认主",
+      "creator_zh": "卡拉瓦乔",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "look_first",
+          "lecture",
+          "figure",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 437986（1997.167）",
+      "note": "顶替 caravaggio-calling-matthew-1599：后者只有 Commons 图源，本次 Commons 媒体 429 无法核验与看图。"
+    },
+    {
+      "id": "dou-night-school-1665",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "夜校",
+      "creator_zh": "赫里特·道",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "look_first",
+          "lecture",
+          "compare",
+          "edit"
+        ]
+      },
+      "source_hint": "Rijksmuseum SK-A-87（IIIF FQJbK）",
+      "note": "顶替 latour-penitent-magdalen-1640（Met web-large 仅 460px 宽，低于 display_w≥500，且 Commons 镜像无法访问）与 wright-air-pump-1768 的角色。Rijksmuseum 年代为“before 1665”。"
+    },
+    {
+      "id": "cameron-herschel-1867",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "约翰·赫歇尔爵士像",
+      "creator_zh": "茱莉亚·玛格丽特·卡梅隆",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "lecture"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-F-F80052（IIIF hRaTS）",
+      "note": "顶替 cameron-julia-jackson-1867（Met web-large 仅 474px 宽，低于 display_w≥500）。"
+    },
+    {
+      "id": "emerson-schoof-stuff-1886",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "划船运回芦苇",
+      "creator_zh": "彼得·亨利·埃默森",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "lecture",
+          "figure",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "Met 286418（2005.100.726）",
+      "note": "顶替 rothstein-dust-storm-1936 在本章的角色（漫射光/低反差）；后者只有 Commons 图源。"
+    },
+    {
+      "id": "gongxian-landscapes-poems-1688",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "山水诗画册",
+      "creator_zh": "龚贤",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "第一开（1981.4.1a）",
+      "uses": {
+        "2.2": [
+          "look_first",
+          "lecture",
+          "figure",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 36131（1981.4.1a–o，图为第一开 1981_4_1a.jpg）",
+      "note": "顶替 guoxi-early-spring-1072 在本章的角色（无光源的明度结构）；后者台北故宫 IIIF 当天连接重置。注意 2.6 的陌生作品分析是龚贤另一件（gongxian-wintry-mountains-1679，Met 49132），同一画家，请总控判断是否影响“陌生”。"
+    },
+    {
+      "id": "wangduo-yushinan-fan-1637",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "书虞世南帖扇面",
+      "creator_zh": "王铎",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "lecture"
+        ]
+      },
+      "source_hint": "Met 49025（1989.363.115）",
+      "note": "顶替 wangduo-qingliang-1641 在本章的角色：后者 Met web-large 仅 189px 宽（立轴 aspect 0.303），Commons 镜像无法访问。"
+    },
+    {
+      "id": "wildermann-black-wedding-dress-1885",
+      "group": null,
+      "owner": "2.2",
+      "used_by": [],
+      "title_zh": "黑色婚礼服",
+      "creator_zh": "威廉明妮·维尔德曼",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.2": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Rijksmuseum BK-1961-105（IIIF JXixi）",
+      "note": "顶替 worth-evening-dress-1894（Met web-large 仅 443px 宽，低于 display_w≥500）。"
+    }
+  ]
+}

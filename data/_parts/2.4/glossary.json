@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "geometric-shape",
+      "zh": "几何形",
+      "en": "geometric shape",
+      "aliases": [],
+      "short": "能用直尺圆规画出、叫得出名字的形，如圆、方、三角。",
+      "related": [
+        "organic-shape"
+      ]
+    },
+    {
+      "id": "organic-shape",
+      "zh": "有机形",
+      "en": "organic shape",
+      "aliases": [],
+      "short": "边缘弯曲、不规则、说不出确切名字的形，如树叶、云。",
+      "related": [
+        "geometric-shape"
+      ]
+    },
+    {
+      "id": "positive-shape",
+      "zh": "正形",
+      "en": "positive shape",
+      "aliases": [],
+      "short": "画面里被看作\"东西\"的那部分形。",
+      "related": [
+        "negative-space",
+        "figure-ground"
+      ]
+    },
+    {
+      "id": "negative-space",
+      "zh": "负形",
+      "en": "negative space",
+      "aliases": [
+        "负空间"
+      ],
+      "short": "东西周围与之间的空白所构成的形。",
+      "related": [
+        "positive-shape",
+        "empty-space"
+      ]
+    },
+    {
+      "id": "figure-ground",
+      "zh": "图底关系",
+      "en": "figure-ground",
+      "aliases": [],
+      "short": "哪部分被看成形、哪部分被看成背景，有时两者可以互换。",
+      "related": [
+        "positive-shape",
+        "negative-space"
+      ]
+    },
+    {
+      "id": "vanishing-point",
+      "zh": "消失点",
+      "en": "vanishing point",
+      "aliases": [],
+      "short": "画面里往远处伸的平行线收拢汇聚的那一点。",
+      "related": [
+        "linear-perspective"
+      ]
+    },
+    {
+      "id": "linear-perspective",
+      "zh": "线性透视",
+      "en": "linear perspective",
+      "aliases": [],
+      "short": "让远处平行线收向一点、远物变小，在平面上造出纵深的画法。",
+      "related": [
+        "vanishing-point",
+        "aerial-perspective"
+      ]
+    },
+    {
+      "id": "aerial-perspective",
+      "zh": "空气透视",
+      "en": "aerial perspective",
+      "aliases": [
+        "大气透视"
+      ],
+      "short": "越远越淡、越偏冷、细节越少，借此造出远近。",
+      "related": [
+        "linear-perspective",
+        "foreground-middleground-background"
+      ]
+    },
+    {
+      "id": "san-yuan",
+      "zh": "三远",
+      "en": "three distances",
+      "aliases": [
+        "高远、深远、平远"
+      ],
+      "short": "郭熙归纳的三种看山方式：仰望、探看、平眺。",
+      "related": [
+        "moving-viewpoint"
+      ]
+    },
+    {
+      "id": "moving-viewpoint",
+      "zh": "散点透视",
+      "en": "moving viewpoint",
+      "aliases": [
+        "移动视点"
+      ],
+      "short": "不站在一个固定点，而把边走边看的景象组织进同一画面。",
+      "related": [
+        "san-yuan",
+        "handscroll"
+      ]
+    },
+    {
+      "id": "foreground-middleground-background",
+      "zh": "前景、中景、远景",
+      "en": "foreground, middleground, background",
+      "aliases": [
+        "前景",
+        "中景",
+        "远景"
+      ],
+      "short": "由近到远把画面分成三层，用来安排纵深。",
+      "related": [
+        "aerial-perspective",
+        "deep-focus"
+      ]
+    },
+    {
+      "id": "deep-focus",
+      "zh": "深焦",
+      "en": "deep focus",
+      "aliases": [],
+      "short": "从近到远各层同时清楚的镜头。",
+      "related": [
+        "depth-of-field",
+        "bokeh"
+      ]
+    },
+    {
+      "id": "bokeh",
+      "zh": "焦外虚化",
+      "en": "bokeh",
+      "aliases": [
+        "焦外"
+      ],
+      "short": "对焦以外的前后景化成柔和光斑，把主体剥离出来。",
+      "related": [
+        "depth-of-field",
+        "deep-focus"
+      ]
+    },
+    {
+      "id": "flatness",
+      "zh": "平面性",
+      "en": "flatness",
+      "aliases": [],
+      "short": "画面不假装有纵深，坦白承认自己是一个平面。",
+      "related": [
+        "linear-perspective"
+      ]
+    },
+    {
+      "id": "silhouette",
+      "zh": "廓形",
+      "en": "silhouette",
+      "aliases": [
+        "剪影轮廓"
+      ],
+      "short": "一件衣服或一个物体的外轮廓整体形状。",
+      "related": [
+        "contour-line"
+      ]
+    }
+  ]
+}

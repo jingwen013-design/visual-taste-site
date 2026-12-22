@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-nerdwriter-in-the-mood-frames",
+      "title": {
+        "zh": "《花样年华》：框中之框",
+        "original": "In The Mood For Love: Frames Within Frames"
+      },
+      "channel": "Nerdwriter1",
+      "channel_url": "https://www.youtube.com/@Nerdwriter1",
+      "kind": "video_essay",
+      "youtube_id": "01E5otZCpqw",
+      "url": "https://www.youtube.com/watch?v=01E5otZCpqw",
+      "start": 0,
+      "end": null,
+      "duration": 539,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 9 分钟，从头看：留意门框、窗框、镜子怎样把两个人圈在画面的一小块里，以及摄影机常常躲在什么东西后面拍。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-criterion-playtime-gag",
+      "title": {
+        "zh": "《玩乐时间》：塔蒂怎样把一个笑点布置出来",
+        "original": "PLAYTIME: How Jacques Tati Develops a Single Gag"
+      },
+      "channel": "CRITERION",
+      "channel_url": "https://www.youtube.com/@criterioncollection",
+      "kind": "video_essay",
+      "youtube_id": "0apeMNoM1XE",
+      "url": "https://www.youtube.com/watch?v=0apeMNoM1XE",
+      "start": 0,
+      "end": null,
+      "duration": 269,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 4 分半，从头看：留意一扇玻璃门被打碎之后，画面里不同位置的人怎样接连卷进来，镜头却很少切换。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <title>烛光室内俯视示意：一张长桌中线上排着几支蜡烛，每支周围一圈暖亮的光晕很快变暗；坐得近的两个人脸是亮的，离得远的人几乎没入黑暗，房间四角全黑</title>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.95"/><stop offset="0.35" stop-color="#d99a3a" stop-opacity="0.55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="400" height="300" fill="#0d0d0d"/>
+  <circle cx="140" cy="150" r="90" fill="url(#glow)"/>
+  <circle cx="200" cy="150" r="90" fill="url(#glow)"/>
+  <circle cx="260" cy="150" r="90" fill="url(#glow)"/>
+  <rect x="100" y="132" width="200" height="36" fill="#5a4026" fill-opacity="0.7" stroke="#8a6a44" stroke-width="1"/>
+  <g fill="#fff4cc">
+    <circle cx="140" cy="150" r="4"/><circle cx="200" cy="150" r="4"/><circle cx="260" cy="150" r="4"/>
+  </g>
+  <circle cx="170" cy="104" r="14" fill="#e0b070"/>
+  <circle cx="230" cy="196" r="14" fill="#d8a868"/>
+  <circle cx="345" cy="100" r="14" fill="#3a2a1a"/>
+  <circle cx="50" cy="210" r="14" fill="#2a2016"/>
+  <rect x="0.75" y="0.75" width="398.5" height="298.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="#cccccc" font-size="12">
+    <text x="120" y="80">近处的脸被照亮</text>
+    <text x="318" y="70">远处的人</text>
+    <text x="318" y="84">几乎看不见</text>
+  </g>
+</svg>

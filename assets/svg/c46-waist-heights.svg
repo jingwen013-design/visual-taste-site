@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+  <title>三个同样高的裙装剪影并排，左侧有以头长为单位的刻度尺：左边腰线在胸下约两个头长处，中间在自然腰约三个头长处，右边落到胯部约四个头长处</title>
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <!-- 头长刻度：每 36 单位一个头长，从 y=20 到 y=296 -->
+    <path d="M22 20 L22 296" stroke-width="1.2"/>
+    <path d="M16 20 L28 20 M16 56 L28 56 M16 92 L28 92 M16 128 L28 128 M16 164 L28 164 M16 200 L28 200 M16 236 L28 236 M16 272 L28 272" stroke-width="1.2"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="32" y="42"><tspan>1</tspan></text>
+    <text x="32" y="78"><tspan>2</tspan></text>
+    <text x="32" y="114"><tspan>3</tspan></text>
+    <text x="32" y="150"><tspan>4</tspan></text>
+    <text x="32" y="186"><tspan>5</tspan></text>
+    <text x="32" y="222"><tspan>6</tspan></text>
+    <text x="32" y="258"><tspan>7</tspan></text>
+  </g>
+  <g fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <!-- 头 -->
+    <ellipse cx="95" cy="38" rx="12" ry="17"/>
+    <ellipse cx="190" cy="38" rx="12" ry="17"/>
+    <ellipse cx="285" cy="38" rx="12" ry="17"/>
+    <!-- 胸下腰线：柱形 -->
+    <path d="M78 62 L112 62 L110 92 L114 288 L76 288 L80 92 Z"/>
+    <!-- 自然腰：X 形 -->
+    <path d="M168 62 L212 62 L198 128 L232 288 L148 288 L182 128 Z"/>
+    <!-- 胯部腰线：直筒 -->
+    <path d="M268 62 L302 62 L303 164 L304 272 L266 272 L267 164 Z"/>
+  </g>
+  <g fill="none" stroke="#D9822B" stroke-width="2.5" stroke-linecap="round">
+    <path d="M70 92 L120 92"/>
+    <path d="M168 128 L212 128"/>
+    <path d="M258 164 L312 164"/>
+  </g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="95" y="314"><tspan>胸下</tspan></text>
+    <text x="190" y="314"><tspan>自然腰</tspan></text>
+    <text x="285" y="314"><tspan>胯部</tspan></text>
+  </g>
+</svg>

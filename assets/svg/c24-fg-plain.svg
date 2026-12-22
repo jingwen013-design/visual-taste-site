@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <title>方框中央有一个深色不规则色块，四周是大片均匀空白，空白没有自己的形状</title>
+  <rect x="60" y="20" width="240" height="180" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M150,70 C170,55 215,62 222,90 C230,118 212,150 182,152 C150,155 135,130 138,108 C140,92 138,80 150,70 Z" fill="currentColor"/>
+</svg>

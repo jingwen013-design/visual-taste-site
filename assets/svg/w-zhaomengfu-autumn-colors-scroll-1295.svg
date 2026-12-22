@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200">
+  <title>按馆方著录尺寸画出的比例示意：最右是长约 100 厘米的引首，中间是长约 93 厘米的本幅，左边是长约 320 厘米的拖尾，箭头表示从右往左读</title>
+  <rect x="20" y="70" width="374.5" height="50" fill="currentColor" opacity="0.12"/>
+  <rect x="394.5" y="70" width="109" height="50" fill="#D9822B" opacity="0.22"/>
+  <rect x="503.5" y="70" width="116.5" height="50" fill="#2B7BB9" opacity="0.18"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="70" width="374.5" height="50"/>
+    <rect x="394.5" y="70" width="109" height="50"/>
+    <rect x="503.5" y="70" width="116.5" height="50"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="562" y="44">引首</text><text x="562" y="60">99.6 厘米</text>
+    <text x="449" y="44">本幅</text><text x="449" y="60">93.2 厘米</text>
+    <text x="207" y="44">拖尾</text><text x="207" y="60">320.2 厘米</text>
+  </g>
+  <line x1="600" y1="150" x2="40" y2="150" stroke="currentColor" stroke-width="2"/>
+  <polyline points="50,144 40,150 50,156" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="320" y="180" fill="currentColor" font-size="13" text-anchor="middle">从右往左；只画长短比例，高度放大，非原作</text>
+</svg>

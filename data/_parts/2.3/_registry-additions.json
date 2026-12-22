@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "zhaomengfu-river-village-1302",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "江村渔乐图",
+      "creator_zh": "赵孟頫",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "look_first",
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 1978.66",
+      "note": "顶替 anon-minghuang-shu-tang（台北故宫 IIIF 当天两次连接重置，按规则停止访问）承担青绿山水。"
+    },
+    {
+      "id": "monet-gardeners-house-antibes-1888",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "安提布的园丁小屋",
+      "creator_zh": "莫奈",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "lecture",
+          "compare",
+          "edit",
+          "task"
+        ]
+      },
+      "source_hint": "CMA 1916.1044",
+      "note": "顶替 monet-stacks-snow-sunset-1890（Commons 当天 429，停止访问）。frontmatter cover。"
+    },
+    {
+      "id": "monet-low-tide-pourville-1882",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "迪耶普附近普尔维尔的退潮",
+      "creator_zh": "莫奈",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "lecture",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "CMA 1947.196",
+      "note": "顶替 whistler-nocturne-battersea-1870 的「同类色+暖点」角色及 cmp-01 的麦垛两件。"
+    },
+    {
+      "id": "monet-water-lilies-agapanthus-1915",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "睡莲（百子莲）",
+      "creator_zh": "莫奈",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "look_first",
+          "lecture",
+          "compare",
+          "edit"
+        ]
+      },
+      "source_hint": "CMA 1960.81",
+      "note": "顶替 monet-impression-sunrise-1872 的等明度示范（取样实测上下 L* 约 45 / 44）。"
+    },
+    {
+      "id": "toulouselautrec-may-milton-1895",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "梅·米尔顿",
+      "creator_zh": "图卢兹-罗特列克",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "look_first",
+          "lecture",
+          "compare",
+          "task"
+        ]
+      },
+      "source_hint": "CMA 1952.10",
+      "note": "顶替 toulouselautrec-divan-japonais-1892（Met web-large 实测宽 473 px < 500，不满足 display_w 下限）。"
+    },
+    {
+      "id": "anon-workman-red-shirt-1855",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "穿红法兰绒衬衫和背带的工人",
+      "creator_zh": "佚名",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "CMA 2024.15",
+      "note": "顶替 prokudingorsky-alim-khan-1911 / lee-pie-town-singing-1940（均为 Commons 图源）。"
+    },
+    {
+      "id": "legray-effect-sun-1856",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "阳光效果，诺曼底",
+      "creator_zh": "勒格雷",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "lecture"
+        ]
+      },
+      "source_hint": "CMA 1987.54",
+      "note": "与 2.2 的 legray-great-wave-sete-1857（Met）不是同一件作品。"
+    },
+    {
+      "id": "adam-croome-tapestry-room-1763",
+      "group": null,
+      "owner": "2.3",
+      "used_by": [],
+      "title_zh": "克鲁姆宫挂毯室",
+      "creator_zh": "罗伯特·亚当",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "2.3": [
+          "look_first",
+          "lecture",
+          "compare"
+        ]
+      },
+      "source_hint": "Met 209329（58.75.1–.22）",
+      "note": "顶替 anon-meridian-gate-1420 / anon-sainte-chapelle-1248（Commons 图源）。field=architecture。"
+    }
+  ],
+  "_note": "另：malin-scholar-clouds-1256、songlizong-wangwei-poem-1256 已由 2.1 在其 _registry-additions.json 申请（owner 2.1）；2.3 用作 lecture/compare/task（malin）与 lecture/compare（songlizong），只写了 works.patch.json，请把 2.3 加进二者的 used_by。"
+}

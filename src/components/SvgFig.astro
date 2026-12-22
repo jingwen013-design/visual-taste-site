@@ -1,0 +1,10 @@
+---
+import { readSvg } from '../lib/data';
+interface Props { name: string; caption?: string | null }
+const { name, caption } = Astro.props;
+const s = readSvg(name);
+---
+<figure class="figure">
+  <div class="bleed"><div class="svgfig">{s ? <Fragment set:html={s.html} /> : <p>示意图缺失：{name}</p>}</div></div>
+  {(caption || s?.title) && <figcaption class="figcap">{caption || s?.title}</figcaption>}
+</figure>

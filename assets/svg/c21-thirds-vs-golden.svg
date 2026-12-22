@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>一个三比二的画框上同时画出三等分线（实线）和 0.618 分割线（虚线），两组线只相差一小段</title>
+  <rect x="30" y="20" width="300" height="200" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="130" y1="20" x2="130" y2="220"/><line x1="230" y1="20" x2="230" y2="220"/>
+    <line x1="30" y1="86.7" x2="330" y2="86.7"/><line x1="30" y1="153.3" x2="330" y2="153.3"/>
+  </g>
+  <g stroke="#d0553a" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="144.6" y1="20" x2="144.6" y2="220"/><line x1="215.4" y1="20" x2="215.4" y2="220"/>
+    <line x1="30" y1="96.4" x2="330" y2="96.4"/><line x1="30" y1="143.6" x2="330" y2="143.6"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="36" y="38">实线：三等分</text>
+    <text x="36" y="212" fill="#d0553a">虚线：0.618</text>
+  </g>
+</svg>

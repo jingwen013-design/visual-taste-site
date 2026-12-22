@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360">
+  <title>七个相同的折线轮廓从左上到右下依次错位叠放，越往下越清楚，旁边一条弧形虚线顺着同一方向下行</title>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <g opacity="0.25"><polyline points="40,30 60,20 70,60 55,100 75,140 50,140"/></g>
+    <g opacity="0.35"><polyline points="62,65 82,55 92,95 77,135 97,175 72,175"/></g>
+    <g opacity="0.45"><polyline points="84,100 104,90 114,130 99,170 119,210 94,210"/></g>
+    <g opacity="0.55"><polyline points="106,135 126,125 136,165 121,205 141,245 116,245"/></g>
+    <g opacity="0.7"><polyline points="128,170 148,160 158,200 143,240 163,280 138,280"/></g>
+    <g opacity="0.85"><polyline points="150,205 170,195 180,235 165,275 185,315 160,315"/></g>
+    <g opacity="1"><polyline points="172,240 192,230 202,270 187,310 207,350 182,350"/></g>
+  </g>
+  <path d="M25 60 Q120 140 215 330" fill="none" stroke="#D9822B" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="20" y1="20" x2="220" y2="350" stroke="#2B7BB9" stroke-width="1" opacity="0.6"/>
+</svg>

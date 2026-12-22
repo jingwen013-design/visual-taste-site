@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>左边一个半圆拱立在两根墩柱上，拱脚处的橙色箭头斜着向外推得很远；右边一个尖拱，两段弧在顶上相交，拱脚的橙色箭头更陡、更向下</title>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#E07B39"/></marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <line x1="10" y1="200" x2="350" y2="200" stroke-width="1.2"/>
+    <!-- 半圆拱 -->
+    <rect x="30" y="120" width="18" height="80"/><rect x="132" y="120" width="18" height="80"/>
+    <path d="M48 120 A42 42 0 0 1 132 120"/>
+    <path d="M30 120 A60 60 0 0 1 150 120"/>
+    <!-- 尖拱 -->
+    <rect x="210" y="120" width="18" height="80"/><rect x="312" y="120" width="18" height="80"/>
+    <path d="M228 120 A70 70 0 0 1 270 46 A70 70 0 0 1 312 120"/>
+    <path d="M210 120 A88 88 0 0 1 270 34 A88 88 0 0 1 330 120"/>
+  </g>
+  <g stroke="#E07B39" stroke-width="2.6" fill="none" marker-end="url(#ah)">
+    <line x1="40" y1="110" x2="8" y2="138"/>
+    <line x1="140" y1="110" x2="172" y2="138"/>
+    <line x1="219" y1="108" x2="206" y2="150"/>
+    <line x1="321" y1="108" x2="334" y2="150"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="90" y="220">半圆拱：推力更向外</text>
+    <text x="270" y="220">尖拱：推力更向下</text>
+    <text x="90" y="236" font-size="11">墙要厚，窗要小</text>
+    <text x="270" y="236" font-size="11">同样跨度可以更高、更薄</text>
+  </g>
+</svg>

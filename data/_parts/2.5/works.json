@@ -1,0 +1,2157 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "huangtingjian-lianpo-1095",
+      "group": null,
+      "part_label": "局部",
+      "title": {
+        "zh": "廉颇蔺相如列传",
+        "en": "Biographies of Lian Po and Lin Xiangru",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "黄庭坚",
+          "en": "Huang Tingjian",
+          "role": null,
+          "life": "1045–1105"
+        }
+      ],
+      "date": {
+        "display": "约 1095 年",
+        "start": 1095,
+        "end": 1095,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨手卷",
+      "dimensions": "33.7 × 1840.2 cm（全卷画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.4",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153769.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153769.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153769.jpg",
+        "display_w": 599,
+        "large_w": 1961,
+        "aspect": 2.147,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "横幅纸面上从右到左写着九行草书，右边几行墨色浓黑，中间几行墨色变淡发灰，最左一行又变浓，纸上散布几方红色印章。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39918",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "浓、淡、枯、再浓：一段草书里墨色的起伏就是节奏。",
+      "today_question": "哪几行的墨最浓，哪几行开始发白？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "这一段是黄庭坚（Huang Tingjian）的大草。先别认字，只看墨：右边两行最黑，有一个字的长竖从中间直插下去，旁边一捺向右下甩开，是全段最重的一拍；往左看，墨一行比一行淡，线变细、发灰，笔毛分叉的地方露出纸色，这就是枯笔；到了最左一行，墨色忽然又浓起来——他重新蘸了墨。浓、淡、枯、再浓，是这一整段的大节奏。再看右起第三行上方那个大圈，它下面拖出一根几乎看不见的游丝，一直往下连：线断了，意思没断。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.74,
+                0.3,
+                0.16,
+                0.64
+              ],
+              "label": "全段最重的一组字：浓墨长竖与长捺。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.16,
+                0.06,
+                0.33,
+                0.88
+              ],
+              "label": "这三行墨渐渐枯了，线变细、发灰、露出飞白。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.69,
+                  0.15
+                ],
+                [
+                  0.68,
+                  0.3
+                ],
+                [
+                  0.665,
+                  0.42
+                ],
+                [
+                  0.655,
+                  0.52
+                ]
+              ],
+              "closed": false,
+              "label": "一根极细的游丝从上方大圈拖下来。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.05,
+                0.1,
+                0.85
+              ],
+              "label": "最左一行重新蘸墨，墨色又浓了。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "zhuyunming-winter-journey-ming",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "北行冬旅",
+        "en": "Winter Journey in the North",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "祝允明",
+          "en": "Zhu Yunming",
+          "role": null,
+          "life": "1461–1527"
+        }
+      ],
+      "date": {
+        "display": "明",
+        "start": 1368,
+        "end": 1644,
+        "precision": "dynasty",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "泥金纸本水墨扇面，裱为册页",
+      "dimensions": "19.1 × 49.5 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.52",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP153566.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP153566.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP153566.jpg",
+        "display_w": 600,
+        "large_w": 2000,
+        "aspect": 1.899,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张扇形的金色纸面上写满草书，右半边的字大而墨黑，越往左字越小越淡，两端角上有红色印章。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/42683",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "扇面上的草书从右到左由重转轻，像一口气慢慢吐完。",
+      "today_question": "从右往左看，字的大小和墨色怎样变化？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "祝允明（Zhu Yunming）的这件扇面从右往左写。右半边的字又大又黑，笔画挤成一团，有几笔粗得像要把纸压破；越往左，字越小、墨越淡，行与行之间也松开了，最左端几个字轻得像在收一口气。扇面本身是一段弧，行的长短跟着弧变：中间的行长，两端的行短，又给节奏加了一层起伏。看草书时可以用手指在空中跟写一遍：右边要用力按，左边几乎是提着笔走。字的大小、轻重忽起忽落，不规则，所以读起来像情绪在中途变了。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.15,
+                0.27,
+                0.65
+              ],
+              "label": "右半边字大墨重，笔画挤在一起。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.08,
+                0.3,
+                0.25,
+                0.45
+              ],
+              "label": "左端字变小变淡，行距也松开了。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.85,
+                  0.2
+                ],
+                [
+                  0.72,
+                  0.35
+                ],
+                [
+                  0.55,
+                  0.45
+                ],
+                [
+                  0.38,
+                  0.5
+                ],
+                [
+                  0.15,
+                  0.6
+                ]
+              ],
+              "label": "眼睛沿扇面从右往左，由重走到轻。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-jinsushan-sutra-1060",
+      "group": null,
+      "part_label": "局部：卷首",
+      "title": {
+        "zh": "金粟山藏经·杂阿含经卷第二十五",
+        "en": "Samyutagama Sutra, chapter 25, from the Jinsushan Tripitaka",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1060–1080 年代",
+        "start": 1060,
+        "end": 1089,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "纸本水墨手卷",
+      "dimensions": "24.4 × 662.3 cm（全卷画心）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1989.363.2",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/1989_363_2_sec01_CRD.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/1989_363_2_sec01_CRD.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/1989_363_2_sec01_CRD.jpg",
+        "display_w": 600,
+        "large_w": 1000,
+        "aspect": 2.469,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "黄色纸面上整齐排列着一行行楷书小字，每行字数相同、字距相等，纸上有细细的竖向界格，右端和中部有红色印章。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39914",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "字数相同、字距相等的写经：节奏靠稳定的反复。",
+      "today_question": "横着看，各行同一位置的字对得齐吗？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "这是北宋时为佛寺抄写的经卷，没有留下抄写者的名字。和上面两件草书放在一起，它像另一种音乐：每一行字数相同，字的大小几乎一样，行距相等；横着看，各行同一位置的字差不多排在一条水平线上，整个卷子就是一张看不见的方格。这里的节奏不靠起伏，而靠稳定的反复，像均匀的鼓点。细看仍有变化：每个字的撇捺长短、点的位置都不一样，所以它整齐却不呆板。右端经题那一行字少、位置高，是整段的起拍。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.05,
+                0.2,
+                0.92
+              ],
+              "label": "每行字数相同、字距相等，像一排等距的柱子。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.08,
+                  0.5
+                ],
+                [
+                  0.86,
+                  0.5
+                ]
+              ],
+              "closed": false,
+              "label": "横着看，各行同一位置的字几乎对成一条线。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.875,
+                0.03,
+                0.05,
+                0.5
+              ],
+              "label": "卷首经题这一行字数少，是整段的起拍。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ligonglin-filial-piety-1085",
+      "group": null,
+      "part_label": "局部",
+      "title": {
+        "zh": "孝经图",
+        "en": "The Classic of Filial Piety",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "李公麟",
+          "en": "Li Gonglin",
+          "role": null,
+          "life": "约 1041–1106"
+        }
+      ],
+      "date": {
+        "display": "约 1085 年",
+        "start": 1085,
+        "end": 1085,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "chinese_art",
+      "medium": "绢本水墨设色手卷",
+      "dimensions": "21.9 × 475.6 cm（画卷全长）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1996.479a–c",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP151528.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP151528.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP151528.jpg",
+        "display_w": 510,
+        "large_w": 1581,
+        "aspect": 0.817,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色绢面上用细墨线画着人物：上方两位长者坐在台座上，右边两名侍者站立，下方几人围着器物坐着，左侧有一行竖写的题字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39895",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "只用墨线造形的白描：衣纹的疏密就是节奏。",
+      "today_question": "哪里的线最密，哪里的线最少？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "这是李公麟（Li Gonglin）《孝经图》中的一段，画法叫白描：几乎不用颜色，只用墨线造形。线的粗细很匀，像中锋写出的细楷，却有弹性——转弯处不折断，顺着身体的起伏滑过去。看上方两位坐着的长辈，袍子下摆的衣纹一条挨一条，最密；右边站着的侍者，只用几根长线从肩垂到脚，最疏。下面台座的边是又直又匀的长线，像尺子，把上方衣纹的弯衬了出来。疏与密、曲与直的对照，就是这幅画的节奏。左边一行是《孝经》原文，书与画并排在同一卷上，可以对照着看两种线。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.21,
+                0.2,
+                0.4,
+                0.28
+              ],
+              "label": "两位长辈的袍子：衣纹线最密的地方。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.13,
+                  0.505
+                ],
+                [
+                  0.73,
+                  0.505
+                ]
+              ],
+              "closed": false,
+              "label": "台座边是直而匀的长线，衬出衣纹的弯。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.64,
+                0.18,
+                0.22,
+                0.35
+              ],
+              "label": "站立的侍者：几根长线从肩垂到脚，线少而挺。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.06,
+                0.11,
+                0.82
+              ],
+              "label": "左侧一行《孝经》原文，可与画线对照。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "ingres-bentinck-1815",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "威廉·亨利·卡文迪什-本廷克夫人像",
+        "en": "Portrait of Lady William Henry Cavendish Bentinck",
+        "original": "Portret van Lady William Henry Cavendish Bentinck"
+      },
+      "creators": [
+        {
+          "zh": "安格尔",
+          "en": "Jean Auguste Dominique Ingres",
+          "role": null,
+          "life": "1780–1867"
+        }
+      ],
+      "date": {
+        "display": "1815 年",
+        "start": 1815,
+        "end": 1815,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸本铅笔",
+      "dimensions": "40.8 × 28.7 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-T-1953-209",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/NlQiB/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/NlQiB/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/NlQiB/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.72,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/NlQiB",
+        "photo_credit": null
+      },
+      "alt": "一张淡色纸上用铅笔画着一位站立的女子，卷发、高领，外衣两侧镶着毛皮，左手搭在铺布的桌上，右后方画着一把椅子和垂下的帷幔。",
+      "source_url": "https://id.rijksmuseum.nl/200114093",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "同一张素描里三种速度的线：慢勾的脸、快扫的毛皮、一口气的长轮廓。",
+      "today_question": "脸上的线和毛皮上的线，哪种画得更快？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "安格尔（Jean-Auguste-Dominique Ingres）用铅笔为本廷克夫人画像。同一张纸上有三种速度的线：脸和卷发用极轻极细的线勾出外形，几乎不排明暗，线慢而准；外衣两侧的毛皮镶边换成一片短促的小笔触，手明显快了；外衣右侧的轮廓是一条长线，从肩一口气拉到脚边。身后的椅子和帷幔只交代了几根淡淡的直线，像打了个底就停手。和书法不同，这些线可以叠、可以改，它们的任务是描出形体，而不是让线本身被欣赏。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.45,
+                0.14,
+                0.14,
+                0.13
+              ],
+              "label": "脸与卷发：线极轻极细，几乎只勾外形。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.3,
+                0.08,
+                0.5
+              ],
+              "label": "毛皮镶边：短促密集的小笔触，手快了。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.61,
+                  0.34
+                ],
+                [
+                  0.66,
+                  0.55
+                ],
+                [
+                  0.7,
+                  0.72
+                ],
+                [
+                  0.73,
+                  0.86
+                ]
+              ],
+              "closed": false,
+              "label": "外衣右侧一条长轮廓线，从肩拉到脚边。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.4,
+                0.24,
+                0.5
+              ],
+              "label": "椅子与帷幔只用几根淡直线交代。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "durer-knight-death-devil-1513",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "骑士、死神与魔鬼",
+        "en": "Knight, Death, and the Devil",
+        "original": "Ridder, Dood en Duivel"
+      },
+      "creators": [
+        {
+          "zh": "阿尔布雷希特·丢勒",
+          "en": "Albrecht Dürer",
+          "role": null,
+          "life": "1471–1528"
+        }
+      ],
+      "date": {
+        "display": "1513 年",
+        "start": 1513,
+        "end": 1513,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "铜版画（雕刻凹版）",
+      "dimensions": "24.6 × 18.8 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-OB-1269",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/dZfrT/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/dZfrT/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/dZfrT/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.787,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/dZfrT",
+        "photo_credit": null
+      },
+      "alt": "黑白版画：一名披甲骑士骑马向左行进，马旁跟着一只狗，骑士身后有手持沙漏的骷髅形人物和长角的怪物，背景是岩壁、枯树和山顶城堡。",
+      "source_url": "https://id.rijksmuseum.nl/200122330",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "只有刻线和白纸，排线却织出了金属、毛发和肌肉的分量。",
+      "today_question": "画里最亮和最暗的地方分别在哪里？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "丢勒（Albrecht Dürer）的铜版画只有黑线和白纸，却能做出金属、毛发和肌肉的分量。秘密在排线：马的臀部和腹部铺满一条条平行弧线，弧线顺着肌肉的圆转，所以看起来是鼓的；骑士身后最暗的树丛，是交叉排线一层叠一层压出来的；左上角的岩壁几乎留白，只有稀疏的短线，于是成了画面最亮的地方。线在这里不是边界，而是材料，像织布一样织出明暗。画中少有的干净长直线，是骑士肩上那根斜指右上角的长枪。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.58,
+                0.47,
+                0.33,
+                0.18
+              ],
+              "label": "马臀与腹部：平行弧线顺着肌肉的圆走。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.22,
+                0.15,
+                0.16
+              ],
+              "label": "最暗处是交叉排线一层层叠出来的。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.03,
+                0.12,
+                0.25
+              ],
+              "label": "左上岩壁几乎留白，只有稀疏短线。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.965,
+                  0.08
+                ],
+                [
+                  0.56,
+                  0.32
+                ]
+              ],
+              "closed": false,
+              "label": "长枪是画中少有的干净长直线，斜指右上。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vangogh-street-saintes-maries-1888",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣玛丽街道",
+        "en": "Street in Saintes-Maries-de-la-Mer",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "文森特·梵高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "约 1888 年 7 月 15 日",
+        "start": 1888,
+        "end": 1888,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "芦苇笔、羽毛笔与棕色墨水，铅笔底稿，纸本",
+      "dimensions": "24.3 × 31.7 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "48.190.1",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP108504.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/dp/web-large/DP108504.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/dp/original/DP108504.jpg",
+        "display_w": 599,
+        "large_w": 3879,
+        "aspect": 1.299,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "棕色墨水画的一条村中小路：左边是一排茅草顶小屋，路面布满小点，右边是卷曲的灌木丛，远处有一道矮墙和房屋。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/336318",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "点、短横、回旋：芦苇笔给每样东西配了一种笔触。",
+      "today_question": "画里一共有几种不同的笔触？各在哪一片？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "梵高（Vincent van Gogh）用削尖的芦苇笔画了这条街。芦苇笔有弹性，压下去粗、提起来细，是西方画具里最接近毛笔的一种。他给每样东西配了一种笔触：左边茅草屋顶是一排排短横线，层层叠上去；路面是大小不一的点，近处大而疏，远处小而密；右边的灌木是卷曲回旋的线，像自己在转。同类笔触成片重复，就成了纹理的节奏。屋脊一路向远处收拢，把眼睛带进街道深处。可以把它当成一张「笔法表」：点、短横、回旋，各管一片。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.27,
+                0.5,
+                0.25,
+                0.45
+              ],
+              "label": "路面：大小不一的点，近大远小。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.1,
+                0.17,
+                0.75
+              ],
+              "label": "茅草屋顶：一排排短横线叠成节奏。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.6,
+                0.35,
+                0.38,
+                0.5
+              ],
+              "label": "灌木：卷曲回旋的笔触。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.12,
+                  0.07
+                ],
+                [
+                  0.53,
+                  0.39
+                ]
+              ],
+              "closed": false,
+              "label": "屋脊向远处收拢，把眼睛带进街道深处。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hokusai-great-wave-1830",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "神奈川冲浪里（《富岳三十六景》）",
+        "en": "Under the Wave off Kanagawa (The Great Wave), from Thirty-six Views of Mount Fuji",
+        "original": "神奈川沖浪裏"
+      },
+      "creators": [
+        {
+          "zh": "葛饰北斋",
+          "en": "Katsushika Hokusai",
+          "role": null,
+          "life": "1760–1849"
+        }
+      ],
+      "date": {
+        "display": "约 1830–1832 年",
+        "start": 1830,
+        "end": 1832,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木版画，纸本彩色",
+      "dimensions": "25.7 × 37.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "JP1847",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP130155.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/as/web-large/DP130155.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg",
+        "display_w": 600,
+        "large_w": 3859,
+        "aspect": 1.489,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "深蓝色巨浪从左侧高高卷起，浪尖碎成许多爪状浪花，下方有几条细长的船，远处中央是一座小小的白顶山。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/45434",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ],
+      "summary": "一条大弧线卷起整片海，浪头的下落指向远处的小山。",
+      "today_question": "你的眼睛顺着什么从浪走到了山？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "《神奈川冲浪里》几乎所有的动都来自一条大弧线：大浪从左下扬起，越升越高，在右上方卷过来，浪头碎成一排排小爪。这些爪子是同一个形状的反复，大小渐变，像连续的拍子。再看浪头下落的方向：它指向远处那座小小的富士山，一条看不见的线把汹涌的浪和静止的山连在一起。前景还有一个小浪尖，三角形的轮廓和富士山相似，远近两处互相呼应。动与静、大与小，靠的都是线的方向。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.05,
+                  0.62
+                ],
+                [
+                  0.15,
+                  0.35
+                ],
+                [
+                  0.28,
+                  0.14
+                ],
+                [
+                  0.4,
+                  0.1
+                ],
+                [
+                  0.5,
+                  0.18
+                ],
+                [
+                  0.57,
+                  0.32
+                ]
+              ],
+              "closed": false,
+              "label": "大浪的弧线从左下扬起，在右上卷成浪头。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.12,
+                0.2,
+                0.3
+              ],
+              "label": "浪尖碎成一排排小爪：同一形状反复出现。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.5,
+                  0.3
+                ],
+                [
+                  0.57,
+                  0.45
+                ],
+                [
+                  0.63,
+                  0.66
+                ]
+              ],
+              "label": "顺着浪头下落，眼睛被引到远处的山。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.27,
+                0.5,
+                0.14,
+                0.15
+              ],
+              "label": "前景小浪尖与远山同形，远近呼应。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "muybridge-animal-locomotion-horses-1887",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "动物运动·第 625 版：纯种马疾驰",
+        "en": "Animal Locomotion, Plate 625: Gallop; Thoroughbred Bay Horse Bouquet",
+        "original": "Galopperend volbloedpaard (Bouquet)"
+      },
+      "creators": [
+        {
+          "zh": "埃德沃德·迈布里奇",
+          "en": "Eadweard Muybridge",
+          "role": null,
+          "life": "1830–1904"
+        }
+      ],
+      "date": {
+        "display": "1887 年",
+        "start": 1887,
+        "end": 1887,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "珂罗版",
+      "dimensions": "图像 19.8 × 37 cm，纸张 48 × 61.3 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-F-F00634",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/BikgY/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/BikgY/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/BikgY/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 1.44,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/BikgY",
+        "photo_credit": null
+      },
+      "alt": "浅色纸上印着四排小格照片，每格是同一位骑手骑马奔跑的一个瞬间，前三排各六格，第四排首尾两格空白，下方印有一行小字。",
+      "source_url": "https://id.rijksmuseum.nl/200321068",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "time_motion"
+      ],
+      "summary": "等大等距的格子是秩序，格子里马腿的变化才是节奏。",
+      "today_question": "沿一排从左读到右，马腿怎样变化？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "迈布里奇（Eadweard Muybridge）用一排相机连拍一匹奔跑的马，再把照片按顺序排成格子。格子本身是最单调的重复：等大、等距、横平竖直。但沿第三排从左往右读，马腿从收拢到伸展、再收拢，变化一格一格地发生，眼睛一读就「动」了起来。第四排首尾两格空着，像乐句前后的休止。这张图能让人分清两件事：重复给了秩序，重复里的变化才给了节奏。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.12,
+                  0.17
+                ],
+                [
+                  0.86,
+                  0.17
+                ],
+                [
+                  0.86,
+                  0.74
+                ],
+                [
+                  0.12,
+                  0.74
+                ]
+              ],
+              "closed": true,
+              "label": "外框和格线把画面切成等大等距的小格。"
+            },
+            {
+              "id": "a2",
+              "type": "gaze",
+              "points": [
+                [
+                  0.18,
+                  0.54
+                ],
+                [
+                  0.3,
+                  0.54
+                ],
+                [
+                  0.42,
+                  0.54
+                ],
+                [
+                  0.54,
+                  0.54
+                ],
+                [
+                  0.66,
+                  0.54
+                ],
+                [
+                  0.78,
+                  0.54
+                ]
+              ],
+              "label": "沿第三排读：马腿从收拢到伸展。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.735,
+                0.6,
+                0.12,
+                0.13
+              ],
+              "label": "第四排末格空着，像乐句后的休止。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "delamotte-upper-gallery-1854",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "水晶宫上层回廊",
+        "en": "The Upper Gallery",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "菲利普·亨利·德拉莫特",
+          "en": "Philip Henry Delamotte",
+          "role": null,
+          "life": "1821–1889"
+        }
+      ],
+      "date": {
+        "display": "1854 年",
+        "start": 1854,
+        "end": 1854,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "photography",
+      "medium": "蛋白银盐照片（玻璃底片）",
+      "dimensions": "图像 27.5 × 23.2 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "52.639.34",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DT247693.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DT247693.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DT247693.jpg",
+        "display_w": 523,
+        "large_w": 3107,
+        "aspect": 0.837,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "褐色调照片：正面是一个巨大的铸铁圆环框架，环内可见更远处几个越来越小的圆环，脚下铺着木板通向深处，四周是钢架和脚手架。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/269621",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "同样的圆环因透视由大到小，一个套一个把眼睛吸进去。",
+      "today_question": "数一数，你能看到几个圆环？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "德拉莫特（Philip Henry Delamotte）拍的是正在搭建的水晶宫回廊。最近的铸铁圆环几乎占满画面，往里第二个、第三个越套越小，像一串回声。脚下的木板一路伸向圆环中心，把眼睛拉进深处。圆环里还有一排细柱等距竖立，是第二层重复。同样大小的圆环因为透视由大到小，这种渐变比完全等大的重复更有吸力。拍摄位置正好在中轴上，偏一点，圆环就不会这样一个套一个。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.17,
+                0.25,
+                0.68,
+                0.61
+              ],
+              "label": "最近的大圆环占满半个画面。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.52,
+                0.41,
+                0.15,
+                0.17
+              ],
+              "label": "往里的圆环越套越小，像回声。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.55,
+                  0.85
+                ],
+                [
+                  0.58,
+                  0.65
+                ],
+                [
+                  0.6,
+                  0.5
+                ]
+              ],
+              "label": "脚下木板一路引向圆环中心。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.28,
+                0.28,
+                0.22,
+                0.45
+              ],
+              "label": "环内一排细柱等距竖立，是第二层重复。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-cordoba-mezquita-786",
+      "group": null,
+      "part_label": "内景（1880–1890 年代照片）",
+      "title": {
+        "zh": "科尔多瓦大清真寺（主教座堂）",
+        "en": "Mosque–Cathedral of Córdoba",
+        "original": "Mezquita-Catedral de Córdoba"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "786–994 年（始建与三次扩建）",
+        "start": 786,
+        "end": 994,
+        "precision": "range",
+        "source_url": "https://mezquita-catedraldecordoba.es/descubre-el-monumento/la-historia/"
+      },
+      "field": "architecture",
+      "medium": null,
+      "dimensions": null,
+      "institution": null,
+      "location": "西班牙 科尔多瓦",
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP71283.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ph/web-large/DP71283.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ph/original/DP71283.jpg",
+        "display_w": 575,
+        "large_w": 2019,
+        "aspect": 1.416,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：佚名，1880–1890 年代蛋白照片，大都会艺术博物馆藏（1983.1191.32）"
+      },
+      "alt": "褐色调老照片：大厅里林立着许多圆柱，每根柱子上叠着两层拱，拱上深浅相间的条纹一层层向深处排去，尽头有一点亮光。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/263840",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true（照片）；建筑年代取自科尔多瓦主教座堂官方网站"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "柱、拱、深浅相间的拱石：交替的节奏从一行扩成一片。",
+      "today_question": "拱上的深色和浅色条纹是怎样排列的？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "这是 19 世纪末一张科尔多瓦大清真寺（Mezquita of Córdoba）内景照片。拱上的楔石深浅相间，两种颜色交替出现，是最显眼的节奏；每根柱子上叠着两层拱，下层马蹄形、上层半圆，于是交替不只在横向，也在上下。柱子一排排往深处排，越远越矮越密，最后汇到尽头一个亮点。最近的那根柱子最粗最高，是这条节奏的第一拍。站在里面的人会觉得自己置身一片柱林，而不是一条走廊：节奏从一行扩成了一片。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.47,
+                0.0,
+                0.33,
+                0.32
+              ],
+              "label": "拱上深浅相间的楔石：两种颜色交替。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.22,
+                0.18,
+                0.2,
+                0.27
+              ],
+              "label": "同一根柱子上叠着上下两层拱。"
+            },
+            {
+              "id": "a3",
+              "type": "gaze",
+              "points": [
+                [
+                  0.45,
+                  0.9
+                ],
+                [
+                  0.6,
+                  0.75
+                ],
+                [
+                  0.69,
+                  0.66
+                ]
+              ],
+              "label": "柱子越远越矮越密，眼睛被拉到尽头亮点。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.415,
+                0.38,
+                0.07,
+                0.58
+              ],
+              "label": "最近的柱子最粗最高，是节奏的第一拍。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-robe-printed-cotton-1775",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "法式长袍（印花条纹面料）",
+        "en": "Sack-Back Gown (robe à la française)",
+        "original": "Overjapon met rok (robe à la française)"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1775–1785 年",
+        "start": 1775,
+        "end": 1785,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "棉、亚麻印花面料",
+      "dimensions": null,
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "BK-15996",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/GCzvZ/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/GCzvZ/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/GCzvZ/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.672,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/GCzvZ",
+        "photo_credit": null
+      },
+      "alt": "灰色背景前，白色人台上穿着一件浅色长裙，面料上有细细的竖条纹，条纹之间散落着粉红与蓝色的小花束，裙摆向两侧撑开。",
+      "source_url": "https://id.rijksmuseum.nl/200139292",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "竖条纹在腰部收紧、在裙上散开，把廓形的收放画了出来。",
+      "today_question": "条纹在哪里收得最紧，在哪里散得最开？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "这件法式长袍（robe à la française）的面料印着细细的竖条纹，条纹之间散落着小花束。条纹从肩和胸口垂下，在腰部收得最紧，到了裙子就顺着裙撑向外斜开，像一束被放开的线。条纹把廓形的变化「画」了出来：哪里收、哪里放，看线的间距就知道。条纹之间的小花大小、方向各不相同，是规则里的变化——如果只剩条纹，会像账本；只剩小花，又会散。两者叠在一起，竖的秩序带着眼睛上下走，花又让眼睛时不时停一下。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.32,
+                  0.38
+                ],
+                [
+                  0.27,
+                  0.6
+                ],
+                [
+                  0.2,
+                  0.9
+                ]
+              ],
+              "closed": false,
+              "label": "左侧条纹从腰向下散开，顺着裙撑外斜。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.66,
+                  0.38
+                ],
+                [
+                  0.72,
+                  0.62
+                ],
+                [
+                  0.79,
+                  0.9
+                ]
+              ],
+              "closed": false,
+              "label": "右侧条纹同样向外斜开，左右对称。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.38,
+                0.3,
+                0.24,
+                0.1
+              ],
+              "label": "腰部：条纹收拢最紧的地方。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.42,
+                0.55,
+                0.12,
+                0.1
+              ],
+              "label": "条纹之间的小花束：规则里的变化。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "toorop-delftsche-slaolie-1894",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "代尔夫特色拉油海报",
+        "en": "Poster for Delft Salad Oil",
+        "original": "Delftsche Slaolie"
+      },
+      "creators": [
+        {
+          "zh": "扬·托罗普",
+          "en": "Jan Toorop",
+          "role": null,
+          "life": "1858–1928"
+        }
+      ],
+      "date": {
+        "display": "1894 年",
+        "start": 1894,
+        "end": 1894,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "graphic_design",
+      "medium": "彩色石版画",
+      "dimensions": "95 × 62.5 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "RP-P-1912-2395",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/TssYB/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/TssYB/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/TssYB/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.656,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/TssYB",
+        "photo_credit": null
+      },
+      "alt": "黄黑两色海报：顶部是一行拉长的大写字母，下方左边一名女子坐着往碗里倒油，右边一名女子站立举手，两人的长发化成大片平行的波浪线铺满背景。",
+      "source_url": "https://id.rijksmuseum.nl/200399428",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "typography"
+      ],
+      "summary": "等粗等距的发丝线铺满画面：优美的装饰节奏，却没有轻重。",
+      "today_question": "这些波浪线的粗细有变化吗？",
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "托罗普（Jan Toorop）为一家色拉油厂设计的这张海报，满眼都是线。两个女人的头发化成一束束平行的波浪线，左边那束横着流过画面，右边那束向上辐射。这些线有一个共同点：粗细几乎完全一样，间距也差不多，像用同一支笔匀速画出来的。它们很美，但没有轻重，所以读起来是装饰的节奏，而不是书写的节奏。站立女子的长袍是一条从肩垂到地的长弧，顶上的标题字母同样由拉长的等粗线组成。拿它和前面的草书比，你会更清楚提按给线带来了什么。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.03,
+                0.28,
+                0.55,
+                0.18
+              ],
+              "label": "发丝化成一束束等粗的平行波浪线。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.13,
+                0.4,
+                0.15
+              ],
+              "label": "右侧头发向上辐射，同样等粗等距。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.6,
+                  0.32
+                ],
+                [
+                  0.68,
+                  0.45
+                ],
+                [
+                  0.66,
+                  0.7
+                ],
+                [
+                  0.62,
+                  0.97
+                ]
+              ],
+              "closed": false,
+              "label": "长袍是一条从肩垂到地的长弧。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.06,
+                0.0,
+                0.88,
+                0.11
+              ],
+              "label": "标题字母也是拉长的等粗线。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mondrian-broadway-boogie-woogie-1942",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "百老汇爵士乐",
+        "en": "Broadway Boogie Woogie",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "皮特·蒙德里安",
+          "en": "Piet Mondrian",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1942–1943 年",
+        "start": 1942,
+        "end": 1943,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "127 × 127 cm",
+      "institution": {
+        "zh": "纽约现代艺术博物馆",
+        "en": "The Museum of Modern Art",
+        "url": "https://www.moma.org/"
+      },
+      "location": null,
+      "accession": "73.1943",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.moma.org/collection/works/78682",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "版权期内，MoMA 藏品页不提供开放许可，不嵌入图片"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-mondrian-broadway-boogie-woogie-1942.svg",
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "横竖线也能跳：小色块把长线切成切分音。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "蒙德里安（Piet Mondrian）晚年在纽约画了这件作品。它只有横线和竖线，按本章第一个概念，应该很静，可它是跳的。原因在线的内部：每条长线都被一串小色块切成长短不一的段，间隔不等，像爵士乐里的切分音；几块较大的色块落在格子之间，像重音。右边的示意图只画了这种结构，不是原画的配色和位置，原作请点链接到 MoMA 看。拿它和修拉的《马戏团游行》比：同样是横竖线，等距就静，切分就动。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.033,
+                  0.133
+                ],
+                [
+                  0.967,
+                  0.133
+                ]
+              ],
+              "closed": false,
+              "label": "横贯的长线被小方块切成长短不一的段。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.28,
+                0.26,
+                0.133,
+                0.113
+              ],
+              "label": "较大的色块像一记重音。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.567,
+                  0.033
+                ],
+                [
+                  0.567,
+                  0.967
+                ]
+              ],
+              "closed": false,
+              "label": "竖线上的小块间隔不等，像切分的节拍。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "fortuny-delphos-1939",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "Delphos 褶裥长裙",
+        "en": "\"Delphos\"",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "福尔图尼",
+          "en": "Fortuny",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1939 年",
+        "start": 1939,
+        "end": 1939,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、玻璃",
+      "dimensions": null,
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1977.363.14",
+      "embed": "link_only",
+      "image": null,
+      "alt": null,
+      "source_url": "https://www.metmuseum.org/art/collection/search/81599",
+      "license": {
+        "code": "copyrighted",
+        "version": null,
+        "url": null,
+        "attribution": null,
+        "note": "Met API isPublicDomain=false，无开放图片，不嵌入"
+      },
+      "derivable": false,
+      "diagram_svg": "assets/svg/w-fortuny-delphos-1939.svg",
+      "alternatives": [
+        "anon-robe-printed-cotton-1775"
+      ],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "极细密的竖褶让丝绸垂成一根柱子：线密到成了面。",
+      "today_question": null,
+      "notes": [
+        {
+          "chapter": "2.5",
+          "text": "福尔图尼（Fortuny）工作室的 Delphos 长裙用极细密的竖褶让一整块丝绸垂成柱子的形状。褶线密到一定程度，单根线就看不出来了，它们合成一种「面」的质地，像古希腊石柱的凹槽。右边的示意图只画了结构：肩部褶线最密，往下略微散开，下摆随褶起伏成波浪。原物照片仍在版权期内，请点链接到大都会艺术博物馆的藏品页看。和上一件长袍比：一个用印出来的条纹，一个用真实的褶，线的方向相同，都把身体拉长。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.35,
+                0.06,
+                0.3,
+                0.25
+              ],
+              "label": "肩部褶线最密，几乎连成一片。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.3,
+                  0.917
+                ],
+                [
+                  0.5,
+                  0.928
+                ],
+                [
+                  0.7,
+                  0.917
+                ]
+              ],
+              "closed": false,
+              "label": "下摆随褶线起伏成波浪。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.45,
+                  0.061
+                ],
+                [
+                  0.45,
+                  0.928
+                ]
+              ],
+              "closed": false,
+              "label": "每条褶线从肩直落到脚，把身体拉长。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "seurat-circus-sideshow-1887",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "马戏团游行",
+        "en": "Circus Sideshow (Parade de cirque)",
+        "original": "Parade de cirque"
+      },
+      "creators": [
+        {
+          "zh": "乔治·修拉",
+          "en": "Georges Seurat",
+          "role": null,
+          "life": "1859–1891"
+        }
+      ],
+      "date": {
+        "display": "1887–1888 年",
+        "start": 1887,
+        "end": 1888,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "99.7 × 149.9 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "61.101.17",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP375450_cropped.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP375450_cropped.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP375450_cropped.jpg",
+        "display_w": 600,
+        "large_w": 3920,
+        "aspect": 1.496,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "夜色中的舞台前：一名戴尖帽的乐手站在中央吹奏，左边三人站在栏杆后，右边站着两人，画面顶上一排灯饰，最下方是一排观众的后脑剪影。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437654",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "composition"
+      ],
+      "summary": "横的栏杆、竖的人、等距的灯：横竖线造出凝固的静。",
+      "today_question": "画面里横线多还是竖线多？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-robe-brocade-1765",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "法式长袍（金银线织锦）",
+        "en": "Sack-Back Gown with a Half Skirt (robe à la française)",
+        "original": "Overjapon met halve rok (robe à la française)"
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1765–1775 年",
+        "start": 1765,
+        "end": 1775,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "fashion",
+      "medium": "丝、金银线、亚麻",
+      "dimensions": null,
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "BK-NM-8432",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/LlkpL/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/LlkpL/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/LlkpL/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.849,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/LlkpL",
+        "photo_credit": null
+      },
+      "alt": "灰色背景前，白色人台上穿着一件米色织锦长裙，裙撑把两侧撑得极宽，裙面上散布着弯曲的花枝和深色叶片，前襟中间有两道竖向的褶边。",
+      "source_url": "https://id.rijksmuseum.nl/200139415",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "form_space"
+      ],
+      "summary": "宽阔的裙撑上花枝四散，眼睛在花与花之间横向停留。",
+      "today_question": "裙面上的花枝往哪些方向伸展？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "rembrandt-cottage-among-trees-1645",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "林间农舍",
+        "en": "Cottage among Trees",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "伦勃朗",
+          "en": "Rembrandt (Rembrandt van Rijn)",
+          "role": null,
+          "life": "1606–1669"
+        }
+      ],
+      "date": {
+        "display": "约 1645–1655 年",
+        "start": 1645,
+        "end": 1655,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸本钢笔棕色墨水、毛笔淡彩，纸面施棕色底",
+      "dimensions": "17.1 × 27.6 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "29.100.939",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP832659.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/dp/web-large/DP832659.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/dp/original/DP832659.jpg",
+        "display_w": 600,
+        "large_w": 2000,
+        "aspect": 1.587,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "棕色墨水画：一座茅草顶小屋藏在一丛高树后面，左右各有一段木栅栏，前景是一条空地上的小路，上方大片纸面空着。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/337491",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm"
+      ],
+      "summary": "几种性格不同的线，概括出屋子、树和空气。",
+      "today_question": null,
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

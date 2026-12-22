@@ -1,0 +1,1342 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "giovannidipaolo-creation-1445",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "创世与逐出乐园",
+        "en": "The Creation of the World and the Expulsion from Paradise",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "乔瓦尼·迪·保罗",
+          "en": "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+          "role": null,
+          "life": "1398–1482"
+        }
+      ],
+      "date": {
+        "display": "1445 年",
+        "start": 1445,
+        "end": 1445,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "木板蛋彩、金",
+      "dimensions": "46.4 × 52.1 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "1975.1.31",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-40104-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-40104-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/rl/original/DP-40104-001.jpg",
+        "display_w": 600,
+        "large_w": 4000,
+        "aspect": 1.124,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "左上方一位白须老人从天上俯身伸手，指向下方一个由蓝、白、红色同心圆组成的大圆盘；右侧果树下，一个带翅膀的人把两个裸体的人推向右边，整个画面布满细裂纹。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/458971",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "color"
+      ],
+      "summary": "蛋彩一笔挨一笔排出平而亮的颜色，金箔上刻着放射线，整幅布满细裂纹。",
+      "today_question": "同心圆的色带之间，边界是硬的还是晕开的？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "这块木板只有 46.4 × 52.1 厘米，是可以放在桌上凑近看的尺寸。先看左边那个巨大的同心圆：蓝、白、绿、红一圈一圈平涂下去，每条色带边界干净，颜色不往旁边晕。这是{{term tempera|蛋彩}}（tempera）的脾气：用蛋黄调的颜料干得极快，没法像油彩那样在画面上慢慢揉开，只能一笔挨一笔排。打开大图放大右边的天使和亚当，人体的明暗正是用很细的短笔一道道排出来的。再看左上角上帝的头后：那一片不是黄颜料，是贴上去的金箔，上面还刻着一圈放射状的细线，光一变它就闪。最后，整个画面布满碎瓷一样的细裂纹，颜料层和底下的白底一起老了。这张裂纹网在缩略图上几乎看不见，在大图上清清楚楚。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.04,
+                0.3,
+                0.26
+              ],
+              "label": "金箔上刻出放射细线，和颜料的哑光不同"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.07,
+                0.36,
+                0.55,
+                0.58
+              ],
+              "label": "同心圆一圈圈平涂，色带边界干净，不互相晕开"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.61,
+                0.42,
+                0.35,
+                0.3
+              ],
+              "label": "人体明暗用细笔一道道排出，放大才看得到笔路"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.24,
+                0.18,
+                0.14
+              ],
+              "label": "细裂纹像网一样布满画面，是颜料层与白底老化的痕迹"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vaneyck-crucifixion-last-judgment-1436",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "耶稣受难；最后的审判",
+        "en": "The Crucifixion; The Last Judgment",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "扬·凡·艾克",
+          "en": "Jan van Eyck",
+          "role": null,
+          "life": "约 1390–1441"
+        }
+      ],
+      "date": {
+        "display": "约 1436–1438 年",
+        "start": 1436,
+        "end": 1438,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "油彩（原画于木板，后转移到画布）",
+      "dimensions": "每扇 56.5 × 19.7 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "33.92ab",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/LC-33_92ab-Primary_Temp.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/LC-33_92ab-Primary_Temp.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/LC-33_92ab-Primary_Temp.jpg",
+        "display_w": 522,
+        "large_w": 3342,
+        "aspect": 0.835,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "两块并排的竖长画板，各有红色外框与金色内框：左块上方是三个十字架和远山，下方挤满骑马和站立的人群；右块上方是坐在天上的人物和成排的圣徒，下方是一具骷髅张开翅膀，底下黑暗中挤满扭曲的人体。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436282",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "color"
+      ],
+      "summary": "两块窄板上挤着上百个人，油彩一层层透明罩染，暗处仍透出颜色。",
+      "today_question": "左下角那件深蓝斗篷，暗处是黑的还是深蓝的？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "两块窄板，每块 56.5 × 19.7 厘米，比一本杂志高一点、窄一半，上面却挤着上百个人物。凡·艾克（Jan van Eyck）用的是油彩。油干得慢，可以把一层很薄的透明色盖在另一层上，下面的颜色从上一层里透出来，这叫{{term glazing|罩染}}（glazing）。左下角圣母的深蓝斗篷、右上方基督的红袍都是这样叠出来的：暗处不是一团黑，而是能看进去的深蓝和深红。再看左板上方的远山，颜色一路变淡变冷，边缘柔和地化进天空——油彩能融边，这和上一件蛋彩的硬边正好对照。这种密度在缩略图上只是一团斑斓，一定要打开大图一格一格看。大都会博物馆记载，这两块画原本画在木板上，后来被转移到画布上。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.09,
+                0.34,
+                0.36,
+                0.33
+              ],
+              "label": "不到 60 厘米高的板上挤着几十个人，每张脸都画到"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.08,
+                0.73,
+                0.18,
+                0.17
+              ],
+              "label": "深蓝斗篷一层层透明罩染，暗处仍透出颜色"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.68,
+                0.13,
+                0.17,
+                0.13
+              ],
+              "label": "红袍的深红靠多层透明油彩叠出"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.09,
+                0.08,
+                0.36,
+                0.22
+              ],
+              "label": "远山渐淡渐冷，边缘融进天空"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "homer-natural-bridge-1901",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "百慕大天然桥",
+        "en": "Natural Bridge, Bermuda",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "温斯洛·霍默",
+          "en": "Winslow Homer",
+          "role": null,
+          "life": "1836–1910"
+        }
+      ],
+      "date": {
+        "display": "约 1901 年",
+        "start": 1901,
+        "end": 1901,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "白色布纹纸上水彩、石墨",
+      "dimensions": "36.7 × 53.3 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "10.228.12",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21452-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21452-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ad/original/DP-21452-001.jpg",
+        "display_w": 599,
+        "large_w": 4000,
+        "aspect": 1.43,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "上半部是灰色天空下大片蓝绿色的海，下半部是一块浅色的层层岩石，左下角岩石中间有一个拱洞，透出下面的蓝色海水，右下角有深色和红色的礁石。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/11129",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "light"
+      ],
+      "summary": "透明水彩不能后加白：岩石最亮处就是白纸本身。",
+      "today_question": "岩石最亮的地方，是涂了白色，还是没上色？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "温斯洛·霍默（Winslow Homer）这张百慕大海边写生只有 36.7 × 53.3 厘米。透明水彩有一条死规矩：白不能后加，只能留。所以画家下笔之前就得决定哪里最亮。看前景那块岩石：最亮的地方几乎就是白纸，只罩了极淡的一点粉和灰；岩层的阴影是一笔笔压上去的深色，边缘留着水渍干后的深线。左下角的拱洞里，一笔蓝铺下去就是海水，不再修改。上方的大片海面是湿湿地刷开的，深浅全靠水分多少。透明色越叠越暗，所以右下角的深色礁石要叠两三层。写过小楷的人都知道，一笔下去改不了——水彩也是这样，留下的每一道水痕都是当时的决定。拿它和下一件书页上的不透明颜料比：一个靠纸透光，一个靠颜料把纸盖住。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.52,
+                0.6,
+                0.18
+              ],
+              "label": "岩面最亮处几乎是白纸本身，只罩了极淡的色"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.05,
+                0.74,
+                0.2,
+                0.21
+              ],
+              "label": "拱洞里的蓝一笔铺下，边缘留着水渍干后的深线"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.19,
+                0.96,
+                0.35
+              ],
+              "label": "海面湿湿地刷开，深浅靠水分多少"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.6,
+                0.55,
+                0.35,
+                0.15
+              ],
+              "label": "深色礁石叠了几层透明色，越叠越暗"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "mirmusavvir-white-div-1522",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "鲁斯塔姆的第七关：杀死白魔（《列王纪》第 124 页）",
+        "en": "Rustam's seventh course: He kills the White Div, folio 124 from a Shah-nama (Book of Kings) of Firdausi",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "米尔·穆萨维尔（传）",
+          "en": "Mir Musavvir",
+          "role": "画家（传）",
+          "life": "约 1510–1555"
+        },
+        {
+          "zh": "阿卜杜勒·瓦哈卜（传）",
+          "en": "Abd al-Vahhab",
+          "role": "画家（传）",
+          "life": null
+        },
+        {
+          "zh": "菲尔多西",
+          "en": "Firdausi",
+          "role": "文本作者",
+          "life": "约 934–1020"
+        }
+      ],
+      "date": {
+        "display": "1522–1537 年",
+        "start": 1522,
+        "end": 1537,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸本树胶调和颜料（gum tempera）、墨、金、银",
+      "dimensions": "书页 47.5 × 32.2 cm；画面 28.4 × 18.5 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1988.96.a",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1988.96.a/1988.96.a_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1988.96.a/1988.96.a_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1988.96.a/1988.96.a_print.jpg",
+        "display_w": 609,
+        "large_w": 2320,
+        "aspect": 0.682,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一张米黄色书页，中间偏右是一块画面：上下各有几行竖栏排列的文字，中间是紫、粉、青、金色的山石围着一个黑色的洞，洞里两个人物扭打在一起；左边的山石和树伸出画框长进页边，右下角一匹马站在框外。",
+      "source_url": "https://clevelandart.org/art/1988.96.a",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "texture"
+      ],
+      "summary": "一页书上的画：不透明颜料平铺，山石越过画框长进页边。",
+      "today_question": "哪些东西越过了画框线，长到了页边空白里？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "这是一页书。纸页 47.5 × 32.2 厘米，画只占中间一块，上下各有几行抄写的诗句。它出自为萨法维王朝的塔赫马斯普国王（Shah Tahmasp）制作的一部《列王纪》（Shahnama），克利夫兰艺术博物馆说全书配了 259 幅画，是捧在手里一页页翻着看的。颜料用树胶调和，是不透明的，能把纸完全盖住：紫、粉、青、金的山石一块块平铺，边缘清楚，和上一件透明水彩的水痕截然不同。再看左边：山石和树越过了画框线，长进页边的空白里，右下角那匹马也站在框外。主角鲁斯塔姆（Rustam）和白魔在中间的黑洞里扭打，连人带魔只有几厘米长。这样的画即使在展柜里也要贴近看；在屏幕上，先提醒自己它真正有多大。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.34,
+                0.23,
+                0.55,
+                0.12
+              ],
+              "label": "上下是抄写的诗行，画只是书页的一部分"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.17,
+                0.32,
+                0.17,
+                0.4
+              ],
+              "label": "山石和树越出画框，长进页边空白"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.25,
+                0.6,
+                0.45,
+                0.13
+              ],
+              "label": "紫、粉、青的山石颜色不透明，把纸盖住"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.47,
+                0.52,
+                0.24,
+                0.11
+              ],
+              "label": "扭打的两个主角在原作上只有几厘米长"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "anon-boscoreale-cubiculum-bc50",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "博斯科雷亚莱别墅卧室",
+        "en": "Cubiculum (bedroom) from the Villa of P. Fannius Synistor at Boscoreale",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "佚名",
+          "en": "Unknown",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约公元前 50–前 40 年",
+        "start": -50,
+        "end": -40,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "湿壁画",
+      "dimensions": "265.4 × 334 × 583.9 cm（整间房）",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "03.14.13a–g",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/gr/web-large/DP143704.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/gr/web-large/DP143704.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/gr/original/DP143704.jpg",
+        "display_w": 599,
+        "large_w": 3855,
+        "aspect": 1.038,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": "照片：大都会艺术博物馆"
+      },
+      "alt": "一间拱顶的长方形小房间，正面墙中间开着一扇格子窗，三面墙上画满红色柱子、楼阁、岩石和花园，下部是画成石板的墙裙，地面是白色带黑边的。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/247017",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "form_space",
+        "color"
+      ],
+      "summary": "画不挂在墙上，画就是墙：一整间用湿壁画包起来的卧室。",
+      "today_question": "墙上哪根柱子是画的？你怎么分辨出来？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "这不是一幅挂在墙上的画，而是一整间房：古罗马博斯科雷亚莱（Boscoreale）一座别墅里的卧室，三个方向分别约 2.7、3.3、5.8 米，如今在大都会博物馆里可以走进去。墙上的柱子、楼阁、岩石和花园，都是用{{term fresco|湿壁画}}（fresco）画上去的：趁墙面灰泥还湿的时候上色，颜料随灰泥一起变硬，成了墙的一部分。所以颜色是哑光的，没有油画那种反光；墙角就是画的边，墙裙被画成一块块石板。站在房间中间，左右两面墙同时进入余光，画里的建筑像真的一层层往远处退。照片只能从门口拍一张，你看不到被画包围的感觉——这正是它和一幅挂起来的画最大的不同：它的尺幅就是这间房。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.26,
+                0.35,
+                0.51,
+                0.31
+              ],
+              "label": "背墙的风景与建筑直接画在灰泥上，和墙是一体的"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.16,
+                0.23,
+                0.64
+              ],
+              "label": "侧墙画满柱子和楼阁，墙角就是画的边"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.56,
+                0.35,
+                0.05,
+                0.31
+              ],
+              "label": "画出来的红柱子，和房间真实的转角并排"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.25,
+                0.66,
+                0.52,
+                0.13
+              ],
+              "label": "墙裙画成石板，颜色哑光，没有油画的反光"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "berlinghiero-virgin-saints-1225",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣母子与圣徒（三联画）",
+        "en": "Virgin and Child with Saints",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "贝林吉耶罗",
+          "en": "Berlinghiero",
+          "role": null,
+          "life": "卒于 1242 年前"
+        }
+      ],
+      "date": {
+        "display": "约 1230 年代",
+        "start": 1225,
+        "end": 1235,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "杨木板蛋彩、金（三联可折叠祭坛画）",
+      "dimensions": "合计 42.6 × 51.5 cm；中板 42.8 × 27 cm；左翼 42.5 × 12.5 cm；右翼 42.4 × 12 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1966.237",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1966.237/1966.237_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1966.237/1966.237_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1966.237/1966.237_print.jpg",
+        "display_w": 750,
+        "large_w": 3400,
+        "aspect": 1.194,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "三块金底木板并排：中间一块较宽，画着披深蓝头巾的女子紧抱一个孩子，上方两角各有一个带翅膀的小人；左右两块窄板各分上下两格，画着十字架上的人、坐在椭圆光环里的人和几位站立的人物。",
+      "source_url": "https://clevelandart.org/art/1966.237",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "color"
+      ],
+      "summary": "合起来能带走的小祭坛：金底、蛋彩、长线条，是跪在跟前看的尺度。",
+      "today_question": "中间和两侧的木板之间，你能找到连接它们的东西吗？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "贝林吉耶罗（Berlinghiero）是最早留下名字的意大利画家之一。这件三联画打开后只有 42.6 × 51.5 厘米：中间一块，两侧各一块窄板，用铰链连着，可以合上带走。克利夫兰艺术博物馆说它是为家中或私人小礼拜堂做的——所以它的尺度是一个人跪在跟前、伸手可及的尺度。背景铺满金箔，换个角度看，金会忽明忽暗；颜色是{{term tempera|蛋彩}}，平而亮。圣母的脸、手和衣边都用长而流畅的线勾出轮廓，粗细变化不大，像写字时一口气拉出的长笔。侧翼上的圣徒只有几厘米高，必须凑近才看得清。屏幕把它放得和一幅几米高的祭坛画一样大，你要自己把它缩回到桌面大小去想。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.24,
+                0.02,
+                0.03,
+                0.95
+              ],
+              "label": "两侧窄板用铰链连在中板上，可以合起来带走"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.27,
+                0.05,
+                0.48,
+                0.17
+              ],
+              "label": "金箔铺满背景，换个角度金会忽明忽暗"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.4,
+                0.2,
+                0.2,
+                0.27
+              ],
+              "label": "脸和手的轮廓用长而流畅的线勾出"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.77,
+                0.53,
+                0.22,
+                0.43
+              ],
+              "label": "侧翼人物只有几厘米高，要凑近才看得清"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "vangogh-self-portrait-1887",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "自画像",
+        "en": "Self-portrait",
+        "original": "Zelfportret"
+      },
+      "creators": [
+        {
+          "zh": "文森特·凡·高",
+          "en": "Vincent van Gogh",
+          "role": null,
+          "life": "1853–1890"
+        }
+      ],
+      "date": {
+        "display": "1887 年",
+        "start": 1887,
+        "end": 1887,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "纸板油画",
+      "dimensions": "42 × 34 cm",
+      "institution": {
+        "zh": "荷兰国立博物馆",
+        "en": "Rijksmuseum",
+        "url": "https://www.rijksmuseum.nl/"
+      },
+      "location": null,
+      "accession": "SK-A-3262",
+      "embed": "image",
+      "image": {
+        "thumb": "https://iiif.micr.io/bTpft/full/500,/0/default.jpg",
+        "display": "https://iiif.micr.io/bTpft/full/1280,/0/default.jpg",
+        "large": "https://iiif.micr.io/bTpft/full/2560,/0/default.jpg",
+        "display_w": 1280,
+        "large_w": 2560,
+        "aspect": 0.807,
+        "region": null,
+        "seek": null,
+        "iiif": "https://iiif.micr.io/bTpft",
+        "photo_credit": null
+      },
+      "alt": "一个戴灰色毡帽、留红褐色胡子的男人正面看着观者，背景是斜向排列的蓝色短笔触，他穿着由红、绿、蓝小色点组成的棕色外套。",
+      "source_url": "https://id.rijksmuseum.nl/200109794",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Rijksmuseum 图片许可 URL 为 PDM 1.0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "texture",
+        "line_rhythm"
+      ],
+      "summary": "远看是一张盯着你的脸，近看散成一根根有方向的短笔。",
+      "today_question": "背景里的短笔，大多朝哪个方向斜？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "凡·高（Vincent van Gogh）1887 年在巴黎画了这张自画像，画在一块 42 × 34 厘米的纸板上，比一张 A3 纸稍大。离屏幕远一点，它是一张紧盯着你的脸；凑近，它散成一根根短笔。背景的蓝色短笔几乎全朝一个方向斜着排，像风；脸上的笔触顺着额头、眉骨、颧骨的转折走，笔的方向本身就在塑造形体；外套是一颗颗红、绿、蓝的小点，近看分不出是什么。画面边缘有几处颜料没盖满，露出底子的浅色。屏幕最容易把这些笔压平：颜料的厚度、起笔落笔时堆起的小棱，都只剩下颜色。用看字的眼光看它会很顺手——每一笔从哪里起、往哪里走、在哪里收，都清清楚楚。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.0,
+                0.0,
+                0.29,
+                0.26
+              ],
+              "label": "背景短笔斜着排，方向一致，像风"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.28,
+                0.32,
+                0.43,
+                0.2
+              ],
+              "label": "脸上的笔触顺着额头和颧骨的转折走"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.2,
+                0.72,
+                0.76,
+                0.27
+              ],
+              "label": "外套是一颗颗彩色短点，近看分不出是什么"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.88,
+                0.0,
+                0.12,
+                0.07
+              ],
+              "label": "边缘有颜料没盖满，露出底子的浅色"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "durer-salvator-mundi-1505",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "救世主",
+        "en": "Salvator Mundi",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "阿尔布雷希特·丢勒",
+          "en": "Albrecht Dürer",
+          "role": null,
+          "life": "1471–1528"
+        }
+      ],
+      "date": {
+        "display": "约 1505 年",
+        "start": 1505,
+        "end": 1505,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "椴木板油画",
+      "dimensions": "58.1 × 47 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "32.100.64",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-38479-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-38479-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP-38479-001.jpg",
+        "display_w": 508,
+        "large_w": 3253,
+        "aspect": 0.813,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "绿色背景前，一个长发男子半身像，右手举起两指，左手托着一个透明圆球；他身穿蓝袍、披红斗篷，衣服颜色饱满，脸和手却几乎没有肤色，只有灰色的细线。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436243",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "line_rhythm",
+        "texture"
+      ],
+      "summary": "没画完的油画：脸和手停在细线底稿，衣服已经上了好几层色。",
+      "today_question": "这张脸上有肤色吗？明暗是用什么做出来的？",
+      "notes": [
+        {
+          "chapter": "4.2",
+          "text": "丢勒（Albrecht Dürer）这幅《救世主》（Salvator Mundi）没有画完，正好让人看见一幅油画是怎样一层层长出来的。椴木板，58.1 × 47 厘米。看脸：没有肤色，只有白底上用细笔排出的线——交叉的细线排出眼窝、鼻翼和胡须的明暗，这就是用{{term hatching|排线}}画的底稿。举起的那只手也停在这一步。再看右边的红斗篷和左边的蓝袍：已经上了好几层颜色，有厚重的暗部和发亮的褶边。完成度相差这么大，顺序就读出来了：先用线把形和明暗定下，再一层层上色。画完的作品里，这些底稿都被盖在下面，要用红外线才看得见——大都会博物馆就为这幅画拍过红外反射图。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.31,
+                0.1,
+                0.3,
+                0.3
+              ],
+              "label": "脸只有底稿：细线交叉排出明暗，底下是白底"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.36,
+                0.46,
+                0.16,
+                0.29
+              ],
+              "label": "举起的手也停在素描阶段，没上肤色"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.55,
+                0.35,
+                0.43,
+                0.61
+              ],
+              "label": "红斗篷已上了好几层色，和脸的完成度完全不同"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "bonheur-horse-fair-1852",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "马市",
+        "en": "The Horse Fair",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "罗莎·博纳尔",
+          "en": "Rosa Bonheur",
+          "role": null,
+          "life": "1822–1899"
+        }
+      ],
+      "date": {
+        "display": "1852–1855 年",
+        "start": 1852,
+        "end": 1855,
+        "precision": "range",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "244.5 × 506.7 cm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "87.25",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23550-001.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23550-001.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP-23550-001.jpg",
+        "display_w": 599,
+        "large_w": 4000,
+        "aspect": 1.958,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "金色画框里一幅很宽的画：一群白色、棕色和黑色的马从左向右奔腾，几个人骑在马上或在地上牵马，背景是一排树和阴云的天空，地面尘土飞扬。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/435702",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "time_motion",
+        "composition"
+      ],
+      "summary": "马群横着涌过画面，原作宽五米多，要后退才装得进眼睛。",
+      "today_question": "马群朝哪个方向走？你的眼睛跟着走了多远？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "hilliard-young-man-1588",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "青年像（可能为埃塞克斯伯爵罗伯特·德弗罗）",
+        "en": "Portrait of a Young Man, Probably Robert Devereux (1566–1601), Second Earl of Essex",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "尼古拉斯·希利亚德",
+          "en": "Nicholas Hilliard",
+          "role": null,
+          "life": "约 1547–1619"
+        }
+      ],
+      "date": {
+        "display": "1588 年",
+        "start": 1588,
+        "end": 1588,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "羊皮纸，贴于卡纸",
+      "dimensions": "椭圆 40 × 33 mm",
+      "institution": {
+        "zh": "大都会艺术博物馆",
+        "en": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/"
+      },
+      "location": null,
+      "accession": "35.89.4",
+      "embed": "image",
+      "image": {
+        "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP327706.jpg",
+        "display": "https://images.metmuseum.org/CRDImages/ep/web-large/DP327706.jpg",
+        "large": "https://images.metmuseum.org/CRDImages/ep/original/DP327706.jpg",
+        "display_w": 529,
+        "large_w": 3263,
+        "aspect": 0.848,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "灰色背景上一个椭圆形金属框，顶上有一个挂环，框里是蓝底上一位卷发青年的胸像，他戴着白色蕾丝领，头两侧有金色的花体文字。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436649",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "Met Open Access：isPublicDomain=true"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "texture"
+      ],
+      "summary": "可以戴在身上的肖像：蓝底、金字、蕾丝领，细得看不见笔。",
+      "today_question": "顶上那个挂环说明了这件东西的什么？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "memmi-madonna-child-1350",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "圣母子",
+        "en": "Madonna and Child",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "利波·梅米",
+          "en": "Lippo Memmi",
+          "role": null,
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "约 1350 年",
+        "start": 1350,
+        "end": 1350,
+        "precision": "circa",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "杨木板蛋彩、金",
+      "dimensions": "71.3 × 44 cm（不含框）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1952.110",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1952.110/1952.110_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1952.110/1952.110_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1952.110/1952.110_print.jpg",
+        "display_w": 563,
+        "large_w": 2144,
+        "aspect": 0.63,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "尖拱形的金色木板上，一位披深蓝斗篷的女子抱着一个穿浅色衣服的孩子，两人头后各有一圈带花纹的金色光环，孩子手里拿着一卷写字的纸，背景整片是金色，布满细裂纹。",
+      "source_url": "https://clevelandart.org/art/1952.110",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "texture"
+      ],
+      "summary": "金底上的圣母子：光环有压印花纹，深蓝斗篷平平地铺开。",
+      "today_question": "两圈光环的边上，你看到什么花纹？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "sargent-austrian-tyrol-1911",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "在奥地利蒂罗尔",
+        "en": "In Austrian Tyrol",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "约翰·辛格·萨金特",
+          "en": "John Singer Sargent",
+          "role": null,
+          "life": "1856–1925"
+        }
+      ],
+      "date": {
+        "display": "1911 年",
+        "start": 1911,
+        "end": 1911,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "水彩、少量石墨",
+      "dimensions": "29.9 × 45.2 cm",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1921.1734",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1921.1734/1921.1734_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1921.1734/1921.1734_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1921.1734/1921.1734_print.jpg",
+        "display_w": 1263,
+        "large_w": 3400,
+        "aspect": 1.484,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "前景是两间石头小屋的屋顶和墙，中景是一片绿色山坡，远处有一座白色雪山，蓝天上飘着一朵白云。",
+      "source_url": "https://clevelandart.org/art/1921.1734",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "texture"
+      ],
+      "summary": "山间小屋的写生：云、雪、屋顶上的白，都是留出来的纸。",
+      "today_question": "画里最白的三处在哪里？它们是涂上去的吗？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "reni-adoration-magi-1642",
+      "group": null,
+      "part_label": null,
+      "title": {
+        "zh": "三王来拜",
+        "en": "Adoration of the Magi",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "圭多·雷尼",
+          "en": "Guido Reni",
+          "role": null,
+          "life": "1575–1642"
+        }
+      ],
+      "date": {
+        "display": "1642 年",
+        "start": 1642,
+        "end": 1642,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "painting",
+      "medium": "布面油画",
+      "dimensions": "367.3 × 268.6 cm（不含框）",
+      "institution": {
+        "zh": "克利夫兰艺术博物馆",
+        "en": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/"
+      },
+      "location": null,
+      "accession": "1969.132",
+      "embed": "image",
+      "image": {
+        "thumb": "https://openaccess-cdn.clevelandart.org/1969.132/1969.132_web.jpg",
+        "display": "https://openaccess-cdn.clevelandart.org/1969.132/1969.132_web.jpg",
+        "large": "https://openaccess-cdn.clevelandart.org/1969.132/1969.132_print.jpg",
+        "display_w": 646,
+        "large_w": 1829,
+        "aspect": 0.723,
+        "region": null,
+        "seek": null,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "上端拱形的高大画面：左边一位女子抱着婴儿坐在棚屋前，几个人跪拜献礼，右边站着一位披红斗篷、手持金杯的人，左上方的棚屋和右下角的几个人物颜色很淡，只有灰褐色的形。",
+      "source_url": "https://clevelandart.org/art/1969.132",
+      "license": {
+        "code": "CC0",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": null,
+        "note": "CMA Open Access：share_license_status=CC0"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "color",
+        "light"
+      ],
+      "summary": "一幅没画完的大祭坛画：有的人物色彩饱满，有的只剩灰底和单色的形。",
+      "today_question": "哪几处只有灰褐色的形，还没上颜色？",
+      "notes": [],
+      "verified": "2026-11-25",
+      "verified_by": null
+    }
+  ]
+}

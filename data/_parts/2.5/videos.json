@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-asian-art-appreciating-calligraphy",
+      "title": {
+        "zh": "欣赏中国书法",
+        "original": "Appreciating Chinese Calligraphy"
+      },
+      "channel": "Asian Art Museum",
+      "channel_url": "https://www.youtube.com/@AsianArtMuseum",
+      "kind": "museum",
+      "youtube_id": "MEN0CzGv5-Y",
+      "url": "https://www.youtube.com/watch?v=MEN0CzGv5-Y",
+      "start": 0,
+      "end": null,
+      "duration": 242,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 4 分钟，从头看：留意讲解怎样从笔画的轻重和速度读一幅字，对照本章的提按与枯湿。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-met-van-gogh-cypresses-tour",
+      "title": {
+        "zh": "梵高的柏树：展览导览",
+        "original": "Exhibition Tour—Van Gogh's Cypresses | Met Exhibitions"
+      },
+      "channel": "The Met",
+      "channel_url": "https://www.youtube.com/@metmuseum",
+      "kind": "museum",
+      "youtube_id": "BdHpql-5qRs",
+      "url": "https://www.youtube.com/watch?v=BdHpql-5qRs",
+      "start": 0,
+      "end": null,
+      "duration": 1013,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "全片约 17 分钟，从头看：留意柏树卷曲的笔触在油画和芦苇笔素描里怎样一圈圈重复成节奏。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

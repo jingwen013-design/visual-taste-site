@@ -1,0 +1,29 @@
+---
+// C-Credit 署名行：作者 · 作品名[ · part_label] · 年代 · 收藏机构 · [photo_credit · ]许可 ↗ · 来源 ↗
+import { creatorLine } from '../lib/data';
+import { licenseLabel, sourceLabel } from '../lib/credit';
+
+interface Props { w: any; collapsed?: boolean; open?: boolean }
+const { w, collapsed = false, open = false } = Astro.props;
+const L = w.license || {};
+const byAttr = (L.code === 'CC-BY' || L.code === 'CC-BY-SA') && L.attribution;
+const author = byAttr ? L.attribution : creatorLine(w);
+let inst: string | null = w.institution?.zh || null;
+if (!inst) inst = w.field === 'architecture' ? (w.location || null) : w.field === 'film' ? null : '收藏机构未载，见来源页';
+const cropped = w.image?.region && (L.code === 'CC-BY' || L.code === 'CC-BY-SA') ? '（经裁切）' : '';
+const lic = licenseLabel(L);
+---
+{collapsed ? (
+  <details class="src" data-pagefind-ignore open={open} data-credit>
+    <summary><span aria-hidden="true">ⓘ</span> 来源与许可 <small>（展开会看到作者和作品名）</small></summary>
+    <p class="credit" data-pagefind-ignore>
+      {author} · {w.title.zh}{w.part_label && ` · ${w.part_label}`} · {w.date?.display}{inst && ` · ${inst}`} · {w.image?.photo_credit && `${w.image.photo_credit} · `}
+      {L.url ? <a href={L.url} target="_blank" rel="noopener license">{lic} ↗</a> : <span>{lic}</span>}{cropped} · <a href={w.source_url} target="_blank" rel="noopener">{sourceLabel(w.source_url)} ↗</a>
+    </p>
+  </details>
+) : (
+  <p class="credit" data-pagefind-ignore>
+    {author} · {w.title.zh}{w.part_label && ` · ${w.part_label}`} · {w.date?.display}{inst && ` · ${inst}`} · {w.image?.photo_credit && `${w.image.photo_credit} · `}
+    {L.url ? <a href={L.url} target="_blank" rel="noopener license">{lic} ↗</a> : <span>{lic}</span>}{cropped} · <a href={w.source_url} target="_blank" rel="noopener">{sourceLabel(w.source_url)} ↗</a>
+  </p>
+)}

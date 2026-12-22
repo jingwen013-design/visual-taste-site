@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-smarthistory-pantheon",
+      "title": {
+        "zh": "万神殿",
+        "original": "The Pantheon"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "video_essay",
+      "youtube_id": "KaY8zqYfQI0",
+      "url": "https://www.youtube.com/watch?v=KaY8zqYfQI0",
+      "start": 0,
+      "end": null,
+      "duration": 512,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "跟着镜头从广场走进门廊、再进入圆厅：留意那一刻尺度和光怎样一下子变了，然后找圆孔投下的光落在哪里。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-smarthistory-guggenheim",
+      "title": {
+        "zh": "古根海姆美术馆",
+        "original": "Frank Lloyd Wright, Solomon R. Guggenheim Museum"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "video_essay",
+      "youtube_id": "JVm-ePTIKR4",
+      "url": "https://www.youtube.com/watch?v=JVm-ePTIKR4",
+      "start": 0,
+      "end": null,
+      "duration": 433,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "看镜头沿坡道走动时，对面的栏板、天窗和人怎样一直在视野里：展线就是流线。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-smarthistory-kimbell",
+      "title": {
+        "zh": "金贝尔美术馆的建筑",
+        "original": "Louis I. Kahn's Kimbell Art Museum Building"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "video_essay",
+      "youtube_id": "nLRQYvAtcYU",
+      "url": "https://www.youtube.com/watch?v=nLRQYvAtcYU",
+      "start": 0,
+      "end": null,
+      "duration": 509,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "留意拱顶正中那道缝和下面的弯板，以及镜头经过时拱面亮度几乎不变。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

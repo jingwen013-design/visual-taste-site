@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360">
+  <title>一个上窄下略宽的细长柱状轮廓，内部布满竖向细线：肩部线条最密，向下逐渐略微散开，底边呈轻微波浪起伏</title>
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M70 20 L130 20 L136 60 L140 330 Q100 340 60 330 L64 60 Z" stroke-width="2"/>
+    <g stroke-width="1">
+      <path d="M74 22 L70 330"/><path d="M78 22 L75 331"/><path d="M82 22 L80 332"/><path d="M86 22 L85 333"/><path d="M90 22 L90 334"/><path d="M94 22 L95 334"/><path d="M98 22 L100 335"/><path d="M102 22 L105 335"/><path d="M106 22 L110 334"/><path d="M110 22 L115 334"/><path d="M114 22 L120 333"/><path d="M118 22 L125 332"/><path d="M122 22 L130 331"/><path d="M126 22 L135 330"/>
+    </g>
+    <path d="M60 330 Q70 324 80 332 T100 334 T120 332 T140 330" stroke="#D9822B" stroke-width="2"/>
+  </g>
+</svg>

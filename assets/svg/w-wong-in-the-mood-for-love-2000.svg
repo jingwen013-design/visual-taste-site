@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+  <title>一条横向色块比例条：大段暗绿，一段褐色，末端一小段深红和更小一段暖黄</title>
+  <rect x="20" y="40" width="200" height="60" fill="#2F4A3A"/>
+  <rect x="220" y="40" width="70" height="60" fill="#5A3A2A"/>
+  <rect x="290" y="40" width="34" height="60" fill="#A3262A"/>
+  <rect x="324" y="40" width="16" height="60" fill="#D9B44A"/>
+  <text x="20" y="30" font-size="13" fill="currentColor">色块面积比例示意</text>
+  <text x="120" y="122" font-size="13" text-anchor="middle" fill="currentColor">暗绿环境</text>
+  <text x="255" y="122" font-size="13" text-anchor="middle" fill="currentColor">褐</text>
+  <text x="315" y="140" font-size="13" text-anchor="middle" fill="currentColor">深红 暖黄</text>
+</svg>

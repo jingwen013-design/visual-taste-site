@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+  <title>一场秀的节奏示意：一排十六个小裙装剪影按出场顺序从左到右排开，分成开场、展开、转折、收尾四段；下面一条折线记录每一套的裙长，前段短、中段逐渐变长、最后一套最长</title>
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+    <path d="M14 22 L346 22"/>
+    <path d="M14 18 L14 26 M70 18 L70 26 M216 18 L216 26 M282 18 L282 26 M346 18 L346 26"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="42" y="14"><tspan>开场</tspan></text>
+    <text x="143" y="14"><tspan>展开：同一主题的变奏</tspan></text>
+    <text x="249" y="14"><tspan>转折</tspan></text>
+    <text x="314" y="14"><tspan>收尾</tspan></text>
+  </g>
+  <!-- 十六套：每套宽 20，间隔 1；x 起点 = 14 + 21*i -->
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M18 40 L30 40 L34 98 L14 98 Z" fill="#D9822B"/>
+    <path d="M39 40 L51 40 L55 98 L35 98 Z" fill="#D9822B" fill-opacity="0.6"/>
+    <path d="M60 40 L72 40 L76 98 L56 98 Z" fill="#D9822B" fill-opacity="0.6"/>
+    <path d="M81 40 L93 40 L97 104 L77 104 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M102 40 L114 40 L118 104 L98 104 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M123 40 L135 40 L140 110 L118 110 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M144 40 L156 40 L161 110 L139 110 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M165 40 L177 40 L183 118 L159 118 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M186 40 L198 40 L204 118 L180 118 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M207 40 L219 40 L227 126 L199 126 Z" fill="currentColor" fill-opacity="0.45"/>
+    <path d="M228 40 L240 40 L248 126 L220 126 Z" fill="currentColor" fill-opacity="0.45"/>
+    <path d="M249 40 L261 40 L269 130 L241 130 Z" fill="currentColor" fill-opacity="0.45"/>
+    <path d="M270 40 L282 40 L290 130 L262 130 Z" fill="currentColor" fill-opacity="0.45"/>
+    <path d="M291 40 L303 40 L311 134 L283 134 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M312 40 L324 40 L332 134 L304 134 Z" fill="currentColor" fill-opacity="0.15"/>
+    <path d="M333 40 L345 40 L356 140 L322 140 Z" fill="#D9822B"/>
+  </g>
+  <!-- 裙长折线 -->
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M14 260 L346 260" stroke-width="1"/>
+    <path d="M14 172 L14 260" stroke-width="1"/>
+    <path d="M24 244 L45 244 L66 244 L87 236 L108 236 L129 228 L150 228 L171 218 L192 218 L213 208 L234 208 L255 202 L276 202 L297 196 L318 196 L339 186" stroke="#D9822B" stroke-width="2.2"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="24" cy="244" r="2.5"/><circle cx="339" cy="186" r="2.5"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="20" y="166"><tspan>只盯一个变量：裙长</tspan></text>
+    <text x="20" y="280"><tspan>第 1 套</tspan></text>
+    <text x="300" y="280"><tspan>最后一套</tspan></text>
+  </g>
+</svg>

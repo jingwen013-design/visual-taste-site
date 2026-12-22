@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "works": [
+    {
+      "id": "hine-sadie-pfeiffer-1908",
+      "group": null,
+      "owner": "3.3",
+      "used_by": [],
+      "title_zh": "纺纱女工萨迪·法伊弗",
+      "creator_zh": "刘易斯·海因",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": null,
+      "uses": {
+        "3.3": [
+          "representative",
+          "identify"
+        ]
+      },
+      "source_hint": "Rijksmuseum RP-F-2011-73（id 200540334，IIIF KnslI，region pct:22.5,24,55,34.5）",
+      "note": "顶替 hine-addie-card-1910：Met 2011.553.7 现 isPublicDomain=false、无图，CMA 的海因照片均标 Copyrighted，权利存疑。"
+    },
+    {
+      "id": "eggleston-tricycle-memphis-1969",
+      "group": null,
+      "owner": "3.3",
+      "used_by": [],
+      "title_zh": "三轮车，孟菲斯",
+      "creator_zh": "威廉·埃格尔斯顿",
+      "embed": "link_only",
+      "replaces": [
+        "eggleston-memphis-tricycle-1971"
+      ],
+      "part_label_hint": null,
+      "uses": {
+        "3.3": [
+          "representative"
+        ]
+      },
+      "source_hint": "V&A PH.246-1981（O82652）",
+      "note": "顶替 eggleston-memphis-tricycle-1971：MoMA 藏品页对脚本与抓取工具 403，无法核年代；V&A 页可达，年代 1969–1971，按 id 规则年代段取 1969。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <title>正面取景：画面完全水平对称，几道竖直门框和横梁层层套叠，地面线压得很低，深处的格子里两个坐着的人形并排朝同一方向</title>
+  <rect x="4" y="4" width="292" height="212" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <line x1="40" y1="4" x2="40" y2="216"/><line x1="260" y1="4" x2="260" y2="216"/>
+    <line x1="40" y1="40" x2="260" y2="40"/>
+    <line x1="85" y1="40" x2="85" y2="216"/><line x1="215" y1="40" x2="215" y2="216"/>
+    <line x1="85" y1="70" x2="215" y2="70"/>
+    <line x1="4" y1="196" x2="296" y2="196" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <path d="M112 196 v-36 a11 11 0 0 1 22 0 v36 z"/>
+    <path d="M160 196 v-32 a11 11 0 0 1 22 0 v32 z"/>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+---
+// C-Compare（先答后揭晓，不计分）。手机上两张 aspect ≤ 1 时左右两列，否则上下排；选择只靠图下圆钮，点图是放大。
+import Stage from './Stage.astro';
+import Credit from './Credit.astro';
+import { workById, readSvg, noteFor } from '../lib/data';
+import { renderMd } from '../lib/chapter';
+import { cropGeom, filterCss, tempLayer } from '../lib/edit';
+
+interface Props { e: any }
+const { e } = Astro.props;
+const opts = (e.options || []).map((o: any) => {
+  const w = o.work ? workById.get(o.work) : null;
+  const svg = o.svg ? readSvg(o.svg) : null;
+  let aspect = svg ? svg.aspect : w?.image?.aspect || 1;
+  let view: any = null;
+  if (w && o.view) {
+    const crop = o.view.crop;
+    const g = crop ? cropGeom(w.image.aspect, crop) : null;
+    if (g) aspect = g.aspect;
+    const t = tempLayer(o.view.filter?.temperature || 0);
+    const useLarge = crop && crop[2] < 0.5;
+    view = { g, src: useLarge ? w.image.large : w.image.display, filter: o.view.filter ? filterCss(o.view.filter) : 'none', t };
+  }
+  const anns = w && !o.view ? noteFor(w, e.chapter)?.annotations || [] : [];
+  return { ...o, w, svg, aspect, view, anns };
+});
+const cols = opts.length === 2 && opts.every((o: any) => o.aspect <= 1);
+const pref = e.preferred;
+---
+<div class="ex ex-cmp" id={e.id} data-ex={e.id} data-type="compare" data-chapter={e.chapter}>
+  <p class="ex-title">对比 {e.order} · {e.title}</p>
+  <div class="q prose" set:html={renderMd(e.question, e.chapter)} />
+  <div class:list={['bleed']}>
+    <div class:list={['cmp-grid', { cols }]} data-cmp-grid>
+      {opts.map((o: any) => (
+        <div class:list={['cmp-opt', { preferred: pref === o.key }]} data-opt={o.key} data-ann-scope>
+          {o.svg ? (
+            <figure class="stage-band svgopt"><div class="stage" style={`--a:${o.aspect}`} data-zoomable data-key={o.key} set:html={o.svg.html}></div></figure>
+          ) : o.view ? (
+            <figure class="stage-band">
+              <div class="stage vt-edit-stage" style={`--a:${o.aspect}`} data-zoomable data-key={o.key} data-view data-display={o.view.src} data-large={o.w.image.large}>
+                <img src={o.view.src} alt={o.w.alt || ''} loading="lazy" decoding="async" draggable="false"
+                  style={o.view.g ? `position:absolute;max-width:none;height:auto;width:${o.view.g.width}%;left:${o.view.g.left}%;top:${o.view.g.top}%;filter:${o.view.filter}` : `filter:${o.view.filter}`} />
+                <div class="vt-temp" data-temp={o.view.filter?.temperature || 0} style={`display:${o.view.t.display};background:${o.view.t.background}`}></div>
+                <div class="fallback" data-pagefind-ignore><strong>图片暂时无法加载</strong><div class="row"><button class="btn small" type="button" data-retry>重试</button><a class="btn small" href={o.w.source_url} target="_blank" rel="noopener">到来源页看 ↗</a></div></div>
+                <button class="zoom-hit" type="button" data-zoom aria-label={`放大 ${o.key}`}></button>
+              </div>
+            </figure>
+          ) : o.w ? (
+            o.w.embed === 'image' ? <Stage w={o.w} hideId anns={o.anns} pending /> : <figure class="stage-band"><div class="stage" style="--a:1.5"><div class="fallback" data-pagefind-ignore style="display:flex">仅链接作品，揭晓后可看</div></div></figure>
+          ) : <p class="vt-missing">［作品 {o.work} 缺失］</p>}
+          <label class="pick"><input type="radio" name={`pick-${e.id}`} value={o.key} /><span class="dot"></span>{o.key}{o.label && <span class="lbl">{o.label}</span>}</label>
+          {o.w && <Credit w={o.w} collapsed />}
+        </div>
+      ))}
+    </div>
+  </div>
+  <div class="reason-row" data-pagefind-ignore>
+    <label for={`r-${e.id}`}>你的理由（必填，一句话）</label>
+    <input type="text" id={`r-${e.id}`} data-reason maxlength="2000" autocomplete="off" placeholder={e.reason_placeholder || '用一句话说出你的依据'} />
+  </div>
+  <div class="submit-row" data-pagefind-ignore>
+    <button class="btn primary" type="button" data-submit disabled>提交</button>
+    <span class="hint" data-pagefind-ignore data-hint>先选一个，再写一句理由</span>
+  </div>
+  <details class="reveal-wrap" data-reveal-wrap>
+    <summary class="nojs-reveal">看解析</summary>
+    <div class="reveal">
+      <p class="verdict">{pref ? `解析倾向 ${pref}` : '两者都成立'}</p>
+      <div class="prose" set:html={renderMd(e.explanation, e.chapter)} />
+      <p class="mine" data-mine></p>
+      <div class="tools" data-pagefind-ignore><button class="btn small" type="button" data-redo>重新作答</button></div>
+    </div>
+  </details>
+</div>

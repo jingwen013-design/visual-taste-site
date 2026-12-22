@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "baroque",
+      "zh": "巴洛克",
+      "en": "Baroque",
+      "aliases": [
+        "巴洛克艺术"
+      ],
+      "short": "约 17 世纪的风格：强烈明暗、斜线与动势，让画面像戏剧一样打动人。",
+      "related": [
+        "tenebrism",
+        "renaissance"
+      ]
+    },
+    {
+      "id": "neoclassicism",
+      "zh": "新古典主义",
+      "en": "Neoclassicism",
+      "aliases": [
+        "新古典"
+      ],
+      "short": "18 世纪后期起的风格：仿古典雕塑，轮廓清晰、表面光滑、空间浅而规整。",
+      "related": [
+        "romanticism",
+        "contour-line"
+      ]
+    },
+    {
+      "id": "impressionism",
+      "zh": "印象派",
+      "en": "Impressionism",
+      "aliases": [
+        "印象主义"
+      ],
+      "short": "19 世纪后期的画法：户外写生，并排的短笔触，画某一刻的光与空气。",
+      "related": [
+        "broken-color",
+        "plein-air",
+        "post-impressionism"
+      ]
+    },
+    {
+      "id": "post-impressionism",
+      "zh": "后印象派",
+      "en": "Post-Impressionism",
+      "aliases": [
+        "后期印象派"
+      ],
+      "short": "印象派之后分头走的几条路：在光之外寻找结构、情感与象征。",
+      "related": [
+        "impressionism",
+        "expressionism"
+      ]
+    },
+    {
+      "id": "expressionism",
+      "zh": "表现主义",
+      "en": "Expressionism",
+      "aliases": [],
+      "short": "20 世纪初的倾向：颜色和形体被夸张扭曲，用来直接表达情绪。",
+      "related": [
+        "fauvism",
+        "post-impressionism"
+      ]
+    },
+    {
+      "id": "suprematism",
+      "zh": "至上主义",
+      "en": "Suprematism",
+      "aliases": [],
+      "short": "1915 年前后出现于俄国：只用最简单的几何形和纯色作画，完全不画物体。",
+      "related": [
+        "de-stijl",
+        "flatness"
+      ]
+    },
+    {
+      "id": "abstract-expressionism",
+      "zh": "抽象表现主义",
+      "en": "Abstract Expressionism",
+      "aliases": [
+        "抽象表现派"
+      ],
+      "short": "二战后纽约的绘画：巨大尺幅，画面是动作与情感留下的痕迹。",
+      "related": [
+        "all-over-painting",
+        "pop-art"
+      ]
+    },
+    {
+      "id": "pop-art",
+      "zh": "波普艺术",
+      "en": "Pop Art",
+      "aliases": [
+        "波普"
+      ],
+      "short": "1950–60 年代兴起：借用广告、商品和大众图像，常用重复和机械式的画法。",
+      "related": [
+        "abstract-expressionism",
+        "repetition"
+      ]
+    },
+    {
+      "id": "renaissance",
+      "zh": "文艺复兴",
+      "en": "Renaissance",
+      "aliases": [],
+      "short": "约 15–16 世纪的欧洲艺术：用透视和明暗把画面画成一扇可信的窗。",
+      "related": [
+        "linear-perspective",
+        "chiaroscuro"
+      ]
+    },
+    {
+      "id": "romanticism",
+      "zh": "浪漫主义",
+      "en": "Romanticism",
+      "aliases": [],
+      "short": "约 1800–1850 年：重情感与自然的力量，光、色和大气常常溶掉轮廓。",
+      "related": [
+        "neoclassicism"
+      ]
+    },
+    {
+      "id": "plein-air",
+      "zh": "外光写生",
+      "en": "plein air",
+      "aliases": [
+        "户外写生"
+      ],
+      "short": "把画具带到户外，对着真实的光线和天气直接作画。",
+      "related": [
+        "impressionism"
+      ]
+    },
+    {
+      "id": "broken-color",
+      "zh": "色彩并置",
+      "en": "broken color",
+      "aliases": [
+        "色彩分割"
+      ],
+      "short": "不在调色盘上调匀，而把几种颜色的笔触并排放，让眼睛去混合。",
+      "related": [
+        "impressionism",
+        "simultaneous-contrast"
+      ]
+    },
+    {
+      "id": "fauvism",
+      "zh": "野兽派",
+      "en": "Fauvism",
+      "aliases": [],
+      "short": "约 1905 年起的法国画风：用强烈、不照搬自然的纯色作画。",
+      "related": [
+        "expressionism"
+      ]
+    },
+    {
+      "id": "cubism",
+      "zh": "立体主义",
+      "en": "Cubism",
+      "aliases": [
+        "立体派"
+      ],
+      "short": "约 1907 年起：把物体拆成多个角度的碎面，拼在同一个平面上。",
+      "related": [
+        "flatness"
+      ]
+    },
+    {
+      "id": "de-stijl",
+      "zh": "风格派",
+      "en": "De Stijl",
+      "aliases": [
+        "新造型主义"
+      ],
+      "short": "1917 年起于荷兰：只用横竖直线、黑白灰和红黄蓝来构成画面。",
+      "related": [
+        "suprematism"
+      ]
+    },
+    {
+      "id": "all-over-painting",
+      "zh": "满幅构图",
+      "en": "all-over painting",
+      "aliases": [
+        "满幅画"
+      ],
+      "short": "整张画面均匀铺满笔迹，没有中心，也没有主次。",
+      "related": [
+        "abstract-expressionism"
+      ]
+    },
+    {
+      "id": "minimalism",
+      "zh": "极简主义",
+      "en": "Minimalism",
+      "aliases": [
+        "极少主义"
+      ],
+      "short": "1960 年代起：去掉手迹和表达，只剩简单的形、物体本身和它所占的空间。",
+      "related": [
+        "pop-art"
+      ]
+    }
+  ]
+}

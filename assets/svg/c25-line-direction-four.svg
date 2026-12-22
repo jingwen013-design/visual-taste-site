@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120">
+  <title>四个方格并排：第一格是三条水平线，第二格是三条垂直线，第三格是三条向右上倾斜的平行斜线，第四格是三条起伏的波浪曲线</title>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <rect x="6" y="10" width="78" height="78" stroke-width="1" opacity="0.4"/>
+    <rect x="96" y="10" width="78" height="78" stroke-width="1" opacity="0.4"/>
+    <rect x="186" y="10" width="78" height="78" stroke-width="1" opacity="0.4"/>
+    <rect x="276" y="10" width="78" height="78" stroke-width="1" opacity="0.4"/>
+    <line x1="16" y1="32" x2="74" y2="32"/><line x1="16" y1="49" x2="74" y2="49"/><line x1="16" y1="66" x2="74" y2="66"/>
+    <line x1="118" y1="20" x2="118" y2="78"/><line x1="135" y1="20" x2="135" y2="78"/><line x1="152" y1="20" x2="152" y2="78"/>
+    <line x1="196" y1="70" x2="232" y2="22"/><line x1="212" y1="78" x2="252" y2="26"/><line x1="232" y1="80" x2="256" y2="48"/>
+    <path d="M284 34 Q298 20 312 34 T340 34"/><path d="M284 52 Q298 38 312 52 T340 52"/><path d="M284 70 Q298 56 312 70 T340 70"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="45" y="108">横 · 静</text><text x="135" y="108">竖 · 立</text><text x="225" y="108">斜 · 动</text><text x="315" y="108">曲 · 流</text>
+  </g>
+</svg>

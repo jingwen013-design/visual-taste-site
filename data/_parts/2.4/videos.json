@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-smarthistory-brunelleschi-perspective",
+      "title": {
+        "zh": "线性透视：布鲁内莱斯基的实验",
+        "original": "Linear Perspective: Brunelleschi's Experiment"
+      },
+      "channel": "Smarthistory",
+      "channel_url": "https://www.youtube.com/@smarthistory-art-history",
+      "kind": "lecture",
+      "youtube_id": "bkNMM8uiMww",
+      "url": "https://www.youtube.com/watch?v=bkNMM8uiMww",
+      "start": 0,
+      "end": null,
+      "duration": 256,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从头看，约 4 分钟：留意他怎样用一面镜子证明，平面上的线收向一点就能骗过眼睛。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-npm-guoxi-early-spring",
+      "title": {
+        "zh": "郭熙《早春图》（笔墨行旅系列）",
+        "original": "2-3 郭熙〈早春圖〉Guo Xi, Early Spring"
+      },
+      "channel": "National Palace Museum國立故宮博物院",
+      "channel_url": "https://www.youtube.com/@NPMmedia",
+      "kind": "museum",
+      "youtube_id": "X-gXMQCxHEw",
+      "url": "https://www.youtube.com/watch?v=X-gXMQCxHEw",
+      "start": 30,
+      "end": null,
+      "duration": 213,
+      "language": "zh",
+      "zh_subtitles": "official",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "从 0:30 看：镜头在画上缓缓移动，字幕点出高远、深远、平远；跟着镜头看山怎样一层层往上、往里退。后半段为舞蹈与实景，可选看。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

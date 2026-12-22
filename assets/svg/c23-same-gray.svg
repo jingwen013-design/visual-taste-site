@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186">
+  <title>左边黄底、右边紫底，中间各放一个完全相同的中灰小方块</title>
+  <rect x="20" y="20" width="150" height="130" fill="#F2C71B"/>
+  <rect x="190" y="20" width="150" height="130" fill="#5B2C83"/>
+  <rect x="70" y="60" width="50" height="50" fill="#8C8C8C"/>
+  <rect x="240" y="60" width="50" height="50" fill="#8C8C8C"/>
+  <text x="180" y="174" font-size="13" text-anchor="middle" fill="currentColor">两个小方块是同一种灰</text>
+</svg>

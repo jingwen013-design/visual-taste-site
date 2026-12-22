@@ -1,0 +1,9 @@
+---
+import ChapterPage from '../../components/ChapterPage.astro';
+import { chapters } from '../../lib/data';
+export function getStaticPaths() {
+  return chapters.filter((c) => c.available).map((c) => ({ params: { part: c.dir, slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+---
+<ChapterPage c={c} />

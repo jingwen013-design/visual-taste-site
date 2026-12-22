@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <title>按同一比例并排的几个矩形与一个 1.7 米高的人形：最大的矩形高 3.8 米、宽 4.5 米，比人高出一倍多；一面整墙约 2.7 米高；一块约 1.2 × 1.7 米的中等画面；三个只有四十几厘米的小矩形，在人形脚边几乎只是小方块</title>
+  <g stroke="currentColor" fill="none" stroke-width="1.2">
+    <line x1="10" y1="230" x2="710" y2="230"/>
+  </g>
+  <!-- person 170 cm at 0.5 px/cm = 85 -->
+  <g fill="currentColor">
+    <circle cx="38" cy="153" r="8"/>
+    <path d="M31 163 h14 l3 34 h-5 l-2 33 h-6 l-0.5 -33 h-1 l-0.5 33 h-6 l-2 -33 h-5 z"/>
+  </g>
+  <!-- 379.5 x 453.5 cm -->
+  <rect x="70" y="40.25" width="226.75" height="189.75" fill="#C9A24A" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+  <!-- wall 265.4 x 334 -->
+  <rect x="318" y="97.3" width="167" height="132.7" fill="#B5563E" fill-opacity="0.3" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <!-- 121.5 x 166.5 -->
+  <rect x="505" y="169.25" width="83.25" height="60.75" fill="#C9A24A" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+  <!-- 42 x 34 -->
+  <rect x="606" y="209" width="17" height="21" fill="#4C7A9E" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <!-- 42.6 x 51.5 -->
+  <rect x="636" y="208.7" width="25.75" height="21.3" fill="#C9A24A" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <!-- 47.5 x 32.2 -->
+  <rect x="676" y="206.25" width="16.1" height="23.75" fill="#8A7BB0" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="38" y="250"><tspan x="38">人</tspan><tspan x="38" dy="16">1.7 m</tspan></text>
+    <text x="183" y="250"><tspan x="183">巨幅油画</tspan><tspan x="183" dy="16">3.8 × 4.5 m</tspan></text>
+    <text x="401" y="250"><tspan x="401">画满一面墙</tspan><tspan x="401" dy="16">高约 2.7 m</tspan></text>
+    <text x="546" y="250"><tspan x="546">中幅油画</tspan><tspan x="546" dy="16">1.2 × 1.7 m</tspan></text>
+    <text x="649" y="250"><tspan x="649">三件小画</tspan><tspan x="649" dy="16">约 40–50 cm</tspan></text>
+  </g>
+  <text x="360" y="22" fill="currentColor" font-size="13" text-anchor="middle">全部按同一比例画（左下角比例尺 = 1 米）</text>
+  <g stroke="currentColor" stroke-width="1" fill="none">
+    <path d="M70 290 h50 M70 286 v8 M120 286 v8"/>
+  </g>
+  <text x="128" y="294" fill="currentColor" font-size="13">1 m</text>
+</svg>

@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "id-3-6-01",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 1,
+      "title": "版画里的神庙",
+      "question": "这件版画里的建筑用的是哪一种建筑语言？写出你在画面上看到的依据。",
+      "work": "piranesi-pantheon-1761",
+      "options": [
+        {
+          "key": "A",
+          "label": "古典（古罗马）：柱式加上圆筒与穹顶",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "哥特：尖拱与飞扶壁",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "巴洛克：起伏扭动的曲面立面",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代主义：框架与玻璃",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "两条看得见的依据。第一，正面是一排粗大的圆柱托着三角形山花，柱头上能看到卷曲的叶饰，这是科林斯柱式的门廊。第二，门廊后面接着一个巨大的圆筒形墙体，上面盖着低矮的穹顶：希腊式的柱廊接上罗马人的圆筒与穹顶，正是古罗马的做法。画面里没有一处尖拱，排除哥特；山花和柱廊的轮廓都是直线，立面没有凹凸起伏，排除巴洛克。屋顶两端那两座小钟楼和门廊、穹顶的语言并不一致，像是另一个时代添上去的，不影响判断。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-6-02",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 2,
+      "title": "老照片里的门",
+      "question": "这张 1857 年的老照片拍的是一座教堂的入口。它属于哪种建筑语言？写出依据。",
+      "work": "negre-chartres-portal-1857",
+      "options": [
+        {
+          "key": "A",
+          "label": "古典柱式",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "哥特",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "文艺复兴",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "现代主义",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "先看门洞两侧：人像被拉得又细又长，紧贴着细柱站立，像整根柱子化成了人，竖向的线条压倒一切。再看门洞上方：几圈拱边一层层向里退进，每一圈都排满小雕像，拱顶略微收成尖形，中间半圆区域刻着坐像和两排人物，墙面被雕刻占满。这是哥特教堂门廊的做法。它属于哥特的早期，拱还不太尖，人像也比后来的僵直；但它没有古典柱式那样的柱头、檐部与统一比例，也没有文艺复兴那种安静的圆与方。",
+      "elements": [
+        "line_rhythm"
+      ]
+    },
+    {
+      "id": "id-3-6-03",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 3,
+      "title": "巨柱的长廊",
+      "question": "这幅画画的是一处巨大柱廊的内部。它的空间意图更接近哪一种风格？",
+      "work": "robert-colonnade-st-peters-1769",
+      "options": [
+        {
+          "key": "A",
+          "label": "哥特：把墙变成光",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "巴洛克：用超人尺度的柱廊制造戏剧性",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "现代主义：墙不承重，平面自由",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "东亚木构：院落沿中轴展开",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是尺度：右下角歇脚的士兵坐在地上，还够不到柱础上方多少，柱子粗得像塔，好几排巨柱一直推向远方，人被压得很小。二是光与纵深：带方格凹饰的筒形拱顶从近处一路收向远处的亮口，右边一根柱子被光照亮，其余沉在暗里，像舞台布景。这些都是为了让人震撼。它并不想让墙消失（哥特），也不是让墙获得自由（现代主义）；东亚木构也不会用这样的石柱与筒拱。",
+      "elements": [
+        "form_space",
+        "light"
+      ]
+    },
+    {
+      "id": "id-3-6-04",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 4,
+      "title": "哪面墙不承重",
+      "question": "下面两座建筑，哪一座的墙不承担屋顶的重量？写出你看到的依据。",
+      "work": null,
+      "options": [
+        {
+          "key": "A",
+          "label": null,
+          "work": "miesvanderrohe-barcelona-pavilion-1929",
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": null,
+          "work": "baldus-notre-dame-1852",
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "A"
+      ],
+      "reason_required": true,
+      "explanation": "看 A：屋顶是一块薄板，板下立着几根细细的柱子；绿色石墙、玻璃墙的位置并不和屋顶边缘对齐，左边那道浅色长墙甚至一直伸到屋顶外面去。墙只是隔断，挪走也不会塌。看 B：教堂的高墙之所以敢开大窗，是因为右半边那一排飞扶壁在外面顶着，墙和扶壁一起承担拱顶的重量；左端两座方塔更是实打实的厚石墙。",
+      "elements": [
+        "form_space"
+      ]
+    },
+    {
+      "id": "id-3-6-05",
+      "type": "identify",
+      "chapter": "3.6",
+      "order": 5,
+      "title": "崖壁上的楼",
+      "question": "这座贴着崖壁建造的楼属于哪一种建筑传统？写出依据。",
+      "work": "thomson-yuen-fu-monastery-1873",
+      "options": [
+        {
+          "key": "A",
+          "label": "哥特",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "B",
+          "label": "东亚木构",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "C",
+          "label": "现代主义",
+          "work": null,
+          "svg": null
+        },
+        {
+          "key": "D",
+          "label": "古典柱式",
+          "work": null,
+          "svg": null
+        }
+      ],
+      "multi": false,
+      "answer": [
+        "B"
+      ],
+      "reason_required": true,
+      "explanation": "两条依据。一是承重：挑出的走廊和楼层下面立着一根根细长的木柱，柱与柱之间只有栏杆和轻薄的板壁，看不到厚墙，重量全落在木框架上。二是屋顶：屋檐伸出墙面，两个屋角明显向上翘起，这是东亚木构屋顶的典型轮廓。它也不是现代主义：没有大片玻璃，没有混凝土平板，构件都是一根根木料；更没有古典柱式的柱头、檐部和石材。",
+      "elements": [
+        "form_space"
+      ]
+    }
+  ]
+}

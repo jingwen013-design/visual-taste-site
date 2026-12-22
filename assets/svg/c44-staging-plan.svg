@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+  <title>一间屋子的俯视平面图：底部中央是摄影机，两条虚线张开成取景范围；屋里三个人分别站在前景、中景和后景，后景的人沿一条箭头路线从门口走到前景；后墙上有一扇窗</title>
+  <rect x="40" y="14" width="280" height="160" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="34" y="60" width="12" height="36" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+  <text x="52" y="82" font-size="12" fill="currentColor">门</text>
+  <rect x="150" y="9" width="60" height="10" fill="none" stroke="currentColor" stroke-width="1"/>
+  <text x="180" y="34" font-size="12" text-anchor="middle" fill="currentColor">窗</text>
+  <g stroke="#2B7BB9" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="180" y1="208" x2="60" y2="20"/>
+    <line x1="180" y1="208" x2="300" y2="20"/>
+  </g>
+  <g transform="translate(180 210) rotate(-90)" fill="currentColor"><rect x="-10" y="-8" width="20" height="16" rx="2"/><path d="M10 -5 L18 -9 L18 9 L10 5 Z"/></g>
+  <g fill="#D9822B">
+    <circle cx="150" cy="148" r="13"/>
+    <circle cx="218" cy="104" r="10"/>
+    <circle cx="176" cy="56" r="7"/>
+  </g>
+  <g font-size="12" fill="currentColor">
+    <text x="94" y="152">前景</text>
+    <text x="234" y="108">中景</text>
+    <text x="190" y="52">后景</text>
+  </g>
+  <path d="M70 78 C110 70 150 70 170 60" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M176 66 C200 100 190 130 168 150" fill="none" stroke="#D9822B" stroke-width="2"/>
+  <path d="M176 144 L168 150 L170 140" fill="none" stroke="#D9822B" stroke-width="2"/>
+  <text x="228" y="200" font-size="12" fill="currentColor">走位：后景 → 前景</text>
+</svg>

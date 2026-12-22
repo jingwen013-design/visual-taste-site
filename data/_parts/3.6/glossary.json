@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "classical-orders",
+      "zh": "柱式",
+      "en": "classical orders",
+      "aliases": [
+        "古典柱式"
+      ],
+      "short": "古典建筑里柱子连同柱头、檐部的一整套样式与比例，常见多立克、爱奥尼、科林斯三种。",
+      "related": [
+        "caryatid"
+      ]
+    },
+    {
+      "id": "flying-buttress",
+      "zh": "飞扶壁",
+      "en": "flying buttress",
+      "aliases": [
+        "飞券"
+      ],
+      "short": "从外墙斜伸出去的拱形支撑，把屋顶向外的推力引到外侧墩子上。",
+      "related": [
+        "pointed-arch",
+        "rib-vault"
+      ]
+    },
+    {
+      "id": "dougong",
+      "zh": "斗拱",
+      "en": "dougong",
+      "aliases": [
+        "斗栱",
+        "铺作"
+      ],
+      "short": "柱顶上由方木块与弓形横木层层叠起、向外挑出的构件组，把屋檐重量传到柱上。",
+      "related": [
+        "kaijian",
+        "cantilever"
+      ]
+    },
+    {
+      "id": "pointed-arch",
+      "zh": "尖拱",
+      "en": "pointed arch",
+      "aliases": [],
+      "short": "两段圆弧在顶上相交成尖的拱，推力比半圆拱更向下，可以造得更高。",
+      "related": [
+        "flying-buttress",
+        "rib-vault"
+      ]
+    },
+    {
+      "id": "rib-vault",
+      "zh": "肋拱顶",
+      "en": "rib vault",
+      "aliases": [
+        "肋架拱顶"
+      ],
+      "short": "屋顶由交叉的石肋先搭成骨架，再填薄板，把重量集中到几个支点上。",
+      "related": [
+        "pointed-arch"
+      ]
+    },
+    {
+      "id": "dome",
+      "zh": "穹顶",
+      "en": "dome",
+      "aliases": [
+        "圆顶"
+      ],
+      "short": "像倒扣的碗一样的屋顶，能不用中间立柱就盖住一个圆形大空间。",
+      "related": []
+    },
+    {
+      "id": "caryatid",
+      "zh": "女像柱",
+      "en": "caryatid",
+      "aliases": [],
+      "short": "雕成站立女子形象、代替柱身托住檐部的柱子。",
+      "related": [
+        "classical-orders"
+      ]
+    },
+    {
+      "id": "curtain-wall",
+      "zh": "幕墙",
+      "en": "curtain wall",
+      "aliases": [
+        "玻璃幕墙"
+      ],
+      "short": "挂在结构框架外面、不承重的外墙，常常整面是玻璃。",
+      "related": [
+        "free-plan"
+      ]
+    },
+    {
+      "id": "free-plan",
+      "zh": "自由平面",
+      "en": "free plan",
+      "aliases": [],
+      "short": "柱子承担重量后，内墙可以随意布置、不必上下对齐的平面做法。",
+      "related": [
+        "curtain-wall"
+      ]
+    },
+    {
+      "id": "cantilever",
+      "zh": "悬挑",
+      "en": "cantilever",
+      "aliases": [
+        "挑出"
+      ],
+      "short": "构件一端固定、另一端伸出去悬在空中，下面没有支撑。",
+      "related": []
+    },
+    {
+      "id": "kaijian",
+      "zh": "开间",
+      "en": "bay",
+      "aliases": [
+        "面阔",
+        "间"
+      ],
+      "short": "木构建筑正面两根相邻柱子之间的一格，间数越多，等级通常越高。",
+      "related": [
+        "dougong"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-portland-chinese-album-formats",
+      "title": {
+        "zh": "翻页：中国册页的艺术（「中国画的形制」一节）",
+        "original": "Turning the Page: The Art of the Chinese Album"
+      },
+      "channel": "Portland Art Museum",
+      "channel_url": "https://www.youtube.com/@portlandartmuseum",
+      "kind": "lecture",
+      "youtube_id": "jyWOPJk6Kqo",
+      "url": "https://www.youtube.com/watch?v=jyWOPJk6Kqo",
+      "start": 568,
+      "end": 891,
+      "duration": 4232,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "只看 9:28–14:51 的「中国画的形制」一节：留意讲者怎样把手卷、立轴、册页并排比较，各自适合在多远、用什么姿势看。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

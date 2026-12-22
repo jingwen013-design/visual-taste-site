@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cmp-2-1-01",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "竖幅还是横幅",
+      "question": "同一张版画，一张是原来的竖幅，一张只截了中间一条横幅。哪一张里的雨下得更重？",
+      "options": [
+        {
+          "key": "A",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": "竖幅",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "hiroshige-sudden-shower-1857",
+          "svg": null,
+          "label": "横幅",
+          "view": {
+            "crop": [
+              0.0,
+              0.38,
+              1.0,
+              0.46
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的雨线从顶上那条黑云一直落到最下面的河面，竖幅给了雨最长的距离；桥被顶部的云和底部的深水上下夹住，行人显得更小、更急。B 截掉了黑云和桥下的木桩，雨线变短，只剩桥面和行人，雨从「压下来的东西」退成了一层背景纹理，画面的重点转成了桥上奔跑的人。也有人选 B：横幅里桥的斜线更突出，行人的动作看得更清楚，觉得「急」更强——那是在说人急，不是雨重。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-02",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 2,
+      "title": "去掉一半还成立吗",
+      "question": "一张是整幅街景，一张只留下右边那栋房子。哪一张让你愿意看得更久？",
+      "options": [
+        {
+          "key": "A",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": "整幅",
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": "只留右半",
+          "view": {
+            "crop": [
+              0.47,
+              0.0,
+              0.53,
+              1.0
+            ],
+            "filter": null
+          }
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里右边房子的墙角把画面竖着分成两块：左上是天空和矮屋，左下是巷子门洞里弯腰的女人，右边是满墙的窗和门口做针线的女人。眼睛可以在左右两块之间来回，从巷口走到门口。B 只剩一面墙，窗格横平竖直、满满当当，没有天空可以喘气，也少了巷子这个「出口」，看起来更像一张建筑立面图。也有人选 B：一面墙的格子本身很整齐，门口那个女人在 B 里更大、更像主角。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-03",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 3,
+      "title": "哪一张在动",
+      "question": "这两张图里都没有人在跑。哪一张让你觉得画面本身「在动」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "mayuan-watching-deer-nansong",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-taj-mahal-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的重量全压在右边：松树从右上斜着伸进来，长枝一路向左下垂，坐着的人也朝左下看，所有方向都指向左下角那只小鹿，左上留着一大片空——不平衡加上一致的方向，画面像在往左下倾。B 的白色圆顶沿一根竖直的中轴左右对称，两侧的树把它围住，前景小路也顺着中线退进去，一切都在「停住」。也有人选 B：两侧树木形状不同，左边一团、右边瘦高，看久了会觉得树在晃。但那是局部的动，整体仍是稳的。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-04",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 4,
+      "title": "同一句诗的两种空",
+      "question": "同一句诗，一张画成画，一张写成字，都在圆形扇面上。哪一张里的空白更像在「说话」？",
+      "options": [
+        {
+          "key": "A",
+          "work": "malin-scholar-clouds-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "songlizong-wangwei-poem-1256",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种都成立，区别在空白的位置和形状。A 把山石和斜倚的人全挤在扇面左下角，大半个圆只剩几缕淡云，人的朝向指着右上那片空——空白是画的主角，是人正在「看」的东西。B 的十个字分成两行，两行之间留出一条比字还宽的竖向空带，四周又被圆圈住；空白在这里是节奏，让两行字一呼一应。说理由时，试着指出空白在哪一块、是什么形状、旁边是什么东西在「指」向它。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-05",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 5,
+      "title": "谁是主角",
+      "question": "同一座建筑的两张老照片。哪一张里，这座建筑更像画面的主角？",
+      "options": [
+        {
+          "key": "A",
+          "work": "anon-taj-mahal-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "anon-taj-mahal-river-1631",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 里白色圆顶只占画面中上方一小块，但左边的大树和右边的高柏像两扇门把它框住，前景小路顺着中线把眼睛送过去，路尽头的两个小人又给出它的尺度——框、中轴、指向，三件事都在为它服务。B 里最大、最重的是左半和前景坍塌的砖石废墟，白色建筑退到中部偏右的远处，被河和废墟挤成一小块。也有人选 B：正因为四周是废墟，远处那块白色干净得格外显眼，反差让它更像主角。这正说明主次不只看大小，还看对比。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-06",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 6,
+      "title": "同一个形状放哪里",
+      "question": "同一个朝右的形状，一张放在正中，一张推到左边。哪一张更有张力？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-center.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-offcenter.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的形状四周留白一样多，上下左右都平衡，看一眼就「看完了」。B 把形状推到左边三分之一处，箭头尖指向右边一大片空，空白变成了它要去的地方，眼睛会顺着尖角往右走，再回来——这就是视线引导加上留白。也有人选 A：正中的形状更稳、更正式，适合需要庄重的场合。张力不等于好，只是两种效果。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-07",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 7,
+      "title": "撞见还是摆好",
+      "question": "两张画里都有不少人。哪一张更像你推门进去「撞见」的一瞬？",
+      "options": [
+        {
+          "key": "A",
+          "work": "degas-dance-class-1874",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "vermeer-little-street-1658",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "A",
+      "explanation": "A 的人挤在左半边、斜着退向远处墙角，右下空出一大块地板；左边缘还直接切掉了大提琴和一个舞者的半边身子——画框没有「照顾」任何人，像随手按下的快门。B 的房子正对着我们，窗、门、墙角都是横平竖直的格子，几个小人各自安放在门洞和街边，一切都在框里待好了。也有人选 B：因为 B 里的人都在低头干活，没注意到有人在看，像是偷看到的日常。那是从「人」说的；从构图说，A 的偏心和切边更像偶然。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-08",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 8,
+      "title": "五个点怎么走",
+      "question": "同样五个圆点，两种排法。哪一张你的眼睛走得更顺？",
+      "options": [
+        {
+          "key": "A",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-path-scatter.svg",
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": null,
+          "svg": "assets/svg/c21-cmp-path-diagonal.svg",
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": "B",
+      "explanation": "A 的五个点散在四角和中间，大小差不多，眼睛不知道先看哪个，会来回跳。B 的五个点从左下到右上排成一条斜线，而且由小到大，旁边还有一条细线陪着，眼睛自然从最小的点出发、一路爬到右上最大的点停下。方向、大小渐变和引导线三件事把路铺好了。也有人选 A：散点更自由，像星空，适合想让人慢慢逛的画面。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "cmp-2-1-09",
+      "type": "compare",
+      "chapter": "2.1",
+      "order": 9,
+      "title": "先看到形状",
+      "question": "两张图里都有人。哪一张你第一眼看到的是「形状」，而不是人？",
+      "options": [
+        {
+          "key": "A",
+          "work": "bonnard-revue-blanche-1894",
+          "svg": null,
+          "label": null,
+          "view": null
+        },
+        {
+          "key": "B",
+          "work": "stieglitz-steerage-1907",
+          "svg": null,
+          "label": null,
+          "view": null
+        }
+      ],
+      "reason_required": true,
+      "reason_placeholder": null,
+      "preferred": null,
+      "explanation": "两种都成立。A 的左上是一整块没有衣褶的暗色，下半是一排细高的大字，你很可能先看到「一大块暗」和「一排竖条」，然后才在暗块里认出一张脸。B 的白色舷梯是一条斜穿画面的亮带，左边粗大的烟囱是一根暗柱，你也许先看到这条斜线，再看到两层人群。说理由时指出：哪一块形状最先跳出来？它是靠明暗、面积还是方向赢的？",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-1-01",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "把竖幅改成横幅",
+      "question": "这张竖幅版画如果只能裁成横幅，你会留下哪一段？上下拖动取景框，找到你觉得最「成立」的位置。",
+      "work": "hiroshige-sudden-shower-1857",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.5,
+            "size": 1.0
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.5,
+            0.62
+          ],
+          "tolerance": 0.1,
+          "unit": null
+        }
+      ],
+      "explanation": "横幅只能留下原画不到一半的高度，必须取舍。停在中下部（中心约在画高 62% 处）时，框里有河上的木筏、整段斜桥和桥上的六个行人，桥的斜线从左下穿到右边，画面还有方向。往上推，框里只剩对岸的树影和雨，没有主体；往下推，只剩桥下的木桩和深水。无论停在哪里，顶上那条黑云和贯穿全画的长雨线都被砍断了——这正说明原作选竖幅不是随手的：雨的「重」需要高度。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-1-02",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 2,
+      "title": "在街景里找一张小画",
+      "question": "这幅街景里藏着许多小画面。用这个方形取景框找一块单独拿出来也成立的地方。",
+      "work": "vermeer-little-street-1658",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 1.0,
+            "size": 0.4
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.45,
+            0.78
+          ],
+          "tolerance": 0.12,
+          "unit": null
+        }
+      ],
+      "explanation": "解析建议停在下方偏左（中心约在横 45%、纵 78% 处）：框里有左边的拱形木门、中间巷口门洞里弯腰的女人、右边房子的一角和街边蹲着的孩子。门洞是一个框中框，女人在里面就成了主角；左右两扇门一暗一亮，分量互相抵着。停在左上会只剩天空和屋顶，停在右上只剩砖墙和窗格，都缺一个让眼睛落下的点。你停的位置不同也没关系，检查一下：框里有没有一个主体？有没有一条边把它框住？",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "edit-2-1-03",
+      "type": "edit",
+      "chapter": "2.1",
+      "order": 3,
+      "title": "一角里的一角",
+      "question": "这页册页本身就是「一角」构图。用竖长的取景框再裁一次，你能找到一个仍然有方向感的竖幅吗？",
+      "work": "mayuan-watching-deer-nansong",
+      "params": [
+        {
+          "param": "crop",
+          "control": "frame",
+          "label": "取景框",
+          "min": null,
+          "max": null,
+          "step": null,
+          "values": null,
+          "frame": {
+            "aspect": 0.75,
+            "size": 0.45
+          },
+          "initial": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.62,
+            0.62
+          ],
+          "tolerance": 0.15,
+          "unit": null
+        }
+      ],
+      "explanation": "解析建议停在右下（中心约在横 62%、纵 62% 处）：框里是老松的主干、向左下垂的长枝、坐在栏边朝左看的人和身后的小童。人的朝向指向框外的左边，长枝也往左垂，于是框的左侧留出的那条空就有了用处——它是人和枝「要去的地方」。如果把框推到左上，只剩水汽，没有任何东西指路；推到左下，能框到小鹿，但看鹿的人不见了，鹿就只是一个小点。练习的是拍照时的动作：先找主体，再看它朝哪边，把空留在它面前。",
+      "elements": [
+        "composition"
+      ]
+    },
+    {
+      "id": "ana-2-1",
+      "type": "analysis",
+      "chapter": "2.1",
+      "order": 1,
+      "title": "一页没讲过的册页",
+      "question": "用三到五句话分析这页画的构图：画面大致分成几层？重量在哪里，什么在平衡它？你的眼睛按什么顺序走过它？",
+      "work": "lianzhong-misty-grove-1117",
+      "min_sentences": 3,
+      "max_sentences": 5,
+      "reference": "这页画大致分成三层横带：上部是空的天色，中部是一片茂密的树林和林中的小屋，下部是几道横向的水岸和淡雾。重量偏在左边——树林占去左半宽，墨色最重、最密，小屋就藏在树干之间。平衡它的是右下那棵孤零零的弯树：它很瘦、墨色也淡，但离中心远、四周全是空，所以一棵树就能抵住左边一整片林子，就像跷跷板上远端的小重物。眼睛通常先落在左边树林最暗的地方，找到小屋，再顺着中间那几道横向的水岸往右滑，停在孤树上；上方的空天和下方的雾让这条横向的路更清楚。整幅几乎没有竖直向上的东西，横带一层层铺开，所以感觉安静、开阔，和竖幅山水「抬头看」的气势正好相反。",
+      "checklist": [
+        {
+          "id": "c1",
+          "text": "我描述了画面大致分成几层，以及每层里有什么"
+        },
+        {
+          "id": "c2",
+          "text": "我指出了重量在哪里，以及什么在平衡它（包括空白或那棵孤树）"
+        },
+        {
+          "id": "c3",
+          "text": "我说出了眼睛在画面上走的顺序"
+        },
+        {
+          "id": "c4",
+          "text": "我至少把一处观察和一种感受连起来（因为……所以觉得……）"
+        },
+        {
+          "id": "c5",
+          "text": "我没有只用「意境」「空灵」这类词，而是说出了画面上具体的东西"
+        }
+      ],
+      "explanation": "先眯起眼睛，只看深浅：最深的一块在哪里？再找最孤立的一样东西。然后横着从左到右扫一遍，看看哪些线是横的、哪些是竖的。",
+      "elements": [
+        "composition"
+      ]
+    }
+  ]
+}

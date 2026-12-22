@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-wmg-arts-crafts-woodblock",
+      "title": {
+        "zh": "工艺美术运动讲解：莫里斯与木版印花",
+        "original": "Arts & Crafts Explained | William Morris and Woodblock Printing | Curator's Corner"
+      },
+      "channel": "William Morris Gallery",
+      "channel_url": "https://www.youtube.com/@williammorrisgallery",
+      "kind": "museum",
+      "youtube_id": "TgctzHOLcoY",
+      "url": "https://www.youtube.com/watch?v=TgctzHOLcoY",
+      "start": 0,
+      "end": null,
+      "duration": 177,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "看馆员拿出的原版木刻印版：一块版只印一种颜色、一个单元，图案靠一次次挪位拼满整匹布。",
+      "verified": "2026-11-25"
+    }
+  ]
+}

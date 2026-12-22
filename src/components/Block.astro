@@ -1,0 +1,43 @@
+---
+// 把 parseChapter 产出的块渲染成组件：md 块用 set:html，短代码块渲染真正的组件。
+import WorkCard from './WorkCard.astro';
+import Figure from './Figure.astro';
+import Gallery from './Gallery.astro';
+import SvgFig from './SvgFig.astro';
+import Compare from './Compare.astro';
+import Edit from './Edit.astro';
+import Analysis from './Analysis.astro';
+import Identify from './Identify.astro';
+import Task from './Task.astro';
+import Video from './Video.astro';
+import { workById, exById, taskById, videoById, LENIENT } from '../lib/data';
+
+interface Props { b: any; chapter: string; eager?: boolean }
+const { b, chapter, eager = false } = Astro.props;
+const miss = (what: string) => {
+  if (!LENIENT) throw new Error(`${chapter} 第 ${b.line} 行 ${b.raw}：${what}`);
+  return what;
+};
+let missing: string | null = null;
+let el: any = null;
+if (b.type === 'shortcode') {
+  const id = b.args.pos[0];
+  if (b.name === 'work' || b.name === 'fig') { el = workById.get(id); if (!el) missing = miss(`作品 ${id} 不存在`); }
+  else if (b.name === 'gallery') { el = b.args.pos.map((x: string) => workById.get(x)).filter(Boolean); if (el.length !== b.args.pos.length) missing = miss('有作品不存在'); }
+  else if (b.name === 'ex') { el = exById.get(id); if (!el) missing = miss(`练习 ${id} 不存在`); }
+  else if (b.name === 'task') { el = taskById.get(id); if (!el) missing = miss(`任务 ${id} 不存在`); }
+  else if (b.name === 'video') { el = videoById.get(id); if (!el) missing = miss(`视频 ${id} 不存在`); }
+}
+---
+{b.type === 'md' && <div class="prose" set:html={b.html} />}
+{b.type === 'bridge' && <aside class="vt-bridge prose"><span class="tag">从书法看</span><Fragment set:html={b.html} /></aside>}
+{b.type === 'shortcode' && missing && <p class="vt-missing">［{b.raw}：{missing}（开发期 lenient 构建占位）］</p>}
+{b.type === 'shortcode' && !missing && (
+  b.name === 'work' ? <WorkCard w={el} chapter={chapter} kv={b.args.kv} eager={eager} /> :
+  b.name === 'fig' ? <Figure w={el} caption={b.args.kv.caption} chapter={chapter} /> :
+  b.name === 'gallery' ? <Gallery list={el} chapter={chapter} /> :
+  b.name === 'svg' ? <SvgFig name={b.args.pos[0]} caption={b.args.kv.caption} /> :
+  b.name === 'ex' ? (el.type === 'compare' ? <Compare e={el} /> : el.type === 'edit' ? <Edit e={el} /> : el.type === 'analysis' ? <Analysis e={el} /> : <Identify e={el} />) :
+  b.name === 'task' ? <Task t={el} /> :
+  b.name === 'video' ? <Video v={el} /> : null
+)}

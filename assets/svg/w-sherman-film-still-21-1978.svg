@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 284">
+  <title>横幅画框里，一个戴帽子的半身人像用椭圆和梯形表示，占据画面下部大半；身后几组竖线向上方收拢，表示从低处仰望的高楼</title>
+  <rect x="0.5" y="0.5" width="359" height="283" fill="none" stroke="currentColor" stroke-width="1"/>
+  <g stroke="currentColor" stroke-width="1.2" opacity="0.55" fill="none">
+    <polyline points="20,284 46,0"/>
+    <polyline points="70,284 88,0"/>
+    <polyline points="110,240 122,0"/>
+    <polyline points="300,240 284,0"/>
+    <polyline points="340,284 318,0"/>
+    <line x1="30" y1="60" x2="90" y2="56"/>
+    <line x1="34" y1="110" x2="96" y2="106"/>
+    <line x1="290" y1="70" x2="330" y2="74"/>
+    <line x1="294" y1="130" x2="336" y2="134"/>
+  </g>
+  <g fill="currentColor">
+    <ellipse cx="196" cy="140" rx="46" ry="56" opacity="0.25"/>
+    <path d="M136 108 Q196 58 256 108 L248 116 Q196 82 144 116 Z" opacity="0.9"/>
+    <path d="M110 284 L132 214 Q196 190 260 214 L284 284 Z" opacity="0.85"/>
+  </g>
+  <path d="M168 206 L196 230 L224 206" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="104" y="60" width="184" height="224" fill="none" stroke="#D9822B" stroke-width="1.2" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <title>同一组形状画两遍：左边边缘全部晕开、明暗过渡很缓，像隔着雾；右边每条边都清楚，明暗分成干脆的块面</title>
+  <defs>
+    <filter id="c33soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <g font-size="13" fill="currentColor">
+    <text x="12" y="20">柔焦、手工加工</text>
+    <text x="191" y="20">锐利、不加工</text>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="8.5" y="28.5" width="164" height="150"/>
+    <rect x="187.5" y="28.5" width="164" height="150"/>
+  </g>
+  <g filter="url(#c33soft)" fill="currentColor">
+    <rect x="28" y="70" width="40" height="96" opacity="0.7"/>
+    <circle cx="118" cy="92" r="26" opacity="0.45"/>
+    <polygon points="78,166 150,166 114,122" opacity="0.6"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="207" y="70" width="40" height="96" opacity="0.7"/>
+    <circle cx="297" cy="92" r="26" opacity="0.45"/>
+    <polygon points="257,166 329,166 293,122" opacity="0.6"/>
+  </g>
+</svg>

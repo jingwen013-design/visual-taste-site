@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190">
+  <title>三格示意同一只盒子从三种高度拍：左格地平线在上方，看得到盒子顶面；中格地平线横过盒子中部，只见正面；右格地平线压在下方，看得到盒子底面</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="6" y="10" width="108" height="120"/>
+    <rect x="126" y="10" width="108" height="120"/>
+    <rect x="246" y="10" width="108" height="120"/>
+  </g>
+  <g stroke="#4A7FB5" stroke-width="1.5" stroke-dasharray="5 3">
+    <line x1="6" y1="32" x2="114" y2="32"/>
+    <line x1="126" y1="70" x2="234" y2="70"/>
+    <line x1="246" y1="112" x2="354" y2="112"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M38,78 L82,78 L82,118 L38,118 Z"/>
+    <path d="M38,78 L50,60 L94,60 L82,78"/>
+    <path d="M94,60 L94,100 L82,118"/>
+    <path d="M158,50 L202,50 L202,90 L158,90 Z"/>
+    <path d="M202,50 L214,44 L214,84 L202,90"/>
+    <path d="M278,24 L322,24 L322,64 L278,64 Z"/>
+    <path d="M278,64 L290,82 L334,82 L322,64"/>
+    <path d="M334,82 L334,42 L322,24"/>
+  </g>
+  <g fill="#D9822B" fill-opacity="0.55">
+    <path d="M38,78 L50,60 L94,60 L82,78 Z"/>
+    <path d="M278,64 L290,82 L334,82 L322,64 Z"/>
+  </g>
+  <g fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="60" y="150">俯视</text>
+    <text x="180" y="150">平视</text>
+    <text x="300" y="150">仰视</text>
+    <text x="60" y="170">看到顶面</text>
+    <text x="180" y="170">只见正面</text>
+    <text x="300" y="170">看到底面</text>
+  </g>
+  <g fill="#4A7FB5" font-size="12">
+    <text x="10" y="27">地平线</text>
+    <text x="130" y="65">地平线</text>
+    <text x="250" y="107">地平线</text>
+  </g>
+</svg>

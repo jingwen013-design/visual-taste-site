@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "vid-morgan-gutenberg-bible",
+      "title": {
+        "zh": "摩根图书馆讲古腾堡圣经",
+        "original": "The Gutenberg Bible | Collection in Focus"
+      },
+      "channel": "The Morgan Library & Museum",
+      "channel_url": "https://www.youtube.com/@morganlibrary",
+      "kind": "museum",
+      "youtube_id": "tyBbj5hj8DQ",
+      "url": "https://www.youtube.com/watch?v=tyBbj5hj8DQ",
+      "start": 0,
+      "end": null,
+      "duration": 173,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "馆员翻开实物时，留意每页两栏字块和宽宽的页边：这就是本章讲的网格与留白。",
+      "verified": "2026-11-25"
+    },
+    {
+      "id": "vid-vox-bad-typography-oscars",
+      "title": {
+        "zh": "糟糕的字体设计毁掉的不只是奥斯卡",
+        "original": "Bad typography has ruined more than just the Oscars"
+      },
+      "channel": "Vox",
+      "channel_url": "https://www.youtube.com/@Vox",
+      "kind": "video_essay",
+      "youtube_id": "eZSe4xVXHhI",
+      "url": "https://www.youtube.com/watch?v=eZSe4xVXHhI",
+      "start": 0,
+      "end": null,
+      "duration": 359,
+      "language": "en",
+      "zh_subtitles": "none",
+      "bilibili": null,
+      "bilibili_note": "暂无官方版本",
+      "note": "颁奖信封、选票、药瓶：每个例子都是层级排错了。看完回头做「一臂外先看到什么」那组对比。",
+      "verified": "2026-11-25"
+    }
+  ]
+}
