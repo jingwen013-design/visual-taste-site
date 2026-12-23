@@ -18,6 +18,60 @@
       },
       "source_hint": "link_only；来源页 https://www.janusfilms.com/films/1015",
       "note": "东亚单元需要与小津对照的黑泽明作品；清单原无。示意图 assets/svg/w-kurosawa-seven-samurai-1954.svg。"
+    },
+    {
+      "id": "murnau-nosferatu-shadow-1922",
+      "group": "murnau-nosferatu",
+      "owner": "3.5",
+      "used_by": [],
+      "title_zh": "诺斯费拉图",
+      "creator_zh": "F. W. 茂瑙（导演）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "影片 1:27:00 处一帧",
+      "uses": {
+        "3.5": [
+          "representative"
+        ]
+      },
+      "source_hint": "Commons Nosferatu_(1922).webm，seek=5220",
+      "note": "2026-12-23 真图率补齐新增（D-83）"
+    },
+    {
+      "id": "brown-flesh-devil-garbo-1926",
+      "group": null,
+      "owner": "3.5",
+      "used_by": [],
+      "title_zh": "肉体与魔鬼",
+      "creator_zh": "克拉伦斯·布朗（导演）、威廉·H. 丹尼尔斯（摄影指导）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "影片 25:00 处一帧",
+      "uses": {
+        "3.5": [
+          "representative"
+        ]
+      },
+      "source_hint": "Commons Flesh_and_the_Devil_(1926)_by_Clarence_Brown.webm，seek=1500",
+      "note": "2026-12-23 真图率补齐新增（D-83）"
+    },
+    {
+      "id": "ozu-that-nights-wife-floor-1930",
+      "group": null,
+      "owner": "3.5",
+      "used_by": [],
+      "title_zh": "那夜的妻子",
+      "creator_zh": "小津安二郎（导演）",
+      "embed": "image",
+      "replaces": [],
+      "part_label_hint": "影片 53:20 处一帧",
+      "uses": {
+        "3.5": [
+          "representative"
+        ]
+      },
+      "source_hint": "Commons その夜の妻_(1930).webm，seek=3200",
+      "note": "2026-12-23 真图率补齐新增（D-83）"
     }
   ]
 }

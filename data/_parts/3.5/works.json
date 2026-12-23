@@ -1016,6 +1016,352 @@
       ],
       "verified": "2026-11-25",
       "verified_by": null
+    },
+    {
+      "id": "murnau-nosferatu-shadow-1922",
+      "group": "murnau-nosferatu",
+      "part_label": "影片 1:27:00 处一帧",
+      "title": {
+        "zh": "诺斯费拉图",
+        "en": "Nosferatu",
+        "original": "Nosferatu – Eine Symphonie des Grauens"
+      },
+      "creators": [
+        {
+          "zh": "F. W. 茂瑙",
+          "en": "F. W. Murnau",
+          "role": "导演",
+          "life": "1888–1931"
+        }
+      ],
+      "date": {
+        "display": "1922 年",
+        "start": 1922,
+        "end": 1922,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/500px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/960px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/1280px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 5220,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一面染成绿色的亮墙上，一个佝偻的黑色人影立在楼梯顶端，手伸向右边的门；楼梯扶手的黑影从左下斜着升上来。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired 与 PD-US-expired（1922 年发表）；德国一侧：导演茂瑙卒于 1931 年、编剧亨里克·加伦（Henrik Galeen）卒于 1949 年，均已满 70 年（德国著作权法第 65 条第 2 款只按主要导演、编剧、对白作者、配乐作者的卒年计算，摄影师不计）。所取为正片画面，不是修复版字卡；绿色是影片拷贝的染色"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "怪物没有出场，墙上的影子替他上楼。",
+      "today_question": "人在哪里？你看到的全是影子。",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《诺斯费拉图》（Nosferatu，1922），F. W. 茂瑙（F. W. Murnau）导演。和《卡里加里》一样，它要让画面替默片说出恐惧，办法却相反：影子不是画上去的，是灯真的投在墙上的。这一帧里没有演员，只有一个佝偻的黑影（a1）停在楼梯顶，手已经伸到门边（a3）；扶手的影子从左下一路斜升（a2），把眼睛送到他身上。大半面墙空着、亮着，影子才显得这么重。两部片放在一起看，就知道{{term expressionism|表现主义}}不只有歪墙一种做法：正常的楼梯，也能被光变得可怕。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.58,
+                0.14,
+                0.19,
+                0.67
+              ],
+              "label": "佝偻的黑影：是灯投出来的，不是画的。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.27,
+                  0.92
+                ],
+                [
+                  0.6,
+                  0.57
+                ]
+              ],
+              "closed": false,
+              "label": "扶手的影子从左下斜升，把视线送上去。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.38,
+                0.18,
+                0.22
+              ],
+              "label": "手影伸到门边，动作停在开门之前。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
+      "id": "brown-flesh-devil-garbo-1926",
+      "group": null,
+      "part_label": "影片 25:00 处一帧",
+      "title": {
+        "zh": "肉体与魔鬼",
+        "en": "Flesh and the Devil",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "克拉伦斯·布朗",
+          "en": "Clarence Brown",
+          "role": "导演",
+          "life": "1890–1987"
+        },
+        {
+          "zh": "威廉·H. 丹尼尔斯",
+          "en": "William H. Daniels",
+          "role": "摄影指导",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1926 年",
+        "start": 1926,
+        "end": 1926,
+        "precision": "year",
+        "source_url": "https://en.wikipedia.org/wiki/Flesh_and_the_Devil"
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/500px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/960px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/1280px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.328,
+        "region": null,
+        "seek": 1500,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "全黑的背景前，一个头发向后梳光的女人的胸像，戴深色长耳坠，披着半透明的浅色薄纱，脸微微仰起，看向画面右上方。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flesh_and_the_Devil_(1926)_by_Clarence_Brown.webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-US-expired；美国影片（米高梅），1926 年 12 月 25 日在美国公映（公映日与摄影指导据英文维基百科条目），来源国即美国。所取为正片画面，不是字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "脸被柔光托亮，薄纱勾出亮边，背景沉到全黑。",
+      "today_question": "她的脸上有没有一道明显的影子？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《肉体与魔鬼》（Flesh and the Devil，1926），克拉伦斯·布朗（Clarence Brown）导演，威廉·丹尼尔斯（William H. Daniels）摄影，画面里是葛丽泰·嘉宝（Greta Garbo）。有声片还没到，好莱坞照明星的办法已经成形。正面来的光很柔（a1），额头、鼻梁、脸颊连成一片亮，几乎找不到硬影子；头发顶上和薄纱边缘各有一点亮（a2、a3），把人从全黑的背景里托出来。背景什么也没有，你只能看脸。这种“刚刚好”的漂亮并不自然：真实的夜晚哪来这样的光？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.41,
+                0.2,
+                0.26,
+                0.5
+              ],
+              "label": "脸上是一片柔和的亮，几乎没有硬影子。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.02,
+                0.2,
+                0.12
+              ],
+              "label": "头顶一层光泽，把黑发和黑背景分开。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.68,
+                0.34,
+                0.13,
+                0.26
+              ],
+              "label": "薄纱边缘发亮，勾出肩颈的轮廓。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
+      "id": "ozu-that-nights-wife-floor-1930",
+      "group": null,
+      "part_label": "影片 53:20 处一帧",
+      "title": {
+        "zh": "那夜的妻子",
+        "en": "That Night's Wife",
+        "original": "その夜の妻"
+      },
+      "creators": [
+        {
+          "zh": "小津安二郎",
+          "en": "Yasujirō Ozu",
+          "role": "导演",
+          "life": "1903–1963"
+        }
+      ],
+      "date": {
+        "display": "1930 年",
+        "start": 1930,
+        "end": 1930,
+        "precision": "year",
+        "source_url": "https://www.janusfilms.com/films/1538"
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/500px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/960px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/960px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 3200,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "贴近地面看出去的室内：左边一条深色椅腿，中间一个人和服下摆以下的腿脚，右边一个人只露出身前的条纹格布，再右是一根白漆铁床柱；下方三分之一是粗纹地席。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:その夜の妻_(1930).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Japan-film 与 PD-US-expired；日本影片，1930 年 7 月 6 日公映，导演小津卒于 1963 年，按日本旧著作权法（作者死后 38 年）已于 2001 年底届满。所取为正片画面，不是字卡；片源宽 720 px，大图档与 display 同为 960 档"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "摄影机几乎放在地上，看见的是脚、椅腿和床柱。",
+      "today_question": "摄影机离地面有多高？你从哪里看出来的？",
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《那夜的妻子》（That Night's Wife / その夜の妻，1930），小津安二郎（Yasujirō Ozu）导演的一部默片犯罪剧，故事大半发生在一间屋子里。这一帧的摄影机几乎搁在地上：地席铺满下方三分之一（a1），椅腿和床柱比人还高（a2、a3），人只剩和服下摆和一双脚（a4），脸根本不在画里。这时的小津还常移动镜头，不是后来的样子；但把机位放低、让家具一层层框住人，这里已经能看到。成熟期的固定低机位，看{{worklink ozu-tokyo-story-1953|《东京物语》}}。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0,
+                0.7,
+                0.87,
+                0.3
+              ],
+              "label": "地席占去下方三分之一，机位贴近地面。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0,
+                0,
+                0.16,
+                0.85
+              ],
+              "label": "椅腿立在左前景，像一道边框。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.86,
+                0,
+                0.09,
+                1
+              ],
+              "label": "白漆床柱从上到下贯穿右边。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0,
+                0.31,
+                0.75
+              ],
+              "label": "人只露出和服下摆和脚，看不到脸。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
     }
   ]
 }

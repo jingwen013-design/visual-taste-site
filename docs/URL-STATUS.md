@@ -1,6 +1,6 @@
 # 图片 URL 实测状态
 
-生成：2026-11-25（数据协调）；**更新：2026-12-19（Commons 串行复测完成，DECISIONS D-76）**。
+生成：2026-11-25（数据协调）；**更新：2026-12-23（3.4、3.5 真图率补齐，D-83）**；此前 2026-12-19（Commons 串行复测完成，D-76）。
 
 口径：每条嵌图记录的 thumb / display / large 三档分别判定。**已实测（ok）**= 缓存 manifest 记为 ok（串行抓取进程 2026-11-25 当日 200），或串行补测（GET + `Range: bytes=0-0`，统一 UA `VisualTasteSite/0.1 (educational static site; link checker)`）返回 200/206 且 Content-Type 为 image/*；**blocked / dead** = 返回 403、429、超时 / 404、410。台北故宫（npm.gov.tw）图源全站没有记录使用。
 
@@ -13,6 +13,12 @@
 - 原图宽度取自 Commons API（imageinfo，2 次请求）：75 条记录的原图都够现用档位；3.4 / 3.6 的 11 条（`guimard-abbesses-entrance-1900`、`klimt-secession-poster-1898`、`hirt-national-parks-wildlife-1936`、`anon-erechtheion-caryatids-bc406`、`anon-sainte-chapelle-upper-1241`、`bramante-tempietto-1502`、`borromini-sant-ivo-1642`、`gropius-bauhaus-dessau-1925`、`gehry-guggenheim-bilbao-1993`、`anon-foguang-east-hall-857`、`anon-horyuji-680`）原图宽 2048–6000，display 改为 1280 档、`display_w: 1280`，large 仍为已实测的 1920 档。
 - 删除模板：同一次 API 查询按模板过滤（Delete、Copyvio、Speedydelete、No license/source/permission since 等），72 个文件页**均未挂**删除或侵权模板（含 4.5 沙特尔中殿、古根海姆坡道与天窗、金贝尔展厅，3.6 圣礼拜堂上堂，2.4 万神殿圆孔等室内照片）。
 - 清单 `docs/commons-urls-to-verify.txt` 已清空；`npm run check` 待复测类别为 0 条。
+
+## 2026-12-23 新增（D-83）
+
+- 3.5 新增三条影片帧（`murnau-nosferatu-shadow-1922`、`brown-flesh-devil-garbo-1926`、`ozu-that-nights-wife-floor-1930`），9 个档位、8 个不同 URL（小津一条片源宽 720，large 与 display 同为 960 档），串行整图下载，间隔 ≥ 8.7 秒，全部 200 image/jpeg；实测宽 500 / 960 / 1280，与记录一致。
+- 3.4、3.5 新引用的四件（贝伦斯、利西茨基、维尔托夫、《日出》）沿用 owner 章的 URL，当日 display 档再测均为 200。
+- 下面两张表同时按现有数据重算（含 D-77 对 3.7 的增删：`anon-dance-dress-1926` 为当日 IIIF 实测 200，见 D-77）。
 
 ## 每章汇总
 
@@ -35,9 +41,9 @@
 | 3.2 | 14 | 42 | 42 | 0 | 0 | 0 | 0 | 14 | 0 |
 | 3.3 | 10 | 30 | 30 | 0 | 0 | 0 | 0 | 10 | 0 |
 | 3.4 | 10 | 30 | 30 | 0 | 0 | 0 | 0 | 10 | 0 |
-| 3.5 | 6 | 18 | 18 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 3.5 | 9 | 27 | 27 | 0 | 0 | 0 | 0 | 9 | 0 |
 | 3.6 | 18 | 54 | 54 | 0 | 0 | 0 | 0 | 18 | 0 |
-| 3.7 | 13 | 39 | 39 | 0 | 0 | 0 | 0 | 13 | 0 |
+| 3.7 | 11 | 33 | 33 | 0 | 0 | 0 | 0 | 11 | 0 |
 | 4.1 | 11 | 33 | 33 | 0 | 0 | 0 | 0 | 11 | 0 |
 | 4.2 | 13 | 39 | 39 | 0 | 0 | 0 | 0 | 13 | 0 |
 | 4.3 | 6 | 18 | 18 | 0 | 0 | 0 | 0 | 6 | 0 |
@@ -51,7 +57,7 @@
 | 5.4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 5.5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-合计：URL 档位 810 个（三档相同的 URL 分别计），已实测 ok 810，待复测 0，blocked 0，dead 0。全部嵌图记录三档 ok。
+合计：271 条嵌图记录，URL 档位 813 个（三档相同的 URL 分别计），已实测 ok 813，待复测 0，blocked 0，dead 0。全部嵌图记录三档 ok。
 
 ## 已实测记录（三档全部 ok）
 
@@ -71,9 +77,9 @@
 - 3.2（14）：`zhaozhiqian-couplet-1867`、`mayuan-moonlight-nansong`、`dongqichang-qingbian-1617`、`huizong-finches-bamboo-1100`、`badashanren-fish-rocks-1650`、`ligonglin-longmian-1100`、`anon-streams-mountains-1100`、`shenzhou-tiger-hill-1491`、`xiaoyuncong-album-leaf-1668`、`chenjiru-four-poems-1558`、`yangyisun-lezhi-1871`、`wangmeng-writing-books-1308`、`anon-purple-lychees-song`、`anon-jintang-xiaokai-c17`
 - 3.3（10）：`talbot-scene-in-york-1845`、`cameron-julia-jackson-cma-1867`、`white-edge-of-wood-1900`、`atget-montagne-ste-genevieve-1898`、`hine-sadie-pfeiffer-1908`、`white-at-the-window-1896`、`talbot-articles-of-glass-1844`、`daguerre-boulevard-du-temple-1838`、`rothstein-dust-storm-1936`、`prokudingorsky-alim-khan-1911`
 - 3.4（10）：`morris-tulip-1875`、`mucha-lorenzaccio-1896`、`moholynagy-konstruktion-1922`、`morris-peacock-dragon-1878`、`grasset-sculptress-1897`、`vanrysselberghe-lembree-1897`、`mucha-documents-decoratifs-38-1901`、`guimard-abbesses-entrance-1900`、`klimt-secession-poster-1898`、`hirt-national-parks-wildlife-1936`
-- 3.5（6）：`stahlarpke-caligari-poster-1920`、`eisenstein-potemkin-steps-high-1925`、`melies-trip-to-the-moon-1902`、`wiene-caligari-cesare-1920`、`keaton-general-cannon-1926`、`bilinsky-metropolis-poster-1927`
+- 3.5（9）：`stahlarpke-caligari-poster-1920`、`eisenstein-potemkin-steps-high-1925`、`melies-trip-to-the-moon-1902`、`wiene-caligari-cesare-1920`、`keaton-general-cannon-1926`、`bilinsky-metropolis-poster-1927`、`murnau-nosferatu-shadow-1922`、`brown-flesh-devil-garbo-1926`、`ozu-that-nights-wife-floor-1930`
 - 3.6（18）：`stillman-parthenon-portico-1882`、`panini-pantheon-interior-1747`、`baldus-notre-dame-1852`、`piranesi-pantheon-1761`、`negre-chartres-portal-1857`、`robert-colonnade-st-peters-1769`、`thomson-yuen-fu-monastery-1873`、`anon-erechtheion-caryatids-bc406`、`anon-sainte-chapelle-upper-1241`、`bramante-tempietto-1502`、`borromini-sant-ivo-1642`、`gropius-bauhaus-dessau-1925`、`miesvanderrohe-barcelona-pavilion-1929`、`wright-fallingwater-1936`、`gehry-guggenheim-bilbao-1993`、`anon-foguang-east-hall-857`、`anon-horyuji-680`、`anon-taihedian-1695`
-- 3.7（13）：`anon-empire-gown-1811`、`anon-gown-1840`、`anon-bustle-1880`、`vanasch-wedding-dress-1908`、`barbier-robe-du-soir-1913`、`anon-evening-dress-1920`、`joles-crepe-dress-1930`、`stapelveld-ensemble-1948`、`kruysveldtdemare-dress-jacket-1952`、`anon-kimono-1905`、`anon-qing-jifu-1796`、`anon-bustle-photo-1872`、`pichenot-robe-charmeuse-1913`
+- 3.7（11）：`anon-empire-gown-1811`、`anon-gown-1840`、`anon-bustle-1880`、`vanasch-wedding-dress-1908`、`barbier-robe-du-soir-1913`、`anon-evening-dress-1920`、`anon-kimono-1905`、`anon-qing-jifu-1796`、`anon-bustle-photo-1872`、`pichenot-robe-charmeuse-1913`、`anon-dance-dress-1926`
 - 4.1（11）：`breitner-dam-1890`、`watkins-sentinel-dome-1865`、`lange-migrant-mother-1936`、`florinsky-olga-dmitrieff-1907`、`muybridge-horse-in-motion-1878`、`laserlicht-focal-length-comparison-2025`、`adams-tetons-snake-river-1942`、`evans-allie-mae-burroughs-1936`、`lange-migrant-mother-8b29525-1936`、`lange-migrant-mother-8b29523-1936`、`lange-migrant-mother-8b29527-1936`
 - 4.2（13）：`giovannidipaolo-creation-1445`、`vaneyck-crucifixion-last-judgment-1436`、`homer-natural-bridge-1901`、`mirmusavvir-white-div-1522`、`anon-boscoreale-cubiculum-bc50`、`berlinghiero-virgin-saints-1225`、`vangogh-self-portrait-1887`、`durer-salvator-mundi-1505`、`bonheur-horse-fair-1852`、`hilliard-young-man-1588`、`memmi-madonna-child-1350`、`sargent-austrian-tyrol-1911`、`reni-adoration-magi-1642`
 - 4.3（6）：`bradley-chapbook-blue-lady-1894`、`dux-see-america-1937`、`behrens-aeg-metallfadenlampe-1907`、`minard-carte-figurative-1869`、`dubois-acres-of-land-1900`、`nightingale-causes-of-mortality-1858`

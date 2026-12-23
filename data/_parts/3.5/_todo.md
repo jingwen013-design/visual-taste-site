@@ -10,3 +10,4 @@
 - [视频] 4.4 清单拟录 doaQC-S8de8（Kurosawa - Composing Movement），本章未用，避免同 youtube_id 不同 id 的合并冲突。
 - [术语] 新增并写入本章 glossary.json（_terms.json 未登记）：jump-cut 跳切、continuity-editing 连续性剪辑、three-point-lighting 三点布光、intertitle 字幕卡、pillow-shot 空镜。
 - [协调] 4.4 清单计划画 ozu-low-camera.svg、mood-for-love-frames.svg；本章的低机位概念图是 c35-ozu-camera-height（侧视机位高度），与 4.4 角度不同，请总控留意是否合并。
+- [2026-12-23 · D-83] 真图率补齐：新增 murnau-nosferatu-shadow-1922、brown-flesh-devil-garbo-1926、ozu-that-nights-wife-floor-1930；引用 4.4 的 vertov-man-movie-camera-street-1929、murnau-sunrise-marsh-1927；welles-citizen-kane-1941、ozu-tokyo-story-1953、wong-in-the-mood-for-love-2000 改为正文 worklink。登记表已同步。

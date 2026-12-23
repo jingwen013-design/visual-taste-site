@@ -7756,11 +7756,125 @@
       "today_question": "点线组成的格子，把画面分成了几块？",
       "appearances": [
         {
+          "chapter": "3.4",
+          "section": "representative"
+        },
+        {
           "chapter": "4.3",
           "section": "representative"
         }
       ],
       "notes": [
+        {
+          "chapter": "3.4",
+          "text": "贝伦斯（Peter Behrens）为德国通用电气公司（AEG）做的灯泡海报。它卖的是一件工业产品，画面也就照着产品的逻辑来：灯泡（a1）不靠美人衬托，自己站在正中；光被化成一粒粒白点，由密到疏铺成三角形（a2）；公司名和卖点各关在一个金色方框里（a3）。和{{worklink toorop-delftsche-slaolie-1894|托罗普的色拉油海报}}比：那里的曲线到处生长，这里的圆弧和直线都由等距的圆点排成，像用圆规和尺子量过。装饰还在，但已经服从几何。从新艺术到包豪斯，中间缺的正是这一步。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.43,
+                0.26,
+                0.13,
+                0.19
+              ],
+              "label": "灯泡自己当主角，站在正中。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.5,
+                  0.25
+                ],
+                [
+                  0.12,
+                  0.77
+                ],
+                [
+                  0.88,
+                  0.77
+                ]
+              ],
+              "closed": true,
+              "label": "光化成白点，由密到疏铺成三角形。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0.01,
+                0.62,
+                0.22
+              ],
+              "label": "公司名关进金色方框，像一块铭牌。"
+            },
+            {
+              "id": "a4",
+              "type": "structure",
+              "points": [
+                [
+                  0.014,
+                  0.525
+                ],
+                [
+                  0.051,
+                  0.444
+                ],
+                [
+                  0.092,
+                  0.399
+                ],
+                [
+                  0.167,
+                  0.336
+                ],
+                [
+                  0.261,
+                  0.282
+                ],
+                [
+                  0.367,
+                  0.249
+                ],
+                [
+                  0.5,
+                  0.232
+                ],
+                [
+                  0.609,
+                  0.247
+                ],
+                [
+                  0.723,
+                  0.284
+                ],
+                [
+                  0.817,
+                  0.337
+                ],
+                [
+                  0.895,
+                  0.398
+                ],
+                [
+                  0.941,
+                  0.452
+                ],
+                [
+                  0.98,
+                  0.525
+                ]
+              ],
+              "closed": false,
+              "label": "大圆弧由等距圆点排成，像圆规画的。"
+            }
+          ]
+        },
         {
           "chapter": "4.3",
           "text": "贝伦斯（Peter Behrens）为德国通用电气公司（AEG）统一了字体、标志和产品的样子，这张灯泡海报能看出他怎样做到。整张纸被点线分成格子：上面一个长方框放公司全名，下面一个长方框放一句卖点「约一瓦一烛光」，中间一道大圆弧和一个三角形套在格子里。灯泡在正中，白色光点从灯泡往下撒开，越往下越稀，铺成一个三角形——这既是图，也是在说「亮」。字全用同一种方硬的大写字母，排进框里，和点线一样规矩。远看，第一眼是黑底上的白灯和光点，第二眼是上下两块金色；层级很清楚。把同一套字、框和点线换到别的产品上，人一看就知道是同一家公司：标志不只是一个图形，而是一整套反复使用的规矩。",
@@ -9225,6 +9339,126 @@
         }
       ],
       "verified": "2026-11-25",
+      "verified_by": null
+    },
+    {
+      "id": "brown-flesh-devil-garbo-1926",
+      "group": null,
+      "part_label": "影片 25:00 处一帧",
+      "title": {
+        "zh": "肉体与魔鬼",
+        "en": "Flesh and the Devil",
+        "original": null
+      },
+      "creators": [
+        {
+          "zh": "克拉伦斯·布朗",
+          "en": "Clarence Brown",
+          "role": "导演",
+          "life": "1890–1987"
+        },
+        {
+          "zh": "威廉·H. 丹尼尔斯",
+          "en": "William H. Daniels",
+          "role": "摄影指导",
+          "life": null
+        }
+      ],
+      "date": {
+        "display": "1926 年",
+        "start": 1926,
+        "end": 1926,
+        "precision": "year",
+        "source_url": "https://en.wikipedia.org/wiki/Flesh_and_the_Devil"
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/500px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/960px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm/1280px-seek%3D1500-Flesh_and_the_Devil_%281926%29_by_Clarence_Brown.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.328,
+        "region": null,
+        "seek": 1500,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "全黑的背景前，一个头发向后梳光的女人的胸像，戴深色长耳坠，披着半透明的浅色薄纱，脸微微仰起，看向画面右上方。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flesh_and_the_Devil_(1926)_by_Clarence_Brown.webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-US-expired；美国影片（米高梅），1926 年 12 月 25 日在美国公映（公映日与摄影指导据英文维基百科条目），来源国即美国。所取为正片画面，不是字卡"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "脸被柔光托亮，薄纱勾出亮边，背景沉到全黑。",
+      "today_question": "她的脸上有没有一道明显的影子？",
+      "appearances": [
+        {
+          "chapter": "3.5",
+          "section": "representative"
+        }
+      ],
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《肉体与魔鬼》（Flesh and the Devil，1926），克拉伦斯·布朗（Clarence Brown）导演，威廉·丹尼尔斯（William H. Daniels）摄影，画面里是葛丽泰·嘉宝（Greta Garbo）。有声片还没到，好莱坞照明星的办法已经成形。正面来的光很柔（a1），额头、鼻梁、脸颊连成一片亮，几乎找不到硬影子；头发顶上和薄纱边缘各有一点亮（a2、a3），把人从全黑的背景里托出来。背景什么也没有，你只能看脸。这种“刚刚好”的漂亮并不自然：真实的夜晚哪来这样的光？",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.41,
+                0.2,
+                0.26,
+                0.5
+              ],
+              "label": "脸上是一片柔和的亮，几乎没有硬影子。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.4,
+                0.02,
+                0.2,
+                0.12
+              ],
+              "label": "头顶一层光泽，把黑发和黑背景分开。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.68,
+                0.34,
+                0.13,
+                0.26
+              ],
+              "label": "薄纱边缘发亮，勾出肩颈的轮廓。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
       "verified_by": null
     },
     {
@@ -23297,6 +23531,10 @@
           "section": "task"
         },
         {
+          "chapter": "3.4",
+          "section": "representative"
+        },
+        {
           "chapter": "4.3",
           "section": "identify"
         },
@@ -23335,10 +23573,10 @@
               "type": "region",
               "shape": "ellipse",
               "box": [
-                0.4,
-                0.318,
-                0.486,
-                0.557
+                0.437,
+                0.32,
+                0.45,
+                0.552
               ],
               "label": "白圆：在黑底上它成了「图」。"
             },
@@ -23357,6 +23595,72 @@
               ],
               "closed": false,
               "label": "斜线把底色分成左白右黑，图底在此翻转。"
+            }
+          ]
+        },
+        {
+          "chapter": "3.4",
+          "text": "利西茨基（El Lissitzky）在俄国内战时画的宣传海报：红三角（a1）代表红军，刺进代表白军的白圆（a2）。没有人物，没有旗帜，两个几何形就讲完一场冲突。右下角印着「乌诺维斯」（УНОВИС，a4），那是马列维奇身边的艺术小组；这套只剩方、圆、三角的语言来自他的至上主义，利西茨基把它从画布搬上了街头。版面的大关系不走横平竖直：黑白的分界是一条斜线（a3），口号的字跟着形倾斜。几年后，斜线、基本形和红黑白也出现在包豪斯的版面里，对照下一组看。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.273,
+                  0.165
+                ],
+                [
+                  0.15,
+                  0.466
+                ],
+                [
+                  0.662,
+                  0.589
+                ]
+              ],
+              "closed": true,
+              "label": "红三角代表红军，尖端刺进白圆。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.437,
+                0.32,
+                0.45,
+                0.552
+              ],
+              "label": "白圆代表白军，被刺开一个口子。"
+            },
+            {
+              "id": "a3",
+              "type": "structure",
+              "points": [
+                [
+                  0.69,
+                  0.035
+                ],
+                [
+                  0.305,
+                  0.96
+                ]
+              ],
+              "closed": false,
+              "label": "黑白分界是一条斜线，整张纸跟着倾斜。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.83,
+                0.975,
+                0.08,
+                0.022
+              ],
+              "label": "右下角小字：乌诺维斯小组的名字。"
             }
           ]
         },
@@ -27577,6 +27881,124 @@
       "verified_by": null
     },
     {
+      "id": "murnau-nosferatu-shadow-1922",
+      "group": "murnau-nosferatu",
+      "part_label": "影片 1:27:00 处一帧",
+      "title": {
+        "zh": "诺斯费拉图",
+        "en": "Nosferatu",
+        "original": "Nosferatu – Eine Symphonie des Grauens"
+      },
+      "creators": [
+        {
+          "zh": "F. W. 茂瑙",
+          "en": "F. W. Murnau",
+          "role": "导演",
+          "life": "1888–1931"
+        }
+      ],
+      "date": {
+        "display": "1922 年",
+        "start": 1922,
+        "end": 1922,
+        "precision": "year",
+        "source_url": null
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/500px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/960px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nosferatu_%281922%29.webm/1280px-seek%3D5220-Nosferatu_%281922%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 1280,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 5220,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "一面染成绿色的亮墙上，一个佝偻的黑色人影立在楼梯顶端，手伸向右边的门；楼梯扶手的黑影从左下斜着升上来。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-old-auto-expired 与 PD-US-expired（1922 年发表）；德国一侧：导演茂瑙卒于 1931 年、编剧亨里克·加伦（Henrik Galeen）卒于 1949 年，均已满 70 年（德国著作权法第 65 条第 2 款只按主要导演、编剧、对白作者、配乐作者的卒年计算，摄影师不计）。所取为正片画面，不是修复版字卡；绿色是影片拷贝的染色"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "light",
+        "composition"
+      ],
+      "summary": "怪物没有出场，墙上的影子替他上楼。",
+      "today_question": "人在哪里？你看到的全是影子。",
+      "appearances": [
+        {
+          "chapter": "3.5",
+          "section": "representative"
+        }
+      ],
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《诺斯费拉图》（Nosferatu，1922），F. W. 茂瑙（F. W. Murnau）导演。和《卡里加里》一样，它要让画面替默片说出恐惧，办法却相反：影子不是画上去的，是灯真的投在墙上的。这一帧里没有演员，只有一个佝偻的黑影（a1）停在楼梯顶，手已经伸到门边（a3）；扶手的影子从左下一路斜升（a2），把眼睛送到他身上。大半面墙空着、亮着，影子才显得这么重。两部片放在一起看，就知道{{term expressionism|表现主义}}不只有歪墙一种做法：正常的楼梯，也能被光变得可怕。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.58,
+                0.14,
+                0.19,
+                0.67
+              ],
+              "label": "佝偻的黑影：是灯投出来的，不是画的。"
+            },
+            {
+              "id": "a2",
+              "type": "structure",
+              "points": [
+                [
+                  0.27,
+                  0.92
+                ],
+                [
+                  0.6,
+                  0.57
+                ]
+              ],
+              "closed": false,
+              "label": "扶手的影子从左下斜升，把视线送上去。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.7,
+                0.38,
+                0.18,
+                0.22
+              ],
+              "label": "手影伸到门边，动作停在开门之前。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
       "id": "murnau-nosferatu-window-1922",
       "group": "murnau-nosferatu",
       "part_label": "影片 1:24:20 处一帧",
@@ -27777,11 +28199,57 @@
       "today_question": "画面最亮的地方在哪里？人物的脸亮不亮？",
       "appearances": [
         {
+          "chapter": "3.5",
+          "section": "representative"
+        },
+        {
           "chapter": "4.4",
           "section": "representative"
         }
       ],
       "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《日出》（Sunrise，1927）是茂瑙从德国到好莱坞后拍的第一部片，它把{{term expressionism|表现主义}}的办法带进了美国片厂。月亮（a1）在人物身后，芦苇大多成了剪影，只有几根勾着亮边（a2），男人的背影几乎全黑（a3）：心里的犹豫，由光来说。和《卡里加里》不同的是，这里没有一面墙是歪的，变形藏进了光和雾里，看起来像一个真实的夜晚。观众不会想到布景，只会觉得不安。再往后看嘉宝那张脸：同样是片厂里的灯，一种用来制造暗，一种用来消除暗。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.19,
+                0.07,
+                0.13,
+                0.16
+              ],
+              "label": "月亮在人物身后，是画面最亮处。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.12,
+                0.1,
+                0.25,
+                0.8
+              ],
+              "label": "芦苇大多是剪影，几根勾着亮边。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.56,
+                0.25,
+                0.43,
+                0.75
+              ],
+              "label": "男人的背影几乎全黑，看不到表情。"
+            }
+          ]
+        },
         {
           "chapter": "4.4",
           "text": "《日出》（Sunrise: A Song of Two Humans）里沼泽边的一帧，导演仍是 F. W. 茂瑙。先看光：全画最亮的是左上角的月亮，它在人物身后，是**逆光**；芦苇被月光勾出一道道亮边，人身上几乎没有正面光。画面大半是暗的，只有月亮和女人的脸是亮点，这是{{term low-key|低调}}布光（low key）。再看调度：男人背对我们，占了右边一大块黑，像一个前景的遮挡；女人在他和月亮之间仰着脸，是画面里唯一能看到表情的人——摄影机站在男人身后，让你从他的位置看她。",
@@ -28959,6 +29427,132 @@
       "verified_by": null
     },
     {
+      "id": "ozu-that-nights-wife-floor-1930",
+      "group": null,
+      "part_label": "影片 53:20 处一帧",
+      "title": {
+        "zh": "那夜的妻子",
+        "en": "That Night's Wife",
+        "original": "その夜の妻"
+      },
+      "creators": [
+        {
+          "zh": "小津安二郎",
+          "en": "Yasujirō Ozu",
+          "role": "导演",
+          "life": "1903–1963"
+        }
+      ],
+      "date": {
+        "display": "1930 年",
+        "start": 1930,
+        "end": 1930,
+        "precision": "year",
+        "source_url": "https://www.janusfilms.com/films/1538"
+      },
+      "field": "film",
+      "medium": "黑白默片",
+      "dimensions": null,
+      "institution": null,
+      "location": null,
+      "accession": null,
+      "embed": "image",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/500px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "display": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/960px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "large": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm/960px-seek%3D3200-%E3%81%9D%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A6%BB_%281930%29.webm.jpg",
+        "display_w": 960,
+        "large_w": 960,
+        "aspect": 1.333,
+        "region": null,
+        "seek": 3200,
+        "iiif": null,
+        "photo_credit": null
+      },
+      "alt": "贴近地面看出去的室内：左边一条深色椅腿，中间一个人和服下摆以下的腿脚，右边一个人只露出身前的条纹格布，再右是一根白漆铁床柱；下方三分之一是粗纹地席。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:その夜の妻_(1930).webm",
+      "license": {
+        "code": "PD",
+        "version": null,
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": null,
+        "note": "Commons 文件页标 PD-Japan-film 与 PD-US-expired；日本影片，1930 年 7 月 6 日公映，导演小津卒于 1963 年，按日本旧著作权法（作者死后 38 年）已于 2001 年底届满。所取为正片画面，不是字卡；片源宽 720 px，大图档与 display 同为 960 档"
+      },
+      "derivable": true,
+      "diagram_svg": null,
+      "alternatives": [],
+      "elements": [
+        "composition",
+        "form_space"
+      ],
+      "summary": "摄影机几乎放在地上，看见的是脚、椅腿和床柱。",
+      "today_question": "摄影机离地面有多高？你从哪里看出来的？",
+      "appearances": [
+        {
+          "chapter": "3.5",
+          "section": "representative"
+        }
+      ],
+      "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《那夜的妻子》（That Night's Wife / その夜の妻，1930），小津安二郎（Yasujirō Ozu）导演的一部默片犯罪剧，故事大半发生在一间屋子里。这一帧的摄影机几乎搁在地上：地席铺满下方三分之一（a1），椅腿和床柱比人还高（a2、a3），人只剩和服下摆和一双脚（a4），脸根本不在画里。这时的小津还常移动镜头，不是后来的样子；但把机位放低、让家具一层层框住人，这里已经能看到。成熟期的固定低机位，看{{worklink ozu-tokyo-story-1953|《东京物语》}}。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0,
+                0.7,
+                0.87,
+                0.3
+              ],
+              "label": "地席占去下方三分之一，机位贴近地面。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0,
+                0,
+                0.16,
+                0.85
+              ],
+              "label": "椅腿立在左前景，像一道边框。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.86,
+                0,
+                0.09,
+                1
+              ],
+              "label": "白漆床柱从上到下贯穿右边。"
+            },
+            {
+              "id": "a4",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.18,
+                0,
+                0.31,
+                0.75
+              ],
+              "label": "人只露出和服下摆和脚，看不到脸。"
+            }
+          ]
+        }
+      ],
+      "verified": "2026-12-23",
+      "verified_by": null
+    },
+    {
       "id": "ozu-tokyo-story-1953",
       "group": null,
       "part_label": null,
@@ -29016,10 +29610,6 @@
           "section": "lecture"
         },
         {
-          "chapter": "3.5",
-          "section": "representative"
-        },
-        {
           "chapter": "4.4",
           "section": "representative"
         }
@@ -29072,64 +29662,6 @@
               ],
               "closed": false,
               "label": "近乎对称：两个人分在中轴两侧。"
-            }
-          ]
-        },
-        {
-          "chapter": "3.5",
-          "text": "《东京物语》（Tokyo Story，1953），小津安二郎（Yasujirō Ozu）导演。小津的室内戏几乎都用同一种办法：摄影机放得很低，大约在坐在榻榻米上的人的视线以下，正对人物，镜头不动。示意图里地面线压在画面很低处，门框和横梁一层层套住中间那一格，两位老人并排坐着、朝同一方向。场景之间他还插入没有人的走廊、街景、烟囱，这种{{term pillow-shot|空镜}}让时间停一下。对照好莱坞的正反打，小津的画面像一个固定的舞台，人物进进出出，情绪都压在安静里。",
-          "annotations": [
-            {
-              "id": "a1",
-              "type": "structure",
-              "points": [
-                [
-                  0.014,
-                  0.85
-                ],
-                [
-                  0.986,
-                  0.85
-                ]
-              ],
-              "closed": false,
-              "label": "地面线很低：机位贴近榻榻米。"
-            },
-            {
-              "id": "a2",
-              "type": "region",
-              "shape": "rect",
-              "box": [
-                0.389,
-                0.6,
-                0.206,
-                0.25
-              ],
-              "label": "两人并排，朝同一方向坐着。"
-            },
-            {
-              "id": "a3",
-              "type": "structure",
-              "points": [
-                [
-                  0.306,
-                  0.3
-                ],
-                [
-                  0.694,
-                  0.3
-                ],
-                [
-                  0.694,
-                  0.85
-                ],
-                [
-                  0.306,
-                  0.85
-                ]
-              ],
-              "closed": true,
-              "label": "门框与横梁一层层套住人物。"
             }
           ]
         },
@@ -37198,7 +37730,7 @@
         "version": null,
         "url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "attribution": null,
-        "note": "Commons 文件页标 PD-old-auto-expired；片源为网络上传的数字拷贝，所取为正片画面"
+        "note": "Commons 文件页标 PD-old-auto-expired（卒年 1954）；1929 年发表，美国已过期；乌克兰（出品方 VUFKU 所在地）按作者死后 70 年，2024 年底届满；俄罗斯按影片规则（首映早于 1943 年即已届满，见 Commons 的 PD-Russia-expired 第 3 条），不适用战时作者加 4 年；片源为网络上传的数字拷贝，所取为正片画面"
       },
       "derivable": true,
       "diagram_svg": null,
@@ -37211,6 +37743,10 @@
       "today_question": "你看到的是楼的墙面，还是屋顶？",
       "appearances": [
         {
+          "chapter": "3.5",
+          "section": "representative"
+        },
+        {
           "chapter": "4.4",
           "section": "identify"
         },
@@ -37220,6 +37756,60 @@
         }
       ],
       "notes": [
+        {
+          "chapter": "3.5",
+          "text": "《持摄影机的人》（Man with a Movie Camera，1929），吉加·维尔托夫（Dziga Vertov）导演。没有演员，没有布景，也没有剧本里的故事：摄影机爬到楼顶，把一条真实的大街整个收进来。路面从底边收向远处（a1），电车小得像玩具（a2），人行道上是真实的行人（a3）。同样讲{{term montage|蒙太奇}}，爱森斯坦让编排好的镜头对撞，维尔托夫拿现成的城市来剪。记住这条街：将近二十年后，意大利人也会把摄影机搬上街，不过是降到人的高度，跟着一个人走。",
+          "annotations": [
+            {
+              "id": "a1",
+              "type": "structure",
+              "points": [
+                [
+                  0.15,
+                  1
+                ],
+                [
+                  0.49,
+                  0.12
+                ],
+                [
+                  0.61,
+                  0.12
+                ],
+                [
+                  1,
+                  0.9
+                ]
+              ],
+              "closed": false,
+              "label": "路面从底边向上收窄，伸向远处。"
+            },
+            {
+              "id": "a2",
+              "type": "region",
+              "shape": "ellipse",
+              "box": [
+                0.58,
+                0.33,
+                0.13,
+                0.08
+              ],
+              "label": "电车横过路口，小得像玩具。"
+            },
+            {
+              "id": "a3",
+              "type": "region",
+              "shape": "rect",
+              "box": [
+                0.02,
+                0.3,
+                0.4,
+                0.6
+              ],
+              "label": "真实的行人，不是演员。"
+            }
+          ]
+        },
         {
           "chapter": "4.4",
           "text": "《持摄影机的人》（Man with a Movie Camera）里一帧大街。判断机位，不必知道摄影师站在哪栋楼上，看画面就够了：左边那排楼，你看到的是**屋顶**和烟囱，而不是墙面和窗户——摄影机比楼还高；画面顶端几乎没有天，大街像一块立起来的长三角从底边伸向远处；电车只有火柴盒大，行人缩成小黑点。这是**高机位俯拍**，接近鸟瞰。吉加·维尔托夫（Dziga Vertov）在这部片里不断把摄影机搬到人不会待的地方：高楼、铁轨边、行驶的车上。机位越离开人眼的高度，画面越不像「一个人看到的」，而像城市自己的一张平面图。",
@@ -38054,10 +38644,6 @@
         {
           "chapter": "2.4",
           "section": "figure"
-        },
-        {
-          "chapter": "3.5",
-          "section": "representative"
         }
       ],
       "notes": [
@@ -38115,48 +38701,6 @@
           "chapter": "2.4",
           "text": "这部电影以深焦镜头著称：同一个画面里，前景、中景、后景的人物同时清楚。通常的电影只让一层清楚，等于替你决定该看哪里；深焦把选择交还给观众，你可以看近处的人，也可以越过他去看远处窗边发生的事。空间因此有了三层纵深，每一层都在讲话。影片仍在版权期内，本站不嵌入剧照。去片页了解影片后，找机会看全片，专门留意前后两层人物同时出现、而且都清楚的镜头，问自己：这一刻我先看了哪一层？",
           "annotations": []
-        },
-        {
-          "chapter": "3.5",
-          "text": "古典好莱坞追求一种看不见的风格：{{term continuity-editing|连续性剪辑}}让镜头之间的接缝不被察觉，{{term three-point-lighting|三点布光}}把明星的脸照得刚刚好，观众只顾跟着故事走。《公民凯恩》（Citizen Kane，1941，奥逊·威尔斯 Orson Welles 导演）是这套体系内部最响的一声例外。示意图只画三层位置：前景一侧很大的暗块、中景一块、远处窗框里一个很小的块。用{{term deep-focus|深焦}}让三层同时清楚，导演就不必切镜头告诉你该看谁，而是让你自己在画面里找——风格被摆到了台面上。",
-          "annotations": [
-            {
-              "id": "a1",
-              "type": "region",
-              "shape": "rect",
-              "box": [
-                0.056,
-                0.2,
-                0.194,
-                0.775
-              ],
-              "label": "前景：最大的暗块，离镜头最近。"
-            },
-            {
-              "id": "a2",
-              "type": "region",
-              "shape": "rect",
-              "box": [
-                0.306,
-                0.35,
-                0.094,
-                0.4
-              ],
-              "label": "中景：一块中等的形，同样清楚。"
-            },
-            {
-              "id": "a3",
-              "type": "region",
-              "shape": "rect",
-              "box": [
-                0.444,
-                0.15,
-                0.25,
-                0.35
-              ],
-              "label": "远景：窗框里很小的一块，也不虚。"
-            }
-          ]
         }
       ],
       "verified": "2026-11-25",
@@ -39296,10 +39840,6 @@
           "section": "lecture"
         },
         {
-          "chapter": "3.5",
-          "section": "representative"
-        },
-        {
           "chapter": "4.4",
           "section": "representative"
         }
@@ -39328,44 +39868,6 @@
               ],
               "hex": "#A3262A",
               "label": "一小段深红：人物身上的浓色（示意）。"
-            }
-          ]
-        },
-        {
-          "chapter": "3.5",
-          "text": "《花样年华》（In the Mood for Love，2000），王家卫（Wong Kar-wai）导演，杜可风（Christopher Doyle）、李屏宾（Mark Lee Ping-bin）摄影。到这里，摄影指导和导演一起把颜色做成整部片的方案：示意图把全片的色块按面积排成一条，大段是暗绿和褐色的环境，深红只占一小段，暖黄更小。正因为红少，它一出现——旗袍、窗帘、灯——眼睛就被抓过去。当代电影常在拍摄和后期调色两头统一全片颜色，留意一部片有没有这样一张配色表。画面怎样框住人物、颜色怎样设计，留到 {{ch 4.4}} 细看。",
-          "annotations": [
-            {
-              "id": "a1",
-              "type": "swatch",
-              "point": [
-                0.33,
-                0.47
-              ],
-              "hex": "#2F4A3A",
-              "label": "暗绿的环境色占了最大的面积。"
-            },
-            {
-              "id": "a2",
-              "type": "swatch",
-              "point": [
-                0.853,
-                0.47
-              ],
-              "hex": "#A3262A",
-              "label": "深红只占一小段，所以格外抢眼。"
-            },
-            {
-              "id": "a3",
-              "type": "region",
-              "shape": "rect",
-              "box": [
-                0.8,
-                0.26,
-                0.15,
-                0.41
-              ],
-              "label": "红和暖黄合起来不到一成，却是重点。"
             }
           ]
         },

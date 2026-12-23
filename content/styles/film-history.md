@@ -17,7 +17,7 @@ checklist:
   - "看颜色：自然、统一，还是被强化成一种情绪"
   - "问它在反对什么：和你最熟悉的商业片，哪一点最不一样"
 status: "review"
-updated: "2026-11-25"
+updated: "2026-12-23"
 ---
 
 ## 在解决什么问题
@@ -26,7 +26,7 @@ updated: "2026-11-25"
 
 镜头运动和剪辑的原理在 {{ch 2.8}}，景别、调度、怎么一格一格看摄影在 {{ch 4.4}}。这里只问：**这样拍，是在什么时候、为了什么。**
 
-关于图：1930 年以前的影片已进入公有领域，本章直接放它们的画面和海报；之后的影片仍在版权期，本站不放剧照，改用自绘的构图示意（只画位置、比例、光区的几何关系，不描画面），再链接到片方或电影机构的官方页面，配官方预告片和视频分析。
+关于图：1930 年及以前、来源国保护期也已届满的影片，本章直接放它们的画面和海报；之后的影片仍在版权期，本站不放剧照，改用自绘的构图示意（只画位置、比例、光区的几何关系，不描画面），再链接到片方或电影机构的官方页面，配官方预告片和视频分析。
 
 ### 早期电影：把舞台拍下来（约 1895–1910）
 
@@ -40,7 +40,7 @@ updated: "2026-11-25"
 
 **回应什么**：默片没有对白，{{term intertitle|字幕卡}}（intertitle）只能写几句话。人物的恐惧、疯狂、欲望，必须由画面承担。
 
-**怎么解决**：德国{{term expressionism|表现主义}}（Expressionism）电影把心理直接做进布景：墙是斜的，门洞是尖的，亮区和阴影直接画在地上和墙上（光影原理见 {{ch 2.2}}）。同一时期，苏联导演换了一条路：单个镜头意义有限，就用{{term montage|蒙太奇}}（montage）把短镜头快速对撞，让意义产生在两个镜头之间；美国的默片喜剧则反过来，把摄影机退远，让一个完整的动作在一个镜头里发生。
+**怎么解决**：德国{{term expressionism|表现主义}}（Expressionism）电影把心理直接做进布景：墙是斜的，门洞是尖的，亮区和阴影直接画在地上和墙上；也有人用真实的房子和真的灯，让影子自己走上楼梯（光影原理见 {{ch 2.2}}）。同一时期，苏联导演换了一条路：单个镜头意义有限，就用{{term montage|蒙太奇}}（montage）把短镜头快速对撞，让意义产生在两个镜头之间，维尔托夫（Dziga Vertov）还把摄影机直接架到了城市上空；美国的默片喜剧则反过来，把摄影机退远，让一个完整的动作在一个镜头里发生。
 
 > ✎ 表现主义的布景像狂草里有意的"变形"：字的结构被拉长、压扁、倾斜，不是写错了，而是让笔势替情绪说话。看《卡里加里》的墙，就像看一个被情绪拉歪的字。
 
@@ -48,7 +48,7 @@ updated: "2026-11-25"
 
 ### 古典好莱坞：看不见的风格（约 1930–1960）
 
-**回应什么**：有声片来了，片厂要稳定地生产让所有人都看得懂的故事。最好的风格，是观众察觉不到的风格。
+**回应什么**：有声片来了，片厂要稳定地生产让所有人都看得懂的故事。最好的风格，是观众察觉不到的风格。这套办法在 1920 年代的默片片厂里已经成形，有声片时代把它变成了标准。
 
 **怎么解决**：{{term continuity-editing|连续性剪辑}}（continuity editing）让视线方向、动作、位置在镜头之间接得严丝合缝。两人对话时，两台机位都留在两人连线的同一侧，正反打来回切，观众永远不会搞混谁在看谁。脸上用{{term three-point-lighting|三点布光}}（three-point lighting）：{{term key-light|主光}}定方向，{{term fill-light|补光}}把阴影提亮，{{term rim-light|轮廓光}}从背后勾一圈亮边，把明星和背景分开。
 
@@ -56,7 +56,7 @@ updated: "2026-11-25"
 
 {{svg c22-light-three-point caption="三点布光：主光、补光、轮廓光各管一件事"}}
 
-它在隐藏什么？隐藏的正是"有人在替你选择看什么"。所以当《公民凯恩》用{{term deep-focus|深焦}}（deep focus）把前中后三层同时拍清楚、让观众自己找重点时，它显得那么醒目。
+它在隐藏什么？隐藏的正是"有人在替你选择看什么"。所以当{{worklink welles-citizen-kane-1941|《公民凯恩》}}（Citizen Kane，1941）用{{term deep-focus|深焦}}（deep focus）把前中后三层同时拍清楚、让观众自己找重点时，它显得那么醒目。这部片的三层构图在 {{ch 2.1}} 有示意图和精讲。
 
 **留意什么**：你有没有注意到剪辑；人物脸上的光是不是总"刚刚好"；头发边上有没有一圈不自然的亮边。
 
@@ -68,11 +68,11 @@ updated: "2026-11-25"
 
 **留意什么**：背景是不是真街道；光是不是"不完美"；画面有没有晃；剪辑会不会突然跳一下。
 
-### 东亚电影美学：另一种时间（1950 年代起）
+### 东亚电影美学：另一种时间（约 1930 年代起，1950 年代成熟）
 
 **回应什么**：好莱坞的节奏建立在冲突和推进上。东亚导演给出了完全不同的时间感和画面组织。
 
-**怎么解决**：同一时代的两位日本导演几乎是两极。小津安二郎（Yasujirō Ozu）把摄影机放得很低，大约在坐在榻榻米上的人的视线以下，镜头不动，人物正面、对称，场景之间插入没有人的{{term pillow-shot|空镜}}（pillow shot）。黑泽明（Akira Kurosawa）则让画面里同时有好几层在动：雨、风、人群、个人、摄影机。后来台湾的侯孝贤用远景和{{term long-take|长镜头}}（long take）让人物退到景深里；香港的王家卫则用手持、浓烈的颜色和霓虹，把城市拍成一种情绪。
+**怎么解决**：同一时代的两位日本导演几乎是两极。小津安二郎（Yasujirō Ozu）把摄影机放得很低，大约在坐在榻榻米上的人的视线以下，镜头不动，人物正面、对称，场景之间插入没有人的{{term pillow-shot|空镜}}（pillow shot），{{worklink ozu-tokyo-story-1953|《东京物语》}}（1953）是最完整的例子；而贴近地面的机位，在他 1930 年的默片里已经露头。黑泽明（Akira Kurosawa）则让画面里同时有好几层在动：雨、风、人群、个人、摄影机。后来台湾的侯孝贤用远景和{{term long-take|长镜头}}（long take）让人物退到景深里；香港的王家卫则用手持、浓烈的颜色和霓虹，把城市拍成一种情绪，例如{{worklink wong-in-the-mood-for-love-2000|《花样年华》}}（2000），它的配色在 {{ch 2.3}} 细讲。
 
 {{svg c35-ozu-camera-height caption="同样拍一个坐着的人：站立高度的机位是俯看，贴近地面的低机位是略微仰看"}}
 
@@ -100,17 +100,21 @@ updated: "2026-11-25"
 
 ### 默片与德国表现主义
 
-先看影片里的空间，再看海报怎样把同一种空间压成一张纸。
+先看影片里的空间，再看海报怎样把同一种空间压成一张纸；最后一帧换成真的墙和真的灯，影子照样吓人。
 
 {{work wiene-caligari-cesare-1920}}
 
 {{work stahlarpke-caligari-poster-1920}}
 
+{{work murnau-nosferatu-shadow-1922}}
+
 ### 苏联蒙太奇与默片喜剧
 
-两种相反的答案：一个靠剪辑对撞，一个靠一个镜头装下完整的动作。
+两种相反的答案：前两件靠剪辑，一个对撞编排好的镜头，一个剪接真实的城市；后一件靠一个镜头装下完整的动作。
 
 {{work eisenstein-potemkin-steps-high-1925}}
+
+{{work vertov-man-movie-camera-street-1929}}
 
 {{work keaton-general-cannon-1926}}
 
@@ -118,9 +122,13 @@ updated: "2026-11-25"
 
 {{work bilinsky-metropolis-poster-1927}}
 
-### 古典好莱坞
+### 从默片片厂到古典好莱坞
 
-{{work welles-citizen-kane-1941}}
+两件都出自 1920 年代的好莱坞片厂，灯都是打出来的：一件用光藏住人，一件用光捧出人。后一种，就是古典好莱坞明星特写的底子。
+
+{{work murnau-sunrise-marsh-1927}}
+
+{{work brown-flesh-devil-garbo-1926}}
 
 ### 新现实主义与新浪潮
 
@@ -130,17 +138,17 @@ updated: "2026-11-25"
 
 ### 东亚电影美学
 
-同一个十年、同一个国家的两种画面：一个静，一个动。
+同一个国家的两种画面：一个把机位放低，让家具和地面框住人；一个让好几层东西同时在动。
 
-{{work ozu-tokyo-story-1953}}
+{{work ozu-that-nights-wife-floor-1930}}
 
 {{work kurosawa-seven-samurai-1954}}
 
 ### 当代摄影指导
 
-{{work kubrick-barry-lyndon-1975}}
+这一件代表自然光的路；全片配色的路，看 {{ch 2.3}} 里的{{worklink wong-in-the-mood-for-love-2000|《花样年华》}}。
 
-{{work wong-in-the-mood-for-love-2000}}
+{{work kubrick-barry-lyndon-1975}}
 
 ## 辨认练习
 
@@ -182,7 +190,7 @@ updated: "2026-11-25"
 
 - 数一数画面里同时在动的有几层：天气、人群、单个人物、摄影机。
 - 留意大场面里人和人之间的位置：前景、中景、远景各占一层，所以不乱。
-- 想想小津：同一个时代，他的摄影机几乎从不移动。
+- 想想同一年代的小津：{{worklink ozu-tokyo-story-1953|《东京物语》}}里，摄影机几乎从不移动。
 
 ### 当代摄影指导
 
@@ -190,11 +198,11 @@ updated: "2026-11-25"
 
 - 只看 1:55 到 8:52 的"光的类型"和"布光术语"两节，先把主光、补光、轮廓光认清。
 - 再找哪些光是"有来处的"：画面里看得见的窗、台灯、烛火。
-- 回到《巴里·林登》和《花样年华》的示意图，想想它们分别把哪一种光或颜色当作全片的方案。
+- 回到{{worklink kubrick-barry-lyndon-1975|《巴里·林登》}}和{{worklink wong-in-the-mood-for-love-2000|《花样年华》}}的示意图，想想它们分别把哪一种光或颜色当作全片的方案。
 
 ### 延伸
 
-- 公有领域的整部默片可以在 Wikimedia Commons 上直接观看：[《卡里加里博士的小屋》](https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm)、[《诺斯费拉图》（Nosferatu，1922）](https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm)、[《战舰波将金号》](https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925).webm)。《诺斯费拉图》用真实的城堡、港口和长长的阴影制造恐惧，可以和《卡里加里》画出来的光影对照着看。
+- 公有领域的整部默片可以在 Wikimedia Commons 上直接观看：[《卡里加里博士的小屋》](https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm)、[《诺斯费拉图》（Nosferatu，1922）](https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm)、[《战舰波将金号》](https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925).webm)。《诺斯费拉图》除了楼梯上的影子，还用真实的城堡和港口制造恐惧，可以和《卡里加里》画出来的布景对照着看。
 - 默片喜剧的动作调度，怎样一路影响到后来的港产动作片：Every Frame a Painting 的视频论文 [Jackie Chan - How to Do Action Comedy](https://www.youtube.com/watch?v=Z1PCtIaM_GQ)。
 - 小津的空镜与静止：Criterion 官方短片 [Late Spring: The Road](https://www.youtube.com/watch?v=ms1JZVW84hs)（75 秒）。
 - 黑泽明怎样用几何组织一场戏：Every Frame a Painting 的 [The Bad Sleep Well (1960) - The Geometry of a Scene](https://www.youtube.com/watch?v=jGc-K7giqKM)，{{ch 2.1}} 里有它的嵌入版本。

@@ -1314,13 +1314,18 @@
    "id": "behrens-aeg-metallfadenlampe-1907",
    "group": null,
    "owner": "4.3",
-   "used_by": [],
+   "used_by": [
+    "3.4"
+   ],
    "title_zh": "AEG 金属丝灯泡海报",
    "creator_zh": "彼得·贝伦斯",
    "embed": "image",
    "replaces": [],
    "part_label_hint": null,
    "uses": {
+    "3.4": [
+     "representative"
+    ],
     "4.3": [
      "representative"
     ]
@@ -4086,6 +4091,7 @@
    "group": null,
    "owner": "2.4",
    "used_by": [
+    "3.4",
     "4.3"
    ],
    "title_zh": "以红楔子打白军",
@@ -4099,6 +4105,9 @@
      "lecture",
      "look_first",
      "task"
+    ],
+    "3.4": [
+     "representative"
     ],
     "4.3": [
      "identify",
@@ -4816,13 +4825,18 @@
    "id": "murnau-sunrise-marsh-1927",
    "group": null,
    "owner": "4.4",
-   "used_by": [],
+   "used_by": [
+    "3.5"
+   ],
    "title_zh": "日出",
    "creator_zh": "F. W. 茂瑙（导演）",
    "embed": "image",
    "replaces": [],
    "part_label_hint": "影片 16:40 处一帧",
    "uses": {
+    "3.5": [
+     "representative"
+    ],
     "4.4": [
      "representative"
     ]
@@ -5043,7 +5057,6 @@
    "group": null,
    "owner": "2.1",
    "used_by": [
-    "3.5",
     "4.4"
    ],
    "title_zh": "东京物语",
@@ -5054,9 +5067,6 @@
    "uses": {
     "2.1": [
      "lecture"
-    ],
-    "3.5": [
-     "representative"
     ],
     "4.4": [
      "representative"
@@ -6470,13 +6480,18 @@
    "id": "vertov-man-movie-camera-street-1929",
    "group": null,
    "owner": "4.4",
-   "used_by": [],
+   "used_by": [
+    "3.5"
+   ],
    "title_zh": "持摄影机的人",
    "creator_zh": "吉加·维尔托夫（导演）",
    "embed": "image",
    "replaces": [],
    "part_label_hint": "影片 1:05:50 处一帧",
    "uses": {
+    "3.5": [
+     "representative"
+    ],
     "4.4": [
      "identify",
      "representative"
@@ -6623,8 +6638,7 @@
    "group": null,
    "owner": "2.1",
    "used_by": [
-    "2.4",
-    "3.5"
+    "2.4"
    ],
    "title_zh": "公民凯恩",
    "creator_zh": "奥逊·威尔斯（导演）",
@@ -6637,9 +6651,6 @@
     ],
     "2.4": [
      "figure"
-    ],
-    "3.5": [
-     "representative"
     ]
    },
    "source_hint": "link_only；跳转 https://www.bfi.org.uk/film/f4c92833-af39-5cd6-a41e-8df5933d0dc1/citizen-kane",
@@ -6862,7 +6873,6 @@
    "group": null,
    "owner": "2.3",
    "used_by": [
-    "3.5",
     "4.4"
    ],
    "title_zh": "花样年华",
@@ -6873,9 +6883,6 @@
    "uses": {
     "2.3": [
      "lecture"
-    ],
-    "3.5": [
-     "representative"
     ],
     "4.4": [
      "representative"
@@ -7287,6 +7294,66 @@
    },
    "source_hint": "Rijksmuseum BK-1973-370-A，IIIF CkGnz",
    "note": "2026-12-23 新增，顶替退役的 stapelveld-ensemble-1948（D-77）",
+   "status": "recorded",
+   "list_refs": {}
+  },
+  {
+   "id": "murnau-nosferatu-shadow-1922",
+   "group": "murnau-nosferatu",
+   "owner": "3.5",
+   "used_by": [],
+   "title_zh": "诺斯费拉图",
+   "creator_zh": "F. W. 茂瑙（导演）",
+   "embed": "image",
+   "replaces": [],
+   "part_label_hint": "影片 1:27:00 处一帧",
+   "uses": {
+    "3.5": [
+     "representative"
+    ]
+   },
+   "source_hint": "Commons Nosferatu_(1922).webm，seek=5220",
+   "note": "2026-12-23 真图率补齐新增（D-83）",
+   "status": "recorded",
+   "list_refs": {}
+  },
+  {
+   "id": "brown-flesh-devil-garbo-1926",
+   "group": null,
+   "owner": "3.5",
+   "used_by": [],
+   "title_zh": "肉体与魔鬼",
+   "creator_zh": "克拉伦斯·布朗（导演）、威廉·H. 丹尼尔斯（摄影指导）",
+   "embed": "image",
+   "replaces": [],
+   "part_label_hint": "影片 25:00 处一帧",
+   "uses": {
+    "3.5": [
+     "representative"
+    ]
+   },
+   "source_hint": "Commons Flesh_and_the_Devil_(1926)_by_Clarence_Brown.webm，seek=1500",
+   "note": "2026-12-23 真图率补齐新增（D-83）",
+   "status": "recorded",
+   "list_refs": {}
+  },
+  {
+   "id": "ozu-that-nights-wife-floor-1930",
+   "group": null,
+   "owner": "3.5",
+   "used_by": [],
+   "title_zh": "那夜的妻子",
+   "creator_zh": "小津安二郎（导演）",
+   "embed": "image",
+   "replaces": [],
+   "part_label_hint": "影片 53:20 处一帧",
+   "uses": {
+    "3.5": [
+     "representative"
+    ]
+   },
+   "source_hint": "Commons その夜の妻_(1930).webm，seek=3200",
+   "note": "2026-12-23 真图率补齐新增（D-83）",
    "status": "recorded",
    "list_refs": {}
   }

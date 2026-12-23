@@ -14,11 +14,16 @@
 - [正文字数] 2.1、2.2、2.3、2.5、2.8 超过 6000 字（6547–7183，构建只警告，D-62）。
 - [生卒] 约 60 条记录有 `creators.life` 为 null（如高迪、伦勃朗、路易斯·康、毕加索、沃霍尔、波洛克、卡雷、拜耶等），来源页未载或对脚本 403，阶段 4 补。
 
+- [真图率] 3.4、3.5 都是 11/15（73.3%），已到 15 件上限：任一件真图撤下就会跌破 70%（10/15）。
+- [3.4] 约斯特·施密特 1923 年包豪斯展览海报（作者卒于 1948 年）若出现宽 ≥ 500 px 的开放图，可替换 `bayer-bauhaus-ausstellung-1923`；Commons 现有两个文件都只有 409 px。
+
 ## 坐标需重量
 
 - [3.3] `cartierbresson-saint-lazare-1932` 的 patch 坐标相对 2.8 的 `w-cartierbresson-saint-lazare-1932.svg`，页面上复核一次。
 
 ## 年代与归属（阶段 4 抽查）
+
+- [3.5] `brown-flesh-devil-garbo-1926`：公映日与摄影指导据英文维基百科，找到 AFI 等机构页时替换。
 
 - [2.2] `ando-church-of-light-1989`：年代依据是 Google Arts & Culture 上安藤事务所发布的图文，有官方或机构页时替换。
 - [2.2] `dou-night-school-1665`：Rijksmuseum 只给「before 1665」，现录 circa 1665，display「1665 年以前」。
