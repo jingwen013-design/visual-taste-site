@@ -55,7 +55,8 @@ for (const v of items('videos.json')) {
 for (const c of CHAPTERS.filter((c) => c.part === 5)) {
   const f = path.join(ROOT, 'content', c.dir, `${c.slug}.md`);
   if (!fs.existsSync(f)) continue;
-  for (const m of fs.readFileSync(f, 'utf8').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) add(m[1], 'page', `${c.id} 正文`);
+  // URL 里允许一层成对括号（如 Commons 文件名 Nosferatu_(1922).webm），与 Markdown 渲染结果一致
+  for (const m of fs.readFileSync(f, 'utf8').matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)) add(m[1], 'page', `${c.id} 正文`);
 }
 let queue = [...links.values()];
 if (ONLY) queue = queue.filter((l) => new URL(l.url).hostname.includes(ONLY));
@@ -152,8 +153,10 @@ async function check(l) {
 const results = [];
 const deferred = [];
 let i = 0;
+// 实际被请求的主机：Met 藏品页走 collectionapi，不受 www.metmuseum.org 网页限流暂停的影响
+const effHost = (url) => { const u = new URL(url); return u.hostname === 'www.metmuseum.org' && /^\/art\/collection\/search\/\d+/.test(u.pathname) ? 'collectionapi.metmuseum.org' : u.hostname; };
 async function runOne(l) {
-  const host = new URL(l.url).hostname;
+  const host = effHost(l.url);
   const c = cache[l.url];
   if (c && c.result === 'ok' && Date.now() - Date.parse(c.at) < 7 * DAY) { results.push({ ...l, ...c, cached: true }); return; }
   const pu = pausedUntil.get(hostGroup(host)) || 0;
@@ -227,7 +230,7 @@ for (const l of queue) {
 }
 while (deferred.length) {
   const l = deferred.shift();
-  const pu = pausedUntil.get(hostGroup(new URL(l.url).hostname)) || 0;
+  const pu = pausedUntil.get(hostGroup(effHost(l.url))) || 0;
   if (pu > Date.now()) {
     if (NO_WAIT) { results.push({ ...l, result: 'blocked', status: null, note: '域名暂停中，未检查' }); continue; }
     console.log(`等待 ${Math.ceil((pu - Date.now()) / 1000)} 秒（域名暂停）…`);
@@ -261,7 +264,7 @@ const lines = [];
 lines.push('# 链接检查报告', '', `生成：${new Date().toISOString().slice(0, 16).replace('T', ' ')} · 脚本 scripts/linkcheck.mjs · UA「${UA}」`, '');
 lines.push(`范围：${SAMPLE ? `样本试跑（每类 1 条，共 ${queue.length} 条）` : ONLY ? `只查 ${ONLY}` : `全部 ${queue.length} 条`}${LIMIT ? `，限 ${LIMIT} 条` : ''}。图片可达的最终结论以站内体检页 /about/check/ 为准。`, '');
 lines.push('| 结果 | 条数 |', '| --- | --- |', `| ok | ${n('ok')} |`, `| dead | ${n('dead')} |`, `| blocked | ${n('blocked')} |`, `| browser_ok | ${n('browser_ok')} |`, ...(n('skipped') ? [`| skipped（--skip ${SKIP.join(',')}，未检查，不算通过） | ${n('skipped')} |`] : []), '');
-if (MIN_GAP) lines.push(`速率：所有域名最小间隔 ${MIN_GAP} 毫秒（Commons 7 秒、台北故宫 3 秒照旧）。`, '');
+if (MIN_GAP) lines.push(`速率：所有域名最小间隔 ${MIN_GAP} 毫秒（Commons 8.5 秒、台北故宫 3 秒照旧）。`, '');
 lines.push(n('blocked') === 0 && n('dead') === 0 && n('skipped') === 0 ? '本次检查范围内没有 dead 与 blocked。' : '不能写“全部可达”：仍有 dead 或 blocked 条目，见下。', '');
 if (n('dead')) { lines.push('## dead', ''); for (const r of results.filter((x) => x.result === 'dead')) lines.push(`- ${r.url}（${r.status ?? ''}${r.note ? ' ' + r.note : ''}）· ${[...r.refs].join('、')}`); lines.push(''); }
 if (n('blocked')) { lines.push('## blocked：来源站拒绝自动访问，未能验证', ''); for (const r of results.filter((x) => x.result === 'blocked')) lines.push(`- ${r.url}（${r.status ?? ''}${r.note ? ' ' + r.note : ''}）· ${[...r.refs].join('、')}`); lines.push(''); }

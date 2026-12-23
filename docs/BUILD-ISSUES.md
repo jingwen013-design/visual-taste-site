@@ -1,6 +1,6 @@
 # 构建问题清单
 
-生成：2026-12-22 16:28，由 `scripts/check.mjs` 根据合并（data:merge）与校验（check）结果自动生成；修完数据后重跑 `npm run check` 即刷新。阶段 3 搭站子代理不改 content/ 与 data/_parts/，这里只报告。
+生成：2026-12-23 09:24，由 `scripts/check.mjs` 根据合并（data:merge）与校验（check）结果自动生成；修完数据后重跑 `npm run check` 即刷新。阶段 3 搭站子代理不改 content/ 与 data/_parts/，这里只报告。
 
 合计：失败 0 · 警告 5。每章先列失败，再列警告。
 

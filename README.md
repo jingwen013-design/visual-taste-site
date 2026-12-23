@@ -4,6 +4,10 @@
 
 规格与定稿文档：`VISUAL_TASTE_SPEC.md`、`DECISIONS.md`、`docs/phase0/03-schema.md`、`docs/phase0/04-templates.md`、`docs/phase0/05-deploy.md`。
 
+## 线上地址
+
+<https://jingwen013-design.github.io/visual-taste-site/>（GitHub Pages，公开仓库 `jingwen013-design/visual-taste-site`；每页带 `noindex`，推送 `main` 自动发布）
+
 ## 本地打开
 
 需要 Node 24 或更新（`.nvmrc` 写的是 24）。
@@ -48,6 +52,8 @@ npx serve /tmp/vt-sub                     # 打开 http://localhost:3000/visual-
 图片能否显示以站内体检页 `/about/check/` 为准（在真实浏览器里逐张加载三档图，结果可复制为 JSON；可交给 `npm run linkcheck -- --browser-ok 结果.json` 把 blocked 记为 browser_ok）。
 
 ## 部署到 GitHub Pages
+
+已于 2026-12-23 部署，下面第 1、2 步已完成；改动后推送 `main` 即可更新线上。换仓库重新部署时照做：
 
 1. 在 GitHub 新建**公开**仓库（建议名 `visual-taste`），把本仓库推上去（`main` 分支）。
 2. 仓库 **Settings › Pages › Build and deployment › Source** 选 **GitHub Actions**。
